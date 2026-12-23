@@ -3700,12 +3700,6 @@ figcaption small {
 .sp {
   min-width: 0;
 }
-.sp.open {
-  grid-column: 1 / -1;
-}
-.sp.open > .sp-b {
-  display: none;
-}
 .sp-b {
   display: flex;
   flex-direction: column;
@@ -3853,41 +3847,229 @@ figcaption small {
   }
 }
 @media print {
-  .species {
+  .species,
+  .sp-top,
+  .sp-nav {
     display: none;
   }
 }
-.sp-jump {
-  margin: 14px var(--side) 0;
-}
-.sp-rows {
+
+/* the Key species page: all the cards, in groups */
+.wtop:has(> .jump) {
   display: grid;
-  gap: 7px;
-  margin: 0 0 6px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0 30px;
 }
-#below .sp-kind > h3 {
-  font: 700 23px/1.2 var(--disp);
-  margin: 30px 0 4px;
+.wtop:has(> .jump) h1 {
+  grid-column: 1 / -1;
 }
-#below .sp-group h4 {
-  font: 650 17.5px/1.3 var(--disp);
-  margin: 20px 0 8px;
-  color: var(--hi);
+.wtop > .jump {
+  margin: 10px 0 4px;
 }
-.sp-few {
-  margin-top: 10px;
+@media (max-width: 900px) {
+  .wtop:has(> .jump) {
+    display: block;
+  }
 }
 .sp-all {
-  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.sp-all > section {
+  padding-top: 34px;
+}
+.sp-all > .species {
+  padding-top: 6px;
+}
+@media (min-width: 1000px) {
+  .sp-all > .overview {
+    columns: 2;
+    column-gap: 46px;
+  }
+  .sp-all > .overview > h2,
+  .sp-all > .overview > .fsrc {
+    column-span: all;
+  }
+  .sp-all > .overview > p {
+    break-inside: avoid;
+  }
+}
+.sp-kinds {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-auto-rows: 172px;
+  gap: 10px;
+  margin-top: 6px;
+}
+.sp-kinds .tx {
+  padding: 30px 12px 10px;
+  background: linear-gradient(transparent, rgba(9, 18, 20, 0.8) 60%);
+}
+.sp-kinds .tx strong {
+  font-size: 19px;
+  line-height: 1.12;
+}
+/* when a group, a tag or a word is chosen, the cards come first */
+.sp-all.chosen .sp-kinds {
+  display: none;
+}
+.sp-all.chosen > .overview {
+  order: 1;
+}
+/* the row of groups: it hangs over the cards, below the tabs, once the pictures of the groups are out of sight */
+.sp-nav {
+  position: sticky;
+  top: var(--hh);
+  z-index: 6;
+  height: 0;
+}
+.sp-nav .sp-chips {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  margin: 0 calc(-1 * var(--side));
+  padding: 9px var(--side);
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  visibility: hidden;
+}
+.sp-nav.on .sp-chips {
+  visibility: visible;
+}
+.sp-nav button {
+  flex: none;
+  padding: 5px 11px;
+}
+.sp-all.chosen .sp-nav {
+  height: auto;
+}
+.sp-kind {
+  padding-top: 34px;
+}
+.sp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 16px;
+  margin-bottom: 12px;
+}
+#below .sp-head h2 {
+  margin: 0;
+  font-size: 27px;
+}
+.sp-head p {
+  margin: 0;
+}
+.sp-head .btn {
+  margin-left: auto;
+}
+#below .sp-kind > h3 {
+  font: 650 18.5px/1.3 var(--disp);
+  margin: 22px 0 9px;
+  color: var(--hi);
+}
+.sp-kind .sp-grid {
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+  gap: 10px;
+}
+.sp-kind .sp {
+  scroll-margin-top: 56px; /* the row of groups */
+}
+/* here a card shows its picture and its name, and the words wait until it is opened */
+.sp-kind .sp-b > strong {
+  font-size: 16.5px;
+  line-height: 1.2;
+}
+.sp-kind .sp-b > strong,
+.sp-kind .sp-b > .sp-k,
+.sp-kind .sp-b > .sp-risk {
+  padding: 0 9px;
+}
+.sp-kind .sp-k {
+  display: none;
+}
+.sp-kind .topic .sp-k {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+}
+.sp.large {
+  position: relative;
+  grid-column: span 2;
+  grid-row: span 2;
+  min-height: 300px;
+}
+.sp.large > .tile {
+  width: 100%;
+  height: 100%;
+}
+.sp.large > .btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--glass);
+}
+.sp.large .tx .sp-risk {
+  color: #ffbe7d;
+}
+.sp.open,
+.sp.large.open {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  min-height: 0;
+}
+.sp.open > button {
+  display: none;
+}
+.sp-more {
+  margin-top: 12px;
+}
+@media (max-width: 1100px) {
+  .sp-kinds {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
 }
 @media (max-width: 700px) {
-  .sp-chips {
+  .wtop > .jump {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+  .wtop > .jump .btn {
+    flex: none;
+  }
+  .sp-bar input {
+    flex: 1 1 150px;
+  }
+  .sp-bar .sp-chips {
+    flex: 1 0 100%;
     flex-wrap: nowrap;
     overflow-x: auto;
     padding-bottom: 4px;
   }
   .sp-chips button {
     white-space: nowrap;
+  }
+  .sp-kinds {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 124px;
+    gap: 8px;
+  }
+  .sp-kind .sp-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .sp-kind .sp-b > strong {
+    font-size: 15px;
+  }
+  .sp.large {
+    min-height: 250px;
+  }
+  /* large cards alone take the whole row */
+  .sp-grid:not(:has(> .sp:not(.large))) > .large {
+    grid-column: 1 / -1;
+  }
+  .sp-head .btn {
+    margin-left: 0;
   }
 }
 

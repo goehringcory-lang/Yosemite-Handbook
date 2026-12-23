@@ -2,7 +2,7 @@
 // A function gets the rest of the list and gives back { el, ready?, stop? }: the element, a promise for when
 // it can be shown, and something to stop when the next picture comes.
 import { H, S, mark, nice, fmt } from '../chart.js';
-import { LZ } from '../data.js';
+import { LZ, shown } from '../data.js';
 import { env, words, rng, calm } from '../kit.js';
 import { firePaths } from '../stages.js';
 import { credit } from '../meet.js';
@@ -105,7 +105,7 @@ export function photo(kind, key, caption) {
   H('small', {}, c, creditOf(kind, key, !caption));
   return {
     el,
-    ready: i.decode(),
+    ready: shown(i),
     fit: (W, Hh) => el.classList.toggle('beside', Math.min(W - 170, Hh * (w / h)) > Math.min(W, (Hh - 52) * (w / h))),
   };
 }
@@ -126,7 +126,7 @@ export function firefallPhoto() {
   H('a', { href: p.licUrl, target: '_blank', rel: 'noopener' }, s, p.lic);
   return {
     el,
-    ready: i.decode(),
+    ready: shown(i),
     fit: (W, Hh) => el.classList.toggle('beside', W - 170 > (Hh - 52) * (p.w / p.h)),
   };
 }

@@ -1,6 +1,6 @@
 // Old light: every star stands at the year in which its light left, beside what happened in Yosemite in that year.
 import { fmt } from '../chart.js';
-import { env, canvas, clamp, css, words, MONTH } from '../kit.js';
+import { env, alive, canvas, clamp, css, words, MONTH } from '../kit.js';
 import { EVENTS } from '../history/events.js';
 import { sky } from './dome.js';
 import { at, moment, sidereal } from './ephemeris.js';
@@ -9,11 +9,12 @@ const FIRST = 1775;
 
 export async function oldLight() {
   const { A } = env,
+    here = alive(),
     year = clamp(new Date().getFullYear(), 2026, 2060);
   let box, g;
   A.pane(host => (box = host), 'game oldlight');
   const d = await sky();
-  if (!box.isConnected || !box.classList.contains('oldlight')) return;
+  if (!here()) return;
   const deg = 180 / Math.PI,
     // the month in which a star stands highest at 9 in the evening
     start = sidereal(moment(at(2027, 0, 15, 21)), d.spots.valley.lon),

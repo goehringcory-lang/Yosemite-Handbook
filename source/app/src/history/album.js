@@ -6,7 +6,7 @@
 //   spots  places to look at closely: [left %, top %, name, words, zoom]
 //   more   [label, address] of a page that says more;  link  [label, url] for the original
 import { H } from '../chart.js';
-import { LZ } from '../data.js';
+import { LZ, shown as arrived } from '../data.js';
 import { calm, clamp } from '../kit.js';
 import { A } from '../tool.js';
 import { pictureOf, creditOf, visual, miniature, board, thumbKey } from './visuals.js';
@@ -125,7 +125,7 @@ export function album(cards, { note = '', next = 'Next picture', start = 0 } = {
       d.addEventListener('click', () => look(s));
     });
     place();
-    return im.decode().catch(() => {});
+    return arrived(im);
   }
   function look(s) {
     close = s;
@@ -204,9 +204,10 @@ export function album(cards, { note = '', next = 'Next picture', start = 0 } = {
     if (isPhoto(c)) await photograph(c);
     else {
       next = c.show[0] === 'draw' ? await drawing(c) : await visual(c.show);
-      if (mine !== turn) return next.stop && next.stop();
+      if (mine !== turn || !area.isConnected) return next.stop && next.stop();
       area.append(next.el);
     }
+    if (mine !== turn || !area.isConnected) return;
     shown && shown.stop && shown.stop();
     shown = next;
     old.forEach(e => e.remove());

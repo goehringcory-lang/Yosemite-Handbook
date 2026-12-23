@@ -1,5 +1,5 @@
 // Shared pieces for the hands-on scenes: canvas, sound, timelines, wheels, silhouettes
-import { S, H, tip, fmt } from './chart.js';
+import { S, H } from './chart.js';
 import { LZ } from './data.js';
 let A;
 export const env = {};
@@ -28,6 +28,13 @@ export const MONTH = [
   'November',
   'December',
 ];
+// For a scene that waits for something: ask alive() at its start, and call what it gives after the wait. False means
+// that the reader has moved on, and nothing may be changed any more.
+export const alive = () => {
+  let here = true;
+  A.on(() => (here = false));
+  return () => here;
+};
 // a canvas that fills its host, redraws on resize and theme change, and stops when the scene closes
 export function canvas(host, draw, a = {}) {
   const cv = H('canvas', { class: 'full', role: 'img', ...a }, host),

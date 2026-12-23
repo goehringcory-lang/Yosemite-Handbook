@@ -1,11 +1,10 @@
 // Maps of the park's borders, drawn on the relief picture that scripts/borders/border_map.py makes.
 // Places are in kilometers east and south of the northwest corner of the guide's own map.
-import { LZ, img } from '../data.js';
+import { LZ, img, once } from '../data.js';
 import { words } from '../kit.js';
 
 export const border = () => LZ('border');
-let loading = null;
-export const relief = () => (loading = loading || img(border().img));
+export const relief = once(() => img(border().img));
 
 export const COLOR = {
   park: '#8fdc97', // protected land

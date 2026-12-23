@@ -1,6 +1,6 @@
 // The page on pictures: a viewer for stereo cards, and a gallery to look into
 import { H } from './chart.js';
-import { LZ } from './data.js';
+import { LZ, img } from './data.js';
 import { env, calm, clamp } from './kit.js';
 const A = new Proxy({}, { get: (_, k) => env.A[k] });
 const CARDS = {
@@ -106,12 +106,6 @@ function glView(cv) {
     },
   };
 }
-const load = s =>
-  new Promise(r => {
-    const i = new Image();
-    i.onload = () => r(i);
-    i.src = s;
-  });
 export function stereo(keys) {
   A.tall(500);
   const P = LZ('pics').stereo;
@@ -158,7 +152,7 @@ export function stereo(keys) {
           : 'Look past the screen, as if at something far away, until two pictures become three. Look at the middle one.',
     );
     if (V)
-      Promise.all([p.l, p.r, p.d].map(load)).then(i => {
+      Promise.all([p.l, p.r, p.d].map(img)).then(i => {
         V && P[k] === p && (V.load(i, p), paint());
       });
     else paint();

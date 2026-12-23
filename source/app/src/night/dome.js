@@ -1,7 +1,7 @@
 // The night sky over a real skyline, drawn on a canvas for any place, date and hour.
 // Three frames are used: the sky itself (right ascension and declination), the ground (x east, y north, z up),
 // and the picture (x right, y up, z into the picture). Matrices turn one into the next.
-import { LZ, img } from '../data.js';
+import { LZ, img, once } from '../data.js';
 import { clamp } from '../kit.js';
 import { moment, sidereal, above, sun, moon, planet, PLANETS } from './ephemeris.js';
 
@@ -121,7 +121,7 @@ const SKY = [
     Saturn: [247, 226, 172],
   };
 
-let ready = null; // the stars and the Milky Way, unpacked once
+// the stars and the Milky Way, unpacked once
 async function unpack() {
   const d = LZ('sky'),
     { stars } = d,
@@ -184,7 +184,7 @@ async function unpack() {
     ),
   };
 }
-export const sky = () => (ready = ready || unpack());
+export const sky = once(unpack);
 
 export class Dome {
   constructor(data) {
@@ -652,7 +652,11 @@ export class Dome {
         x.stroke();
         // the falls hang below their label point, so their name goes beside them
         const beside = name === 'Yosemite Falls' && this.spot.falls;
-        put(name, q[0] + (beside ? 9 : 0), q[1] + 31, { align: beside ? 'left' : 'center', color: '#c3d3cf', weight: 500 });
+        put(name, q[0] + (beside ? 9 : 0), q[1] + 31, {
+          align: beside ? 'left' : 'center',
+          color: '#c3d3cf',
+          weight: 500,
+        });
       });
     // where north, east, south and west are, below the skyline
     if (!this.compass) return;

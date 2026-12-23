@@ -1,57 +1,52 @@
 // Scenes for the time machine, second half: the ground under the trees, and one long line of time
 import { H, fmt } from './chart.js';
-import { env, canvas, css, clamp, words, wrap, fig, quote, num } from './kit.js';
-import { LZ, img, un, grid } from './data.js';
-import { alive } from './time2.js';
+import { env, alive, canvas, css, clamp, words, fig, quote, num } from './kit.js';
+import { LZ, img, once, un, grid } from './data.js';
 const A = new Proxy({}, { get: (_, k) => env.A[k] });
 // ---------- the laser scan of Yosemite Valley, read once and kept
-let LD;
-const laser = () =>
-  (LD =
-    LD ||
-    (async () => {
-      const L = LZ('lid'),
-        [z, hs, g, th] = await Promise.all([grid({ d: L.z, w: L.w, h: L.h }), img(L.hs), un(L.tg), un(L.th)]),
-        e = Float32Array.from(z.e, v => v * L.k),
-        N = L.tn,
-        X = new Float64Array(N);
-      let p = 0,
-        ix = 0;
-      // the trees are stored as gaps along the rows of the grid
-      for (let i = 0; i < N; i++) {
-        let s = 0,
-          v = 0,
-          b;
-        do {
-          b = g[p++];
-          v += (b & 127) * 2 ** s;
-          s += 7;
-        } while (b & 128);
-        ix += v;
-        X[i] = ix;
-      }
-      const O = [...Array(N).keys()].sort((a, b) => th[b] - th[a]),
-        T = new Float32Array(N * 4),
-        count = new Uint32Array(256);
-      O.forEach((q, i) => {
-        const c = X[q] % L.tw,
-          r = Math.floor(X[q] / L.tw),
-          j = Math.min(L.h - 1, r >> 2) * L.w + Math.min(L.w - 1, c >> 2);
-        T[i * 4] = 21 + (c + 0.5) * 0.005;
-        T[i * 4 + 1] = 48 + (r + 0.5) * 0.005;
-        T[i * 4 + 2] = e[j];
-        T[i * 4 + 3] = th[q];
-        count[th[q]]++;
-      });
-      // how many trees reach each height, tallest first
-      const least = new Uint32Array(256);
-      for (let m = 255, s = 0; m >= 0; m--) {
-        s += count[m];
-        least[m] = s;
-      }
-      env.TR.addLidar({ box: L.box, w: L.w, h: L.h, e, hs, trees: T });
-      return { n: N, least, max: th.reduce((a, b) => Math.max(a, b), 0) };
-    })());
+const laser = once(async () => {
+  const L = LZ('lid'),
+    [z, hs, g, th] = await Promise.all([grid({ d: L.z, w: L.w, h: L.h }), img(L.hs), un(L.tg), un(L.th)]),
+    e = Float32Array.from(z.e, v => v * L.k),
+    N = L.tn,
+    X = new Float64Array(N);
+  let p = 0,
+    ix = 0;
+  // the trees are stored as gaps along the rows of the grid
+  for (let i = 0; i < N; i++) {
+    let s = 0,
+      v = 0,
+      b;
+    do {
+      b = g[p++];
+      v += (b & 127) * 2 ** s;
+      s += 7;
+    } while (b & 128);
+    ix += v;
+    X[i] = ix;
+  }
+  const O = [...Array(N).keys()].sort((a, b) => th[b] - th[a]),
+    T = new Float32Array(N * 4),
+    count = new Uint32Array(256);
+  O.forEach((q, i) => {
+    const c = X[q] % L.tw,
+      r = Math.floor(X[q] / L.tw),
+      j = Math.min(L.h - 1, r >> 2) * L.w + Math.min(L.w - 1, c >> 2);
+    T[i * 4] = 21 + (c + 0.5) * 0.005;
+    T[i * 4 + 1] = 48 + (r + 0.5) * 0.005;
+    T[i * 4 + 2] = e[j];
+    T[i * 4 + 3] = th[q];
+    count[th[q]]++;
+  });
+  // how many trees reach each height, tallest first
+  const least = new Uint32Array(256);
+  for (let m = 255, s = 0; m >= 0; m--) {
+    s += count[m];
+    least[m] = s;
+  }
+  env.TR.addLidar({ box: L.box, w: L.w, h: L.h, e, hs, trees: T });
+  return { n: N, least, max: th.reduce((a, b) => Math.max(a, b), 0) };
+});
 const open = async v => {
   const T = env.TR,
     ok = alive();

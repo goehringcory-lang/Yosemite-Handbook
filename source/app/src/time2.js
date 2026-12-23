@@ -1,15 +1,10 @@
 // Scenes for the time machine, first half: the satellite years and the map of the 1890s
 import { H, S, fmt, frame, hoverX, path } from './chart.js';
-import { env, canvas, css, clamp, words, wrap, aim } from './kit.js';
-import { LZ, img, un } from './data.js';
+import { env, alive, canvas, css, clamp, words } from './kit.js';
+import { LZ, img, once, un } from './data.js';
 import { firesAt, firePaths } from './stages.js';
 const A = new Proxy({}, { get: (_, k) => env.A[k] });
 // says whether the scene that asked is still open: use it after every wait
-export const alive = () => {
-  let v = true;
-  A.on(() => (v = false));
-  return () => v;
-};
 const MON = [
     'January',
     'February',
@@ -42,7 +37,7 @@ function summer(k, i) {
   if (!kept.has(id)) {
     kept.set(
       id,
-      (async () => {
+      once(async () => {
         const L = LZ('sat')[k],
           b = (base[k] = base[k] || pixels(await img(L.b))),
           d = pixels(await img(L.d[i])),
@@ -58,11 +53,11 @@ function summer(k, i) {
         c.height = d.height;
         c.getContext('2d').putImageData(d, 0, 0);
         return c;
-      })(),
+      }),
     );
     if (kept.size > 6) kept.delete(kept.keys().next().value);
   }
-  return kept.get(id);
+  return kept.get(id)();
 }
 // fires of one year inside the park, largest first, and the middle of a fire in kilometers
 const burned = y =>

@@ -91,7 +91,11 @@ by.timeline = { ...TIMELINE, ...FACTS.timeline };
 export const GR = [
   ['land', 'Geology and climate', 'making rock ice rockfall climate snow rivers air'.split(' ')],
   ['life', 'Living park', 'fire forest plants birds mammals small water links'.split(' ')],
-  ['key', 'Key species', SPC.map(c => c.id).filter(id => id !== 'sequoia')],
+  [
+    'key',
+    'Key species',
+    'bear deer bighorn fisher pika bats falcon owl nutcracker dipper frog oak snowplant'.split(' '),
+  ],
   ['seq', 'Sequoias', 'sequoia seq_clark seq_emblem seq_cone seq_fire seq_groves seq_future'.split(' ')],
   ['astro', 'Astronomy', ['night', ...ASTRO_IDS]],
   [
@@ -107,8 +111,6 @@ export const GR = [
   ['prog', 'Program development', ['craft', ...PROGRAM_IDS]],
 ].map(([id, nav, ch]) => ({ id, nav, ch, ...GROUP[id] }));
 GR.forEach(g => g.ch.forEach(id => (by[id].g = g.id)));
-// the picture wall of Key species still shows the sequoia, which now has a section of its own
-GR.find(g => g.id === 'key').wall = SPC.map(c => c.id);
 
 // Sections that were joined to another one. An old address still opens the right section.
 export const JOINED = { parklife: 'human' };

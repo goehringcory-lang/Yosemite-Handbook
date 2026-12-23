@@ -1,7 +1,6 @@
 // Scene 3: why Horsetail Fall glows in February. The last hour of sun on any day of the year, and the whole year at once.
 import { S, frame, hoverX } from '../chart.js';
-import { LZ } from '../data.js';
-import { env, canvas, clamp, css, disc, rng, words, MO, MONTH } from '../kit.js';
+import { env, alive, canvas, clamp, css, disc, rng, words, MO, MONTH } from '../kit.js';
 import { clock } from '../night/ephemeris.js';
 import {
   color,
@@ -50,7 +49,8 @@ const SHADE = [
   ];
 
 export function horsetail() {
-  const { A } = env;
+  const { A } = env,
+    here = alive();
   let day = 49,
     minutes = 0, // before (less than 0) or after the last light
     last = lastLight(day),
@@ -239,10 +239,9 @@ export function horsetail() {
     }, 'game');
     Promise.all([wall('cap'), readWall()]).then(([w, q]) => {
       [rock, numbers] = [w, q];
-      if (g) {
-        g.redraw();
-        tell();
-      }
+      if (!g || !here()) return; // the reader looks at the whole year now, or at another page
+      g.redraw();
+      tell();
     });
     const pick = A.select('Try', [['', 'Choose an evening'], ...DAYS], '', v => {
       if (!v) return;
@@ -300,6 +299,7 @@ export function horsetail() {
   let year;
   function wholeYear() {
     readWall().then(q => {
+      if (g || !here()) return;
       numbers = q;
       year ||= Array.from({ length: 365 }, (_, i) => {
         const s = lastLight(i + 1);

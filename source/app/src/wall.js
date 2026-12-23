@@ -3,6 +3,7 @@ import { H } from './chart.js';
 import { LZ } from './data.js';
 import { get } from './guide.js';
 import { credit } from './meet.js';
+import { heading } from './tool.js';
 import { pictureOf, creditOf, miniature } from './history/visuals.js';
 import { Dome, sky } from './night/dome.js';
 import { at } from './night/ephemeris.js';
@@ -211,18 +212,14 @@ export function photo(c) {
     : null;
 }
 export function wall(h, g, A, D) {
-  const t = H('div', { class: 'wtop' }, h);
-  H('h1', {}, t, g.title || g.nav);
-  H('p', { class: 'lede' }, t, g.what);
-  const pages = g.wall || g.ch,
-    w = H('div', { class: 'wall n' + pages.length }, h);
-  pages.forEach(id => {
+  heading(h, g);
+  const w = H('div', { class: 'wall n' + g.ch.length }, h);
+  g.ch.forEach(id => {
     const c = get(id),
       b = H('button', { type: 'button', class: 'tile' }, w);
     art(b, id, c, D);
     const s = H('span', { class: 'tx' }, b);
-    // on the wall of Key species the sequoia goes by its own name, not by the name of its tab
-    H('strong', {}, s, (g.id === 'key' && c.wallName) || c.nav);
+    H('strong', {}, s, c.nav);
     // under a picture stands the first number of the page; where the tile already shows a number, the second one
     const q = c.glance && c.glance[b.classList.contains('num') ? 1 : 0],
       line = H('span', {}, s, q ? '' : c.short);

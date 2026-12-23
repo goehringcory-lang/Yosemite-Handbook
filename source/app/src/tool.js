@@ -9,6 +9,13 @@ export const btn = (p, l, f, main) => {
   b.addEventListener('click', () => f(b));
   return b;
 };
+// the name of a page that uses the whole width, and what it is
+export const heading = (p, { title, nav, what }) => {
+  const w = H('div', { class: 'wtop' }, p);
+  H('h1', {}, w, title || nav);
+  para(w, what, 'lede');
+  return w;
+};
 // lists and scores kept on this computer
 export const saved = (k, d) => {
   try {

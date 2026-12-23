@@ -117,7 +117,6 @@ export const SPC = [
     name: 'Giant sequoia',
     sci: 'Sequoiadendron giganteum',
     sp: 'Sequoiadendron giganteum',
-    wallName: 'Sequoia',
     pics: ['sequoia', 'sequp', 'cone', 'sq_grizzly', 'sq_root_wad', 'sq_fallen_log'],
     theme: 'A giant sequoia needs fire to be born, and centuries of luck to grow old.',
     spots: {

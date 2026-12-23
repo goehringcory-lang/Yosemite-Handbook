@@ -2,7 +2,7 @@
 // washburn stays in stages.js. Extra numbers come from data/d_fire2.json (see build_fire2.py).
 import { S, frame, fmt, mark } from '../chart.js';
 import { A, el } from '../picture.js';
-import { env, canvas, css, dark, calm, rng } from '../kit.js';
+import { env, alive, canvas, css, dark, calm, rng } from '../kit.js';
 import { LZ, un } from '../data.js';
 import { firePaths, firesAt, bars, LB } from '../stages.js';
 
@@ -195,6 +195,7 @@ export const FIRE_SCENES = {
       raster = null,
       tb = null,
       busy = false;
+    const here = alive();
     A.map();
     env.TR.set({ view: 'park', relief: 0.85, labels: LB.park });
     env.TR.view('park');
@@ -250,6 +251,7 @@ export const FIRE_SCENES = {
     const redo = async () => {
       if (mode === 'n') {
         tb = tb || (await burnedLayers());
+        if (!here()) return;
         raster = timesBurned(tb, yr);
       }
       paint();
@@ -316,7 +318,9 @@ export const FIRE_SCENES = {
       big = null;
       pick.value = '';
       paint();
-      const code = (await forestGrid())[Math.min(GH - 1, Math.floor(q.z / CELL)) * GW + Math.min(GW - 1, Math.floor(q.x / CELL))],
+      const kinds = await forestGrid();
+      if (!here() || spot !== q) return;
+      const code = kinds[Math.min(GH - 1, Math.floor(q.z / CELL)) * GW + Math.min(GW - 1, Math.floor(q.x / CELL))],
         t = F2().types.find(v => v[0] === code),
         F = firesAt(q.x, q.z).sort((a, b) => b[0] - a[0]),
         n = F.length,

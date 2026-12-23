@@ -2,7 +2,7 @@
 // The shape of the cliff is measured. Its light, color and trees are drawn, and the line of the route is approximate.
 // Heights and dates follow Warren Harding's account in the American Alpine Journal (1959).
 import { H } from '../chart.js';
-import { LZ } from '../data.js';
+import { LZ, img } from '../data.js';
 import { calm, clamp, canvas, words as label } from '../kit.js';
 import { A } from '../tool.js';
 import { CLIMB_SOURCES } from './sources.js';
@@ -114,7 +114,6 @@ const feet = n => n.toLocaleString('en-US') + ' ft';
 
 export function nose() {
   const wall = LZ('climb').wall,
-    img = new Image(),
     say = H('span', { class: 'al-n', 'aria-live': 'polite' });
   let at = -1,
     zoomed = false,
@@ -127,7 +126,8 @@ export function nose() {
     strip,
     back,
     on,
-    map = null; // drawing pixels to screen pixels, from the last frame
+    map = null, // drawing pixels to screen pixels, from the last frame
+    cliff = null; // the drawing, once it is there
 
   A.pane(host => {
     const v = H('div', { class: 'v al' }, host);
@@ -142,8 +142,10 @@ export function nose() {
     });
   }, 'duo story');
   g = canvas(area, draw, { 'aria-label': 'El Capitan from the south, with the route of the Nose marked on it' });
-  img.onload = () => g.redraw();
-  img.src = wall.u;
+  img(wall.u).then(i => {
+    cliff = i;
+    g.redraw();
+  });
   g.cv.style.cursor = 'pointer';
   g.cv.addEventListener('click', pick);
   back = A.btn('Back', () => set(at - 1));
@@ -258,7 +260,7 @@ export function nose() {
     // beyond the edges of the drawing: forest below, sky above
     x.fillStyle = '#2f4633';
     x.fillRect(0, m.Y(wall.h) - 1, W, Hh);
-    if (img.complete && img.naturalWidth) x.drawImage(img, m.ox, m.oy, wall.w * m.s, wall.h * m.s);
+    if (cliff) x.drawImage(cliff, m.ox, m.oy, wall.w * m.s, wall.h * m.s);
 
     const line = (from, to) => {
       x.beginPath();

@@ -1,6 +1,6 @@
 // The night sky page: a sky to look around in, and a tour of what to find in each season.
 import { H, fmt } from '../chart.js';
-import { env, canvas, calm, clamp, MO, MONTH } from '../kit.js';
+import { env, alive, canvas, calm, clamp, MO, MONTH } from '../kit.js';
 import { EVENTS } from '../history/events.js';
 import { Dome, CLOUDS, sky } from './dome.js';
 import { above, at, clock, moment, phase, sun, PLANETS } from './ephemeris.js';
@@ -152,7 +152,8 @@ const FIND = [
   ['Pleiades', ['Tau'], 56.75, 24.12, 60, 17],
 ];
 async function live() {
-  const { A } = env;
+  const { A } = env,
+    here = alive();
   const today = new Date();
   let day = dayOfYear(today.getMonth(), Math.min(today.getDate(), 28 + (today.getMonth() === 1 ? 0 : 2))),
     hour = 21,
@@ -167,7 +168,7 @@ async function live() {
   let g, dome, box;
   A.pane(host => (box = host), 'game nightsky');
   const data = await sky();
-  if (!box.isConnected || box.className !== 'game nightsky') return;
+  if (!here()) return;
   dome = new Dome(data);
   // toward Half Dome, with much sky
   Object.assign(dome, { az: 108, alt: 35, fov: 108 });

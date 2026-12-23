@@ -29,13 +29,45 @@ const bits = (b, n) => {
   for (let i = 0; i < n; i++) o[i] = (b[i >> 3] >> (7 - (i & 7))) & 1;
   return o;
 };
-export const img = s =>
-  new Promise((r, j) => {
-    const i = new Image();
-    i.onload = () => r(i);
-    i.onerror = j;
-    i.src = s;
+// ---------- pictures
+// In the one file they are at hand. On the website each one comes over the network, so it can be late or not come at all.
+// pause: milliseconds before a lost picture is asked for again. watch: gets every picture that is on its way (picture.js)
+export const net = { pause: 1500, watch: coming => coming };
+const arrival = i =>
+  new Promise((done, lost) => {
+    let more = 2;
+    i.addEventListener('load', () => done(i));
+    i.addEventListener('error', () => {
+      if (more--) setTimeout(() => (i.src = i.src), net.pause);
+      else
+        lost(
+          Object.assign(new Error('A picture did not arrive. Check the connection and load the page again.'), {
+            lost: true,
+          }),
+        );
+    });
   });
+// a picture to draw from
+export const img = src => {
+  const i = new Image();
+  i.src = src;
+  return net.watch(arrival(i));
+};
+// i: an <img> on the page. Settles when it can be shown, and also when it will not come: then its words stand there.
+export const shown = i =>
+  net
+    .watch(arrival(i))
+    .then(() => i.decode())
+    .catch(() => {});
+// Does a slow job once and keeps what it gives. After a failure the next call tries again.
+export const once = job => {
+  let kept = null;
+  return () =>
+    (kept ||= job().catch(e => {
+      kept = null;
+      throw e;
+    }));
+};
 export async function load() {
   const D = {};
   for (const k of [
@@ -83,9 +115,9 @@ export async function load() {
   D.mask = new Uint8Array(N);
   for (let j = 0; j < 2025; j++)
     for (let i = 0; i < 1550; i++) D.mask[(2024 - j) * 1550 + i] = D.parkm[j * 1550 + i] * 255;
-  const [summer, dry, wet, valley] = await Promise.all([img(im.summer), img(im.dry), img(im.wet), img(x.v.img)]);
+  const [summer, dry, wet, valley, lyell] = await Promise.all([im.summer, im.dry, im.wet, x.v.img, ly.img].map(img));
   D.L = await grid(ly);
   D.L.box = ly.box;
-  D.im = { summer, dry, wet, valley, lyell: await img(ly.img) };
+  D.im = { summer, dry, wet, valley, lyell };
   return D;
 }

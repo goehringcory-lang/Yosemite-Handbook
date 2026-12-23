@@ -1,5 +1,6 @@
 // The picture area: what every scene uses to show a map, a chart or a page of its own, with its controls and notes.
 import { H, tip, fmt } from './chart.js';
+import { net } from './data.js';
 
 const $ = q => document.querySelector(q);
 export const el = {
@@ -17,6 +18,7 @@ export const el = {
   ctl: $('#ctl'),
   leg: $('#leg'),
   note: $('#note'),
+  wait: $('#wait'),
 };
 let TR = null, // the 3D map
   drawChart = null, // draws the chart that is open now
@@ -39,6 +41,37 @@ const emptyPane = (className = '') => {
   el.pane.className = className;
   el.pane.textContent = '';
 };
+
+// ---------- pictures that come over the network: a line at the bottom says when one is late, or will not come
+let visit = 0, // counts the scenes that were opened
+  coming = 0, // how many pictures this scene still waits for
+  missing = false;
+const wait = text => {
+  el.wait.textContent = text;
+  el.wait.hidden = !text;
+};
+net.watch = picture => {
+  const mine = visit,
+    late = setTimeout(() => mine === visit && !missing && wait('Loading a picture'), 700),
+    end = lost => {
+      clearTimeout(late);
+      if (mine !== visit) return;
+      coming--;
+      missing ||= lost;
+      if (missing) wait('A picture did not arrive. Check the connection, then open this page again.');
+      else if (!coming) wait('');
+    };
+  coming++;
+  picture.then(
+    () => end(false),
+    () => end(true),
+  );
+  return picture;
+};
+// the reader has been told, so the browser need not report it as well
+addEventListener('unhandledrejection', e => e.reason?.lost && e.preventDefault());
+// a small picture that is only there to look at leaves its place empty, without the sign for a broken picture
+addEventListener('error', e => e.target.alt === '' && (e.target.style.visibility = 'hidden'), true);
 
 // everything a scene can call. app.js adds the functions that move between pages.
 export const A = {
@@ -273,6 +306,10 @@ export function clear() {
   [el.ctl, el.leg, el.note, el.pane].forEach(e => (e.textContent = ''));
   [el.read, el.inset, el.wipe, el.tbl, el.tblbtn, el.pane].forEach(e => (e.hidden = true));
   table = hovered = drawChart = keys = null;
+  visit++;
+  coming = 0;
+  missing = false;
+  wait('');
   el.stage.style.removeProperty('--pic');
   tip(null);
   TR.onclick = null;

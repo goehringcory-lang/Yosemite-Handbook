@@ -92,7 +92,8 @@ The other files came with version 2, which is not in this repository.
 
 | Part | Files |
 |---|---|
-| Species cards, and the searchable list on the Key species tab | `app/src/field/` (one file for each group; `cards.js` draws them) |
+| Species cards | `app/src/field/`, one file for each subject page that shows them. `cards.js` draws them |
+| Key species page: all the cards in eleven groups | `app/src/field/all.js`. The list `KINDS` says which cards belong to a group, and which photo stands for it |
 | Photos on the cards | `data/d_field.json`, made by `scripts/field/field_photos.py` from `scripts/field/picks.json` |
 | Long introductions | `app/src/facts/intros_long.js`, shown through `facts/intros.js` and `facts/overviews.js` |
 | Bear page | `app/src/facts/bear.js` |
@@ -129,6 +130,8 @@ The other files came with version 2, which is not in this repository.
 |---|---|
 | `content.py` | Every fact has a source, no link leads nowhere, no text is repeated or left over |
 | `pages.py 390x780 dark shots` | Opens every page and picture: errors, things wider than the screen, letters below 15 pixels, empty tables |
+| `cards.py 390x780 dark` | Opens every species card, by group, by tag and by address, and checks that the numbers add up |
+| `late.py 0 4 slow` | The handbook as a website on a slow connection (`slow`, `fresh`, `press`) and on one that breaks (`broken`): nothing may land on the next page, and every page must open |
 | `monkey.py` | Presses every control |
 | `tools.py` | Quizzes, lists, search, program builder, saved facts, keyboard |
 | `prints.py` | Everything that prints, and how many pages it takes |
@@ -136,6 +139,8 @@ The other files came with version 2, which is not in this repository.
 | `firefox.py` | Opens every page and picture in Firefox |
 
 Last results, December 23, 2026: 238 pages and pictures at 1366 x 768 (light) and 390 x 780 (dark), no errors. `tools.py` no troubles.
+`cards.py`: 364 cards in 11 groups, all open, the numbers add up. `monkey.py`: 7,004 presses, no errors.
+`late.py`: 235 pages and pictures in each of its four ways, no troubles.
 `prints.py`: the printed facts of the Fire page take 6 pages, over the limit of 4. It is a long page, and that is left as it is.
 Older results, December 22: 194 pages and pictures at five window sizes, light and dark, 4,676 presses, no errors, no requests to the internet.
 Firefox 162 opens all 194 without errors, but it had no 3D graphics on the test machine, so the relief maps have only been seen in Chrome.

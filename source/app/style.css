@@ -155,6 +155,21 @@ a {
   line-height: 1.35;
   margin-top: 2px;
 }
+#wait {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  z-index: 4;
+  width: max-content;
+  max-width: calc(100% - 28px);
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 7px 15px;
+  border-radius: 9px;
+  background: var(--glass);
+  font-size: 16px;
+  pointer-events: none;
+}
 #mapbtns {
   position: absolute;
   right: 12px;

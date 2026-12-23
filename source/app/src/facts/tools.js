@@ -217,7 +217,7 @@ export const GROUP = {
     },
   },
   key: {
-    what: 'Fourteen plants and animals that people ask about most, or that show best how the park works.',
+    what: 'The plants and animals of Yosemite, group by group, from black bears to wolf lichen. Fourteen of them have a page of their own.',
     top: [
       'bear|Most black bears here',
       'seq_cone|A cone can stay green',

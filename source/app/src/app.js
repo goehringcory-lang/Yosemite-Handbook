@@ -1,6 +1,6 @@
 // Start the guide, draw the tabs, and open the pages.
 import { ALL, GR, JOINED, STORY, get } from './guide.js';
-import { load, LZ } from './data.js';
+import { load, LZ, net } from './data.js';
 import { Terrain } from './terrain.js';
 import { ST, init } from './stages.js';
 import { SP2 } from './stages2.js';
@@ -13,6 +13,7 @@ import { MS } from './making/film.js';
 import { HISTORY_SCENES } from './history/scenes.js';
 import { CRAFT_SCENES } from './craft/scenes.js';
 import { kit } from './kit.js';
+import { heading } from './tool.js';
 import { WATER_SCENES } from './fishfrog.js';
 import { MAMMAL_SCENES } from './mammals/scenes.js';
 import { SLICE_SCENES } from './mammals/slice.js';
@@ -148,11 +149,7 @@ function toolPage(c, arg) {
 }
 function widePage(c, arg) {
   clear();
-  if (!c.full) {
-    const w = H('div', { class: 'wtop' }, part.below);
-    H('h1', {}, w, c.title || c.nav);
-    H('p', { class: 'lede' }, w, c.what);
-  }
+  if (!c.full) heading(part.below, c);
   c.wide(H('div', { class: 'show' }, part.below), arg);
   below(part.below, c);
   remember(c.id);
@@ -182,7 +179,7 @@ function go(h, { push = true, y = 0 } = {}) {
     card = c && rest.startsWith('sp-'),
     toTips = rest === 'tips',
     scene = c && c.kind === 'page' ? Math.min(c.s.length, Math.max(1, parseInt(rest) || 1)) - 1 : 0;
-  address(open.id + (rest && (c || open.id === 'time') ? '.' + rest : ''), push && !same);
+  address(open.id + (rest && (c || open.id === 'time' || open.id === 'key') ? '.' + rest : ''), push && !same);
   const scrolled = same ? part.panel.scrollTop : 0;
   if (!(same && (fact || card || toTips))) {
     page = open;
@@ -355,7 +352,7 @@ async function begin() {
   init(D, TR, A);
   kit(A, D, TR);
   start(TR);
-  window.__yg = { TR, go, D, ST, A, ALL, GR, LZ, big, openPicture };
+  window.__yg = { TR, go, D, ST, A, ALL, GR, LZ, net, big, openPicture };
 
   GR.forEach(g => {
     const b = H('button', { type: 'button', 'data-go': g.id }, part.groups, g.nav);

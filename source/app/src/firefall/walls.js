@@ -1,6 +1,6 @@
 // Two cliffs, made from the laser scan of 2019 (see scripts/firefall/make_walls.py): Glacier Point and the east side of
 // El Capitan. The relief is grey. The scenes color it with the light of the hour.
-import { img, LZ } from '../data.js';
+import { img, LZ, once } from '../data.js';
 
 const sheet = (w, h) => {
   const cv = document.createElement('canvas');
@@ -12,7 +12,7 @@ const sheet = (w, h) => {
 const loaded = {};
 // { w, h, relief: a canvas with the rock and nothing where the sky is, and what the data file says about the picture }
 export function wall(key) {
-  return (loaded[key] ||= (async () => {
+  return (loaded[key] ||= once(async () => {
     const data = LZ('walls')[key],
       [relief, x] = sheet(data.w, data.h);
     x.beginPath();
@@ -22,7 +22,7 @@ export function wall(key) {
     x.clip();
     x.drawImage(await img(data.img), 0, 0);
     return { ...data, relief };
-  })());
+  }))();
 }
 
 // the rock in light of one color. With near = [across, down, radius] only the rock around a point is lit.

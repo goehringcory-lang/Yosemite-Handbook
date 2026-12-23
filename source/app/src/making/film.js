@@ -62,6 +62,7 @@ function film() {
   }, 'game film');
   controls();
   text();
+  A.on(() => (playing = false));
   if (calm()) parts.g.redraw();
   else parts.g.run();
   if (!valley)

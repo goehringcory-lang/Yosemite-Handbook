@@ -1,6 +1,6 @@
 // A whole year of nights in one picture: when the Sun is down far enough, and when the Moon is down as well.
 import { fmt } from '../chart.js';
-import { env, canvas, clamp, css, dark, MO, MONTH } from '../kit.js';
+import { env, alive, canvas, clamp, css, dark, MO, MONTH } from '../kit.js';
 import { sky } from './dome.js';
 import { night, clock, phase, above, moon, moment } from './ephemeris.js';
 import { wish } from './wish.js';
@@ -47,6 +47,7 @@ const hours = h => {
 
 export async function darkness() {
   const { A } = env,
+    here = alive(),
     now = new Date(),
     // in December people plan the next year
     start = clamp(now.getFullYear() + (now.getMonth() === 11 ? 1 : 0), 2026, 2048);
@@ -59,7 +60,7 @@ export async function darkness() {
     m = {};
   A.pane(host => (box = host), 'game darkyear');
   const spot = (await sky()).spots.valley;
-  if (!box.isConnected || !box.classList.contains('darkyear')) return;
+  if (!here()) return;
 
   // hours after 4 p.m. on the clock of that evening
   const level = (n, ms) => (ms - n.from) / 36e5 + 12 - FIRST;

@@ -2,14 +2,14 @@
 import { H, fmt } from './chart.js';
 import { GR, get } from './guide.js';
 import { env } from './kit.js';
-import { A, para, btn } from './tool.js';
+import { A, para, btn, heading } from './tool.js';
 import { HOME } from './facts/tools.js';
 import { OVERVIEW } from './facts/overviews.js';
 import { LIST, factNamed } from './facts/index.js';
-import { factCard, glance, overview, section, tips } from './page.js';
+import { factCard, glance, jump, overview, section, tips } from './page.js';
 import { wall } from './wall.js';
 import { name, line } from './name.json';
-import { allSpecies, countCards } from './field/cards.js';
+import { allSpecies, KINDS } from './field/all.js';
 import { dragline } from './history/dragline.js';
 
 const shuffled = L =>
@@ -19,7 +19,7 @@ const shuffled = L =>
 
 // six facts at a time, with a button for others
 function someFacts(p, title, all, n = 6) {
-  const s = section(p, title, 'some'),
+  const s = section(p, title, 'some', 'facts'),
     w = H('div', { class: 'grid3', 'aria-live': 'polite' }, s);
   let rest = [];
   const draw = () => {
@@ -65,8 +65,22 @@ export function home({ panel, below, band, find }) {
       h = H('h3', {}, d);
     H('button', { type: 'button', class: 'plain' }, h, g.nav).addEventListener('click', () => A.go(g.id));
     para(d, g.what);
-    const l = H('div', { class: 'links' }, d);
-    g.ch.forEach(id => btn(l, get(id).nav, () => A.go(id)));
+    const links = (list, name, to) => {
+      const l = H('div', { class: 'links' }, d);
+      list.forEach(v => btn(l, name(v), () => A.go(to(v))));
+    };
+    // the groups of species first, and then the pages about one of them
+    if (g.id === 'key')
+      links(
+        KINDS,
+        q => q.short,
+        q => 'key.' + q.id,
+      );
+    links(
+      g.ch,
+      id => get(id).nav,
+      id => id,
+    );
   });
   const m = new Date().getMonth() + 1,
     notes = env.D.notes.n.filter(q => q[0] === m);
@@ -83,20 +97,23 @@ export function home({ panel, below, band, find }) {
   tips(band, { nav: 'Yosemite', tips: HOME.tips });
 }
 
-// the opening page of a group: a picture for every page in it, an overview, then a few facts
+// The opening page of a group: a picture for every page in it, an overview, then a few facts. rest: what an address
+// such as time.battalion (a date) or key.birds (a group of species) asks for
 export function group(g, { below, band, rest }) {
-  // the Key species tab also holds every species card: say so above the pictures
+  const words = p => overview(p, OVERVIEW[g.id]);
   if (g.id === 'key') {
-    const top = H('div', { class: 'bar sp-jump' }, below);
-    const to = () => document.getElementById('species').scrollIntoView();
-    btn(top, `Search all ${countCards()} species cards`, to, true);
+    jump(heading(below, g), [
+      ['Overview', '#overview'],
+      ['Facts to start with', '#facts'],
+      ['Tips for programs', '#tips'],
+    ]);
+    allSpecies(below, words, rest);
+  } else {
+    const w = H('div', { class: 'wallp' }, below);
+    wall(w, g, A, env.D);
+    if (g.id === 'time') dragline(w, rest); // the Time machine page opens with its line of dates
+    words(below);
   }
-  const wallp = H('div', { class: 'wallp' }, below);
-  wall(wallp, g, A, env.D);
-  // the Time machine page opens with its line of dates; rest is the date an address such as #time.battalion asks for
-  if (g.id === 'time') dragline(wallp, rest);
-  overview(below, OVERVIEW[g.id]);
-  if (g.id === 'key') allSpecies(below);
   if (g.top)
     someFacts(below, 'Facts to start with', [
       ...g.top.map(factNamed),

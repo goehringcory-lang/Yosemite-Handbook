@@ -6,10 +6,12 @@ A reference on Yosemite National Park for rangers, naturalists and educators: ge
 
 ## Open it
 
-1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is about 50 MB.
-2. Open the downloaded file in a browser.
+Online: **https://goehringcory-lang.github.io/Yosemite-Handbook/**
 
-GitHub cannot show a file this large on its own page.
+To use it without the internet:
+
+1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is about 50 MB. GitHub cannot show a file this large on its own page.
+2. Open the downloaded file in a browser.
 
 ## This is a draft
 

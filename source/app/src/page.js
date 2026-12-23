@@ -71,18 +71,19 @@ export function top(panel, c, jumps) {
   if (c.sci) para(t, c.sci, 'sci');
   para(t, c.what, 'lede');
   if (c.glance) glance(t, c.glance);
-  if (jumps.length) {
-    const j = H('nav', { class: 'jump', 'aria-label': 'On this page' }, t);
-    // a target with # is a place on this page, any other one is another page
-    jumps.forEach(([label, to]) =>
-      btn(j, label, () =>
-        to[0] === '#'
-          ? document.querySelector(to).scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' })
-          : env.A.go(to),
-      ),
-    );
-  }
+  if (jumps.length) jump(t, jumps);
   return t;
+}
+// a row of buttons. A target with # is a place on this page, any other one is another page
+export function jump(parent, targets) {
+  const j = H('nav', { class: 'jump', 'aria-label': 'On this page' }, parent);
+  targets.forEach(([label, to]) =>
+    btn(j, label, () =>
+      to[0] === '#'
+        ? document.querySelector(to).scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' })
+        : env.A.go(to),
+    ),
+  );
 }
 export function scenes(panel, c, at, open) {
   const w = H('div', { class: 'pscn' }, panel);

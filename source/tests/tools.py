@@ -237,7 +237,8 @@ async def keys(page, say):
     pictures = await page.evaluate("__yg.ALL.find(c => c.id === 'bear').s.length")
     for _ in range(pictures - 1):
         await page.keyboard.press("ArrowRight")
-    if await page.evaluate("location.hash") != "#frog":
+    after = await page.evaluate("__yg.ALL[__yg.ALL.findIndex(c => c.id === 'bear') + 1].id")
+    if await page.evaluate("location.hash") != "#" + after:
         say("keys: after the last picture", await page.evaluate("location.hash"))
     await page.keyboard.press("Escape")
     await page.wait_for_timeout(200)
