@@ -381,8 +381,8 @@ async function orbit() {
     x.lineTo(ax, ay);
     x.stroke();
     // beside the arrow, clear of the constellation names at its tip
-    const [mx, my] = at2(Re + 30, E);
-    say(x, 'midnight', mx + sin(E) * 34, my + cos(E) * 22 + 4, { s: 13, a: 'center', c: MUT });
+    const [mx, my] = at2(Re + 40, E);
+    say(x, 'midnight', mx + sin(E) * 40, my + cos(E) * 24 + 4, { s: 13, a: 'center', c: MUT });
   }
   g = canvas(box, draw, { 'aria-label': 'Earth going round the Sun. The night side faces away from the Sun, and the constellations there can be seen.' });
   A.slider({
@@ -452,7 +452,7 @@ async function clockFace() {
     });
     x.stroke();
   }
-  function paint(x) {
+  function paint(x, W) {
     x.lineWidth = 1.2;
     // the circles that the pointer star and the end of the handle travel
     x.strokeStyle = 'rgba(255,211,77,.3)';
@@ -482,9 +482,14 @@ async function clockFace() {
     x.beginPath();
     x.arc(q[0], q[1], 11, 0, 7);
     x.stroke();
-    say(x, up(POLE[0], POLE[1]).clear ? 'North Star' : 'North Star, behind the rim', q[0] + 15, q[1] + 5, {
+    const words = up(POLE[0], POLE[1]).clear ? 'North Star' : 'North Star, behind the rim';
+    x.font = "600 16px 'Source Sans 3', sans-serif";
+    const half = x.measureText(words).width / 2,
+      beside = q[0] + 15 + half * 2 < W - 8;
+    say(x, words, beside ? q[0] + 15 : clamp(q[0], half + 8, W - half - 8), q[1] + (beside ? 5 : 58), {
       s: 16,
       c: GOLD,
+      a: beside ? 'left' : 'center',
     });
   }
   g = skyIn(box, dome, {});
@@ -1119,12 +1124,18 @@ async function pole() {
       x.stroke();
       const lx = cx - (R + 14) * Math.cos(a),
         ly = cy - (R + 14) * Math.sin(a) + 4;
-      if (y && (y % 4000 === 0 || y === 2000 || y === -2000) && Math.hypot(lx - here[0], ly - here[1]) > 40)
-        say(x, era(y), lx, ly, {
-          s: 14,
-          a: Math.cos(a) > 0.35 ? 'right' : Math.cos(a) < -0.35 ? 'left' : 'center',
-          c: '#d9bd6a',
-        });
+      if (y && (y % 4000 === 0 || y === 2000 || y === -2000) && Math.hypot(lx - here[0], ly - here[1]) > 40) {
+        // a year that would run into a star's name is left as a bare mark
+        x.font = "600 15px 'Source Sans 3', sans-serif";
+        const side = Math.cos(a) > 0.35 ? 1 : Math.cos(a) < -0.35 ? -1 : 0,
+          w = x.measureText(era(y)).width,
+          l = side > 0 ? lx - w : side < 0 ? lx : lx - w / 2,
+          crowded = show.some(n => {
+            const [u, v] = put(...stars[n]);
+            return l < u + 8 + x.measureText(n).width && l + w > u + 8 && ly - 11 < v - 3 && ly + 3 > v - 19;
+          });
+        if (!crowded) say(x, era(y), lx, ly, { s: 14, a: side > 0 ? 'right' : side < 0 ? 'left' : 'center', c: '#d9bd6a' });
+      }
     }
     show.forEach(n => {
       const [ra, dec] = stars[n],

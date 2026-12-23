@@ -144,6 +144,9 @@ def main(gbif, boundary, grids, out):
         if s.get("tn"):  # the seven surveyed twice: the band is what the resurvey found
             row["r"] = s["tn"]["now"]
             row["rn"] = "where the resurvey of 2003 to 2006 found it"
+            if s.get("band"):
+                row["r"] = list(s["band"][:2])
+                row["rn"] = s["band"][2]
         # A record far outside an animal's known heights is most likely a wrong name or a wrong place. Where the
         # heights come from the resurvey or from the bulk of the records, such records are left off. Specimens of
         # the Museum of Vertebrate Zoology (Grinnell's and the resurvey's own) are always kept.

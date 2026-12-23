@@ -29,6 +29,8 @@ DATA_KEYS = (
     "extra lyell img names notes lines sat old lid green sp pics day form hist thumb border us sky village west walls field fire2 climb"
 ).split() + ["fishfrog"] + ["mamm"]
 
+DATA_KEYS.append("bearfood")
+
 TYPEFACES = [
     ("National Park", "national-park-latin-wght-normal.woff2", "200 800"),
     ("Source Sans 3", "source-sans-3-latin-wght-normal.woff2", "200 900"),

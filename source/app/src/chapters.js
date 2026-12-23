@@ -684,6 +684,12 @@ export const CH = [
         p: 'Pick an animal. The dots are where people have recorded it, and the color paints every place at the heights where it lives. Protected animals get no dots. Seven animals can also be switched back to the survey of 1914 to 1920, to see what changed.',
       },
       {
+        k: 'grinslice',
+        t: 'Grinnell’s slice across the Sierra',
+        b: ['40 stations', 'from the Central Valley to Mono Lake, 1914 to 1920'],
+        p: 'Joseph Grinnell’s team wrote down where each animal lived, and how high. This side view shows the country they worked in, from the edge of the San Joaquin Valley to Mono Lake. Pick an animal to see its heights then, and in the resurvey of 2003 to 2006.',
+      },
+      {
         k: 'mamcount',
         t: 'The scoreboard',
         b: ['14 of 30', 'species hardly moved'],
@@ -732,6 +738,7 @@ export const CH = [
       ],
       ['NPS: Bear facts', 'https://www.nps.gov/yose/learn/nature/bearfacts.htm'],
       ['Grinnell & Storer 1924', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
+      ['Grinnell & Storer 1924, introduction', 'https://npshistory.com/publications/yose/grinnell-storer/introduction.htm'],
     ],
   },
 

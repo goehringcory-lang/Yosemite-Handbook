@@ -602,6 +602,7 @@ export const LIFE = {
     ],
     scenes: [
       'Every mammal, on the map',
+      'Grinnell’s slice across the Sierra',
       'Which animals gained and lost ground',
       'Human food in the diet of bears',
     ],

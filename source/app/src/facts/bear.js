@@ -12,6 +12,7 @@ export const BEAR = {
     scenes: [
       'Look closely at a black bear',
       'Build a bear’s meal for one October day',
+      'Where bear food grows, season by season',
       'Incidents and cars, year by year',
     ],
     intro: [

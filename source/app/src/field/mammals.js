@@ -974,7 +974,7 @@ export const MAMMALS = {
      "s": "Sorex palustris, Sorex monticolus",
      "t": "K",
      "st": "Not listed.",
-     "where": "The water shrew lives at the water’s edge, about 5,500 to 10,350 feet.",
+     "where": "The water shrew lives at the water’s edge, from about 7,100 to 10,350 feet in the 2003 to 2006 resurvey. A century earlier it lived down to about 5,400 feet.",
      "know": "The water shrew is dark above and pale below, with a fringe of stiff hairs on its hind toes.",
      "facts": [
       [

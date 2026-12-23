@@ -37,8 +37,11 @@ Where the heights come from is written on each animal's card and in the table ("
 
 ## Choices to know about
 
-- 27 records far outside an animal's known heights are left off as likely mistakes (a Belding's ground squirrel
+- 23 records far outside an animal's known heights are left off as likely mistakes (a Belding's ground squirrel
   in Yosemite Valley, for example). The card says how many. Specimens of the Museum of Vertebrate Zoology are kept.
+- The then-and-now heights are Table 1 of Moritz and others 2008 (west side), the same numbers as the Grinnell side
+  view. Today's band for the alpine chipmunk runs on to the summits, because the survey trapped no higher than about
+  11,000 feet. "Apparently gone from Yosemite Valley" (jumping mouse) is from the 2011 resurvey report, page 28.
 - The handbook's terrain stops just short of the park's far eastern edge. The few record squares past it are counted
   but not drawn, and Mono Pass (yellow-pine chipmunk) is named in words.
 - Bear GPS tracks are not here. The bear section covers that.

@@ -99,7 +99,15 @@ function mammap() {
       A.legend(
         [
           shown.length && { c: DOT, l: `${counts(s.obs, s.mus)} (GBIF)${s.gone ? '' : ': where people looked'}` },
-          s.r && { c: BAND, l: s.rn === FROM_RECORDS ? 'Heights of most records (our count)' : 'Heights where it can live' },
+          s.r && {
+            c: BAND,
+            l:
+              s.rn === FROM_RECORDS
+                ? 'Heights of most records (our count)'
+                : s.tn
+                  ? 'Heights from the resurvey'
+                  : 'Heights where it can live',
+          },
         ].filter(Boolean),
       );
       A.note('');
@@ -114,15 +122,12 @@ function mammap() {
       ].filter(Boolean);
       el.note.append(' ' + more.join(' '));
     } else {
-      const { then: a, now: b, t } = s.tn;
+      const { then: a, now: b, t, x } = s.tn;
       shown = [];
       TR.points(null);
       if (view === 'then') {
         TR.bands([[a[0], a[1], THEN, 0.72]]);
-        A.read(
-          `${s.n}, 1914 to 1920`,
-          `Found from about ${fmt(a[0])} feet${a[1] >= 14000 ? ' to the summits' : ` to ${fmt(a[1])} feet`}`,
-        );
+        A.read(`${s.n}, 1914 to 1920`, `Found from about ${fmt(a[0])} to ${fmt(a[1])} feet`);
         A.legend([{ c: THEN, l: 'Range then' }]);
       } else {
         const B = [[Math.max(a[0], b[0]), Math.min(a[1], b[1]), SAME, 0.72]];
@@ -137,7 +142,7 @@ function mammap() {
           { c: GAINED, l: 'Striped: gained' },
         ]);
       }
-      A.note('Elevation only, not habitat. The resurvey was in 2003 to 2006.');
+      A.note(['West side, Moritz and others 2008. Elevation only, not habitat.', x].filter(Boolean).join(' '));
     }
   };
 
@@ -184,10 +189,8 @@ function mammap() {
     if (near) return A.read(s.n, `In this square kilometer: ${counts(near.seen, near.specimens)}`);
     const range = view === 'then' ? s.tn.then : view === 'change' ? s.tn.now : s.r;
     const inside = range && ft >= (range[0] <= LOW ? 0 : range[0]) && ft <= (range[1] >= HIGH ? 2e4 : range[1]);
-    A.read(
-      s.n,
-      `About ${fmt(ft)} feet here${range ? (inside ? ': inside its heights' : ': outside its heights') : ''}`,
-    );
+    const whose = !s.tn ? 'its heights' : view === 'then' ? 'its heights then' : 'the resurvey’s heights';
+    A.read(s.n, `About ${fmt(ft)} feet here${range ? `: ${inside ? 'inside' : 'outside'} ${whose}` : ''}`);
   });
 
   A.table(

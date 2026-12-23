@@ -15,6 +15,8 @@ import { CRAFT_SCENES } from './craft/scenes.js';
 import { kit } from './kit.js';
 import { WATER_SCENES } from './fishfrog.js';
 import { MAMMAL_SCENES } from './mammals/scenes.js';
+import { SLICE_SCENES } from './mammals/slice.js';
+import { BEARMAP_SCENES } from './bear/habitat.js';
 import { H } from './chart.js';
 import { finder } from './search.js';
 import { A, el, clear, start, keyed } from './picture.js';
@@ -54,6 +56,8 @@ Object.assign(
   ECOLOGY_SCENES,
   SEQ_SCENES,
   MAMMAL_SCENES,
+  SLICE_SCENES,
+  BEARMAP_SCENES,
   FIRE_SCENES,
   WATER_SCENES,
 );

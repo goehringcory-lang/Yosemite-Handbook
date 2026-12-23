@@ -233,8 +233,10 @@ async def keys(page, say):
     if "bigp" not in await page.evaluate("document.body.className"):
         say("keys: no full picture")
     await page.screenshot(path=OUT / "full_picture.jpg", type="jpeg", quality=70)
-    await page.keyboard.press("ArrowRight")
-    await page.keyboard.press("ArrowRight")
+    # on from the second picture past the last one, however many the bear page has
+    pictures = await page.evaluate("__yg.ALL.find(c => c.id === 'bear').s.length")
+    for _ in range(pictures - 1):
+        await page.keyboard.press("ArrowRight")
     if await page.evaluate("location.hash") != "#frog":
         say("keys: after the last picture", await page.evaluate("location.hash"))
     await page.keyboard.press("Escape")

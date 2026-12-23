@@ -405,12 +405,13 @@ async function ladder() {
       [1e6 * YR, '1 million yr'],
     ];
     x.lineWidth = 1;
+    const short = { '1 hour': '1 h', '1 year': '1 yr', '10,000 yr': '10k yr', '1 million yr': '1M yr' };
     marks.forEach(([s, t]) => {
       x.beginPath();
       x.moveTo(lx - 6, y(s));
       x.lineTo(lx, y(s));
       x.stroke();
-      say(x, t, lx - 9, y(s) + 4, { s: narrow ? 12.5 : 14, a: 'right', c: MUT });
+      say(x, (narrow && short[t]) || t, lx - 9, y(s) + 4, { s: narrow ? 12.5 : 14, a: 'right', c: MUT });
     });
     RUNGS.forEach(([name, s], i) => {
       const on = i === k;

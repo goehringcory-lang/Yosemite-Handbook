@@ -7,7 +7,10 @@ range:  'records'  middle 96% of the park records (needs 15 records in 8 squares
 A protected animal (state or federal listing) never gets records, so its range is always a published one.
 Sources of the words: species_research/mammals.md (with its source keys), Grinnell & Storer 1924 (GS),
 Moritz and others 2011 (the 2003-2008 resurvey), NPS pages, the 2009 park bat survey (Rainey and others).
-The then/now limits ('tn') are the seven the handbook already showed.
+The then/now limits ('tn') are for the seven animals the handbook already showed. They are Table 1 of Moritz and
+others 2008 (west side), where both eras were measured the same way: metres turned into feet, to the nearest 10.
+The lodgepole chipmunk's changes were not significant, so it is shown unchanged.
+'band' widens what the map paints today, where the resurvey's top edge is only as high as the survey went.
 """
 
 GROUPS = ["Big animals", "Hunters", "Squirrels", "Pikas, hares", "Mice, rodents", "Shrews, mole", "Bats", "Gone"]
@@ -22,8 +25,8 @@ def sp(k, n, s, g, gbif, range_, fact, **more):
     return dict(k=k, n=n, s=s, g=g, gbif=gbif, range=range_, fact=fact, **more)
 
 
-def tn(then, now, words):
-    return dict(then=then, now=now, t=words)
+def tn(then, now, words, **more):  # x: a sentence more under the then-and-now views
+    return dict(then=then, now=now, t=words, **more)
 
 
 SAME = "The 2003 to 2008 resurvey found it at about the same heights as in 1914 to 1920."
@@ -86,7 +89,7 @@ SPECIES = [
        resurvey="Resurvey: its lower edge was about 1,200 feet higher than in 1914 to 1920."),
     sp("goldmantle", "Golden-mantled ground squirrel", "Callospermophilus lateralis", SQ,
        ["Callospermophilus lateralis"], "records", "Stripes on its back but none on its face.",
-       tn=tn([5500, 10500], [6300, 10500], "Lower edge about 800 feet higher")),
+       tn=tn([5400, 10500], [6200, 10500], "Lower edge about 800 feet higher")),
     sp("graysq", "Western gray squirrel", "Sciurus griseus", SQ, ["Sciurus griseus"], "records",
        "Gray above and pure white below."),
     sp("douglas", "Douglas squirrel", "Tamiasciurus douglasii", SQ, ["Tamiasciurus douglasii"], "records",
@@ -104,12 +107,14 @@ SPECIES = [
        "Stays low in brush and logs.",
        resurvey="Resurvey: common a century ago, found at only one place."),
     sp("lodgepole", "Lodgepole chipmunk", "Neotamias speciosus", SQ, ["Tamias speciosus", "Neotamias speciosus"],
-       "records", "Climbs high into trees.", tn=tn([6200, 10350], [6200, 10350], "Barely moved")),
+       "records", "Climbs high into trees.", tn=tn([5800, 10350], [5800, 10350], "No clear change")),
     sp("yellowpine", "Yellow-pine chipmunk", "Neotamias amoenus", SQ, ["Tamias amoenus", "Neotamias amoenus"], None,
        "Lives from about 7,000 to 10,670 feet. The resurvey trapped it at Mono Pass in 2008.", hab='Pine forest and rocky slopes at and east of the crest.', pin=[61.7, 38.9, 'Mono Pass is just past this edge']),
     sp("alpine", "Alpine chipmunk", "Neotamias alpinus", SQ, ["Tamias alpinus", "Neotamias alpinus"], "records",
        "Lives only in the high Sierra Nevada.",
-       tn=tn([7800, 14000], [9860, 14000], "Lower edge about 2,060 feet higher")),
+       tn=tn([7570, 11000], [9630, 11000], "Lower edge about 2,060 feet higher",
+             x="The survey trapped no higher than about 11,000 feet. The park’s website gives about 7,800 and 9,800 feet for the lower edge."),
+       band=(9630, 13100, "lower edge from the 2003 to 2006 resurvey; Grinnell’s team also found it above timberline")),
     sp("least", "Least chipmunk", "Neotamias minimus", SQ, ["Tamias minimus", "Neotamias minimus"], None,
        "An east side, sagebrush chipmunk with few records in the park."),
     sp("inyochip", "Uinta (Inyo) chipmunk", "Neotamias umbrinus", SQ, ["Tamias umbrinus", "Neotamias umbrinus"], (7500, 10500, '7,500 to 10,500 feet in the Sierra Nevada (California Fish and Wildlife)'),
@@ -153,7 +158,7 @@ SPECIES = [
        "Lives in meadows.", resurvey=SAME),
     sp("longtailvole", "Long-tailed vole", "Microtus longicaudus", ROD, ["Microtus longicaudus"], "records",
        "Lives along streams and in meadows.",
-       tn=tn([3900, 10500], [5900, 10500], "Lower edge about 2,010 feet higher")),
+       tn=tn([2040, 10780], [4060, 10780], "Lower edge about 2,010 feet higher")),
     sp("cavole", "California vole", "Microtus californicus", ROD, ["Microtus californicus"], "extremes",
        "A grassland vole of the lower west side.",
        resurvey="Resurvey: its upper edge was about 1,700 feet higher."),
@@ -170,7 +175,8 @@ SPECIES = [
        "The pocket gopher of the lower country.", resurvey=SAME),
     sp("jumping", "Western jumping mouse", "Zapus princeps", ROD, ["Zapus princeps"], "records",
        "Lives in wet meadows close to water.",
-       tn=tn([3950, 10500], [4470, 10290], "Gone from Yosemite Valley")),
+       tn=tn([4240, 10450], [4760, 10240], "Apparently gone from Yosemite Valley",
+             x="Grinnell’s team found it at the foot of Yosemite Falls, surprisingly low even then (2011 resurvey report).")),
     sp("porcupine", "Porcupine", "Erethizon dorsatum", ROD, ["Erethizon dorsatum", "Erethizon dorsatus"],
        (6000, 10500, ZONES), "Has become very hard to find in the Sierra Nevada."),
     sp("beaver", "American beaver", "Castor canadensis", ROD, ["Castor canadensis"], None,
@@ -184,10 +190,10 @@ SPECIES = [
        "First photographed alive in 2024.", st=SC, protected=1, hab='Wet meadows and streamsides in the high country.'),
     sp("montaneshrew", "Montane shrew", "Sorex monticolus", SHREW, ["Sorex monticolus"], "records",
        "Now common in Yosemite Valley meadows.",
-       tn=tn([6900, 10800], [4000, 10800], "Came down about 3,000 feet, to the Valley floor")),
+       tn=tn([7260, 10780], [3970, 10780], "Came down about 3,290 feet, to the Valley floor")),
     sp("watershrew", "Water shrew", "Sorex palustris", SHREW, ["Sorex palustris", "Sorex navigator"], "records",
        "Looks silver when it swims underwater.",
-       tn=tn([5500, 10350], [7180, 10350], "Lower edge about 1,680 feet higher")),
+       tn=tn([5440, 10350], [7120, 10350], "Lower edge about 1,680 feet higher")),
     sp("trowbridge", "Trowbridge’s shrew", "Sorex trowbridgii", SHREW, ["Sorex trowbridgii"], "records",
        "A shrew of the forests at middle heights.", resurvey=SAME),
     sp("inyoshrew", "Inyo shrew", "Sorex tenellus", SHREW, ["Sorex tenellus"],

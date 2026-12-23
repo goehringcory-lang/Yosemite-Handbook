@@ -98,6 +98,7 @@ The other files came with version 2, which is not in this repository.
 | Ecology page | `app/src/ecology/` |
 | Fire page | `app/src/fire/`, `app/src/facts/fire.js`, `data/d_fire2.json` |
 | Mammal map | `app/src/mammals/`, `app/src/picker.js`, `data/d_mamm.json` |
+| Grinnell's slice (Mammals) and the bear food map (Bear) | `app/src/mammals/slice.js`, `app/src/bear/habitat.js`, `data/d_bearfood.json`, `scripts/grinnell_bear/` |
 | Climbing page | `app/src/climbing/`, `data/d_climb.json`, made by `scripts/climbing/make_data.py` from `scripts/climbing/photos/` |
 | Fish and frogs map | `app/src/fishfrog.js`, `data/d_fishfrog.json`, made by `scripts/fishfrog/make_data.py` |
 | Astronomy pages beside Night sky | `app/src/astro/`, and the block between two marker comments in `app/page.css` |

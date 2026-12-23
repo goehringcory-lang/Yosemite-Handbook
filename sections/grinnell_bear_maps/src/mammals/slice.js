@@ -21,7 +21,7 @@ export const ANIMALS = [
   ['jump', 'Western jumping mouse', [4240, 10450], [4760, 10240], 'Lower edge about 520 feet higher'],
   ['mosh', 'Montane shrew', [7260, 10780], [3970, 10780], 'Lower edge about 3,290 feet lower'],
   ['wash', 'Water shrew', [5440, 10350], [7120, 10350], 'Lower edge about 1,680 feet higher'],
-  ['loch', 'Lodgepole chipmunk', [5800, 10350], [5800, 10350], 'Barely moved'],
+  ['loch', 'Lodgepole chipmunk', [5800, 10350], [5800, 10350], 'No clear change'],
 ];
 
 let chosen = '', // '' is the survey itself; both are kept while the page is open

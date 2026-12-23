@@ -56,6 +56,12 @@ export const SPC = [
         p: 'A bear getting ready for winter can eat up to 20,000 calories in a day. Build that meal yourself. You will see why acorns matter so much, and why one forgotten cooler can change a bear’s life.',
       },
       {
+        k: 'bearfood',
+        t: 'Where bear food grows',
+        b: ['4 seasons', 'of grass, berries, acorns and sleep'],
+        p: 'A bear’s year follows its food around the park. Move the season and watch where that food grows. The map is a model made from the park’s vegetation map, not a record of where bears have been.',
+      },
+      {
         k: 'bear_inc',
         t: 'We fixed the food, not the driving',
         b: ['1,600 to 34', 'bear incidents in 1998 and in 2025'],
@@ -95,6 +101,9 @@ export const SPC = [
       ['NPS bear team blog: acorns', N + 'blogs/bearteam.htm'],
       ['Hopkins and others 2014 (UC Santa Cruz summary)', 'https://news.ucsc.edu/2014/03/yosemite-bears.html'],
       ['M. E. Beatty 1943, Bears of Yosemite', ''],
+      ['National Park Service 1997 vegetation map of Yosemite', 'https://irma.nps.gov/DataStore/Reference/Profile/1047770'],
+      ['Graber and White 1983: black bear food habits in Yosemite', 'https://doi.org/10.2307/3872514'],
+      ['Grinnell & Storer 1924: the black bear', 'https://npshistory.com/publications/yose/grinnell-storer/mammals13.htm'],
       ['USDA food values for raw acorns', 'https://happyforks.com/food/acorns/4214'],
     ],
     arrive: 'Now picture an animal that has to find 20,000 calories today.',

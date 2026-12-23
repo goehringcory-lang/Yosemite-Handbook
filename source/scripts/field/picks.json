@@ -1127,11 +1127,17 @@
   "west": 0
  },
  "Myotis yumanensis": {
-  "id": "167078473",
+  "id": "126998249",
   "ext": "jpg",
   "lic": "CC-BY",
   "by": "Amelia Tauber",
-  "west": 0
+  "west": 1,
+  "box": [
+   32,
+   86,
+   351,
+   405
+  ]
  },
  "Myotis californicus": {
   "id": "199024339",
@@ -1148,18 +1154,30 @@
   "west": 1
  },
  "Selasphorus calliope": {
-  "id": "42807865",
+  "id": "705049839",
   "ext": "jpg",
   "lic": "CC-BY",
-  "by": "Melissa McMasters",
-  "west": 0
+  "by": "Brooke J.",
+  "west": 1,
+  "box": [
+   70,
+   0,
+   469,
+   399
+  ]
  },
  "Bubo virginianus": {
-  "id": "408584304",
+  "id": "104875132",
   "ext": "jpg",
-  "lic": "CC-BY",
-  "by": "Tim Messick",
-  "west": 1
+  "lic": "CC0",
+  "by": "Megan Ralph",
+  "west": 1,
+  "box": [
+   0,
+   24,
+   333,
+   357
+  ]
  },
  "Aphelocoma californica": {
   "id": "94532758",
@@ -1176,11 +1194,17 @@
   "west": 1
  },
  "Aplodontia rufa": {
-  "id": "410436159",
-  "ext": "jpeg",
-  "lic": "CC-BY",
-  "by": "Laurel Meredyk",
-  "west": 1
+  "id": "545455829",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "AJ Beavan",
+  "west": 1,
+  "box": [
+   140,
+   56,
+   459,
+   375
+  ]
  },
  "Scapanus latimanus": {
   "id": "512725767",
@@ -1188,5 +1212,370 @@
   "lic": "CC-BY",
   "by": "Adam J. Searcy",
   "west": 1
+ },
+ "Puma concolor": {
+  "id": "120106486",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "J. Roe",
+  "west": 1,
+  "box": [
+   162,
+   4,
+   500,
+   342
+  ]
+ },
+ "Canis lupus": {
+  "id": "575633058",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Guy Babineau",
+  "west": 1,
+  "box": [
+   0,
+   0,
+   375,
+   375
+  ]
+ },
+ "Pekania pennanti": {
+  "id": "64277849",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Sean Frey",
+  "west": 2,
+  "box": [
+   108,
+   0,
+   441,
+   333
+  ]
+ },
+ "Gulo gulo": {
+  "id": "44595490",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Syd Cannings",
+  "west": 2,
+  "box": [
+   150,
+   68,
+   400,
+   318
+  ]
+ },
+ "Procyon lotor": {
+  "id": "246299498",
+  "ext": "jpeg",
+  "lic": "CC0",
+  "by": "Steve Woodward",
+  "west": 1,
+  "box": [
+   58,
+   0,
+   391,
+   333
+  ]
+ },
+ "Spilogale gracilis, Mephitis mephitis": {
+  "id": "163445528",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Jonathan Eisen",
+  "west": 1,
+  "box": [
+   124,
+   0,
+   457,
+   333
+  ]
+ },
+ "Neogale frenata, Mustela richardsonii": {
+  "id": "686569726",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Sam Eberhard",
+  "west": 1,
+  "box": [
+   34,
+   0,
+   367,
+   333
+  ]
+ },
+ "Thomomys monticola, Thomomys bottae": {
+  "id": "403010001",
+  "ext": "jpeg",
+  "lic": "CC0",
+  "by": "Steve Woodward",
+  "west": 1,
+  "box": [
+   73,
+   0,
+   407,
+   334
+  ]
+ },
+ "Peromyscus maniculatus": {
+  "id": "597503717",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Chuck Wilson",
+  "west": 1,
+  "box": [
+   0,
+   16,
+   417,
+   433
+  ]
+ },
+ "Erethizon dorsatum": {
+  "id": "109080671",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Alan Rockefeller",
+  "west": 1,
+  "box": [
+   64,
+   0,
+   395,
+   331
+  ]
+ },
+ "Zapus princeps": {
+  "id": "401445471",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Diego Blanco",
+  "west": 1,
+  "box": [
+   104,
+   0,
+   437,
+   333
+  ]
+ },
+ "Phenacomys intermedius": {
+  "id": "24243456",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Aerin Jacob",
+  "west": 2,
+  "box": [
+   0,
+   68,
+   375,
+   443
+  ]
+ },
+ "Eumops perotis": {
+  "id": "6433683",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Francisco Farriols Sarabia",
+  "west": 2,
+  "box": [
+   30,
+   0,
+   400,
+   370
+  ]
+ },
+ "Euderma maculatum": {
+  "id": "408050830",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Aiva Noringseth",
+  "west": 2,
+  "box": [
+   0,
+   0,
+   383,
+   383
+  ]
+ },
+ "Antrozous pallidus": {
+  "id": "194231337",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Amelia Tauber",
+  "west": 1,
+  "box": [
+   0,
+   42,
+   375,
+   417
+  ]
+ },
+ "Aquila chrysaetos": {
+  "id": "339584055",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Adam Jackson",
+  "west": 1,
+  "box": [
+   52,
+   57,
+   259,
+   264
+  ]
+ },
+ "Asio otus": {
+  "id": "26221780",
+  "ext": "jpeg",
+  "lic": "CC0",
+  "by": "Julie Mount",
+  "west": 1,
+  "box": [
+   0,
+   32,
+   375,
+   407
+  ]
+ },
+ "Pinicola enucleator": {
+  "id": "137647538",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Garth Harwood",
+  "west": 1,
+  "box": [
+   92,
+   0,
+   467,
+   375
+  ]
+ },
+ "Dryobates albolarvatus": {
+  "id": "184476503",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Jay Pruett",
+  "west": 0,
+  "box": [
+   0,
+   180,
+   301,
+   481
+  ]
+ },
+ "Dryobates villosus": {
+  "id": "79931755",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "P Holroyd",
+  "west": 0,
+  "box": [
+   22,
+   0,
+   397,
+   375
+  ]
+ },
+ "Rana draytonii": {
+  "id": "471932155",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "wonton_soup",
+  "west": 1,
+  "box": [
+   152,
+   22,
+   377,
+   247
+  ]
+ },
+ "Oncorhynchus mykiss aguabonita": {
+  "id": "530060369",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Matt Berger",
+  "west": 1,
+  "box": [
+   42,
+   0,
+   417,
+   375
+  ]
+ },
+ "Hypsiglena torquata": {
+  "id": "663488363",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "louisiv826",
+  "west": 1
+ },
+ "Parnassius behrii": {
+  "id": "424302",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Ken-ichi Ueda",
+  "west": 1,
+  "box": [
+   84,
+   0,
+   417,
+   333
+  ]
+ },
+ "Agriades cassiope": {
+  "id": "92907326",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Garth Harwood",
+  "west": 1,
+  "box": [
+   72,
+   0,
+   447,
+   375
+  ]
+ },
+ "Stenopelmatus fuscus": {
+  "id": "676765056",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Carlos Mart\u00ednez",
+  "west": 2
+ },
+ "Grylloblatta": {
+  "id": "96451829",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "James Telford",
+  "west": 2,
+  "box": [
+   20,
+   9,
+   339,
+   328
+  ]
+ },
+ "Kalmia polifolia": {
+  "id": "134730470",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Frances Oliver",
+  "west": 0,
+  "box": [
+   0,
+   38,
+   375,
+   413
+  ]
+ },
+ "Centaurea solstitialis": {
+  "id": "438130784",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Matt Berger",
+  "west": 1,
+  "box": [
+   0,
+   0,
+   375,
+   375
+  ]
  }
 }
