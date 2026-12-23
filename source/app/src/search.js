@@ -10,6 +10,7 @@ import { slug } from './field/cards.js';
 import { MYTHS, SAFE } from './myths.js';
 import { QA } from './questions.js';
 import { NEWS, PROPS, PROGS, PATHS } from './teach.js';
+import { MORE } from './history/dragline_dates.js';
 
 const plain = s => s.toLowerCase().replace(/[’‘]/g, "'");
 
@@ -81,6 +82,7 @@ function index() {
   PROPS.forEach(q => add('prop', 'Carry and show', q.t, q.do, [q.sees, ...q.need].join(' '), 'props.' + q.id, 1));
   PROGS.forEach(q => add('program', 'Ready-made program', q.t, q.th, q.w || '', 'build.' + q.id, 1));
   PATHS.forEach(q => add('path', 'Learning path', q.t, q.p, q.nav, 'paths.' + q.id, 1));
+  MORE.forEach(d => add('date', 'Date in history', `${d.t} (${d.when})`, d.p, d.mark || '', 'time.' + d.id, 4));
   // spots on the map and studies come last, unless the name fits exactly
   D.places.forEach(p =>
     add('place', 'Spot on the map', p[0], p[1] || '', '', () => A.place({ x: p[2] / 1000, z: 81 - p[3] / 1000 }), -60),

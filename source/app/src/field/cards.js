@@ -45,7 +45,8 @@ function photoOf(k) {
   const q = pictured.get(k.s) || LZ('field').p[k.s];
   if (!q) return null;
   const by = credit({ by: q.by, lic: q.l }, '', true);
-  return { src: q.p, credit: q.west ? `${by}. Taken elsewhere in the West` : by };
+  const far = { 1: 'Taken elsewhere in the West', 2: 'Taken elsewhere in North America' }[q.west];
+  return { src: q.p, credit: far ? `${by}. ${far}` : by };
 }
 
 function detail(k, facts, close) {

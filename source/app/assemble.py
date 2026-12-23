@@ -26,8 +26,8 @@ FONTS = Path(os.environ.get("YG_FONTS", APP.parent / "fonts"))
 
 DATA_KEYS = (
     "snow river climate air rockfall geo forest birds plants life fire people papers places grids "
-    "extra lyell img names notes lines sat old lid green sp pics day form hist thumb border us sky village west walls field"
-).split()
+    "extra lyell img names notes lines sat old lid green sp pics day form hist thumb border us sky village west walls field fire2"
+).split() + ["mamm"]
 
 TYPEFACES = [
     ("National Park", "national-park-latin-wght-normal.woff2", "200 800"),

@@ -13,6 +13,7 @@ import { MS } from './making/film.js';
 import { HISTORY_SCENES } from './history/scenes.js';
 import { CRAFT_SCENES } from './craft/scenes.js';
 import { kit } from './kit.js';
+import { MAMMAL_SCENES } from './mammals/scenes.js';
 import { H } from './chart.js';
 import { finder } from './search.js';
 import { A, el, clear, start, keyed } from './picture.js';
@@ -26,6 +27,7 @@ import { FIREFALL_SCENES } from './firefall/scenes.js';
 import { COUNT_SCENES } from './counts/scenes.js';
 import { ECOLOGY_SCENES } from './ecology/scenes.js';
 import { SEQ_SCENES } from './sequoia/scenes.js';
+import { FIRE_SCENES } from './fire/scenes.js';
 import { sheet, factSheet } from './print.js';
 import { name } from './name.json';
 import { reveal } from './field/cards.js';
@@ -46,6 +48,8 @@ Object.assign(
   COUNT_SCENES,
   ECOLOGY_SCENES,
   SEQ_SCENES,
+  MAMMAL_SCENES,
+  FIRE_SCENES,
 );
 
 const $ = q => document.querySelector(q),
@@ -166,7 +170,7 @@ function go(h, { push = true, y = 0 } = {}) {
     card = c && rest.startsWith('sp-'),
     toTips = rest === 'tips',
     scene = c && c.kind === 'page' ? Math.min(c.s.length, Math.max(1, parseInt(rest) || 1)) - 1 : 0;
-  address(open.id + (rest && c ? '.' + rest : ''), push && !same);
+  address(open.id + (rest && (c || open.id === 'time') ? '.' + rest : ''), push && !same);
   const scrolled = same ? part.panel.scrollTop : 0;
   if (!(same && (fact || card || toTips))) {
     page = open;
@@ -181,7 +185,7 @@ function go(h, { push = true, y = 0 } = {}) {
     else if (c) toolPage(c, rest);
     else if (g) {
       clear();
-      group(g, { below: part.below, band: part.tips });
+      group(g, { below: part.below, band: part.tips, rest });
     } else if (open.id === 'about') {
       clear();
       about(part.below, part.tips);

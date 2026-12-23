@@ -1,13 +1,13 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 40 MB that needs no internet. Last updated December 23, 2026.
+Result: `../The_Yosemite_Handbook.html`, one file of about 48 MB that needs no internet. Last updated December 23, 2026.
 Until that evening it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 77 pages in 9 groups of tabs. 1,982 facts, each with a link to its source, 817 of them on 364 species cards.
-104 visitor questions, 47 lines that need care and 16 that only sound wrong, 31 "what has changed" lines, a timeline of
-86 dates, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
+What it holds: 77 pages in 9 groups of tabs. 2,071 facts, each with a link to its source, 817 of them on 364 species cards.
+112 visitor questions, 51 lines that need care and 18 that only sound wrong, 33 "what has changed" lines, a timeline of
+86 dates, a drag-across timeline of 257 dates, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
 ## What the handbook is meant to be
 
@@ -91,11 +91,14 @@ The other files came with version 2, which is not in this repository.
 | Part | Files |
 |---|---|
 | Species cards, and the searchable list on the Key species tab | `app/src/field/` (one file for each group; `cards.js` draws them) |
-| Photos on the cards (none yet) | `data/d_field.json` |
+| Photos on the cards | `data/d_field.json`, made by `scripts/field/field_photos.py` from `scripts/field/picks.json` |
 | Long introductions | `app/src/facts/intros_long.js`, shown through `facts/intros.js` and `facts/overviews.js` |
 | Bear page | `app/src/facts/bear.js` |
 | Giant sequoias tab | `app/src/sequoia/` |
 | Ecology page | `app/src/ecology/` |
+| Fire page | `app/src/fire/`, `app/src/facts/fire.js`, `data/d_fire2.json` |
+| Mammal map | `app/src/mammals/`, `app/src/picker.js`, `data/d_mamm.json` |
+| Drag-across timeline on Time machine | `app/src/history/dragline.js`, `dragline_dates.js` |
 | Trivia quiz | `app/src/trivia*.js`. After a fact is rewritten, run `node scripts/trivia_snapshots.mjs` |
 
 ## Rules built into the data. Please keep them.

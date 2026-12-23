@@ -1,159 +1,8 @@
 // Facts, quick numbers and program tips for "Living park". The format is described in land.js.
+import { FIRE } from './fire.js';
+
 export const LIFE = {
-  fire: {
-    what: 'Fire belongs in these forests. Before 1905 most of them burned every ten years or so, and the fires were small and low. Then people put fires out for most of a century. Since 1970 the park has been bringing fire back.',
-    glance: [
-      ['10 years', 'the usual gap between fires at one spot, before 1905'],
-      ['378 years', 'to burn the same forest once, at the pace after 1905'],
-      ['54%', 'of the pine and mixed-conifer forest is badly overdue for fire'],
-      ['77,000 acres', 'of the park burned in the Rim Fire, 2013'],
-      ['1970', 'when the park began to light fires on purpose'],
-      ['0', 'mature sequoias lost in the Washburn Fire, 2022'],
-    ],
-    scenes: [
-      'Every mapped fire since 1930',
-      'Four centuries of fire scars',
-      'How overdue each kind of forest is',
-      'The Washburn Fire at the Mariposa Grove',
-    ],
-    facts: [
-      [
-        'How often it burned',
-        [
-          [
-            'Before 1905 fire came back to any one spot about every ten years.',
-            'Old trees keep the scars, and their rings give the exact years. In one old forest an area as big as the whole study site burned every 13 years.',
-            'scholl',
-          ],
-          [
-            'After 1905 fire nearly stopped.',
-            'At the new pace, burning that same area once would take 378 years.',
-            'scholl',
-          ],
-          [
-            'Burning roughly doubled in the late 1700s and early 1800s.',
-            'It is in a record of tree rings that goes back 400 years.',
-            'taylor12',
-          ],
-          [
-            'Native people have used fire here for more than 4,000 years.',
-            'They burned to bring up milkweed and dogbane for string, sedge root for baskets, and grass seed for food. Mud from the Valley holds much more ash from the time after people settled there.',
-            'firehist',
-          ],
-          [
-            'In a normal year about 16,000 acres of the park may have burned.',
-            'That is about 2% of the park.',
-            'firehist',
-          ],
-          [
-            'Each kind of forest has its own pattern of fire.',
-            'Pine and mixed forests burned often and gently. Red fir and lodgepole forests burned less often and hotter, probably in dry years.',
-            'fireeco',
-          ],
-        ],
-      ],
-      [
-        'An old argument',
-        [
-          [
-            'In 1898 the man in charge of the park wrote that putting out every fire was a mistake.',
-            'J. W. Zevely said that Native people used to light fires often. They did little harm, he wrote, because there was “so little accumulation on the ground.”',
-            'greene',
-          ],
-          [
-            'J. W. Zevely, who ran the park in 1898, asked the government to burn the forest on purpose.',
-            'Three Army officers who ran the park later agreed, in 1902, 1903 and 1904. It took until 1970.',
-            'greene seqres',
-          ],
-        ],
-      ],
-      [
-        'Since 1930',
-        [
-          [
-            'The park has mapped its fires since 1930.',
-            'For the first forty years the map is almost empty, because crews put nearly every fire out.',
-            'firelog firehist',
-          ],
-          [
-            'The Rim Fire of 2013 is the largest on record here.',
-            'It started on August 17 and burned more than 255,000 acres. About 77,000 of them were inside the park.',
-            'firehist',
-          ],
-          [
-            'Lightning strikes the park thousands of times a year.',
-            'It started about 550 recorded fires in the 1970s and about the same number in the 1980s.',
-            'fireeco firelog',
-          ],
-          ['From 1984 to 2005 four times as much land burned each year as from 1972 to 1984.', '', 'ccfire'],
-          [
-            'More than half of the pine and mixed-conifer forest is badly overdue for fire.',
-            'We get 54% from the park’s own maps. High, cold forests are close to normal, because fire was always rare there. This is our calculation and it is not published.',
-            'frid',
-          ],
-        ],
-      ],
-      [
-        'Bringing fire back',
-        [
-          [
-            'The park has lit fires on purpose since 1970.',
-            'Crews have three tools: fires that they light, cutting small trees, and wildfires that they watch and leave alone. A fire started by people is always put out.',
-            'wildfire seqres',
-          ],
-          [
-            'Illilouette Creek shows what happens when lightning fires are allowed to burn.',
-            'After 40 years there was 22% less forest, 24% more shrubland and three times as much meadow. The creek carried at least as much water as before.',
-            'boisrame boisrame2',
-          ],
-          [
-            'The Mariposa Grove came through the Washburn Fire in 2022.',
-            'About 4,900 acres burned in and around it. Crews had burned there on purpose for 50 years, so the fire found little to climb. No mature sequoia died.',
-            'hankin',
-          ],
-          [
-            'Giant sequoias use fire to open their cones.',
-            'A cone can stay green and shut on the tree for years. The heat of a fire dries it, it opens, and seeds rain down on bare ash.',
-            'fireeco seqfs',
-          ],
-          [
-            'Trees that lived through many fires carry a black scar at the base.',
-            'Every later fire adds a new line to the same scar. Scientists cut out a thin wedge and match its rings to the years.',
-            'scholl',
-          ],
-          [
-            'The tribes light fires here again.',
-            'Their crews burned 80 piles of branches in the Valley in December 2025. Native people had burned this land for thousands of years, until they were stopped.',
-            'ys26 littlefires',
-          ],
-          [
-            'A planned fire can make a later wildfire up to 72% less severe.',
-            'It gives off much less of the finest smoke, about 17% as much as a wildfire.',
-            'littlefires',
-          ],
-        ],
-      ],
-    ],
-    tips: {
-      fact: 'Before 1905, a fire came through a forest like this about every ten years. Then we stopped them for most of a century.',
-      where:
-        'Any old pine with a black scar at its base. The road past Crane Flat shows forest burned in 2009 and 2013, and the Mariposa Grove shows what small fires can save.',
-      care: 'Somebody in the group may have lost a home to a fire, or fight fires for a living. Say what a fire did, and leave blame out of it. Very hot fires do kill big trees.',
-      tricks: [
-        'Find a scar and let people touch it. The black still comes off on your fingers, sometimes many years later.',
-      ],
-      school: [
-        ['Grade 3', '3-LS4-4', 'A fire opens up a forest. Decide which animals move out and which move in.'],
-        ['Middle school', 'MS-LS2-4', 'Use the map of fires as evidence. What happens to a forest when fire stops?'],
-        [
-          'Middle school',
-          'MS-LS2-5',
-          'Compare three plans for one forest: light small fires, cut small trees, or leave it alone.',
-        ],
-      ],
-      epc: 'III',
-    },
-  },
+  fire: FIRE,
 
   forest: {
     what: 'About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pines bent low near the summits. Drought, beetles, crowding and fire are deciding which ones live.',
@@ -317,7 +166,7 @@ export const LIFE = {
       ['700 to 300 acres', 'of meadow in Yosemite Valley, once and now'],
       ['Over 500', 'kinds of lichen, probably'],
     ],
-    scenes: ['The five belts, from 1,800 to 13,000 feet', 'Where 60 plants live', 'Every mapped meadow'],
+    scenes: ['The five belts, from 1,800 to 13,000 feet', 'Where 41 plants live, by type', 'Every mapped meadow'],
     facts: [
       [
         'From the bottom to the top',
@@ -752,7 +601,7 @@ export const LIFE = {
       ['May 2023', 'when a wolverine was last seen here'],
     ],
     scenes: [
-      'Then and now, animal by animal',
+      'Every mammal, on the map',
       'Which animals gained and lost ground',
       'Human food in the diet of bears',
     ],

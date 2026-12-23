@@ -1,6 +1,8 @@
 // Common claims, tested. [claim, verdict, why, say instead, confidence, page]
 import { BEAR_MYTHS } from './facts/bear.js';
+import { FIRE_MYTHS } from './facts/fire.js';
 export const MYTHS = [
+  ...FIRE_MYTHS,
   ...BEAR_MYTHS,
   [
     '“There is a sequoia on every ranger badge.”',
@@ -328,7 +330,7 @@ export const MYTHS = [
     'The drought of 2012 to 2016 and the beetles after it killed a great many. But much of the dead wood in the park’s 2022 forest survey was left by fire.',
     '“Let’s look at this one and work out what killed it.”',
     'Preliminary',
-    'forest',
+    'fire',
   ],
   [
     '“It is green again, so the forest is back.”',
@@ -365,7 +367,9 @@ export const MYTHS = [
 ];
 // Lines that sound wrong and are fine to say. [claim, why, page]
 import { BEAR_SAFE } from './facts/bear.js';
+import { FIRE_SAFE } from './facts/fire.js';
 export const SAFE = [
+  ...FIRE_SAFE,
   ...BEAR_SAFE,
   [
     '“Most of the black bears here are brown.”',

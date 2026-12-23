@@ -53,8 +53,16 @@ const squares = s => {
 // the line under the name: what the map is showing for this animal
 function says(s) {
   if (s.gone) return s.k === 'wolf' ? 'Not known to live in the park' : 'Gone from the park';
-  if (s.p) return s.r ? `Protected, so no sites are shown. ${feet(s.r)}: a range, not sightings.` : 'Protected, so no sites are shown.';
-  if (s.d) return s.r ? (s.rn === FROM_RECORDS ? 'Most park records: ' + feet(s.r).replace(/^About/, 'about') : feet(s.r)) : 'Dots only: we have no height range for it';
+  if (s.p)
+    return s.r
+      ? `Protected, so no sites are shown. ${feet(s.r)}: a range, not sightings.`
+      : 'Protected, so no sites are shown.';
+  if (s.d)
+    return s.r
+      ? s.rn === FROM_RECORDS
+        ? 'Most park records: ' + feet(s.r).replace(/^About/, 'about')
+        : feet(s.r)
+      : 'Dots only: we have no height range for it';
   if (s.pin) return 'Trapped at the eastern crest in 2008, just past the edge of this map';
   return s.r ? `${feet(s.r)}: a range, not sightings` : 'No records on this map';
 }
@@ -80,13 +88,18 @@ function mammap() {
     TR.label(s.pin ? [[s.pin[2], s.pin[0], s.pin[1], 160, 'tag'], ...LB.park] : LB.park);
     if (view === 'map') {
       TR.bands(s.r ? [[s.r[0] <= LOW ? 0 : s.r[0], s.r[1] >= HIGH ? 2e4 : s.r[1], BAND, 0.62]] : []);
-      shown = squares(s).map(q => ({ ...q, c: DOT, s: 8, tip: [s.n, 'In this square kilometer:', counts(q.seen, q.specimens)] }));
+      shown = squares(s).map(q => ({
+        ...q,
+        c: DOT,
+        s: 8,
+        tip: [s.n, 'In this square kilometer:', counts(q.seen, q.specimens)],
+      }));
       TR.points(shown);
       A.read(s.n, says(s));
       A.legend(
         [
-          shown.length && { c: DOT, l: `${counts(s.obs, s.mus)} (GBIF): where people looked` },
-          s.r && { c: BAND, l: s.rn === FROM_RECORDS ? 'Heights of most records' : 'Heights where it can live' },
+          shown.length && { c: DOT, l: `${counts(s.obs, s.mus)} (GBIF)${s.gone ? '' : ': where people looked'}` },
+          s.r && { c: BAND, l: s.rn === FROM_RECORDS ? 'Heights of most records (our count)' : 'Heights where it can live' },
         ].filter(Boolean),
       );
       A.note('');
@@ -95,7 +108,8 @@ function mammap() {
         s.st && !s.gone && `Status: ${s.st}.`,
         s.hab && `Habitat: ${s.hab}`,
         s.resurvey,
-        s.odd && `${many(s.odd, 'record', 'records')} far outside its heights ${s.odd === 1 ? 'is' : 'are'} left off as likely mistakes.`,
+        s.odd &&
+          `${many(s.odd, 'record', 'records')} far outside its heights ${s.odd === 1 ? 'is left off as a likely mistake' : 'are left off as likely mistakes'}.`,
         s.r && s.rn !== FROM_RECORDS && `Heights: ${s.rn}.`,
       ].filter(Boolean);
       el.note.append(' ' + more.join(' '));
@@ -105,7 +119,10 @@ function mammap() {
       TR.points(null);
       if (view === 'then') {
         TR.bands([[a[0], a[1], THEN, 0.72]]);
-        A.read(`${s.n}, 1914 to 1920`, `Found from about ${fmt(a[0])} feet${a[1] >= 14000 ? ' to the summits' : ` to ${fmt(a[1])} feet`}`);
+        A.read(
+          `${s.n}, 1914 to 1920`,
+          `Found from about ${fmt(a[0])} feet${a[1] >= 14000 ? ' to the summits' : ` to ${fmt(a[1])} feet`}`,
+        );
         A.legend([{ c: THEN, l: 'Range then' }]);
       } else {
         const B = [[Math.max(a[0], b[0]), Math.min(a[1], b[1]), SAME, 0.72]];
@@ -162,16 +179,27 @@ function mammap() {
       least = 0.9;
     for (const p of shown) {
       const d = Math.hypot(p.x - q.x, p.z - q.z);
-      if (d < least) (near = p), (least = d);
+      if (d < least) ((near = p), (least = d));
     }
     if (near) return A.read(s.n, `In this square kilometer: ${counts(near.seen, near.specimens)}`);
     const range = view === 'then' ? s.tn.then : view === 'change' ? s.tn.now : s.r;
     const inside = range && ft >= (range[0] <= LOW ? 0 : range[0]) && ft <= (range[1] >= HIGH ? 2e4 : range[1]);
-    A.read(s.n, `About ${fmt(ft)} feet here${range ? (inside ? ': inside its heights' : ': outside its heights') : ''}`);
+    A.read(
+      s.n,
+      `About ${fmt(ft)} feet here${range ? (inside ? ': inside its heights' : ': outside its heights') : ''}`,
+    );
   });
 
   A.table(
-    ['Animal', 'Group', 'Heights (feet)', 'Where the heights come from', 'Photos and sightings', 'Museum specimens', 'Status'],
+    [
+      'Animal',
+      'Group',
+      'Heights (feet)',
+      'Where the heights come from',
+      'Photos and sightings',
+      'Museum specimens',
+      'Status',
+    ],
     M.sp.map(s => [
       s.n,
       M.groups[s.g],

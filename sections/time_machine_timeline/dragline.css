@@ -1,0 +1,517 @@
+/* ---------- the line at the head of the Time machine page (history/dragline.js): dark in both themes */
+.dl-page .wtop {
+  padding: 8px 0;
+}
+.dl-page .wtop h1 {
+  font-size: 32px;
+  line-height: 1.15;
+  margin: 0;
+}
+.dl-page .wtop .lede {
+  margin: 2px 0 0;
+}
+.dl {
+  --ink: #eef4f1;
+  --mut: #a9bbb6;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr) auto auto auto;
+  gap: 6px;
+  height: clamp(564px, calc(100dvh - var(--hh) - 88px), 780px);
+  margin: 0 0 14px;
+  padding: 8px 16px;
+  border-radius: 12px;
+  color: var(--ink);
+  background: #10201f;
+}
+.dl .btn {
+  background: none;
+  color: var(--ink);
+  border-color: rgba(255, 255, 255, 0.32);
+}
+.dl .btn:hover {
+  border-color: #fff;
+}
+.dl .btn.main {
+  background: #fff;
+  color: #10201f;
+  border-color: #fff;
+}
+.dl .btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* the times */
+.dl-eras {
+  display: flex;
+  gap: 5px;
+  position: relative;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.dl-eras button {
+  flex: 1 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  padding: 2px 9px;
+  text-align: left;
+  line-height: 1.2;
+}
+.dl-eras button:hover {
+  border-color: #fff;
+}
+.dl-eras b {
+  display: block;
+  font: 650 15px/1.25 var(--disp);
+}
+.dl-eras span {
+  display: block;
+  font-size: 15px;
+  color: var(--mut);
+}
+.dl-eras [aria-pressed='true'] {
+  background: #fff;
+  color: #10201f;
+}
+.dl-eras [aria-pressed='true'] span {
+  color: #3f5b58;
+}
+.dl-eras button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* one date, large */
+.dl-read {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 0 24px;
+  min-height: 0;
+}
+.dl-pic {
+  position: relative;
+  min-height: 0;
+}
+.dl-pic .tl-vis {
+  grid-area: auto;
+  position: absolute;
+  inset: 0;
+}
+/* a long caption takes its lines from the picture, not from the edge of the box */
+.dl-pic .v-pic:not(.beside) {
+  grid-template-rows: minmax(0, max-content) auto;
+}
+.dl-pic .v-pic:not(.beside) > img {
+  min-height: 0;
+  max-height: 100%;
+  object-fit: contain;
+}
+.dl-pic .v-pic.beside {
+  --w: min(100cqw - 210px, 100cqh * var(--ar));
+}
+.dl-pic .v-pic.beside figcaption {
+  max-height: 100cqh;
+  overflow: auto;
+}
+.dl-soft img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: blur(1px);
+}
+.dl-year {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 5px solid var(--lc);
+  background: rgba(255, 255, 255, 0.04);
+}
+.dl-year strong {
+  font: 700 clamp(44px, 6.4vw, 92px)/1 var(--disp);
+  letter-spacing: -0.02em;
+}
+.dl-year strong.long {
+  font-size: clamp(28px, 3.4vw, 46px);
+}
+.dl-year span {
+  font-size: 17px;
+  color: var(--mut);
+  margin-top: 8px;
+}
+.dl-words {
+  align-self: center;
+  max-height: 100%;
+  min-height: 0;
+  overflow: auto;
+}
+.dl-when {
+  margin: 0;
+  font: 650 18px/1.25 var(--disp);
+  color: #ffd98a;
+}
+.dl-lane {
+  margin-left: 12px;
+  font: 400 15px/1.2 'Source Sans 3', system-ui, sans-serif;
+  color: var(--mut);
+  white-space: nowrap;
+}
+.dl-lane::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--lc);
+}
+#below .dl h2 {
+  font: 700 clamp(22px, 2.1vw, 29px)/1.14 var(--disp);
+  margin: 2px 0 5px;
+  text-wrap: balance;
+}
+.dl-p {
+  margin: 0;
+  max-width: 76ch;
+  font-size: 17px;
+  line-height: 1.42;
+}
+.dl-foot {
+  display: flex;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 8px;
+}
+.dl-links {
+  flex: none;
+}
+.dl-links:empty {
+  display: none;
+}
+.dl-src {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--mut);
+}
+.dl-src a {
+  color: #a9d6ff;
+}
+
+/* the strip */
+.dl-stage {
+  position: relative;
+  margin: 0 -16px;
+}
+.dl-track {
+  height: 228px;
+  overflow: auto hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  cursor: grab;
+  user-select: none;
+}
+.dl-track::-webkit-scrollbar {
+  display: none;
+}
+.dl-track.dragging,
+.dl-track.dragging * {
+  cursor: grabbing;
+}
+.dl-track:focus-visible {
+  outline-offset: -3px;
+}
+.dl-world {
+  position: relative;
+  height: 228px;
+}
+.dl-now {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  margin-left: -1px;
+  background: rgba(255, 217, 138, 0.45);
+  pointer-events: none;
+}
+.dl-axis {
+  position: absolute;
+  top: 133px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.3);
+}
+.dl-edge {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-left: 1px dashed rgba(255, 255, 255, 0.28);
+}
+.dl-tick {
+  position: absolute;
+  top: 149px;
+  transform: translateX(-50%);
+  font-size: 15px;
+  line-height: 20px;
+  white-space: nowrap;
+  color: var(--mut);
+}
+.dl-tick.era {
+  transform: none;
+  padding-left: 8px;
+  font: 650 15px/20px var(--disp);
+  color: #fff;
+}
+.dl-break {
+  position: absolute;
+  top: 122px;
+  transform: translateX(-50%);
+  padding: 0 3px;
+  font: normal 17px/22px var(--disp);
+  color: var(--mut);
+  background: #10201f;
+}
+.dl-break::before {
+  content: '≈';
+}
+.dl-stem {
+  position: absolute;
+  width: 1px;
+  background: var(--lc);
+  opacity: 0.55;
+}
+.dl-bead {
+  position: absolute;
+  top: 119px;
+  width: 30px;
+  height: 30px;
+  margin-left: -15px;
+  overflow: hidden;
+  border: 2px solid var(--lc);
+  border-radius: 50%;
+  background: #10201f;
+  cursor: pointer;
+}
+.dl-bead img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+.dl-bead.none {
+  top: 128px;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  background: var(--lc);
+}
+.dl-bead.on {
+  border-color: #fff;
+  box-shadow: 0 0 0 3px rgba(255, 217, 138, 0.8);
+}
+.dl-card {
+  position: absolute;
+  height: 56px;
+  padding: 2px 6px 0 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-left: 4px solid var(--lc);
+  border-radius: 7px;
+  background: #19302e;
+  color: var(--ink);
+  text-align: left;
+}
+.dl-card:hover {
+  border-color: #fff;
+  border-left-color: var(--lc);
+}
+.dl-card b {
+  display: block;
+  font: 700 15px/18px var(--disp);
+  color: #ffd98a;
+  white-space: nowrap;
+}
+.dl-card span {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  font-size: 15px;
+  line-height: 17px;
+}
+.dl-card.on {
+  background: #fff;
+  color: #10201f;
+}
+.dl-card.on b {
+  color: #10201f;
+}
+.dl-end {
+  position: absolute;
+  top: 50px;
+  width: 270px;
+  text-align: right;
+  font-size: 17px;
+  color: var(--mut);
+}
+.dl-end.last {
+  text-align: left;
+}
+.dl-end strong {
+  display: block;
+  font: 700 26px/1.15 var(--disp);
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+/* the whole line in small */
+.dl-over {
+  position: relative;
+  height: 28px;
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.07);
+}
+.dl-over canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.dl-frame {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border: 2px solid #ffd98a;
+  border-radius: 6px;
+  background: rgba(255, 217, 138, 0.14);
+  pointer-events: none;
+}
+.dl-over input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.dl-over input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 8px;
+  height: 28px;
+}
+.dl-over input::-moz-range-thumb {
+  width: 8px;
+  height: 28px;
+  border: 0;
+}
+.dl-over:has(input:focus-visible) {
+  outline: 3px solid var(--c2);
+  outline-offset: 2px;
+}
+
+/* step by step, and one story at a time */
+.dl-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+}
+.dl-steps {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--mut);
+}
+.dl-steps .btn {
+  padding: 5px 11px;
+}
+.dl-steps {
+  flex: none;
+}
+.dl-lanes {
+  display: flex;
+  min-width: 0;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.dl-lanes button {
+  flex: none;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-left: 5px solid var(--lc, #fff);
+  border-radius: 6px;
+  background: none;
+  color: var(--ink);
+  padding: 5px 9px;
+  font-size: 15px;
+  line-height: 1.25;
+}
+.dl-lanes button:hover {
+  border-color: #fff;
+  border-left-color: var(--lc, #fff);
+}
+.dl-lanes button[aria-pressed='true'] {
+  background: #fff;
+  color: #10201f;
+}
+
+@media (max-width: 700px) {
+  .dl {
+    grid-template-rows: auto auto auto auto auto;
+    height: auto;
+    padding: 8px 10px;
+  }
+  /* on a phone the line comes first, so that it is seen without scrolling; then the words, then the picture */
+  .dl-stage {
+    order: 1;
+  }
+  .dl-over {
+    order: 2;
+  }
+  .dl-read {
+    order: 3;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .dl-bar {
+    order: 4;
+  }
+  .dl-words {
+    order: -1;
+  }
+  .dl-pic {
+    height: 220px;
+  }
+  .dl-words {
+    align-self: start;
+    max-height: none;
+    min-height: 232px;
+    overflow: visible;
+  }
+  .dl-stage {
+    margin: 0 -10px;
+  }
+  .dl-foot {
+    flex-wrap: wrap;
+  }
+  .dl-bar {
+    flex-wrap: wrap;
+    justify-content: start;
+  }
+  .dl-lanes {
+    width: 100%;
+  }
+}
+@media print {
+  .dl {
+    display: none;
+  }
+}
+/* ---------- end of the line at the head of the Time machine page */

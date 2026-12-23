@@ -9,7 +9,9 @@ const Y = 'https://www.nps.gov/yose/',
   BIRD = 'https://www.allaboutbirds.org/guide/';
 
 import { BEAR_SOURCES } from './bear.js';
+import { FIRE_SOURCES } from './fire.js';
 export const SOURCES = {
+  ...FIRE_SOURCES,
   ...BEAR_SOURCES,
   // ---------- rock, ice and rockfall
   granite: ['NPS: Granite', NAT + 'granite.htm'],

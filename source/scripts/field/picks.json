@@ -1,0 +1,1192 @@
+{
+ "Ovis canadensis sierrae": {
+  "id": "10344939",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "rjs",
+  "west": 1
+ },
+ "Ursus arctos": {
+  "id": "31499930",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Ron M",
+  "west": 1
+ },
+ "Cervus canadensis nannodes": {
+  "id": "100450585",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Megan Ralph",
+  "west": 1
+ },
+ "Vulpes vulpes necator": {
+  "id": "289085807",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "David Willingham",
+  "west": 1
+ },
+ "Taxidea taxus": {
+  "id": "735234661",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Phil Chaon",
+  "west": 1
+ },
+ "Lontra canadensis": {
+  "id": "453483429",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "datadan",
+  "west": 1
+ },
+ "Glaucomys oregonensis": {
+  "id": "446608272",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Chris Brown",
+  "west": 1
+ },
+ "Lepus townsendii": {
+  "id": "684875745",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Sam Eberhard",
+  "west": 1
+ },
+ "Neotoma cinerea, Neotoma macrotis": {
+  "id": "168170615",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Zack Abbey",
+  "west": 1
+ },
+ "Corynorhinus townsendii": {
+  "id": "688795281",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Todd Huffman",
+  "west": 1
+ },
+ "Lasiurus frantzii": {
+  "id": "189990158",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Alina Martin",
+  "west": 1
+ },
+ "Lasiurus cinereus": {
+  "id": "359568845",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Michael Warner",
+  "west": 1
+ },
+ "Lasionycteris noctivagans": {
+  "id": "342425834",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Shaun Case",
+  "west": 1
+ },
+ "Eptesicus fuscus": {
+  "id": "616721100",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Irina Mitine",
+  "west": 1
+ },
+ "Parastrellus hesperus": {
+  "id": "174984024",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Steve Matson",
+  "west": 1
+ },
+ "Myotis lucifugus": {
+  "id": "310694487",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Timothy Kuhlman",
+  "west": 1
+ },
+ "Myotis ciliolabrum": {
+  "id": "512982421",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "ZVKep",
+  "west": 1
+ },
+ "Myotis evotis": {
+  "id": "299449881",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Pinnacles National Park",
+  "west": 1
+ },
+ "Myotis thysanodes": {
+  "id": "78260030",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "colinpena",
+  "west": 1
+ },
+ "Strix nebulosa yosemitensis": {
+  "id": "747254800",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Patricia Bacchetti",
+  "west": 0
+ },
+ "Strix occidentalis occidentalis": {
+  "id": "700224831",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Russ Namitz",
+  "west": 1
+ },
+ "Falco peregrinus anatum": {
+  "id": "2785398",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Nigel Voaden",
+  "west": 1
+ },
+ "Haliaeetus leucocephalus": {
+  "id": "45837473",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Heather Feather",
+  "west": 0
+ },
+ "Astur atricapillus": {
+  "id": "712224028",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Brooke J.",
+  "west": 0
+ },
+ "Empidonax traillii": {
+  "id": "93259264",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Christoph Moning",
+  "west": 1
+ },
+ "Cypseloides niger": {
+  "id": "694397774",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Brooke J.",
+  "west": 1
+ },
+ "Chaetura vauxi": {
+  "id": "705050617",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Brooke J.",
+  "west": 1
+ },
+ "Histrionicus histrionicus": {
+  "id": "288757463",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Rajan Rao",
+  "west": 1
+ },
+ "Contopus cooperi": {
+  "id": "712224117",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Brooke J.",
+  "west": 0
+ },
+ "Setophaga aestiva": {
+  "id": "393171742",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "louisiv826",
+  "west": 1
+ },
+ "Circus hudsonius": {
+  "id": "56181641",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Jonathan Curley",
+  "west": 0
+ },
+ "Lagopus leucura": {
+  "id": "549203990",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Jonathan Curley",
+  "west": 0
+ },
+ "Zonotrichia leucophrys oriantha": {
+  "id": "83538442",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Dario Taraborelli",
+  "west": 0
+ },
+ "Anthus rubescens": {
+  "id": "93253671",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Christoph Moning",
+  "west": 0
+ },
+ "Regulus satrapa": {
+  "id": "2802231",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Nigel Voaden",
+  "west": 0
+ },
+ "Psiloscops flammeolus": {
+  "id": "339534195",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Adam Jackson",
+  "west": 1
+ },
+ "Glaucidium gnoma": {
+  "id": "525257226",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "John Matthew Erickson",
+  "west": 0
+ },
+ "Salpinctes obsoletus": {
+  "id": "93253353",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Christoph Moning",
+  "west": 0
+ },
+ "Tachycineta thalassina": {
+  "id": "26204296",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Devon Bradley",
+  "west": 1
+ },
+ "Megaceryle alcyon": {
+  "id": "554829175",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Oscar Dove",
+  "west": 0
+ },
+ "Molothrus ater": {
+  "id": "505529774",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "louisiv826",
+  "west": 0
+ },
+ "Catharus ustulatus": {
+  "id": "132776154",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Jonathan Eisen",
+  "west": 1
+ },
+ "Leiothlypis ruficapilla": {
+  "id": "93251426",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Christoph Moning",
+  "west": 0
+ },
+ "Vireo cassinii": {
+  "id": "184483575",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Jay Pruett",
+  "west": 0
+ },
+ "Vireo swainsoni": {
+  "id": "80154624",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "P Holroyd",
+  "west": 0
+ },
+ "Buteo jamaicensis": {
+  "id": "434203794",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Viktor",
+  "west": 0
+ },
+ "Chamaea fasciata": {
+  "id": "576310350",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Dan Vickers",
+  "west": 1
+ },
+ "Empidonax oberholseri, Empidonax hammondii": {
+  "id": "80154294",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "P Holroyd",
+  "west": 0
+ },
+ "Spinus pinus": {
+  "id": "29566",
+  "ext": "JPG",
+  "lic": "CC-BY",
+  "by": "Matt Muir",
+  "west": 0
+ },
+ "Meleagris gallopavo": {
+  "id": "335100579",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Joey Bom",
+  "west": 0
+ },
+ "Gymnogyps californianus": {
+  "id": "548764833",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Brooke J.",
+  "west": 1
+ },
+ "Rana sierrae": {
+  "id": "29769755",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Vsevolod Rudyi",
+  "west": 0
+ },
+ "Anaxyrus canorus": {
+  "id": "445901171",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Tom Field",
+  "west": 0
+ },
+ "Rana boylii": {
+  "id": "621678534",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Chris Winchell",
+  "west": 1
+ },
+ "Anaxyrus boreas halophilus": {
+  "id": "443155052",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Joseph D Kurtz",
+  "west": 0
+ },
+ "Hydromantes platycephalus": {
+  "id": "502570888",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Chris",
+  "west": 1
+ },
+ "Ensatina eschscholtzii": {
+  "id": "516943672",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Bryce Johnson",
+  "west": 0
+ },
+ "Aneides lugubris": {
+  "id": "14501545",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Jonathan Curley",
+  "west": 1
+ },
+ "Batrachoseps diabolicus": {
+  "id": "350604657",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Matt D'Agrosa",
+  "west": 1
+ },
+ "Batrachoseps gregarius": {
+  "id": "353997158",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "nmoorhatch",
+  "west": 0
+ },
+ "Catostomus occidentalis": {
+  "id": "764824218",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Ryan Donnelly",
+  "west": 1
+ },
+ "Ptychocheilus grandis": {
+  "id": "536209097",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Adam J. Searcy",
+  "west": 1
+ },
+ "Mylopharodon conocephalus": {
+  "id": "47175673",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Don Loarie",
+  "west": 1
+ },
+ "Hesperoleucus symmetricus": {
+  "id": "206448973",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "kendalloei",
+  "west": 1
+ },
+ "Oncorhynchus clarkii": {
+  "id": "92675359",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Matt Benotsch",
+  "west": 1
+ },
+ "Oncorhynchus nerka": {
+  "id": "119451211",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Amelia Tauber",
+  "west": 1
+ },
+ "Micropterus dolomieu": {
+  "id": "300411916",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Sunny Le",
+  "west": 1
+ },
+ "Lepomis macrochirus": {
+  "id": "410650455",
+  "ext": "jpeg",
+  "lic": "CC0",
+  "by": "peter-f",
+  "west": 1
+ },
+ "Thymallus arcticus": {
+  "id": "148063378",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Nick Loveland",
+  "west": 1
+ },
+ "Thamnophis couchii, Thamnophis elegans": {
+  "id": "549658353",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Ken-ichi Ueda",
+  "west": 0
+ },
+ "Lampropeltis zonata": {
+  "id": "209181208",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Rachel Lee Harper",
+  "west": 0
+ },
+ "Lampropeltis californiae": {
+  "id": "138566888",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "dbugs",
+  "west": 1
+ },
+ "Contia tenuis": {
+  "id": "683004035",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Mark Valen",
+  "west": 0
+ },
+ "Diadophis punctatus": {
+  "id": "655767754",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "velodrome",
+  "west": 1
+ },
+ "Masticophis lateralis": {
+  "id": "391961449",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Bryce Johnson",
+  "west": 0
+ },
+ "Coluber constrictor": {
+  "id": "134483553",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Shawn O'Donnell",
+  "west": 1
+ },
+ "Actinemys marmorata": {
+  "id": "105807463",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Megan Ralph",
+  "west": 1
+ },
+ "Elgaria coerulea, Elgaria multicarinata": {
+  "id": "143325397",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Ken-ichi Ueda",
+  "west": 0
+ },
+ "Phrynosoma blainvillii": {
+  "id": "548680159",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "August Frisk",
+  "west": 1
+ },
+ "Colias behrii": {
+  "id": "702890390",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Rajan Rao",
+  "west": 0
+ },
+ "Coloradia pandora": {
+  "id": "141222270",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Don Loarie",
+  "west": 1
+ },
+ "Orgyia pseudotsugata": {
+  "id": "414060027",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Ryan Donnelly",
+  "west": 0
+ },
+ "Bombus vosnesenskii, Bombus occidentalis": {
+  "id": "75110195",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Laura Castellini",
+  "west": 0
+ },
+ "Vespula pensylvanica, Sphex ichneumoneus": {
+  "id": "51361852",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Dan Johnson",
+  "west": 0
+ },
+ "Dendroctonus brevicomis, Dendroctonus ponderosae, Scolytus ventralis": {
+  "id": "224168981",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Justin Paulin",
+  "west": 1
+ },
+ "Phymatodes nitidus": {
+  "id": "280866978",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Adam J. Searcy",
+  "west": 1
+ },
+ "Melanophila": {
+  "id": "546982312",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "River Ahlquist",
+  "west": 1
+ },
+ "Desmocerus californicus dimorphus": {
+  "id": "632406828",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Kristy Moon",
+  "west": 1
+ },
+ "Agrilus auroguttatus": {
+  "id": "589489017",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "klicklo",
+  "west": 1
+ },
+ "Aphonopelma": {
+  "id": "428861989",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Hannah Stitt",
+  "west": 1
+ },
+ "Latrodectus hesperus": {
+  "id": "683209320",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Rachel Lee Harper",
+  "west": 0
+ },
+ "Araneus gemma, Neriene litigiosa": {
+  "id": "9012206",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Adam J. Searcy",
+  "west": 0
+ },
+ "Myrmeleontidae": {
+  "id": "313317845",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Trevor Van Loon",
+  "west": 1
+ },
+ "Andricus quercuscalifornicus": {
+  "id": "133454161",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Frances Oliver",
+  "west": 1
+ },
+ "Pacifastacus leniusculus": {
+  "id": "740300997",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Elly Poretsky",
+  "west": 0
+ },
+ "Potamopyrgus antipodarum": {
+  "id": "66416877",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Parsa Fard",
+  "west": 1
+ },
+ "Tanypteryx hageni": {
+  "id": "4334189",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Scott Loarie",
+  "west": 1
+ },
+ "Adenostoma fasciculatum": {
+  "id": "6949666",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Ken-ichi Ueda",
+  "west": 0
+ },
+ "Ceanothus cuneatus": {
+  "id": "602413384",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Bryce Johnson",
+  "west": 0
+ },
+ "Rhus": {
+  "id": "6949647",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Ken-ichi Ueda",
+  "west": 0
+ },
+ "Salix": {
+  "id": "320920251",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Tim Messick",
+  "west": 0
+ },
+ "Sambucus nigra": {
+  "id": "150339150",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "David Rankin",
+  "west": 0
+ },
+ "Corylus cornuta": {
+  "id": "8995134",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Adam J. Searcy",
+  "west": 0
+ },
+ "Vaccinium caespitosum, Vaccinium uliginosum": {
+  "id": "94378221",
+  "ext": "jpeg",
+  "lic": "CC0",
+  "by": "Leah Gardner",
+  "west": 0
+ },
+ "Artemisia tridentata": {
+  "id": "555721090",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Dominic Gentilcore",
+  "west": 0
+ },
+ "Eschscholzia caespitosa, Eschscholzia californica": {
+  "id": "135852566",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Jeff Lahr",
+  "west": 0
+ },
+ "Amsinckia, Castilleja exserta, Nemophila menziesii": {
+  "id": "6949377",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Ken-ichi Ueda",
+  "west": 0
+ },
+ "Chlorogalum pomeridianum": {
+  "id": "282012887",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Colin J Pryor",
+  "west": 0
+ },
+ "Lilium parvum, Lilium washingtonianum": {
+  "id": "14496",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "tomhilton",
+  "west": 0
+ },
+ "Perideridia parishii": {
+  "id": "709357323",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "David Rankin",
+  "west": 1
+ },
+ "Hypericum anagalloides, Viola macloskeyi, Oreostemma alpigenum, Erythranthe primuloides": {
+  "id": "689265807",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Ben Sims",
+  "west": 0
+ },
+ "Primula jeffreyi": {
+  "id": "14506",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "tomhilton",
+  "west": 0
+ },
+ "Delphinium, Aconitum columbianum": {
+  "id": "89115894",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "brettaugust",
+  "west": 0
+ },
+ "Pedicularis groenlandica, Pedicularis attollens": {
+  "id": "689267057",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Ben Sims",
+  "west": 0
+ },
+ "Castilleja miniata": {
+  "id": "306181104",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Sarah Angulo",
+  "west": 0
+ },
+ "Erythranthe guttata": {
+  "id": "305284609",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Ryan Donnelly",
+  "west": 0
+ },
+ "Aquilegia formosa, Aquilegia pubescens": {
+  "id": "552111259",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Irene",
+  "west": 0
+ },
+ "Lessingia leptoclada": {
+  "id": "93993201",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "desertnaturalist",
+  "west": 0
+ },
+ "Calyptridium umbellatum": {
+  "id": "222798441",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Steve Matson",
+  "west": 0
+ },
+ "Phlox diffusa, Eriogonum umbellatum": {
+  "id": "667461716",
+  "ext": "jpg",
+  "lic": "CC-BY-SA",
+  "by": "Nancy Overholtz",
+  "west": 0
+ },
+ "Primula suffrutescens": {
+  "id": "707220670",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "lucaswoj",
+  "west": 1
+ },
+ "Ranunculus eschscholtzii, Dicentra uniflora": {
+  "id": "14559",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "tomhilton",
+  "west": 0
+ },
+ "Allotropa virgata": {
+  "id": "5048643",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Thomas Koffel",
+  "west": 0
+ },
+ "Arceuthobium": {
+  "id": "214175019",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "sblumen",
+  "west": 0
+ },
+ "Platanthera yosemitensis": {
+  "id": "316605835",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Trevor Van Loon",
+  "west": 0
+ },
+ "Eriophyllum nubigenum": {
+  "id": "198425370",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Trevor Van Loon",
+  "west": 1
+ },
+ "Eriophyllum congdonii": {
+  "id": "276102730",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Trevor Van Loon",
+  "west": 0
+ },
+ "Allium yosemitense": {
+  "id": "276103034",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Trevor Van Loon",
+  "west": 0
+ },
+ "Lewisia congdonii": {
+  "id": "353205690",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Ryan Donnelly",
+  "west": 0
+ },
+ "Lewisia disepala": {
+  "id": "198269978",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Trevor Van Loon",
+  "west": 0
+ },
+ "Hulsea brevifolia": {
+  "id": "692373045",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Steve Woodward",
+  "west": 0
+ },
+ "Cypripedium montanum": {
+  "id": "397172399",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Bryce Johnson",
+  "west": 0
+ },
+ "Drosera rotundifolia": {
+  "id": "691884921",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Chris Winchell",
+  "west": 0
+ },
+ "Erythranthe pulchella, Erythranthe filicaulis": {
+  "id": "130400474",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Scott Yarger",
+  "west": 0
+ },
+ "Lupinus gracilentus, Trifolium bolanderi": {
+  "id": "132626729",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "My-Lan Le",
+  "west": 0
+ },
+ "Carex tompkinsii": {
+  "id": "468656572",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "sjacobsen13",
+  "west": 0
+ },
+ "Carex filifolia": {
+  "id": "531460883",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Alex Heyman",
+  "west": 0
+ },
+ "Eleocharis quinqueflora": {
+  "id": "262124900",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Steve Matson",
+  "west": 1
+ },
+ "Muhlenbergia rigens": {
+  "id": "349513862",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Adam J. Searcy",
+  "west": 1
+ },
+ "Carex barbarae": {
+  "id": "543058294",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Adam Hightchew",
+  "west": 1
+ },
+ "Pellaea andromedifolia, Pellaea mucronata, Pellaea breweri": {
+  "id": "353205493",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Ryan Donnelly",
+  "west": 0
+ },
+ "Equisetum": {
+  "id": "154141787",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "ragbird",
+  "west": 0
+ },
+ "Botrychium": {
+  "id": "316650689",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Trevor Van Loon",
+  "west": 0
+ },
+ "Philonotis, Aulacomnium, Sphagnum": {
+  "id": "280560776",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Justin Paulin",
+  "west": 1
+ },
+ "Rubus armeniacus, Rubus laciniatus": {
+  "id": "167078574",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Amelia Tauber",
+  "west": 0
+ },
+ "Holcus lanatus, Cirsium vulgare, Bromus tectorum": {
+  "id": "326462053",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "agujaceratops",
+  "west": 0
+ },
+ "Chondrilla juncea, Centaurea stoebe, Carduus pycnocephalus": {
+  "id": "438130744",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Matt Berger",
+  "west": 1
+ },
+ "Verbascum thapsus, Poa pratensis, Phalaris arundinacea": {
+  "id": "6949537",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Ken-ichi Ueda",
+  "west": 0
+ },
+ "Morchella": {
+  "id": "130548975",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "My-Lan Le",
+  "west": 0
+ },
+ "Amanita phalloides": {
+  "id": "167589017",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "tlaloc27",
+  "west": 1
+ },
+ "Pleurotus": {
+  "id": "465975511",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Bubble-Enko",
+  "west": 1
+ },
+ "Rhizopogon": {
+  "id": "604662039",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "jayjt",
+  "west": 1
+ },
+ "Heterobasidion": {
+  "id": "254150718",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Alan Rockefeller",
+  "west": 1
+ },
+ "Cronartium ribicola": {
+  "id": "416435343",
+  "ext": "jpeg",
+  "lic": "CC0",
+  "by": "Kate Manning",
+  "west": 1
+ },
+ "Armillaria": {
+  "id": "103303751",
+  "ext": "jpg",
+  "lic": "CC0",
+  "by": "Megan Ralph",
+  "west": 1
+ },
+ "Umbilicaria": {
+  "id": "8995305",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Adam J. Searcy",
+  "west": 0
+ },
+ "Xanthoria": {
+  "id": "169247524",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Mary K. Hanson",
+  "west": 1
+ },
+ "Rhizocarpon": {
+  "id": "428770583",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Chris Sulots",
+  "west": 1
+ },
+ "Bryoria, Usnea, Alectoria": {
+  "id": "193224005",
+  "ext": "jpeg",
+  "lic": "CC0",
+  "by": "Anne Parsons",
+  "west": 1
+ },
+ "Chlamydomonas nivalis": {
+  "id": "308659081",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Ken-ichi Ueda",
+  "west": 0
+ },
+ "Tadarida brasiliensis": {
+  "id": "167078353",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Amelia Tauber",
+  "west": 0
+ },
+ "Myotis yumanensis": {
+  "id": "167078473",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Amelia Tauber",
+  "west": 0
+ },
+ "Myotis californicus": {
+  "id": "199024339",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Amelia Tauber",
+  "west": 1
+ },
+ "Myotis volans": {
+  "id": "194638572",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Amelia Tauber",
+  "west": 1
+ },
+ "Selasphorus calliope": {
+  "id": "42807865",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Melissa McMasters",
+  "west": 0
+ },
+ "Bubo virginianus": {
+  "id": "408584304",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Tim Messick",
+  "west": 1
+ },
+ "Aphelocoma californica": {
+  "id": "94532758",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "desertnaturalist",
+  "west": 0
+ },
+ "Microtus montanus": {
+  "id": "35421934",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "ecovore",
+  "west": 1
+ },
+ "Aplodontia rufa": {
+  "id": "410436159",
+  "ext": "jpeg",
+  "lic": "CC-BY",
+  "by": "Laurel Meredyk",
+  "west": 1
+ },
+ "Scapanus latimanus": {
+  "id": "512725767",
+  "ext": "jpg",
+  "lic": "CC-BY",
+  "by": "Adam J. Searcy",
+  "west": 1
+ }
+}

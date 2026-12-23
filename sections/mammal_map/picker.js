@@ -17,7 +17,7 @@ const CSS = `.pk{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;width:
 .pk-groups button{border:1px solid var(--line);background:var(--soft);color:var(--mut);border-radius:7px;padding:3px 8px;font-size:15px}
 .pk-groups button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--panel);font-weight:600}
 .pk-top select{display:none;font-size:16px;padding:3px 6px;min-width:0;max-width:100%}
-.pk-items{display:flex;flex-wrap:wrap;gap:5px;max-height:96px;overflow-y:auto;align-content:start;padding:1px}
+.pk-items{display:flex;flex-wrap:wrap;gap:5px;max-height:112px;overflow-y:auto;align-content:start;padding:1px}
 .pk-items button{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:3px 11px 3px 9px;font-size:15.5px;line-height:1.35;white-space:nowrap}
 .pk-items button img{width:22px;height:22px;border-radius:50%;object-fit:cover;margin-left:-5px}
 .pk-items button[aria-pressed=true]{background:var(--hi);border-color:var(--hi);color:var(--hit);font-weight:600}
@@ -28,7 +28,7 @@ const CSS = `.pk{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;width:
 .pk-items button[aria-pressed=true] i{background:var(--hit);border-color:var(--hit)}
 .pk-items button[aria-pressed=true] i.band{background:none}
 .pk-none{color:var(--mut);font-size:15px;padding:3px 2px}
-@media (max-height:820px){.pk-items{max-height:64px}}
+@media (max-height:820px){.pk-items{max-height:80px}}
 @media (max-width:600px),(max-height:700px){.pk-groups{display:none}.pk-top select{display:block}
 .pk-top input{flex:1 1 100px;width:auto;max-width:140px}.pk-items{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;padding-bottom:5px;scrollbar-width:thin}
 .pk-items button{flex:none}}`;
@@ -44,7 +44,11 @@ function style() {
 export function picker(host, o) {
   style();
   const groups = o.groups.filter(g => g.items.length);
-  const groupOf = key => Math.max(0, groups.findIndex(g => g.items.some(i => i.key === key)));
+  const groupOf = key =>
+    Math.max(
+      0,
+      groups.findIndex(g => g.items.some(i => i.key === key)),
+    );
   let value = o.value,
     gi = groupOf(value),
     query = '';

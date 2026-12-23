@@ -4,6 +4,7 @@
 import { LONG } from './intros_long.js';
 import { ECOLOGY_INTRO } from '../ecology/intro.js';
 import { SEQ_INTRO } from '../sequoia/intro.js';
+import { FIRE } from './fire.js';
 import { BEAR } from './bear.js';
 
 const GROUPS = ['land', 'life', 'key', 'human', 'time'];
@@ -13,4 +14,5 @@ export const INTRO = {
   bear: { text: BEAR.intro },
   links: ECOLOGY_INTRO,
   ...SEQ_INTRO,
+  fire: FIRE.intro,
 };

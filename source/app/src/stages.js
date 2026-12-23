@@ -1,5 +1,7 @@
 import { S, H, frame, path, hoverX, mark, tip, fmt, linfit, nice, rowName } from './chart.js';
 import { WEB } from './chapters.js';
+import { TREES } from './field/forest.js';
+import { PLANTS } from './field/plants.js';
 import { get } from './guide.js';
 const FT = 3.28084,
   MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -40,6 +42,18 @@ export const ZN = [
   ['Alpine', 9500, 14000, '#a89ad0'],
 ];
 export const zone = f => (ZN.find(z => f >= z[1] && f < z[2]) || ['Below the zones we map'])[0];
+// what kind of plant a record with a height is. The cards of the Trees and Plants pages say which is which.
+const sciIn = groups => new Set(groups.flatMap(g => g.cards.map(c => c.s)));
+let treeSci, shrubSci;
+export const PLANT_TYPES = ['Shrubs', 'Wildflowers', 'Sedges and grasses'];
+function plantType(p) {
+  treeSci ||= sciIn(TREES.groups);
+  shrubSci ||= sciIn(PLANTS.groups.filter(g => g.g.startsWith('Shrubs')));
+  if (treeSci.has(p.s)) return 'Trees';
+  // Labrador tea and Eastwood's willow are shrubs that have no card of their own.
+  if (shrubSci.has(p.s) || p.s === 'Rhododendron columbianum' || p.s === 'Salix eastwoodiae') return 'Shrubs';
+  return /\b(sedge|grass|rush)/i.test(p.n) ? 'Sedges and grasses' : 'Wildflowers';
+}
 export const LB = {
   park: [
     ['Yosemite Valley', 26.5, 51.7],
@@ -1512,10 +1526,11 @@ export const ST = {
     );
   },
   elevator() {
+    const small = D.plants.sp.filter(p => plantType(p) !== 'Trees');
     mapStage({ view: 'park', relief: 0.9, labels: LB.park });
     const go = v => {
       TR.bands([[v - 250, v + 250, '#ffce3a', 0.88]]);
-      const L = D.plants.sp
+      const L = small
         .filter(p => v >= p.q[0] && v <= p.q[2])
         .sort((a, b) => Math.abs(a.q[1] - v) - Math.abs(b.q[1] - v));
       A.read(
@@ -1532,8 +1547,8 @@ export const ST = {
     A.slider({ min: 2000, max: 13000, step: 250, v: 4000, label: 'Elevation, feet', play: 260, on: go });
   },
   ranges() {
-    let sel = 'Giant sequoia';
-    const R = D.plants.sp;
+    let sel = 'Snow plant';
+    const R = D.plants.sp.filter(p => plantType(p) !== 'Trees');
     A.chart(h => {
       const c = C();
       h.textContent = '';
@@ -1556,7 +1571,14 @@ export const ST = {
         `${fmt(cur.k)} records. Nine in ten between ${fmt(Math.round(cur.q[0] / 100) * 100)} and ${fmt(Math.round(cur.q[2] / 100) * 100)} feet.`,
       );
       const list = H('div', { class: 'rngl' }, box);
-      R.forEach(r => {
+      const order = PLANT_TYPES.flatMap(type => R.filter(r => plantType(r) === type));
+      let last = '';
+      order.forEach(r => {
+        const type = plantType(r);
+        if (type !== last) {
+          last = type;
+          H('p', { class: 'rngk' }, list, `${type} (${R.filter(q => plantType(q) === type).length})`);
+        }
         const a = ((r.q[0] - 1400) / 11600) * 100,
           w = ((r.q[2] - r.q[0]) / 11600) * 100;
         const e = H('button', { class: 'rr' + (r.n === sel ? ' on' : ''), type: 'button' }, list);

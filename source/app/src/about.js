@@ -57,6 +57,7 @@ const DATA = [
       'Plant ranges: museum specimens and iNaturalist records shared through GBIF. Many of these are licensed for noncommercial use.',
       'Out this month, Train your eye and the pictures of small animals: 79,880 iNaturalist records from Yosemite with open licenses.',
       'The one-line notes on 260 species are general field-guide knowledge. They are not measurements made here.',
+      'Mammal map: museum specimens and photo sightings shared through GBIF, counted in squares of 1 km. Many are licensed for noncommercial use. Heights come from those records, Grinnell and Storer, the resurveys, park studies and California Fish and Wildlife.',
       'Birds: National Park Service landbird counts, Sierra Nevada Network, 2011 to 2024.',
       'Frogs: USGS records of one Yosemite meadow, 2003 to 2022.',
       'Animal ranges then and now: Grinnell and Storer 1924, and the later resurveys by Moritz and others.',
@@ -164,11 +165,15 @@ export function about(p, band) {
   H('summary', {}, d, 'Photographers');
   para(
     d,
-    'Photographs of living things come from iNaturalist and were made smaller for this handbook. Each is in the public domain (CC0) or under a Creative Commons Attribution 4.0 license. The credit for each picture stands beside it. Thank you to:',
+    'Photographs of living things come from iNaturalist and were made smaller for this handbook. The ones on the species cards were also cut to a square. Each is in the public domain (CC0) or under a Creative Commons Attribution 4.0 license. The credit for each picture stands beside it. Thank you to:',
   );
-  const by = [...new Set([...Object.values(LZ('pics').hero).map(x => x.by), ...LZ('sp').sp.map(s => s.by)])].sort(
-    (a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }),
-  );
+  const by = [
+    ...new Set([
+      ...Object.values(LZ('pics').hero).map(x => x.by),
+      ...LZ('sp').sp.map(s => s.by),
+      ...Object.values(LZ('field').p).map(x => x.by),
+    ]),
+  ].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
   para(d, by.join(', ') + '.');
   para(
     d,

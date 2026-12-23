@@ -495,6 +495,12 @@ canvas.full {
   overflow-y: auto;
   border-top: 1px solid var(--line);
 }
+.rngk {
+  margin: 10px 0 2px;
+  font-weight: 650;
+  font-size: 16px;
+  color: var(--mut);
+}
 .rr,
 .rax {
   display: grid;

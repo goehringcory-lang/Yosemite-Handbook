@@ -10,6 +10,7 @@ import { factCard, glance, overview, section, tips } from './page.js';
 import { wall } from './wall.js';
 import { name, line } from './name.json';
 import { allSpecies, countCards } from './field/cards.js';
+import { dragline } from './history/dragline.js';
 
 const shuffled = L =>
   L.map(v => [Math.random(), v])
@@ -83,14 +84,17 @@ export function home({ panel, below, band, find }) {
 }
 
 // the opening page of a group: a picture for every page in it, an overview, then a few facts
-export function group(g, { below, band }) {
+export function group(g, { below, band, rest }) {
   // the Key species tab also holds every species card: say so above the pictures
   if (g.id === 'key') {
     const top = H('div', { class: 'bar sp-jump' }, below);
     const to = () => document.getElementById('species').scrollIntoView();
     btn(top, `Search all ${countCards()} species cards`, to, true);
   }
-  wall(H('div', { class: 'wallp' }, below), g, A, env.D);
+  const wallp = H('div', { class: 'wallp' }, below);
+  wall(wallp, g, A, env.D);
+  // the Time machine page opens with its line of dates; rest is the date an address such as #time.battalion asks for
+  if (g.id === 'time') dragline(wallp, rest);
   overview(below, OVERVIEW[g.id]);
   if (g.id === 'key') allSpecies(below);
   if (g.top)

@@ -282,7 +282,7 @@ export const GROUP = {
     },
   },
   time: {
-    what: 'Four ways to look back: forty-two years of satellite pictures, a map from the 1890s, a laser scan of the ground, and all of it on one line.',
+    what: 'Drag one timeline from the first people to today, then look back in four more ways.',
     top: [
       'sat|Green comes back long',
       'sat|The satellites see light',

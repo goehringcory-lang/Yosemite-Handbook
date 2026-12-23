@@ -12,7 +12,9 @@ export const SUBJ = {
   visit: 'Being here',
 };
 import { BEAR_QA } from './facts/bear.js';
+import { FIRE_QA } from './facts/fire.js';
 export const QA = [
+  ...FIRE_QA,
   ...BEAR_QA,
   [
     'What happened to the other half of Half Dome?',
