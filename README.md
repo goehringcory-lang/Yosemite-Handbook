@@ -22,6 +22,7 @@ GitHub cannot show a file this large on its own page.
 | Path | What it holds |
 |---|---|
 | `The_Yosemite_Handbook.html` | The current build |
+| `docs/` | The website version: the same handbook with its pictures in separate files, so that it opens faster |
 | `source/` | The code, data, fonts, scripts and tests behind it. Start with [source/README.md](source/README.md) |
 | `sections/` | Work on single sections, with notes on how each part goes in |
 | `research/` | Research notes behind the species pages and the section introductions |
@@ -36,7 +37,10 @@ Needs Node 18 or newer and Python 3.9 or newer.
 cd source/app
 npm install
 python3 assemble.py ../../The_Yosemite_Handbook.html
+python3 ../../tools/make_website.py
 ```
+
+The last line makes the website in `docs/` from the new file.
 
 ## What is deliberately left out
 

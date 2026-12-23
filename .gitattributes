@@ -1,3 +1,5 @@
 # Built and generated files: keep them out of diffs and language counts.
 The_Yosemite_Handbook.html binary linguist-generated=true
+docs/index.html binary linguist-generated=true
+docs/pictures/* linguist-generated=true
 source/data/*.json -diff linguist-generated=true
