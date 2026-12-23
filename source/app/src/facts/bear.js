@@ -332,7 +332,7 @@ export const BEAR_QA = [
   ],
   [
     "Where can I watch bears online?",
-    "The website keepbearswild.org, run with Yosemite Conservancy, has a map of where collared bears have been. The locations are delayed to protect the bears.",
+    "The website keepbearswild.org has a map of where collared bears have been. The locations are delayed to protect the bears.",
     "Why would a bear map need to be late?",
     "The map is taken down in late fall and winter so that dens stay private.",
     "animals",

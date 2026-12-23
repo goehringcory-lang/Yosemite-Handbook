@@ -2,6 +2,8 @@
 // One entry for each page, by its id in guide.js: text is a list of paragraphs, and src is a list of keys from
 // sources.js, separated by spaces.
 import { LONG } from './intros_long.js';
+import { ASTRO_INTRO } from '../astro/facts.js';
+import { CLIMBING_OVERVIEW } from '../climbing/overview.js';
 import { ECOLOGY_INTRO } from '../ecology/intro.js';
 import { SEQ_INTRO } from '../sequoia/intro.js';
 import { FIRE } from './fire.js';
@@ -10,9 +12,11 @@ import { BEAR } from './bear.js';
 const GROUPS = ['land', 'life', 'key', 'human', 'time'];
 
 export const INTRO = {
+  ...ASTRO_INTRO,
   ...Object.fromEntries(Object.entries(LONG).filter(([id]) => !GROUPS.includes(id))),
   bear: { text: BEAR.intro },
   links: ECOLOGY_INTRO,
   ...SEQ_INTRO,
   fire: FIRE.intro,
+  climbing: CLIMBING_OVERVIEW,
 };

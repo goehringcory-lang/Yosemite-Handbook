@@ -853,7 +853,7 @@ export const LIFE = {
       ['98%', 'fewer mayflies in lakes that have trout'],
       ['11% a year', 'growth in yellow-legged frogs, 1993 to 2012'],
     ],
-    scenes: ['Trout and frogs in 2,655 lakes', 'Frogs across the park, and in one meadow'],
+    scenes: ['The map: who lives in which water', 'Frogs across the park, and in one meadow'],
     facts: [
       [
         'Fish',

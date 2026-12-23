@@ -11,7 +11,7 @@ const KINDS = [
   ['Lesser Goldfinch', 324, { back: '#5f6a35', belly: '#f0cf3f', wing: '#23252a', cap: '#1d1f22', bar: '#ffffff' }],
   ['MacGillivray’s Warbler', 250, { back: '#6d7430', belly: '#e9cf49', head: '#6f7c86', wing: '#666c33' }],
   ['Orange-crowned Warbler', 170, { back: '#8a8740', belly: '#cfc26a', head: '#9a9560' }],
-  ['Yellow Warbler', 112, { back: '#d9b52e', belly: '#f3d64b', wing: '#a88d26' }],
+  ['Northern Yellow Warbler', 112, { back: '#d9b52e', belly: '#f3d64b', wing: '#a88d26' }],
   ['Lincoln’s Sparrow', 104, { back: '#8b7556', belly: '#ddd2bd', head: '#9a917d', cap: '#7a4b30', streak: '#54412f' }],
   ['Purple Finch', 76, { back: '#8d4a55', belly: '#e6c9c6', head: '#b4445a', wing: '#6a4540' }],
   ['Audubon’s Warbler', 70, { back: '#5d6d7e', belly: '#e5e6e2', wing: '#3f4c5a', cap: '#e4c23c', bib: '#f0cf3f' }],

@@ -1,7 +1,9 @@
 // Common claims, tested. [claim, verdict, why, say instead, confidence, page]
 import { BEAR_MYTHS } from './facts/bear.js';
+import { ASTRO_MYTHS, ASTRO_SAFE } from './astro/talk.js';
 import { FIRE_MYTHS } from './facts/fire.js';
 export const MYTHS = [
+  ...ASTRO_MYTHS,
   ...FIRE_MYTHS,
   ...BEAR_MYTHS,
   [
@@ -369,6 +371,7 @@ export const MYTHS = [
 import { BEAR_SAFE } from './facts/bear.js';
 import { FIRE_SAFE } from './facts/fire.js';
 export const SAFE = [
+  ...ASTRO_SAFE,
   ...FIRE_SAFE,
   ...BEAR_SAFE,
   [

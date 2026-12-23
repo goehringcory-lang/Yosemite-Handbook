@@ -13,6 +13,7 @@ import { MS } from './making/film.js';
 import { HISTORY_SCENES } from './history/scenes.js';
 import { CRAFT_SCENES } from './craft/scenes.js';
 import { kit } from './kit.js';
+import { WATER_SCENES } from './fishfrog.js';
 import { MAMMAL_SCENES } from './mammals/scenes.js';
 import { H } from './chart.js';
 import { finder } from './search.js';
@@ -22,6 +23,7 @@ import { home, group } from './home.js';
 import { about } from './about.js';
 import { placeReport } from './place.js';
 import { NIGHT_SCENES } from './night/scenes.js';
+import { ASTRO_SCENES } from './astro/scenes.js';
 import { VILLAGE_SCENES } from './village/scenes.js';
 import { FIREFALL_SCENES } from './firefall/scenes.js';
 import { COUNT_SCENES } from './counts/scenes.js';
@@ -29,6 +31,7 @@ import { ECOLOGY_SCENES } from './ecology/scenes.js';
 import { SEQ_SCENES } from './sequoia/scenes.js';
 import { FIRE_SCENES } from './fire/scenes.js';
 import { sheet, factSheet } from './print.js';
+import { CLIMB_SCENES } from './climbing/scenes.js';
 import { name } from './name.json';
 import { reveal } from './field/cards.js';
 
@@ -42,14 +45,17 @@ Object.assign(
   MS,
   HISTORY_SCENES,
   NIGHT_SCENES,
+  ASTRO_SCENES,
   CRAFT_SCENES,
   VILLAGE_SCENES,
   FIREFALL_SCENES,
   COUNT_SCENES,
+  CLIMB_SCENES,
   ECOLOGY_SCENES,
   SEQ_SCENES,
   MAMMAL_SCENES,
   FIRE_SCENES,
+  WATER_SCENES,
 );
 
 const $ = q => document.querySelector(q),

@@ -10,7 +10,7 @@
 .dl-page .wtop .lede {
   margin: 2px 0 0;
 }
-.dl {
+section.dl {
   --ink: #eef4f1;
   --mut: #a9bbb6;
   display: grid;
@@ -24,20 +24,20 @@
   color: var(--ink);
   background: #10201f;
 }
-.dl .btn {
+section.dl .btn {
   background: none;
   color: var(--ink);
   border-color: rgba(255, 255, 255, 0.32);
 }
-.dl .btn:hover {
+section.dl .btn:hover {
   border-color: #fff;
 }
-.dl .btn.main {
+section.dl .btn.main {
   background: #fff;
   color: #10201f;
   border-color: #fff;
 }
-.dl .btn:disabled {
+section.dl .btn:disabled {
   opacity: 0.4;
   cursor: default;
 }
@@ -170,7 +170,7 @@
   border-radius: 50%;
   background: var(--lc);
 }
-#below .dl h2 {
+#below section.dl h2 {
   font: 700 clamp(22px, 2.1vw, 29px)/1.14 var(--disp);
   margin: 2px 0 5px;
   text-wrap: balance;
@@ -463,7 +463,7 @@
 }
 
 @media (max-width: 700px) {
-  .dl {
+  section.dl {
     grid-template-rows: auto auto auto auto auto;
     height: auto;
     padding: 8px 10px;
@@ -510,7 +510,7 @@
   }
 }
 @media print {
-  .dl {
+  section.dl {
     display: none;
   }
 }

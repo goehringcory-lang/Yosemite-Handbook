@@ -86,38 +86,4 @@ export const SMALL = {
   src: ['reptiles', 'amphib', 'butterflies', 'bcount', 'insects'].map(sourceOf).filter(Boolean),
 };
 
-export const CLIMBING = {
-  id: 'climbing',
-  nav: 'Climbing',
-  short: 'Half Dome in 1875, El Capitan in 1958, and two hours to the top today.',
-  s: [
-    {
-      k: 'climb_race',
-      t: 'Six climbs of El Capitan, side by side',
-      b: ['45 days', 'for the first climb, in 1958'],
-      p: 'Six teams start at the foot of the Nose, a route 2,900 feet high. Press Play and see who reaches the top, and when.',
-    },
-    {
-      k: 'climb_time',
-      t: 'The fastest time since 1975',
-      b: ['1:58:07', 'on June 6, 2018'],
-      p: 'In 1975 people climbed the Nose in one day for the first time. Since then the best time has fallen by more than fifteen hours.',
-    },
-  ],
-  hook: 'In 1865 a report said that nobody would ever stand on top of Half Dome. It took ten years to prove that wrong.',
-  door: 'Tonight, after dark, look at the wall again. The small lights are people who are going to sleep up there.',
-  arrive: 'Look up at the wall, and find something that moves.',
-  leave: 'Climbers find their way up this wall by following its cracks. What made the cracks?',
-  know: 'Climbers keep their own lists of who climbed what, when and how fast. Older climbs are known from reports, photographs and the people who did them.',
-  sure: [
-    ['Strong', 'The years of the first climbs of Half Dome and El Capitan.'],
-    ['Probable', 'The fastest times. Climbers time themselves, and lists differ by some minutes.'],
-    ['Limits', '“First” means the first that was written down.'],
-  ],
-  deep: [
-    'The first team on El Capitan used 675 pitons and 125 bolts.',
-    'The first team that included no men climbed El Capitan in 1973: Bev Johnson and Sibylle Hechtel.',
-    'Camp 4 has been on the National Register of Historic Places since 2003.',
-  ],
-  src: ['climbing', 'halfdome', 'elcap', 'nose', 'walls', 'adventurers'].map(sourceOf).filter(Boolean),
-};
+export { CLIMBING } from './climbing/page.js';

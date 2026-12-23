@@ -13,14 +13,18 @@ import { FIREFALL } from './firefall.js';
 import { FIELD } from '../field/index.js';
 import { ECOLOGY } from '../ecology/facts.js';
 import { SEQ_FACTS } from '../sequoia/facts.js';
+import { ASTRO } from '../astro/facts.js';
 import { sourceOf } from './sources.js';
+import { CLIMBING_FACTS } from '../climbing/facts.js';
 
 export const FACTS = {
+  ...ASTRO,
   ...LAND,
   ...NIGHT,
   ...LIFE,
   ...KEY,
   ...HUMAN,
+  climbing: CLIMBING_FACTS,
   ...HISTORY,
   ...PARK_HISTORY,
   ...TIME,

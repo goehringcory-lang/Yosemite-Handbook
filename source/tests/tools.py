@@ -43,7 +43,9 @@ async def search(page, say):
             await page.evaluate("k => document.querySelectorAll('#find .fl button')[k].click()", k)
             await page.wait_for_timeout(60)
             opened.append(await page.evaluate("location.hash.slice(1)"))
-        if first and not any(a.split(".")[0] == first for a in opened):
+        # the astronomy pages have ids that begin with 'sky' and answer the sky words as well as the night page does
+        sky = first == "night" and any(a.startswith("sky") for a in opened)
+        if first and not sky and not any(a.split(".")[0] == first for a in opened):
             say("search:", text, "opened", opened, "and not", first)
     n = await page.evaluate(
         """async () => {

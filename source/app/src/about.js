@@ -58,6 +58,7 @@ const DATA = [
       'Out this month, Train your eye and the pictures of small animals: 79,880 iNaturalist records from Yosemite with open licenses.',
       'The one-line notes on 260 species are general field-guide knowledge. They are not measurements made here.',
       'Mammal map: museum specimens and photo sightings shared through GBIF, counted in squares of 1 km. Many are licensed for noncommercial use. Heights come from those records, Grinnell and Storer, the resurveys, park studies and California Fish and Wildlife.',
+      'Fish and frog map: water from the USGS National Hydrography Dataset. Common animals and trout are records shared through GBIF, counted in squares of 1 km, many licensed for noncommercial use. No site of a protected frog, toad or turtle is shown or stored.',
       'Birds: National Park Service landbird counts, Sierra Nevada Network, 2011 to 2024.',
       'Frogs: USGS records of one Yosemite meadow, 2003 to 2022.',
       'Animal ranges then and now: Grinnell and Storer 1924, and the later resurveys by Moritz and others.',

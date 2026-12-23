@@ -86,7 +86,7 @@ export const TOUR = [
     at: [37.95, 89.26],
     wide: 76,
     t: 'North Star',
-    find: 'Take Merak and Dubhe, the two stars at the front of the bowl. Draw a line through them and go on, five times as far as they are apart.',
+    find: 'Take Merak and Dubhe, the two stars at the front of the bowl. Draw a line through them and go on, five times as far as they are apart. From the middle of the school ball field it can hide just behind the rim: walk east or south until it clears.',
     p: 'It is not the brightest star: more than 40 others are brighter. But it hardly moves, while all the others circle around it. Here it stands 38 degrees high, because Yosemite lies 38 degrees north of the equator.',
     far: 433,
   },

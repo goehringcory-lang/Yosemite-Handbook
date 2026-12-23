@@ -6,6 +6,7 @@ import { HUM } from './human.js';
 import { TIM } from './time.js';
 import { MAKING, SMALL, CLIMBING } from './newpages.js';
 import { NIGHT_PAGE } from './night/page.js';
+import { ASTRO_PAGES, ASTRO_IDS } from './astro/pages.js';
 import { CRAFT_PAGE } from './craft/page.js';
 import { VILLAGE_PAGE } from './village/page.js';
 import { FIREFALL_PAGE } from './firefall/page.js';
@@ -71,6 +72,7 @@ const by = {};
   MAKING,
   ...BASE,
   NIGHT_PAGE,
+  ...ASTRO_PAGES,
   ...SPC,
   ...HUM,
   ...HISTORY_PAGES,
@@ -91,7 +93,7 @@ export const GR = [
   ['life', 'Living park', 'fire forest plants birds mammals small water links'.split(' ')],
   ['key', 'Key species', SPC.map(c => c.id).filter(id => id !== 'sequoia')],
   ['seq', 'Sequoias', 'sequoia seq_clark seq_emblem seq_cone seq_fire seq_groves seq_future'.split(' ')],
-  ['astro', 'Astronomy', ['night']],
+  ['astro', 'Astronomy', ['night', ...ASTRO_IDS]],
   [
     'human',
     'Cultural history',

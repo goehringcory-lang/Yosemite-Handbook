@@ -12,8 +12,10 @@ export const SUBJ = {
   visit: 'Being here',
 };
 import { BEAR_QA } from './facts/bear.js';
+import { ASTRO_QA } from './astro/talk.js';
 import { FIRE_QA } from './facts/fire.js';
 export const QA = [
+  ...ASTRO_QA,
   ...FIRE_QA,
   ...BEAR_QA,
   [

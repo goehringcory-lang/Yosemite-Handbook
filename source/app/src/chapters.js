@@ -742,9 +742,9 @@ export const CH = [
     s: [
       {
         k: 'lakes',
-        t: '2,655 lakes and ponds',
-        b: ['5', 'places where trout and frogs live together'],
-        p: 'Each dot is one lake or pond in the park. Nearly all were naturally fishless, because waterfalls kept trout out. Then people stocked more than 33 million fish. Trout now live in 245 of these waters. The mountain yellow-legged frog lives in 282. Only five have both. Trout eat tadpoles, and tadpoles here need several summers to grow up.',
+        t: 'Who lives in which water',
+        b: ['29', 'frogs, toads, salamanders, fish and a turtle'],
+        p: 'Pick an animal to see its water. Trout and other common animals get dots where people have recorded them. Protected animals show only as heights and habitat, with no sites. Waterfalls had kept fish out of the high lakes until people stocked more than 33 million. Trout eat tadpoles, and tadpoles up here need several summers to grow up.',
       },
       {
         k: 'frogs',
@@ -778,6 +778,9 @@ export const CH = [
       'Yosemite toad breeds in shallow snowmelt pools, so it depends on how long meadows stay wet.',
     ],
     src: [
+      ['Evans & Wallis 1949: Fishes of Yosemite National Park', 'https://www.yosemite.ca.us/library/fishes/fishes.pdf'],
+      ['GBIF: public records of Yosemite’s amphibians and fish, retrieved December 2026', 'https://www.gbif.org/'],
+      ['USGS: National Hydrography Dataset', 'https://www.usgs.gov/national-hydrography/national-hydrography-dataset'],
       ['Knapp and others 2016, PNAS', DOI + '10.1073/pnas.1600983113'],
       ['Knapp and others 2024, Nature Communications', DOI + '10.1038/s41467-024-53608-4'],
       ['NPS: Aquatic restoration', 'https://www.nps.gov/yose/learn/nature/aquaticrestoration.htm'],

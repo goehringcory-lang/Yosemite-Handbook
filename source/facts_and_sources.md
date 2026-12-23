@@ -1,7 +1,366 @@
 # Every fact in The Yosemite Handbook, with its sources
 
-2,071 facts on 62 pages. This list is made by `scripts/facts_list.mjs`.
+2,250 facts on 73 pages. This list is made by `scripts/facts_list.mjs`.
 A source that says “our count” or “our calculation” is this project’s own arithmetic on public data. It has not been published.
+
+## The seasons of the stars
+
+The stars keep a calendar. Each month the sky after dark shows a new stretch of it, because Earth has moved along its path around the Sun. Learn the pattern once, and you can walk out on any night and know what to look for.
+
+### The sky’s calendar
+
+- **Each night a star rises about four minutes earlier than the night before.** Earth moves about one degree a day around the Sun. It has to turn that much extra to bring the Sun back around, but not to bring a star back. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **In one month the whole sky slips two hours.** What you see at 10 p.m. on August 1 you see at about 8 p.m. on September 1. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Orion does not leave in summer. He is up in the daytime.** In June the Sun stands between Earth and Orion. The hunter comes back to the evening sky in late fall. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The Sun appears to move through a ring of constellations called the zodiac.** The Moon and the planets stay close to the same path, which is called the ecliptic. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Astronomers divide the whole sky into 88 constellations with fixed borders.** The list was agreed in 1922, and many of the names come from Greek patterns. ([IAU: The constellations](https://iauarchive.eso.org/public/constellations/))
+
+### Spring
+
+- **In spring the Big Dipper stands high in the north after dark.** On April and May evenings it is near the top of the sky, upside down. It is a good place to start. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Leo the Lion is the easiest shape of spring.** A backward question mark with the star Regulus as its dot. By mid-July it has sunk into the evening twilight. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### Summer
+
+- **Three bright stars mark the summer sky.** Vega, Altair and Deneb rise in the east in June and stand high until fall. Together they make the Summer Triangle. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The Scorpion crawls along the southern horizon in summer.** Its red heart, Antares, stays low. From the school field it clears the south wall late on June evenings and earlier through July. The tip of the tail never does. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### Fall
+
+- **In fall, Cassiopeia takes over the job of the Big Dipper.** The two sit on opposite sides of the North Star. As the Dipper sinks in late summer, the W of Cassiopeia climbs. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **A great square of stars fills the eastern sky in fall.** It belongs to Pegasus, the winged horse. Each side is 13 to 17 degrees long, more than a fist at arm’s length. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### Winter
+
+- **Winter evenings hold more bright stars than any other season.** Orion, Sirius, Aldebaran, Capella and the Twins stand together. Sirius, the brightest star of the night, is only 8.6 light-years away. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Orion’s belt points to Sirius.** Follow the line of the three belt stars down and to the left. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### The walls change the calendar
+
+- **From the school ball field, about 4 parts in 10 of the sky are hidden by walls and slopes.** Stars rise later and set earlier than an almanac says, sometimes by an hour or more. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Some stars never come up at all.** From here, anything more than about 52 degrees south of the sky’s equator stays below the horizon all year. The Southern Cross is one. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+## The Big and Little Dippers
+
+The Big Dipper is the first thing to teach, because it opens the rest of the sky. Its two end stars point to the North Star, its handle leads to Arcturus and Spica, and from the Valley you can watch it swing around the pole and slide behind the walls.
+
+### The tool of the sky
+
+- **The Big Dipper is a shape inside a bigger constellation, not a constellation itself.** Its seven stars are part of Ursa Major, the Great Bear. A shape like this is called an asterism. ([IAU: The constellations](https://iauarchive.eso.org/public/constellations/); [Wikipedia: Big Dipper](https://en.wikipedia.org/wiki/Big_Dipper))
+- **The two stars at the end of the bowl point to the North Star.** Go from Merak to Dubhe and keep going about five times that distance. The star you reach is Polaris. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Follow the curve of the handle and you reach Arcturus, then Spica.** “Arc to Arcturus, speed on to Spica” is easy to say out loud with a group. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **From the school ball field, the Dipper slides behind the wall just left of Yosemite Falls on summer nights.** On July 15, 2027, the front of the bowl goes at about 10 p.m. and the end of the handle just after midnight. Each night it happens four minutes earlier. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### A family of stars
+
+- **Five of the seven stars were born together and move together.** Merak, Phecda, Megrez, Alioth and Mizar are about 80 light-years away and a few hundred million years old. ([Wikipedia: Ursa Major moving group](https://en.wikipedia.org/wiki/Ursa_Major_moving_group))
+- **The two end stars are outsiders.** Dubhe at the lip of the bowl and Alkaid at the tip of the handle go their own way, so the Dipper is slowly bending out of shape. ([Wikipedia: Ursa Major moving group](https://en.wikipedia.org/wiki/Ursa_Major_moving_group))
+- **The middle star of the handle is an old eye test.** Many people can see faint Alcor close beside brighter Mizar. Arab and Persian sky-watchers used the pair to test sight. ([Wikipedia: Mizar and Alcor](https://en.wikipedia.org/wiki/Mizar_and_Alcor))
+- **What looks like two stars there is really six.** Mizar is four stars and Alcor is two, about 83 light-years away. ([Wikipedia: Mizar and Alcor](https://en.wikipedia.org/wiki/Mizar_and_Alcor))
+
+### The North Star
+
+- **The North Star is not the brightest star in the sky.** About 47 stars outshine it. It is famous because it stays in place while the rest wheel around it. ([EarthSky: Polaris](https://earthsky.org/brightest-stars/polaris-the-present-day-north-star/))
+- **Polaris is a huge yellow-white star about 430 light-years away.** The light you see tonight set out in the late 1500s, about when Shakespeare began to write. ([Wikipedia: Polaris](https://en.wikipedia.org/wiki/Polaris); [EarthSky: Polaris](https://earthsky.org/brightest-stars/polaris-the-present-day-north-star/))
+- **Polaris swells and shrinks, and it is really three stars.** It is a Cepheid, a kind of star that pulses. Astronomers use such stars to measure distances. ([Wikipedia: Polaris](https://en.wikipedia.org/wiki/Polaris))
+- **The North Star is not exactly north.** It circles the true pole at less than a degree, and will be closest around the year 2100. ([Wikipedia: Polaris](https://en.wikipedia.org/wiki/Polaris); [EarthSky: Polaris](https://earthsky.org/brightest-stars/polaris-the-present-day-north-star/))
+
+### The Little Dipper
+
+- **The Little Dipper shows how dark your sky is.** Polaris and the two end stars of the bowl are easy. The four stars between them are faint and show only on a dark night. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The two brighter stars of its bowl are called the Guardians of the Pole.** Kochab and Pherkad circle close to Polaris all night. ([EarthSky: Kochab and Pherkad](https://earthsky.org/brightest-stars/kochab-and-pherkad-guard-the-north-celestial-pole))
+- **Kochab once served as a pole star.** About 3,000 years ago it stood closer to the pole than Polaris did. The pole never came closer to it than about 7 degrees. ([EarthSky: Kochab and Pherkad](https://earthsky.org/brightest-stars/kochab-and-pherkad-guard-the-north-celestial-pole))
+
+## Arcturus and the spring sky
+
+Follow the curve of the Dipper’s handle and you land on Arcturus, an orange giant and the brightest star of the northern sky. Around it are Spica, Leo, the Northern Crown and Hercules, the sky of spring and early summer.
+
+### Arcturus
+
+- **Arcturus is the brightest star in the northern half of the sky.** Only three stars of the whole night sky outshine it. ([Wikipedia: Arcturus](https://en.wikipedia.org/wiki/Arcturus))
+- **Arcturus is an orange giant about 25 times as wide as the Sun.** It gives off about 170 times as much light. ([Wikipedia: Arcturus](https://en.wikipedia.org/wiki/Arcturus))
+- **Arcturus shows what may happen to the Sun.** It has about the Sun’s mass but is older, about 7 billion years. It has used up the hydrogen in its middle and swollen. ([Wikipedia: Arcturus](https://en.wikipedia.org/wiki/Arcturus))
+- **In 1933, light from Arcturus switched on the Chicago World’s Fair.** Telescopes focused it onto light-sensing cells. The light was thought to be 40 years old, from the time of Chicago’s last fair. ([Chicago History Museum: Arcturus and the 1933 fair](https://www.chicagohistory.org/arcturus-and-art-deco-the-opening-of-the-1933-worlds-fair/))
+- **Arcturus moves fast enough to shift by the width of the Moon in about 800 years.** Most bright stars drift much more slowly across the sky. ([Wikipedia: Arcturus](https://en.wikipedia.org/wiki/Arcturus))
+- **The name Arcturus means guardian of the bear.** In the Greek picture the herdsman, Boötes, follows the Great Bear around the pole. ([Wikipedia: Arcturus](https://en.wikipedia.org/wiki/Arcturus); [Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html))
+
+### Spica and Virgo
+
+- **Spica is two stars that circle each other every four days.** They are so close that each is pulled into an egg shape. ([Wikipedia: Spica](https://en.wikipedia.org/wiki/Spica))
+- **Spica is far hotter than the Sun, which is why it looks blue-white.** Its surface is several times hotter than the Sun’s. Compare it with orange Arcturus. ([Wikipedia: Spica](https://en.wikipedia.org/wiki/Spica))
+- **The name Spica is Latin for an ear of grain.** Virgo, the maiden, holds it in her hand. ([Wikipedia: Spica](https://en.wikipedia.org/wiki/Spica))
+- **Behind Virgo lies a swarm of more than a thousand galaxies.** The Virgo Cluster is about 54 million light-years away. You cannot see it, but you can point to where it is. ([Wikipedia: Virgo Cluster](https://en.wikipedia.org/wiki/Virgo_Cluster))
+- **Virgo is the second largest of the 88 constellations.** Only Hydra is bigger. ([Wikipedia: Constellations by area](https://en.wikipedia.org/wiki/List_of_constellations_by_area))
+
+### Leo, the Crown and Hercules
+
+- **Regulus, the heart of the Lion, spins once in about 16 hours.** It turns so fast that it is about a third wider around its middle than from pole to pole. ([Astronomy: Regulus](https://www.astronomy.com/science/the-lions-pumpkin-shaped-heart/))
+- **The Lion’s head looks like a backward question mark.** It is called the Sickle, and Regulus is the dot at its foot. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The Northern Crown is a small half circle of stars beside Arcturus.** The Greeks saw in it the crown of Ariadne. ([Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html))
+- **On one side of the Keystone of Hercules is a ball of several hundred thousand stars.** It is called M13, about 145 light-years wide and 22,000 to 25,000 light-years away. Sharp eyes on a dark night can catch it as a faint smudge. ([Wikipedia: Messier 13](https://en.wikipedia.org/wiki/Messier_13))
+- **The stars of M13 are more than twice as old as the Sun.** About 11.65 billion years, against the Sun’s 4.6 billion. ([Wikipedia: Messier 13](https://en.wikipedia.org/wiki/Messier_13); [NASA: Sun facts](https://science.nasa.gov/sun/facts))
+- **In 1974 astronomers beamed a radio message toward M13.** It will take about 25,000 years to get there. ([Wikipedia: Messier 13](https://en.wikipedia.org/wiki/Messier_13))
+
+## The Summer Triangle
+
+Vega, Altair and Deneb make a huge triangle high overhead all summer. Below it, in the south, are the Scorpion and the Teapot, and the Milky Way runs through the middle of it all.
+
+### Vega
+
+- **Vega passes almost straight overhead on summer nights.** From Yosemite it comes within about a degree of the very top of the sky. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Vega is only about 25 light-years away.** It is the fifth brightest star of the night sky. ([NASA: Vega, a corner of the Summer Triangle](https://science.nasa.gov/universe/stars/summer-triangle-corner-vega/); [Wikipedia: Vega](https://en.wikipedia.org/wiki/Vega))
+- **Vega was the North Star about 14,000 years ago and will be again.** In about 12,000 years Earth’s wobble brings the pole back near it. ([NASA: Vega, a corner of the Summer Triangle](https://science.nasa.gov/universe/stars/summer-triangle-corner-vega/))
+- **A disk of dust and debris circles Vega.** It is the kind of material that planets form from. ([NASA: Vega, a corner of the Summer Triangle](https://science.nasa.gov/universe/stars/summer-triangle-corner-vega/))
+
+### Altair
+
+- **Altair spins once in less than nine hours.** The Sun takes about 25 days. The spin makes Altair more than a fifth wider at its middle than from pole to pole. ([Wikipedia: Altair](https://en.wikipedia.org/wiki/Altair); [NASA: Sun facts](https://science.nasa.gov/sun/facts))
+- **Altair was the first ordinary star besides the Sun to have its surface pictured.** Telescopes on Mount Wilson in California worked together and showed its flattened shape. ([U.S. National Science Foundation release](https://www.eurekalert.org/news-releases/826387))
+- **Altair is one of the nearest bright stars.** It is about 17 light-years away. ([Wikipedia: Altair](https://en.wikipedia.org/wiki/Altair))
+
+### Deneb
+
+- **Deneb looks like the faintest of the three, and it is by far the most powerful.** It gives off 50,000 to 200,000 times as much light as the Sun. ([Sky & Telescope: Deneb](https://skyandtelescope.org/astronomy-resources/stargazing-basics/learn-the-sky/meet-deneb-the-bright-but-distant-star/))
+- **Nobody knows exactly how far away Deneb is.** Somewhere between about 1,400 and 3,000 light-years. It is too far and too bright for the best star-measuring satellite. ([Sky & Telescope: Deneb](https://skyandtelescope.org/astronomy-resources/stargazing-basics/learn-the-sky/meet-deneb-the-bright-but-distant-star/))
+
+### The Milky Way in the Triangle
+
+- **A dark lane splits the Milky Way through the Summer Triangle.** The Great Rift is not a gap. It is a cloud of dust and gas in front of the stars, a place where new stars can form. ([EarthSky: The Great Rift](https://earthsky.org/clusters-nebulae-galaxies/the-great-rift-in-the-milky-way/))
+- **The Swan flies along the Milky Way.** Cygnus, with Deneb at its tail, is also called the Northern Cross, and the long arm of the cross lies along the Milky Way. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### Low in the south
+
+- **Antares is a red giant so big that it would swallow Mars.** Put where the Sun is, it would reach past the orbit of Mars. It is about 550 light-years away. ([Wikipedia: Antares](https://en.wikipedia.org/wiki/Antares))
+- **The name Antares means rival of Mars.** Both look reddish, and the planet sometimes passes near the star. ([Wikipedia: Antares](https://en.wikipedia.org/wiki/Antares))
+- **Antares never climbs higher than about 26 degrees here.** The tail is lower still. From the school ball field the stinger never clears the south wall. From higher or more open places you may see it. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **When the Scorpion rises, Orion is setting.** In Greek stories the two were put on opposite sides of the sky so that they would not meet. ([Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **From the school field the south wall hides the Teapot on July evenings.** It comes into view late on August evenings and is easiest in the first half of September, around nine or ten. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The Teapot points the way to the middle of our galaxy.** The brightest stars of Sagittarius make a teapot, and the center of the Milky Way lies just off the tip of its spout. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial); [NASA JPL: The black hole of the Milky Way](https://www.jpl.nasa.gov/edu/news/2022/5/12/telescopes-get-extraordinary-view-of-milky-ways-black-hole))
+
+## Draco and the moving pole
+
+A long, faint dragon winds between the two Dippers. In its tail is Thuban, the North Star of the age of the pyramids, and the reason to talk about the slow wobble of Earth.
+
+### Finding the dragon
+
+- **Draco’s head is a small, lopsided square near Vega.** Eltanin and Rastaban are its two brighter stars. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The dragon’s body winds between the two Dippers.** Its tail ends between the Big Dipper and the bowl of the Little Dipper. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Draco is large but faint.** Only Hydra, Virgo, Ursa Major, Cetus, Hercules, Eridanus and Pegasus are bigger, and most of its stars are dim. A laser helps a group follow it. ([Wikipedia: Constellations by area](https://en.wikipedia.org/wiki/List_of_constellations_by_area))
+- **Nearly all of Draco stays above a level horizon here, all night and all year.** Its head dips very low in winter, and the walls hide what comes near them. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### Thuban
+
+- **Thuban was the North Star about 5,000 years ago.** When the first pyramids were built, this faint star in the dragon’s tail stood close to the pole. ([EarthSky: Thuban](https://earthsky.org/brightest-stars/thuban-past-north-star/))
+- **Some say a narrow shaft in the Great Pyramid was aimed at Thuban.** Others say it was aimed at Kochab in the Little Dipper. It is not settled. ([EarthSky: Thuban](https://earthsky.org/brightest-stars/thuban-past-north-star/); [Wikipedia: The Indestructibles](https://en.wikipedia.org/wiki/The_Indestructibles))
+- **The Egyptians called the stars around the pole the ones that never set.** They were linked with the hope that a king’s soul would join them. ([Wikipedia: The Indestructibles](https://en.wikipedia.org/wiki/The_Indestructibles))
+
+### The wobble
+
+- **Earth’s axis turns in a slow circle, like a slowing top.** One turn takes about 26,000 years. This is called precession. ([NASA: From Stargazers to Starships, precession](https://pwg.gsfc.nasa.gov/stargaze/Sprecess.htm))
+- **Because of the wobble, the title of North Star passes from star to star.** Thuban held it in the age of the pyramids, Polaris holds it now, and in about 12,000 years the pole will be near Vega. ([NASA: From Stargazers to Starships, precession](https://pwg.gsfc.nasa.gov/stargaze/Sprecess.htm); [NASA: Vega, a corner of the Summer Triangle](https://science.nasa.gov/universe/stars/summer-triangle-corner-vega/))
+- **Sailors in ancient Greece had no star close to the pole.** They used one that stood much farther from it than Polaris does today. ([NASA: From Stargazers to Starships, precession](https://pwg.gsfc.nasa.gov/stargaze/Sprecess.htm))
+
+### The dragon in stories
+
+- **In Greek stories Draco is Ladon, the dragon that guarded golden apples.** Heracles killed it, and it was set among the stars. ([Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html))
+- **Hercules kneels beside the dragon with his club raised.** That is how the old picture has the two constellations, side by side and high overhead in summer. ([Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+## The fall sky
+
+In late summer and fall the Summer Triangle tips west. Cassiopeia climbs in the northeast, the Great Square of Pegasus rises, and on a dark night the Andromeda Galaxy can be seen with no telescope at all.
+
+### Cassiopeia
+
+- **Five stars in a W or an M make Cassiopeia.** She sits on the far side of the North Star from the Big Dipper, so one of the two is always well up. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **When the Dipper is too low to use, Cassiopeia can lead you to the North Star.** Think of the W as a rough arrowhead. Its middle star points roughly toward Polaris. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Cassiopeia never sets here.** She stays above a level horizon all night, all year, though walls may hide her. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### The Great Square
+
+- **Four stars make the Great Square of Pegasus.** Its sides span 13 to 17 degrees. One corner star, Alpheratz, belongs to Andromeda. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The Great Square is a test of how dark the sky is.** We counted 13 stars inside it that a sharp eye could see under a perfect sky. In a city you may see none. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### The Andromeda Galaxy
+
+- **The deeper V of the W works as an arrow to the galaxy.** Follow it to a faint, long smudge beside the line of Andromeda’s stars. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The Andromeda Galaxy is about 2.5 million light-years away.** The light that ends in your eye left it before there were modern humans. ([NASA: The history of the Andromeda Galaxy](https://science.nasa.gov/missions/hubble/nasas-hubble-traces-hidden-history-of-andromeda-galaxy/))
+- **Andromeda holds about a trillion stars, in a disk more than 200,000 light-years wide.** Its faint outer parts cover several widths of the full Moon. ([NASA: The history of the Andromeda Galaxy](https://science.nasa.gov/missions/hubble/nasas-hubble-traces-hidden-history-of-andromeda-galaxy/))
+- **Looking a little to one side shows it better.** The edge of your view sees faint light better than the middle. ([NPS: Dark adaptation of the eye and red flashlights](https://www.nps.gov/articles/dark-adaptation-of-the-human-eye-and-the-value-of-red-flashlights.htm))
+
+### The winking star
+
+- **Algol dims and brightens on a schedule.** Every 2.87 days it fades from about magnitude 2.1 to 3.4, for about 10 hours. ([Wikipedia: Algol](https://en.wikipedia.org/wiki/Algol))
+- **Algol dims because a fainter star passes in front of a brighter one.** The pair is about 90 light-years away. ([Wikipedia: Algol](https://en.wikipedia.org/wiki/Algol))
+- **The name Algol comes from the Arabic for the head of the ogre.** It is often called the Demon Star. In the sky it belongs to Perseus. ([Wikipedia: Algol](https://en.wikipedia.org/wiki/Algol))
+
+### The lone star and the queen’s family
+
+- **Fomalhaut stands by itself, low in the south on fall evenings.** It is about 25 light-years away and never climbs higher than about 23 degrees here. From the school field the south wall hides it until late at night in September and early October. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Five fall constellations share one Greek story.** Queen Cassiopeia boasted, her daughter Andromeda was chained to a rock, Perseus rescued her, and Cepheus and Pegasus stand near. ([Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html))
+
+## The meteor showers of Yosemite
+
+Any dark night gives a few meteors. Several times a year Earth passes through a comet’s trail of dust and the sky gives many more. Here is when, what to expect, and how the Moon and the walls change it.
+
+### What you are seeing
+
+- **A shooting star is not a star.** The bit of rock in space is a meteoroid. The streak of light is a meteor. A piece that reaches the ground is a meteorite. ([NASA: Meteors and meteorites](https://science.nasa.gov/solar-system/meteors-meteorites/facts/))
+- **Most comet dust is between a grain of sand and a pea in size.** Meteoroids in general range from dust grains to small asteroids. ([NASA: Meteors and meteorites](https://science.nasa.gov/solar-system/meteors-meteorites/facts/))
+- **Meteors glow about 50 to 75 miles above the ground.** They hit the air at tens of miles a second, and the heat makes them shine. ([EarthSky: How high meteors burn](https://earthsky.org/space/at-what-altitude-do-meteors-become-incandescent/))
+- **About 48 tons of material from space falls to Earth every day.** Almost all of it burns up high in the air. ([NASA: Meteors and meteorites](https://science.nasa.gov/solar-system/meteors-meteorites/facts/))
+
+### Why they come back each year
+
+- **A meteor shower happens when Earth crosses the dust trail of a comet.** We reach the same stretch of our path on about the same date each year. ([NASA JPL: Meteor streams and their parent bodies](https://ssd.jpl.nasa.gov/sb/meteor_streams.html))
+- **The Perseids come from Comet Swift–Tuttle.** Its core is about 16 miles across, it circles the Sun every 133 years, and it last came by in 1992. ([NASA: Perseids](https://science.nasa.gov/solar-system/meteors-meteorites/perseids/))
+- **Two showers a year come from Halley’s Comet.** They are the Eta Aquariids in May and the Orionids in October. ([NASA JPL: Meteor streams and their parent bodies](https://ssd.jpl.nasa.gov/sb/meteor_streams.html))
+- **The Geminids come from an odd body that looks like an asteroid.** It is called 3200 Phaethon and was found in 1983. ([NASA: Geminids](https://science.nasa.gov/solar-system/meteors-meteorites/geminids/); [NASA JPL: Meteor streams and their parent bodies](https://ssd.jpl.nasa.gov/sb/meteor_streams.html))
+- **The meteors of one shower seem to stream from one point in the sky.** That point is the radiant. The shower is named for the constellation it lies in. ([NASA: Perseids](https://science.nasa.gov/solar-system/meteors-meteorites/perseids/))
+
+### The showers of the season
+
+- **The Perseids peak around August 12 or 13 every year.** In 2027 the Moon is mostly lit and sets about 2:30 a.m., so the best hours come just before dawn. ([International Meteor Organization: 2027 calendar](https://www.imo.net/files/meteor-shower/cal2027.pdf); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The Eta Aquariids of May 2027 come with no Moon.** The point they stream from rises at about 2:45 a.m., so watch in the last dark hours. ([International Meteor Organization: 2027 calendar](https://www.imo.net/files/meteor-shower/cal2027.pdf); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The Geminids of December are the richest shower of the year.** In 2027 a full Moon washes out most of them. ([International Meteor Organization: 2027 calendar](https://www.imo.net/files/meteor-shower/cal2027.pdf))
+- **The Orionids of October 2027 also meet moonlight.** Expect only the brighter ones. ([International Meteor Organization: 2027 calendar](https://www.imo.net/files/meteor-shower/cal2027.pdf); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The rate listed for a shower is for a perfect sky.** It assumes the radiant straight overhead and a very dark sky. Expect fewer, often far fewer. ([Wikipedia: Zenithal hourly rate](https://en.wikipedia.org/wiki/Zenithal_hourly_rate))
+
+### Watching well
+
+- **The hours before dawn are usually the best.** Some Perseids show from about 10 p.m., but the count climbs late in the night. ([NASA: Perseids](https://science.nasa.gov/solar-system/meteors-meteorites/perseids/))
+- **The Valley walls hide much of the sky, so you will count fewer meteors there.** Glacier Point, Olmsted Point and Tuolumne have more open sky. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial); [NPS: Stargazing](https://www.nps.gov/yose/planyourvisit/stargazing.htm))
+- **You need no equipment.** Lie back, give your eyes half an hour and take in as much of the sky as you can. ([NASA: Perseids](https://science.nasa.gov/solar-system/meteors-meteorites/perseids/))
+
+## The planets and the Moon
+
+The stars keep their places, but the planets and the Moon wander among them. This is the part of a night program that changes from month to month, so check it each week.
+
+### Planet or star?
+
+- **Stars twinkle and planets mostly do not.** A star is a point of light that moving air shakes. A planet is a tiny disk, and the shaking averages out. Low planets can still twinkle. ([EarthSky: Why planets don’t twinkle](https://earthsky.org/astronomy-essentials/why-dont-planets-twinkle-as-stars-do/))
+- **The planets keep close to one path across the sky.** Their orbits lie nearly flat, so they follow the ecliptic, the same road as the Sun and Moon. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **You can see five planets without help: Mercury, Venus, Mars, Jupiter and Saturn.** They shift against the stars from week to week. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### The evening sky of 2027
+
+- **In May and June 2027, Jupiter and Mars share the western sky in Leo.** Jupiter is the brilliant white one, usually the first light to show. Mars is orange. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Around May 14, 2027, Mars passes about a degree from Regulus.** An orange planet beside a blue-white star, a finger’s width apart at arm’s length. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **From late July to early September 2027, no bright planet shows in the evening.** Venus passes behind the Sun on August 12 and Jupiter on August 31. Saturn comes up late. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Saturn returns to the evening sky in the fall of 2027.** It rises in the east at about 9:30 p.m. on September 1, about 8:30 by mid-month and at sunset by mid-October. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Saturn is opposite the Sun around October 17, 2027.** It is up all night and at its brightest for the year. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### The Moon
+
+- **The Moon goes through its shapes every 29.5 days.** As it circles Earth we see more or less of its sunlit half. ([NASA: Moon phases](https://science.nasa.gov/moon/moon-phases/))
+- **The full Moon rises around sunset and sets around sunrise.** On a full Moon night there is moonlight from dusk to dawn. ([NASA: Moon phases](https://science.nasa.gov/moon/moon-phases/))
+- **On average the Moon rises about 50 minutes later each day.** A few days after full Moon, the evenings are dark again for a while. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The dark patches on the Moon are old plains of lava.** They are the one piece of another world’s geography that you can see with your eyes. ([OpenStax Astronomy: The lunar surface](https://openstax.org/books/astronomy-2e/pages/9-2-the-lunar-surface))
+- **Moonlight takes about one and a quarter seconds to reach you.** The Moon is about a quarter of a million miles away. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### Eclipses and moving lights
+
+- **The total eclipse of the Sun on August 2, 2027, crosses Spain, North Africa and Egypt.** Totality lasts as long as 6 minutes and 23 seconds in Egypt. None of it can be seen from California. ([Wikipedia: Solar eclipse of August 2, 2027](https://en.wikipedia.org/wiki/Solar_eclipse_of_August_2,_2027))
+- **On the night of August 16, 2027, the Moon passes through the faint outer part of Earth’s shadow.** This penumbral eclipse is deepest at about a quarter past midnight. Most people will notice nothing. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The International Space Station circles Earth about every 90 minutes.** It is about 250 miles up and travels 17,500 miles an hour, with people on board. ([NASA: What is the International Space Station?](https://www.nasa.gov/spot-the-station/what-is-the-international-space-station/))
+- **You can look up when the Space Station will pass over.** NASA lists sightings at spotthestation.nasa.gov. It can be seen at dawn or dusk, even from big cities. ([NASA: Space station facts and figures](https://www.nasa.gov/international-space-station/space-station-facts-and-figures/))
+
+## Star stories from around the world
+
+The same stars have been a bear, a plough, a wagon, seven sages and a fishhook. Stories are how people made the sky their own, and saying where each one comes from is part of telling it well.
+
+### The Dipper around the world
+
+- **To the ancient Greeks the Dipper was part of a great bear.** In one story Callisto was turned into a bear and lifted into the sky with her son Arcas. ([Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html))
+- **In Britain and Ireland it is often called the Plough.** In older English it was Charles’s Wain, a wagon, and in Sweden it is still Karl’s wagon. ([Wikipedia: Big Dipper](https://en.wikipedia.org/wiki/Big_Dipper))
+- **In Hindu tradition its seven stars are seven great sages.** They are the Saptarishi. Mizar is the sage Vasishtha. ([Wikipedia: Saptarshi](https://en.wikipedia.org/wiki/Saptarshi))
+- **In Arabic the stars were a bier followed by mourners.** The bowl is the bier, and the three stars of the handle are the daughters who walk behind it. ([Wikipedia: Big Dipper](https://en.wikipedia.org/wiki/Big_Dipper))
+- **In Finland the pattern is called Otava.** The word once meant a salmon net. ([Wikipedia: Big Dipper](https://en.wikipedia.org/wiki/Big_Dipper))
+
+### Two stories of couples
+
+- **In a Chinese story, Vega is a weaver and Altair a cowherd.** The Milky Way, a silver river, keeps them apart. Once a year they meet on a bridge made of magpies. ([Wikipedia: Qixi Festival](https://en.wikipedia.org/wiki/Qixi_Festival))
+- **Their festival falls on the seventh day of the seventh lunar month.** In 2027 that is August 8. In Japan the same story is celebrated as Tanabata. ([Wikipedia: Qixi Festival](https://en.wikipedia.org/wiki/Qixi_Festival))
+- **In India the faint star Alcor is Arundhati, the wife of Vasishtha.** In some Hindu weddings the couple are shown the pair of stars. ([Wikipedia: Arundhati](https://en.wikipedia.org/wiki/Arundhati_(Hinduism)))
+
+### Greek stories overhead
+
+- **Some of the labors of Heracles are written across the sky.** The dragon Ladon is Draco, and the lion of Nemea is Leo. ([Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html))
+- **The lyre of Orpheus is the constellation Lyra.** Apollo and the Muses set it among the stars. Vega is its brightest star. ([Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html))
+- **In one story a scorpion was sent to stop the boasting hunter Orion.** The two were then set on opposite sides of the sky. ([Theoi: Greek star myths](https://theoi.com/greek-mythology/star-myths.html))
+
+### Shapes in the dark
+
+- **Many Aboriginal peoples of Australia see an emu in the Milky Way.** Its shape is drawn by dark dust clouds, with its head in the Coalsack, a dark patch in the southern sky. ([CSIRO: The emu in the sky](https://www.atnf.csiro.au/daily-picture/2018/06/29/the-emu-in-the-sky/))
+- **Sky watchers in the Andes picked out a toad, a llama and a serpent among the dark patches of the Milky Way.** They are clouds of dust and gas that hide the stars behind them. ([LibreTexts: Dark constellations](https://phys.libretexts.org/Workbench/De_Anza_-_ASTR10/15%3A_Milky_Way_Galaxy/15.07%3A_Dark_Constellations))
+
+### Finding the way
+
+- **Pacific wayfinders use where stars rise and set as a compass.** A star comes up and goes down at matching points of the horizon, which navigators learn by heart. ([Polynesian Voyaging Society: Wayfinding](https://hokulea.com/polynesian-wayfin))
+- **In Polynesian tradition the hooked tail of the Scorpion is Māui’s fishhook.** With it Māui drew great fish from the sea, a way of telling how islands were found. ([Wikipedia: Manaiakalani](https://en.wikipedia.org/wiki/Manaiakalani))
+
+### The pole and the river
+
+- **In a Hindu story a boy named Dhruva became the Pole Star.** His devotion earned him a place that does not move. His name means fixed. ([Wikipedia: Dhruva](https://en.wikipedia.org/wiki/Dhruva))
+- **Many northern peoples called the Milky Way the path of birds.** The Finnish name, Linnunrata, means just that. ([Folklore, volume 22: The Milky Way](https://www.folklore.ee/Folklore/vol22/milkyway.pdf))
+
+## Light, distance and the lives of stars
+
+Nearly every point of light overhead is a sun. Their light takes years, or thousands of years, to reach you, and inside them are made the elements your body is built from.
+
+### Light as a ruler
+
+- **A light-year is a distance, not a time.** It is how far light travels in a year, about 5.88 trillion miles. ([NASA: What is a light-year?](https://science.nasa.gov/exoplanets/what-is-a-light-year/))
+- **Sunlight is about 8 minutes old when it reaches you.** The Sun is about 93 million miles away, and light covers about 186,000 miles a second. ([NASA: Sun facts](https://science.nasa.gov/sun/facts))
+- **The nearest star after the Sun is more than four light-years away.** It is Proxima Centauri, far to the south. It never rises at Yosemite. ([NASA: What is a light-year?](https://science.nasa.gov/exoplanets/what-is-a-light-year/); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Voyager 1 is now more than a light-day from Earth.** It left in 1977 and passed that mark in November 2026, about 16.1 billion miles out. ([NASA JPL: Voyager 1 reaches one light-day](https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/))
+- **At its top speed, the fastest spacecraft ever built would need over 6,000 years to reach the nearest star.** The Parker Solar Probe has touched 430,000 miles an hour close to the Sun. ([NASA: Parker Solar Probe](https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun/); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+### The life of a star
+
+- **Stars form in cold clouds of gas and dust.** Gravity draws a pocket of the cloud together until it grows hot at the center. ([NASA: Stars](https://science.nasa.gov/universe/stars/))
+- **The Sun is about 4.6 billion years old and has about 5 billion to go.** It is in the long middle of its life. ([NASA: Sun facts](https://science.nasa.gov/sun/facts))
+- **Every second the Sun turns about 4 million tons of itself into energy.** Its core is about 27 million degrees Fahrenheit. ([OpenStax Astronomy: Mass and energy](https://openstax.org/books/astronomy-2e/pages/16-2-mass-energy-and-the-theory-of-relativity); [NASA: Sun facts](https://science.nasa.gov/sun/facts))
+- **Late in its life the Sun will swell into a red giant.** It will swallow Mercury and Venus, and maybe Earth. ([NASA: Sun facts](https://science.nasa.gov/sun/facts))
+- **Stars like the Sun end as white dwarfs, and massive ones explode.** A white dwarf is about the size of Earth. What is left of an exploded star can be a neutron star or a black hole. ([NASA: Stars](https://science.nasa.gov/universe/stars/))
+- **A sugar cube of neutron star would weigh about a billion tons.** A neutron star is only about as wide as a city. ([NASA: Neutron stars](https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/))
+
+### We are made of stars
+
+- **The heavy elements in your body were made in stars.** When massive stars explode they scatter those elements into space, where new stars and planets form from them. ([NASA: Stars](https://science.nasa.gov/universe/stars/))
+- **Much of the gold in the universe may come from colliding neutron stars.** In 2017 astronomers watched such a collision and saw signs of heavy elements being made. ([NASA HEASARC: The 2017 neutron star merger](https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/gw170817_gold.html))
+
+### Our galaxy and beyond
+
+- **The Milky Way holds 100 to 400 billion stars.** It is about 100,000 light-years across, and we live inside it. ([NASA: How big is the Milky Way?](https://science.nasa.gov/universe/stories/quick-reads/how-big-is-our-galaxy-the-milky-way/))
+- **The night is dark partly because the universe has an age.** Light from the farthest places has not had time to reach us. ([Penn State: Olbers’ paradox](https://courses.ems.psu.edu/astro801/content/l10_p2.html))
+- **More than 6,000 planets have been found around other stars.** The first one around a star like the Sun was found in 1995, around a star in Pegasus. ([NASA JPL: 6,000 planets beyond our solar system](https://www.jpl.nasa.gov/news/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/))
+
+## Running a night sky program
+
+How to bring a group out under the stars and back again: plans for a spring, summer or fall evening, the laser and the law, eyes in the dark, rough nights and the questions you will hear.
+
+### The laser
+
+- **Pointing a laser at an aircraft is a federal crime.** The FAA can fine up to $11,000 for each violation, and more when there are several. ([FAA: Laser safety and the law](https://www.faa.gov/about/initiatives/lasers/laws))
+- **A sky pointer needs only a few milliwatts.** The Park Service’s night sky handbook suggests a green laser of about 4 to 5 milliwatts, with a button that you hold down. ([NPS: The Power of Night handbook](https://www.nps.gov/subjects/nightskies/upload/FINAL_NPS_The_Power_of_Night_Handbook_lowres_508.pdf))
+- **A green laser lets the whole group follow where you point.** The air scatters the light, so people see the beam itself and not only a spot. ([NPS: The Power of Night handbook](https://www.nps.gov/subjects/nightskies/upload/FINAL_NPS_The_Power_of_Night_Handbook_lowres_508.pdf))
+
+### Eyes and light
+
+- **Full dark adaptation takes 45 minutes or more.** Most of the gain comes in the first half hour, so keep white lights off from the start. ([NPS: The Power of Night handbook](https://www.nps.gov/subjects/nightskies/upload/FINAL_NPS_The_Power_of_Night_Handbook_lowres_508.pdf); [NPS: Dark adaptation of the eye and red flashlights](https://www.nps.gov/articles/dark-adaptation-of-the-human-eye-and-the-value-of-red-flashlights.htm))
+- **The whole park is closed to viewing wildlife with artificial light.** Never put a light or a laser on an animal. ([NPS: Yosemite Superintendent’s Compendium](https://www.nps.gov/yose/learn/management/upload/yose-compendium.pdf))
+
+### Reading the sky’s clock
+
+- **In civil twilight the brightest stars and planets come out.** It lasts until the Sun is 6 degrees below the horizon. ([National Weather Service: Twilight](https://www.weather.gov/lmk/twilight-types))
+- **The sky is fully dark only when the Sun is 18 degrees down.** In the Valley that is after 10 p.m. in June, and before 8 p.m. in October. ([National Weather Service: Twilight](https://www.weather.gov/lmk/twilight-types); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **At dusk, look east for the shadow of Earth.** A blue-gray band rises with a pink band above it. You need a low, open view to the east, so the walls can hide it. ([Atmospheric Optics: Earth shadow](https://www.atoptics.co.uk/blog/earth-shadow/))
+
+### The season of 2027
+
+- **In May and June 2027 the first light of dusk will usually be Jupiter.** It opens the question of how planets differ from stars. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **From late July 2027 the first star to show will be Arcturus in the west or Vega high in the east.** Finding it makes a good game on the walk. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The darkest evenings run from a few days after full Moon to a few days after new Moon.** In 2027 these come around the turn of May, early June, early July, early August, late August, late September and late October. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
 
 ## How Yosemite formed
 
@@ -3294,34 +3653,6 @@ Somebody has been paid to look after Yosemite since 1866. The first two rangers 
 - **In 2025 there were 210 searches and rescues, 715 medical calls and 309 car accidents.** ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
 - **The park has about 670 staff in summer and 500 in winter.** ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
 
-## Climbing
-
-Yosemite is one of the most famous places in the world to climb. The first known climb with tools was on Half Dome in 1875. El Capitan was first climbed in 1958. It took 45 days. The fastest time is now under two hours.
-
-### Half Dome
-
-- **A report from 1865 called Half Dome “perfectly inaccessible.”** Ten years later George Anderson stood on top. He had spent a week drilling holes for bolts up the smooth east side. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
-- **Sally Dutcher climbed Half Dome in the same month, October 1875.** Dutcher worked for the photographer Carleton Watkins. ([NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm); [NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
-- **The cables went up in 1919.** They cover the last 400 feet. Rangers put them up in May and take them down in October. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: Seasons](https://www.nps.gov/yose/planyourvisit/seasons.htm))
-- **The hike is 14 to 16 miles and climbs 4,800 feet.** You need a permit when the cables are up. Nearly all of the deadly falls there happened on wet rock. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm))
-
-### El Capitan
-
-- **The first climb took 45 days, spread over about 18 months.** Warren Harding, Wayne Merry and George Whitmore reached the top in November 1958. Some of their pitons were made from the legs of old stoves. ([NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours); [Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)))
-- **The second team climbed El Capitan in about a week, in 1960.** In 1975 three climbers did it in one day for the first time. ([Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)))
-- **Bev Johnson and Sibylle Hechtel were the first team of women to climb El Capitan, in 1973.** ([NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm))
-- **In 1993 Lynn Hill climbed the Nose using only hands and feet to move up.** The rope was there to stop a fall. No man or woman had done that before. A year later it took Hill 23 hours. ([Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)))
-- **On June 6, 2018 Alex Honnold and Tommy Caldwell needed 1 hour, 58 minutes and 7 seconds.** ([NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours))
-- **One person has climbed El Capitan alone without a rope.** Alex Honnold did it in 2017, in less than four hours. ([NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours))
-
-### How it is done
-
-- **Climbers sleep on ledges or on cots that hang from the wall.** They must carry everything up with them, and that includes their waste. Nothing may be thrown off. ([NPS: Climbing rules](https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm))
-- **A permit to spend the night on a wall is free, and there is no limit on the number.** ([NPS: Climbing rules](https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm))
-- **Ropes came late.** Until a professor from Harvard taught Californians to use them in 1931, most people climbed here without one. ([NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
-- **Camp 4 is on the National Register of Historic Places.** Climbers have lived there since the 1950s and 1960s. They are said to have invented slacklining there. ([NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
-- **A few climbing routes close each spring so that falcons can nest.** ([NPS: Yosemite raptor protection](https://www.nps.gov/yose/planyourvisit/climbingclosureprocess.htm))
-
 ## Ideas that changed
 
 Many things that people did in Yosemite seemed right at the time and look wrong now. This page shows what they did, when they stopped, and what changed their minds.
@@ -3379,6 +3710,51 @@ Yosemite had about 4.3 million visits in 2025. In its first ten years as a place
 - **In the Second World War the Ahwahnee was a Navy hospital.** It had a bowling alley and a beer hall. The first patients came in July 1943. ([NPS: Navy hospital](https://www.nps.gov/yose/learn/historyculture/navy-hospital.htm))
 - **Five places here are National Historic Landmarks.** They are the Ahwahnee, the Wawona Hotel with Thomas Hill’s studio, the Rangers’ Club, the Parsons Memorial Lodge, and the old LeConte Memorial Lodge. ([NPS: National Historic Landmarks](https://home.nps.gov/yose/learn/historyculture/nhl-yose.htm))
 - **Yosemite has been a World Heritage Site since 1984.** ([NPS: Nature](https://www.nps.gov/yose/learn/nature/index.htm))
+
+## Climbing
+
+Yosemite is one of the most famous places in the world to climb. People have been finding ways up its walls for more than 150 years: first with drills and iron bolts, then with ropes and pitons, and now with nuts, cams, and sometimes nothing but hands and feet.
+
+### The rock
+
+- **Climbers find their way up these walls by following cracks.** Cracks take hands, feet and gear. Many follow the joints and curved sheets along which granite splits. ([Physics Today, on work by S. Martel](https://physicstoday.aip.org/news/explaining-sheeting-joints-on-yosemites-half-dome); [NPS: Geology hut exhibits](https://www.nps.gov/yose/learn/nature/geology-exhibits.htm); [Wikipedia: Clean climbing](https://en.wikipedia.org/wiki/Clean_climbing))
+- **El Capitan has very few joints, so the glaciers could not pry much of it apart.** That is one reason it still stands about 3,000 feet high. Its granite turned solid about 105 million years ago. ([Wikipedia: El Capitan](https://en.wikipedia.org/wiki/El_Capitan))
+
+### Half Dome
+
+- **A report from 1865 called Half Dome “perfectly inaccessible.”** On October 12, 1875, George Anderson stood on top. A Scottish blacksmith and trail builder, Anderson drilled holes up the bare east side for about a week, setting iron bolts and standing on each one to drill the next. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: George Anderson’s cabin](https://www.nps.gov/places/000/anderson-cabin.htm); [NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
+- **Sally Dutcher climbed Half Dome in the same month, October 1875.** Dutcher worked for the photographer Carleton Watkins and was the first woman known to reach the top. ([NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm); [NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
+- **The northwest face of Half Dome was first climbed in June 1957.** Royal Robbins, Jerry Gallwas and Mike Sherrick took five days. Warren Harding, who had hoped to do it first, hiked up the back and met them on top. ([Wikipedia: Half Dome, the northwest face](https://en.wikipedia.org/wiki/Regular_Northwest_Face_of_Half_Dome))
+- **The cables went up in 1919.** The Sierra Club put up the first ones. They cover the last 400 feet. Rangers put them up in May and take them down in October. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: Seasons](https://www.nps.gov/yose/planyourvisit/seasons.htm))
+- **The hike is 14 to 16 miles and climbs 4,800 feet.** You need a permit when the cables are up. Nearly all of the deadly falls there happened on wet rock. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm))
+
+### El Capitan
+
+- **The first climb took 45 days, spread over about 18 months.** Warren Harding, Wayne Merry and George Whitmore reached the top of El Capitan by the Nose at 6 in the morning on November 12, 1958. ([W. Harding, “El Capitan,” American Alpine Journal, 1959](https://americanalpineclub.org/publications/aaj/el-capitan/); [Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)); [NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours))
+- **The first team used about 675 pitons and 125 bolts, mostly to pull up on.** Some of the pitons were made from the legs of old stoves, to fit cracks two to three inches wide. ([W. Harding, “El Capitan,” American Alpine Journal, 1959](https://americanalpineclub.org/publications/aaj/el-capitan/))
+- **The second team climbed El Capitan in about a week, in 1960.** Royal Robbins, Joe Fitschen, Chuck Pratt and Tom Frost did it in one push. In 1975 three climbers did it in one day for the first time. ([Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)))
+- **In 1973 two women climbed El Capitan as a team for the first time.** One of them was Sibylle Hechtel. ([NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm))
+- **In 1993 Lynn Hill climbed the Nose using only hands and feet to move up.** The rope was there only to catch a fall. No man or woman had done that before. A year later Hill did it again in about 23 hours. ([Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)); [Lynn Hill, American Alpine Journal: the Nose free in a day](https://americanalpineclub.org/publications/aaj/1994-el-capitan-nose-route-free-in-a-day/))
+- **On June 6, 2018 Alex Honnold and Tommy Caldwell needed 1 hour, 58 minutes and 7 seconds.** It was the third record they set on the Nose in eight days. ([NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours); [Wikipedia: Alex Honnold](https://en.wikipedia.org/wiki/Alex_Honnold))
+- **One person has climbed El Capitan alone without a rope.** Alex Honnold climbed the route Freerider on June 3, 2017, in 3 hours and 56 minutes, after more than a year of practice. ([Wikipedia: Alex Honnold](https://en.wikipedia.org/wiki/Alex_Honnold); [National Geographic: Honnold’s free solo](https://www.nationalgeographic.com/adventure/article/most-dangerous-free-solo-climb-yosemite-national-park-el-capitan))
+- **Tommy Caldwell and Kevin Jorgeson free-climbed the Dawn Wall in January 2015.** They lived on the very smooth southeast face of El Capitan for 19 days. ([National Geographic, 2015: the Dawn Wall](https://www.nationalgeographic.com/travel/article/150115-yosemite-climbers-caldwell-jorgeson-dawn-wall-adventure))
+
+### The argument about how to climb
+
+- **In 1971 Royal Robbins set out to chop the bolts from a route of Warren Harding’s, and stopped after two pitches.** In 1970 Harding and Dean Caldwell had spent 27 nights on the Wall of Early Morning Light, placing many bolts. Robbins found the climbing harder and better than expected. ([Wikipedia: Warren Harding](https://en.wikipedia.org/wiki/Warren_J_Harding); [Wikipedia: Royal Robbins](https://en.wikipedia.org/wiki/Royal_Robbins); [American Alpine Journal, 1971: the second ascent](https://americanalpineclub.org/publications/aaj/el-capitan-wall-of-the-morning-light/))
+- **The first climbing nuts were machine nuts picked up beside British railway tracks.** Climbers threaded cord through them and wedged them in cracks. Royal Robbins brought the idea to Yosemite. ([Wikipedia: Nut (climbing)](https://en.wikipedia.org/wiki/Nut_(climbing)); [Wikipedia: Clean climbing](https://en.wikipedia.org/wiki/Clean_climbing))
+- **In 1972 a gear catalog asked climbers to stop hammering pitons, which scar the rock.** The Chouinard Equipment catalog carried a piece by Yvon Chouinard and Tom Frost and an essay by Doug Robinson, “The Whole Natural Art of Protection.” ([Wikipedia: Clean climbing](https://en.wikipedia.org/wiki/Clean_climbing))
+- **A cam pushes on each side of a crack about twice as hard as the pull on it.** Its curved blades meet the rock at about 14 degrees, so a harder pull means a harder push. Ray Jardine’s “Friends” went on sale in 1978. ([Wikipedia: Spring-loaded camming device](https://en.wikipedia.org/wiki/Spring-loaded_camming_device); [R. Jardine, US patent 4,184,657](https://patents.google.com/patent/US4184657))
+
+### How it is done
+
+- **Climbers sleep on ledges or on cots that hang from the wall.** They must carry everything up with them, and that includes their waste. Nothing may be thrown off. ([NPS: Climbing rules](https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm))
+- **A permit to spend the night on a wall is free, and there is no limit on the number.** Climbing rangers answer questions at El Capitan Bridge on many afternoons in season. ([NPS: Climbing rules](https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm); [NPS: Climbing stewardship](https://home.nps.gov/yose/planyourvisit/climbingstewardship.htm))
+- **Ropes came late.** In 1931 Robert Underhill, who taught at Harvard, wrote about rope technique for the Sierra Club. Until then most people here climbed without one. ([NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm); [Wikipedia: Jules Eichorn](https://en.wikipedia.org/wiki/Jules_Eichorn))
+- **Camp 4 is on the National Register of Historic Places.** Climbers have lived there since the 1950s, and they are said to have invented slacklining there. It was listed in 2003. ([NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm); [Wikipedia: Camp 4](https://en.wikipedia.org/wiki/Camp_4_(Yosemite)))
+- **A few climbing routes close each spring so that falcons can nest.** ([NPS: Yosemite raptor protection](https://www.nps.gov/yose/planyourvisit/climbingclosureprocess.htm))
+- **A 2025 law says that climbing, with fixed bolts, can be a proper use of wilderness.** The EXPLORE Act asks land agencies to say so in new rules, where it fits the Wilderness Act. Routes that exist may stay. ([U.S. law, 16 U.S.C. 8422 (EXPLORE Act)](https://www.law.cornell.edu/uscode/text/16/8422))
+- **Volunteers have carried more than a million pounds of trash out of Yosemite since 2004.** The Yosemite Climbing Association runs this Facelift each September with the park, and has a museum in Mariposa. ([Yosemite Climbing Association: Facelift](https://www.yosemiteclimbing.org/facelift); [Yosemite Climbing Museum](https://www.yosemiteclimbing.org/museum))
 
 ## Timeline of Yosemite
 
@@ -3854,7 +4230,7 @@ For 70 years the center of Yosemite Valley was one short street on the south sid
 - **Every camper had to register on Main Street.** When people came by car, the street was jammed. There was no room to grow, the houses looked shabby, and the river could flood them. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
 - **One man spent seven and a half months looking for a better place.** Charles Punchard was the first landscape engineer of the Park Service. He worked in the Valley in 1918 and 1919. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
 - **The new village was made to look like the cliffs behind it.** The buildings have rough stone below, and logs and wooden shingles above. The lines are long and low. Other parks copied the style. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: National Historic Landmarks](https://home.nps.gov/yose/learn/historyculture/nhl-yose.htm))
-- **Its museum was the first building in any national park that was made to be a museum.** It opened on May 29, 1926. ([NPS: The Yosemite Museum](https://home.nps.gov/yose/learn/historyculture/yosemite-museum.htm))
+- **Its museum was the first building in any national park that was made to be a museum.** It opened on May 29, 1926. ([Yosemite Climbing Museum](https://www.yosemiteclimbing.org/museum))
 - **A big hotel was begun in the middle of the Valley and never finished.** The foundation of the Grizzly Hotel was laid in 1916. Then the company ran into money trouble. In 1924 park workers dug out the stones and filled the hole. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
 
 ### How a village disappears

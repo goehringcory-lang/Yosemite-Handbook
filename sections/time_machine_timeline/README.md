@@ -7,6 +7,10 @@ shows the whole line. `#time.battalion` opens on one date, and the search box fi
 
 Screenshots: `screenshot_laptop.png`, `screenshot_phone.png`.
 
+**It is in the handbook now** (December 23). Edit the installed files in `working_files_v3/app/`, not the copies here.
+If you change a copy here and run `apply.py --force`, first bring over any edits made there since. The styles are scoped
+to `section.dl`, because chart labels also have the class `dl`.
+
 ## How to add it
 
     python3 apply.py ../working_files_v3
@@ -29,7 +33,6 @@ on the line fit at four screen sizes.
 - **A new date:** add it to `MORE` in `dragline_dates.js`, or to `events.js` to show it on the Timeline page too.
   Not to both. `apply.py --check` warns if an id is in both.
 - **A further timeline** to merge has not arrived yet. When it does, check each date against a source and merge what is new.
-  To run `apply.py` again after editing the installed copy, copy your edits back here first, or it will stop.
 
 ## Good to know
 

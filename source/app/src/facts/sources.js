@@ -9,8 +9,10 @@ const Y = 'https://www.nps.gov/yose/',
   BIRD = 'https://www.allaboutbirds.org/guide/';
 
 import { BEAR_SOURCES } from './bear.js';
+import { ASTRO_SOURCES } from '../astro/sources.js';
 import { FIRE_SOURCES } from './fire.js';
 export const SOURCES = {
+  ...ASTRO_SOURCES,
   ...FIRE_SOURCES,
   ...BEAR_SOURCES,
   // ---------- rock, ice and rockfall
@@ -1316,3 +1318,6 @@ export const SOURCES = {
   replant: ['NPS: Restoring giant sequoia groves, 2024', 'https://home.nps.gov/articles/000/restoring-giant-sequoia-groves-post-high-severity-wildfires-2024.htm'],
 };
 export const sourceOf = k => SOURCES[k];
+
+import { CLIMB_SOURCES } from '../climbing/sources.js';
+Object.assign(SOURCES, CLIMB_SOURCES);

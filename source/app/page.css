@@ -3585,7 +3585,7 @@ figcaption small {
 .dl-page .wtop .lede {
   margin: 2px 0 0;
 }
-.dl {
+section.dl {
   --ink: #eef4f1;
   --mut: #a9bbb6;
   display: grid;
@@ -3599,20 +3599,20 @@ figcaption small {
   color: var(--ink);
   background: #10201f;
 }
-.dl .btn {
+section.dl .btn {
   background: none;
   color: var(--ink);
   border-color: rgba(255, 255, 255, 0.32);
 }
-.dl .btn:hover {
+section.dl .btn:hover {
   border-color: #fff;
 }
-.dl .btn.main {
+section.dl .btn.main {
   background: #fff;
   color: #10201f;
   border-color: #fff;
 }
-.dl .btn:disabled {
+section.dl .btn:disabled {
   opacity: 0.4;
   cursor: default;
 }
@@ -3745,7 +3745,7 @@ figcaption small {
   border-radius: 50%;
   background: var(--lc);
 }
-#below .dl h2 {
+#below section.dl h2 {
   font: 700 clamp(22px, 2.1vw, 29px)/1.14 var(--disp);
   margin: 2px 0 5px;
   text-wrap: balance;
@@ -4038,7 +4038,7 @@ figcaption small {
 }
 
 @media (max-width: 700px) {
-  .dl {
+  section.dl {
     grid-template-rows: auto auto auto auto auto;
     height: auto;
     padding: 8px 10px;
@@ -4085,8 +4085,233 @@ figcaption small {
   }
 }
 @media print {
-  .dl {
+  section.dl {
     display: none;
   }
 }
 /* ---------- end of the line at the head of the Time machine page */
+
+/* ---------- astronomy pictures (astro/) */
+/* the dark panes behind the sky pictures (the star-hops keep their words on the light panel) */
+#pane.game.astro {
+  background: #0b1424;
+}
+#pane.game.astro canvas.full {
+  cursor: default;
+  touch-action: manipulation;
+}
+#pane.game.astro.turnable canvas.full {
+  cursor: grab;
+  touch-action: none;
+}
+#pane.game.astro.turnable canvas.full:active {
+  cursor: grabbing;
+}
+/* a year of showers: one button for each */
+#pane.game.astro.showers,
+#pane.game.astro.plan {
+  overflow: auto;
+}
+.shw {
+  display: grid;
+  gap: 2px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 14px 16px;
+  color: #e8eef6;
+}
+.shw button {
+  display: grid;
+  grid-template-columns: 4.3em minmax(7em, 13em) minmax(0, 1fr) 22px;
+  align-items: center;
+  gap: 10px;
+  min-height: 30px;
+  padding: 2px 9px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.shw button[aria-pressed="true"] {
+  border-color: #ffd34d;
+  background: rgba(255, 211, 77, 0.12);
+}
+.shw .when {
+  color: #a7b8cc;
+}
+.shw .amt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.shw .amt i {
+  height: 9px;
+  border-radius: 5px;
+  background: #8fd4ff;
+}
+.shw .amt em {
+  flex: none;
+  font-style: normal;
+  font-size: 15px;
+  color: #a7b8cc;
+}
+.shw button[aria-pressed="true"] .amt i {
+  background: #ffd34d;
+}
+/* the planner for an evening */
+.run {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 14px 18px 22px;
+  color: #e8eef6;
+}
+.run .strip {
+  overflow: hidden;
+  border-radius: 9px;
+}
+.run .strip canvas {
+  display: block;
+}
+.run .facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px 20px;
+  margin: 12px 0 8px;
+}
+.run .facts strong {
+  display: block;
+  font: 700 19px/1.15 var(--disp);
+  color: #ffd34d;
+}
+.run .facts span {
+  display: block;
+  color: #c6d3e4;
+  line-height: 1.35;
+}
+.run ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.run li {
+  display: grid;
+  grid-template-columns: 4.2em minmax(0, 1fr);
+  gap: 12px;
+  padding: 8px 0;
+  border-top: 1px solid rgba(160, 184, 210, 0.25);
+}
+.run time {
+  font: 700 18px/1.3 var(--disp);
+  color: #8fd4ff;
+}
+.run li p {
+  margin: 1px 0 0;
+  line-height: 1.4;
+  color: #dbe5f2;
+}
+/* below the sky program page: the seasons, the runs of show, the close and the kit */
+.seasons,
+.runs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 28px 42px;
+  margin-top: 16px;
+}
+.seasons article {
+  border-top: 3px solid var(--hi);
+  padding-top: 10px;
+}
+.seasons h3,
+.runs h3 {
+  font: 700 23px/1.15 var(--disp);
+  margin: 0 0 4px;
+}
+.seasons .when {
+  margin: 0;
+  color: var(--mut);
+}
+.seasons h4 {
+  font: 650 17px/1.25 var(--disp);
+  color: var(--hi);
+  margin: 14px 0 2px;
+}
+.seasons p {
+  margin: 0;
+}
+.seasons .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.runs ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.runs li {
+  display: grid;
+  grid-template-columns: 4.6em minmax(0, 1fr);
+  gap: 12px;
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+.runs time {
+  font-weight: 700;
+  color: var(--hi);
+}
+.runs li p {
+  margin: 1px 0 0;
+}
+.closing {
+  max-width: 68ch;
+  margin: 14px 0;
+  padding: 2px 0 2px 18px;
+  border-left: 4px solid var(--hi);
+  font-size: 21px;
+  line-height: 1.5;
+}
+.closing p {
+  margin: 0 0 12px;
+}
+.kit {
+  columns: 320px;
+  column-gap: 40px;
+  padding-left: 20px;
+}
+.kit li {
+  margin-bottom: 6px;
+  break-inside: avoid;
+}
+@media (max-width: 900px) {
+  #stage:has(> #view > .astro.game) {
+    height: auto;
+    grid-template-rows: clamp(420px, 68dvh, 640px) auto;
+  }
+  /* the list and the planner grow with their words, so that the page scrolls as one */
+  #stage:has(> #view > .astro.showers),
+  #stage:has(> #view > .astro.plan) {
+    grid-template-rows: auto auto;
+  }
+  #pane.game.astro.showers,
+  #pane.game.astro.plan {
+    position: relative;
+    min-height: 420px;
+  }
+  .shw button {
+    grid-template-columns: 3.9em minmax(0, 1fr) 22px;
+    row-gap: 0;
+    padding: 4px 6px;
+  }
+  .shw .amt {
+    grid-row: 2;
+    grid-column: 2 / 4;
+  }
+  .run {
+    padding: 12px 12px 18px;
+  }
+}
+/* ---------- end of astronomy pictures */

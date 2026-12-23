@@ -41,7 +41,7 @@ export function lightLeft(far) {
 }
 
 // a sky that fills its host and can be turned with a finger, a mouse or the arrow keys
-function skyIn(host, dome, { moved = () => {}, picked = () => {} } = {}) {
+export function skyIn(host, dome, { moved = () => {}, picked = () => {} } = {}) {
   const g = canvas(host, (x, W, Hh, beat) => dome.draw(x, W, Hh, calm() ? 0 : beat), {
     'aria-label': 'The sky over the skyline. Drag it to look around.',
     tabindex: 0,
