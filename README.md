@@ -23,14 +23,12 @@ GitHub cannot show a file this large on its own page.
 |---|---|
 | `The_Yosemite_Handbook.html` | The current build |
 | `source/` | The code, data, fonts, scripts and tests behind it. Start with [source/README.md](source/README.md) |
-| `sections/` | Newer work on single sections, with notes on how each part goes in |
+| `sections/` | Work on single sections, with notes on how each part goes in |
 | `research/` | Research notes behind the species pages and the section introductions |
 
 Notes in `sections/` and `research/` use the folder names of the working project: `working_files_v3` there is `source/` here.
 
 ## Build it
-
-**For now the source is a step behind the built file.** The latest changes are in the HTML and not yet in `source/`, so building it again would undo them.
 
 Needs Node 18 or newer and Python 3.9 or newer.
 

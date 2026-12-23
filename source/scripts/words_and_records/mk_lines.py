@@ -20,7 +20,7 @@ km = lambda g: transform(
     transform(T.transform, transform(lambda x, y, z=None: (x, y), g)),
 )
 B = box(0, 0, 62, 81)
-G = "/root/w/v2/geo/"
+G = "work/v2/geo/"
 c = sqlite3.connect(G + "YOSE_TNM_transportation_bbox.gpkg")
 roads = collections.defaultdict(list)
 for n, g in c.execute("select name,geom from RoadSegment where name is not null"):
@@ -100,7 +100,7 @@ for k, n in (
         o[k], L = pack(riv[n], 0.03)
         print(k, len(riv[n]), len(o[k]), round(L, 1), "km")
 print({n: len(v) for n, v in riv.items()})
-json.dump(o, open("/root/w/data/d_lines.json", "w"), separators=(",", ":"))
+json.dump(o, open("work/data/d_lines.json", "w"), separators=(",", ":"))
 import os
 
-print(os.path.getsize("/root/w/data/d_lines.json"))
+print(os.path.getsize("work/data/d_lines.json"))

@@ -39,4 +39,4 @@ json.dump(
     open(sys.argv[2], "w"),
 )
 print(q.shape, len(raw), "bare", round(float(bare.mean()), 2))
-np.savez("/root/w/pub/landsat/green.npz", q=q, bare=bare, y=np.array(list(map(int, ys))))
+np.savez("work/pub/landsat/green.npz", q=q, bare=bare, y=np.array(list(map(int, ys))))

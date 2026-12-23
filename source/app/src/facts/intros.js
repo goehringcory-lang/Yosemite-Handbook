@@ -1,0 +1,12 @@
+// The introduction of each subject page, shown before its facts as its Overview.
+// One entry for each page, by its id in guide.js: text is a list of paragraphs, and src is a list of keys from
+// sources.js, separated by spaces.
+import { LONG } from './intros_long.js';
+import { BEAR } from './bear.js';
+
+const GROUPS = ['land', 'life', 'key', 'human', 'time'];
+
+export const INTRO = {
+  ...Object.fromEntries(Object.entries(LONG).filter(([id]) => !GROUPS.includes(id))),
+  bear: { text: BEAR.intro },
+};

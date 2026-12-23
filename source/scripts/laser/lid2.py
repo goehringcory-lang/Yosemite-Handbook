@@ -48,7 +48,7 @@ o = {
     "th": base64.b64encode(hz).decode(),
     "tw": W,
 }
-json.dump(o, open("/root/w/data/d_lid.json", "w"))
+json.dump(o, open("work/data/d_lid.json", "w"))
 import os
 
-print(os.path.getsize("/root/w/data/d_lid.json"))
+print(os.path.getsize("work/data/d_lid.json"))

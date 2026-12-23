@@ -98,4 +98,4 @@ for a in range(0, len(K), 7):
             x, y = (q % 12) * n, (r * 2 + q // 12) * (n - 20)
             s.paste(im, (x, y))
             d.text((x + 3, y + 3), f"{k[:8]}.{q}", fill=(255, 255, 0), stroke_width=1, stroke_fill=(0, 0, 0))
-    s.save(f"/root/w/out/he{a//7}.jpg", quality=78)
+    s.save(f"work/out/he{a//7}.jpg", quality=78)

@@ -116,7 +116,7 @@ export const ABOUT = {
 
 export const GROUP = {
   land: {
-    what: 'Rock, ice, rivers, weather, air and stars: how this place was made, what is still changing it, and what stands over it at night.',
+    what: 'Rock, ice, rivers, weather and air: how this place was made and what is still changing it.',
     top: [
       'making|The whole range tipped to',
       'rock|The Sierra Nevada is the largest',
@@ -125,7 +125,6 @@ export const GROUP = {
       'climate|One day can swing',
       'snow|Above 6,000 feet',
       'rivers|In spring the river is highest',
-      'night|Only about one hour in five',
     ],
     tips: {
       where: 'Glacier Point shows rock, ice, water and rockfall from one railing.',
@@ -141,6 +140,27 @@ export const GROUP = {
         ['Middle school', 'MS-ESS2-2', 'Explain one view with changes that took a second, a year and a million years.'],
       ],
       epc: 'III',
+    },
+  },
+  astro: {
+    what: 'The night sky over Yosemite: how dark it gets, what stands in it through the year, and how to run a program under it.',
+    top: [
+      'night|Only about one hour in five',
+      'night|From Glacier Point you see',
+      'night|Your eyes need 20 to 30',
+      'night|The North Star stands',
+      'night|The bright middle of the Milky Way',
+      'night|Every single star',
+    ],
+    tips: {
+      where: 'El Capitan Meadow and Cook’s Meadow in the Valley, Glacier Point, Olmsted Point and Wawona Meadow.',
+      care: 'Use only dim red light, and say why. Stop walking before you start to talk.',
+      tricks: [
+        'Turn off every light and wait. Tell one story while eyes adjust, which takes 20 to 30 minutes.',
+        'Start from a star that everyone can find, such as one in the Big Dipper, and hop from it to the next.',
+        'Check the Moon before you promise anyone the Milky Way.',
+      ],
+      school: [['Grade 5', '5-ESS1-2', 'Show that some stars are seen in the evening only in some seasons.']],
     },
   },
   life: {
@@ -195,7 +215,7 @@ export const GROUP = {
     },
   },
   human: {
-    what: 'From the first families to Stephen Mather: who lived here, who drove them out, who protected the land, and who fought over it.',
+    what: 'Who lived here, who drove them out, who protected the land and who fought over it. Then the people who have worked, painted and climbed here since, the names they gave, and the ideas they changed.',
     top: [
       'first|Seven tribes are tied',
       'battalion|A girl who was driven out',
@@ -205,27 +225,6 @@ export const GROUP = {
       'borders|The park lost Mount Ritter',
       'hetch|San Francisco first looked',
       'mather|He bought the Tioga Road',
-    ],
-    tips: {
-      where:
-        'A meadow with a view of the whole Valley. The soldiers of 1851, the law of 1864 and the floods of the Merced all fit into it.',
-      care: 'The seven tribes are here now, so speak of them in the present tense. Leave their sacred stories to them.',
-      tricks: [
-        'Say whose words you are using. A name and a year make an old quotation come alive.',
-        'Put a date beside something that people know. 1864 was in the middle of the Civil War.',
-        'Ask who is missing from the picture, and then tell about them.',
-      ],
-      school: [
-        ['Grade 3', 'History 3.3', 'Put five events of Yosemite’s history in order.'],
-        ['Grade 4', 'History 4.4', 'Find out how one group of people helped to build California.'],
-        ['High school', 'History 11.2', 'Use one old photograph and one old text as evidence. Where do they disagree?'],
-      ],
-      epc: 'V',
-    },
-  },
-  parklife: {
-    what: 'The people who worked here, came here, painted it, climbed it and gave it names, and the ideas about the park that they changed.',
-    top: [
       'rangers|Clare Marie Hodges',
       'roads|About 250 Chinese workers',
       'pictures|In 1861 Carleton Watkins',
@@ -237,15 +236,20 @@ export const GROUP = {
       'people|From 1855 to 1864',
     ],
     tips: {
-      where: 'Any place with a name. Every name was given by somebody.',
-      care: 'Some old photographs and stories make fun of people. Choose with care, and say who took the picture.',
+      where:
+        'A meadow with a view of the whole Valley. The soldiers of 1851, the law of 1864 and the floods of the Merced all fit into it.',
+      care: 'The seven tribes are here now, so speak of them in the present tense. Leave their sacred stories to them. Some old photographs and stories make fun of people, so choose with care.',
       tricks: [
+        'Say whose words you are using. A name and a year make an old quotation come alive.',
+        'Put a date beside something that people know. 1864 was in the middle of the Civil War.',
+        'Ask who is missing from the picture, and then tell about them.',
         'Hold an old photograph up in front of the place where it was taken. Let people find the changes.',
         'Ask how each person came to the park this morning. Then tell how long the trip took in 1870.',
       ],
       school: [
-        ['Grade 3', 'History 3.3', 'Compare a photograph from the 1800s with the same view today.'],
+        ['Grade 3', 'History 3.3', 'Put five events of Yosemite’s history in order.'],
         ['Grade 4', 'History 4.4', 'Find out how one group of workers helped to build the roads of this park.'],
+        ['High school', 'History 11.2', 'Use one old photograph and one old text as evidence. Where do they disagree?'],
       ],
       epc: 'V',
     },
@@ -286,7 +290,7 @@ export const GROUP = {
     },
   },
   prog: {
-    what: 'How to turn facts into a program: what works, the facts you kept, things to carry, a picture quiz, and a builder that gives you a clock and a sheet to print.',
+    what: 'How to turn facts into a program: what works, the facts you kept, things to carry, two quizzes, and a builder that gives you a clock and a sheet to print.',
     top: [
       'craft|Researchers sat in',
       'craft|The best programs came',
@@ -425,6 +429,16 @@ export const TOOL = {
       tricks: [
         'Do one page a day in your first weeks. Tell somebody about it the same day.',
         'Go to the place on the page before you teach it. Ten minutes there is worth an hour on a screen.',
+      ],
+    },
+  },
+  trivia: {
+    what: 'How well do you know Yosemite? Ten questions at a time, each answered with the fact and its source. The ones you miss come back.',
+    tips: {
+      tricks: [
+        'Open a talk with one question and ask for a show of hands before you give the answer.',
+        'A wrong guess is a good start. Ask what made them think so, then tell the fact.',
+        'Tap Keep on an answer that surprised you. It goes to Kept facts for your next program.',
       ],
     },
   },

@@ -7,7 +7,7 @@ const WEST = new Set(
   'frog falcon falcon2 owl fisher bighorn bighorn2 nutcracker nutcracker2 pika haypile lion dipper bat bat2'.split(' '),
 );
 export const credit = (p, k, plain) =>
-  `Photo: ${p.by} (${p.lic === 'CC0' ? 'public domain' : p.lic.replace('-', ' ') + ' 4.0'})${WEST.has(k) && !plain ? '. May have been taken elsewhere in the West' : ''}`;
+  `Photo: ${p.by} (${p.lic === 'CC0' || p.lic === 'PD' ? 'public domain' : p.lic.replace('-', ' ') + ' 4.0'})${WEST.has(k) && !plain ? '. May have been taken elsewhere in the West' : ''}`;
 export function strip(st, sp) {
   st.textContent = '';
   const a = H('div', { class: 'mt-b' }, st);

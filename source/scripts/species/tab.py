@@ -6,8 +6,8 @@ from scipy import ndimage as nd
 
 D = pickle.load(open("idx.pkl", "rb"))
 tax, obs, P, who = D["tax"], D["obs"], D["P"], D["who"]
-dem = np.load("/root/w/data/dem40.npy").astype("f4")
-park = np.load("/root/w/data/park.npy")
+dem = np.load("work/data/dem40.npy").astype("f4")
+park = np.load("work/data/park.npy")
 print(dem.shape, park.shape, dem.max())
 park = park.reshape(2025, 1550) > 0 if park.size == 2025 * 1550 else None
 near = nd.binary_dilation(park, iterations=1, structure=np.ones((3, 3)))

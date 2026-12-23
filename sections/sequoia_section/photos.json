@@ -1,0 +1,128 @@
+{
+ "cones_hand": {
+  "photo_id": "35472141",
+  "by": "Adam J. Searcy",
+  "license": "CC-BY",
+  "in_yosemite": false,
+  "w": 1024,
+  "h": 969,
+  "page": "https://www.inaturalist.org/photos/35472141"
+ },
+ "cones_green": {
+  "photo_id": "103529307",
+  "by": "Tim Messick",
+  "license": "CC-BY",
+  "in_yosemite": false,
+  "w": 1024,
+  "h": 732,
+  "page": "https://www.inaturalist.org/photos/103529307"
+ },
+ "cone_green_close": {
+  "photo_id": "344181839",
+  "by": "Nicole",
+  "license": "CC-BY",
+  "in_yosemite": false,
+  "w": 768,
+  "h": 1024,
+  "page": "https://www.inaturalist.org/photos/344181839"
+ },
+ "cone_palm": {
+  "photo_id": "544550005",
+  "by": "Marie Domokos",
+  "license": "CC-BY",
+  "in_yosemite": false,
+  "w": 768,
+  "h": 1024,
+  "page": "https://www.inaturalist.org/photos/544550005"
+ },
+ "cone_open": {
+  "photo_id": "685152288",
+  "by": "Ryan Donnelly",
+  "license": "CC-BY",
+  "in_yosemite": false,
+  "w": 768,
+  "h": 1024,
+  "page": "https://www.inaturalist.org/photos/685152288"
+ },
+ "cone_seeds_hand": {
+  "photo_id": "742285272",
+  "by": "Kell Drinkwater",
+  "license": "CC0",
+  "in_yosemite": false,
+  "w": 643,
+  "h": 935,
+  "page": "https://www.inaturalist.org/photos/742285272"
+ },
+ "cone_cache": {
+  "photo_id": "102094755",
+  "by": "Chris Sulots",
+  "license": "CC-BY",
+  "in_yosemite": false,
+  "w": 1024,
+  "h": 683,
+  "page": "https://www.inaturalist.org/photos/102094755"
+ },
+ "seedlings_fire": {
+  "photo_id": "356468017",
+  "by": "Nicole",
+  "license": "CC-BY",
+  "in_yosemite": false,
+  "w": 1024,
+  "h": 768,
+  "page": "https://www.inaturalist.org/photos/356468017"
+ },
+ "seedling": {
+  "photo_id": "261983731",
+  "by": "Max Miley",
+  "license": "CC-BY",
+  "in_yosemite": false,
+  "w": 768,
+  "h": 1024,
+  "page": "https://www.inaturalist.org/photos/261983731"
+ },
+ "clark_tree": {
+  "photo_id": "697190481",
+  "by": "Ryan Donnelly",
+  "license": "CC-BY",
+  "in_yosemite": true,
+  "w": 1024,
+  "h": 768,
+  "page": "https://www.inaturalist.org/photos/697190481"
+ },
+ "grizzly": {
+  "photo_id": "155075861",
+  "by": "Alexander Wentworth",
+  "license": "CC-BY",
+  "in_yosemite": true,
+  "w": 768,
+  "h": 1024,
+  "page": "https://www.inaturalist.org/photos/155075861"
+ },
+ "tunnel_tree": {
+  "photo_id": "142029884",
+  "by": "Jeff Lahr",
+  "license": "CC-BY",
+  "in_yosemite": true,
+  "w": 768,
+  "h": 1024,
+  "page": "https://www.inaturalist.org/photos/142029884"
+ },
+ "root_wad": {
+  "photo_id": "137528006",
+  "by": "Jeff Lahr",
+  "license": "CC-BY",
+  "in_yosemite": true,
+  "w": 768,
+  "h": 1024,
+  "page": "https://www.inaturalist.org/photos/137528006"
+ },
+ "fallen_log": {
+  "photo_id": "137533936",
+  "by": "Jeff Lahr",
+  "license": "CC-BY",
+  "in_yosemite": true,
+  "w": 768,
+  "h": 1024,
+  "page": "https://www.inaturalist.org/photos/137533936"
+ }
+}

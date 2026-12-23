@@ -189,7 +189,7 @@ export const sky = () => (ready = ready || unpack());
 export class Dome {
   constructor(data) {
     this.d = data;
-    this.spot = data.spots.valley;
+    this.spot = data.spots.school || data.spots.valley;
     this.ms = Date.now();
     this.az = 180;
     this.alt = 26;
@@ -519,6 +519,29 @@ export class Dome {
       x.closePath();
       x.fill('evenodd');
     });
+    if (this.spot.falls) this.drawFalls(x, n, light);
+  }
+
+  // a waterfall on the wall: the water starts at the skyline, and nearer ground hides its lower part
+  drawFalls(x, n, light) {
+    const [az, lip, hidden] = this.spot.falls,
+      corners = [
+        [-0.22, lip],
+        [0.22, lip],
+        [0.6, hidden],
+        [-0.6, hidden],
+      ].map(([d, alt]) => this.onGround(az + d, alt));
+    if (corners.some(q => !q)) return;
+    const c = [204, 222, 240],
+      fade = x.createLinearGradient(...corners[0], ...corners[3]),
+      a = 0.62 + 0.3 * light + 0.08 * n.moonlight;
+    fade.addColorStop(0, `rgba(${c},${a})`);
+    fade.addColorStop(1, `rgba(${c},${a * 0.35})`);
+    x.fillStyle = fade;
+    x.beginPath();
+    corners.forEach((q, i) => (i ? x.lineTo(...q) : x.moveTo(...q)));
+    x.closePath();
+    x.fill();
   }
 
   // ---------- words
@@ -627,7 +650,9 @@ export class Dome {
         x.moveTo(q[0], q[1] + 3);
         x.lineTo(q[0], q[1] + 15);
         x.stroke();
-        put(name, q[0], q[1] + 31, { align: 'center', color: '#c3d3cf', weight: 500 });
+        // the falls hang below their label point, so their name goes beside them
+        const beside = name === 'Yosemite Falls' && this.spot.falls;
+        put(name, q[0] + (beside ? 9 : 0), q[1] + 31, { align: beside ? 'left' : 'center', color: '#c3d3cf', weight: 500 });
       });
     // where north, east, south and west are, below the skyline
     if (!this.compass) return;

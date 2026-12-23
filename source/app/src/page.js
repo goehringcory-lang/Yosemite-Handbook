@@ -5,6 +5,9 @@ import { get, ALL } from './guide.js';
 import { env, calm } from './kit.js';
 import { A, para, btn } from './tool.js';
 import { FACTS, factsOf } from './facts/index.js';
+import { INTRO } from './facts/intros.js';
+import { species, cardsOf } from './field/cards.js';
+import { sourceOf } from './facts/sources.js';
 import { keepButton } from './kept.js';
 import { QA } from './questions.js';
 import { MYTHS, SAFE } from './myths.js';
@@ -21,6 +24,22 @@ export const section = (p, title, cl, id) => {
   return s;
 };
 
+export function sourceLine(parent, sources) {
+  const s = para(parent, '', 'fsrc');
+  sources.forEach((q, i) => {
+    if (i) s.append('; ');
+    link(s, q);
+  });
+}
+
+// a few paragraphs on what matters most about a page or a whole section
+export function overview(p, o) {
+  if (!o) return;
+  const s = section(p, 'Overview', 'overview', 'overview');
+  o.text.forEach(t => para(s, t));
+  if (o.src) sourceLine(s, o.src.split(' ').map(sourceOf));
+}
+
 // ---------- one fact: the fact in bold, more about it, where it comes from, and a button to keep it
 export function factCard(parent, f, { from } = {}) {
   const a = H('article', { class: 'fact', id: from ? null : f.id }, parent);
@@ -30,11 +49,7 @@ export function factCard(parent, f, { from } = {}) {
   }
   H(from ? 'h3' : 'h4', {}, a, f.text);
   if (f.more) para(a, f.more);
-  const s = para(a, '', 'fsrc');
-  f.sources.forEach((q, i) => {
-    if (i) s.append('; ');
-    link(s, q);
-  });
+  sourceLine(a, f.sources);
   keepButton(a, f.id);
   return a;
 }
@@ -90,7 +105,7 @@ export function scenes(panel, c, at, open) {
 // ---------- everything below the picture
 const about = (list, k, id) => list.filter(q => pageOf(q[k]) === id);
 function facts(p, c) {
-  const L = factsOf(c.id),
+  const L = factsOf(c.id).filter(f => !f.card),
     s = section(p, c.list || `${L.length} facts`, 'facts', 'facts');
   const w = H('div', { class: 'cols' }, s);
   let g = null,
@@ -188,6 +203,8 @@ function neighbors(p, c) {
   if (i < ALL.length - 1) btn(f, 'Next: ' + ALL[i + 1].nav, () => A.go(ALL[i + 1].id), true);
 }
 export function below(p, c) {
+  overview(p, INTRO[c.id]);
+  species(p, c);
   if (FACTS[c.id]) facts(p, c);
   if (c.below) c.below(p, c);
   questions(p, c);
@@ -197,8 +214,11 @@ export function below(p, c) {
   neighbors(p, c);
 }
 export const jumpsFor = c => {
-  const n = factsOf(c.id).length,
+  const n = factsOf(c.id).filter(f => !f.card).length,
+    cards = cardsOf(c.id).length,
     o = [];
+  if (INTRO[c.id]) o.push(['Overview', '#overview']);
+  if (cards) o.push([`${cards} species cards`, '#species']);
   if (n) o.push([`${n} facts`, '#facts']);
   if (c.jumps) o.push(...c.jumps);
   if (about(QA, 5, c.id).length) o.push(['Questions people ask', '#questions']);

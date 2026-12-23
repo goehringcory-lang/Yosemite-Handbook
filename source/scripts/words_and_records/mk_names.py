@@ -2,7 +2,7 @@
 
 import json
 
-P = json.load(open("/root/w/data/d_places.json"))
+P = json.load(open("work/data/d_places.json"))
 I = {}
 for p in P:
     I.setdefault(p[0], p)
@@ -387,7 +387,7 @@ for n, alt, g, t, s in R:
         c = I[n]
     # the longer list has two Tuolumne/Eagle entries etc: first match kept
     out.append([nm, round(c[2] / 1000, 2), round(81 - c[3] / 1000, 2), g, t, s])
-json.dump(out, open("/root/w/data/d_names.json", "w"), ensure_ascii=False, separators=(",", ":"))
+json.dump(out, open("work/data/d_names.json", "w"), ensure_ascii=False, separators=(",", ":"))
 import collections
 
 print(len(out), collections.Counter(o[3] for o in out))

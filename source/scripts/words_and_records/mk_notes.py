@@ -382,6 +382,6 @@ H = [
     [12, 2, 2025, "About 900 acres at Henness Ridge are returned to the Southern Sierra Miwuk Nation.", "first"],
     [12, 19, 1913, "President Wilson signs the Raker Act. Hetch Hetchy will be flooded.", "hetch"],
 ]
-json.dump({"n": N, "h": H}, open("/root/w/data/d_notes.json", "w"), ensure_ascii=False, separators=(",", ":"))
+json.dump({"n": N, "h": H}, open("work/data/d_notes.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(N), len(H))
 print([r[5] for r in N])

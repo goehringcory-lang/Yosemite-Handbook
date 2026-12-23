@@ -201,10 +201,10 @@ async function live() {
     say();
     list();
   };
-  A.select(
+  const stand = A.select(
     'Stand in',
     Object.entries(data.spots).map(([k, s]) => [k, s.name]),
-    'valley',
+    'school',
     k => {
       dome.spot = data.spots[k];
       set();
@@ -236,6 +236,18 @@ async function live() {
       say();
     },
   );
+  // a summer evening from the ball field: the Dipper on its way down into the Falls
+  A.btn('Dipper at the Falls', () => {
+    stand.value = 'school';
+    dome.spot = data.spots.school;
+    away = what = null;
+    dome.lit = ['dipper'];
+    dome.ring = null;
+    setDay(dayOfYear(6, 15));
+    setHour(21 + 2 / 3);
+    g.turn(322, 41, 82);
+    say();
+  });
   A.btn('Lines and names', b => {
     dome.lines = dome.names = !dome.names;
     b.setAttribute('aria-pressed', dome.names);
@@ -251,7 +263,7 @@ async function live() {
   redNow();
   addEventListener('yg-red', redNow);
   A.on(() => removeEventListener('yg-red', redNow));
-  A.slider({
+  const setHour = A.slider({
     k: 'hour',
     label: 'Hour',
     min: 16,
@@ -265,7 +277,7 @@ async function live() {
       set();
     },
   });
-  A.slider({
+  const setDay = A.slider({
     k: 'day',
     label: 'Date',
     min: 1,
@@ -415,7 +427,7 @@ async function tour() {
     i = k;
     const s = TOUR[i],
       [month, day, hour] = s.when;
-    dome.spot = data.spots[s.spot || 'valley'];
+    dome.spot = data.spots[s.spot || 'school'];
     dome.ms = at(YEAR, month, day, hour);
     dome.lit = s.figures;
     dome.show = s.show || [];

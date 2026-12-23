@@ -124,4 +124,4 @@ if __name__ == "__main__":
             i = Image.fromarray(fn(N[y])).resize((178, 232), Image.LANCZOS)
             ImageDraw.Draw(i).text((4, 4), str(y), fill="yellow")
             S.paste(i, ((n % 11) * 180, (n // 11) * 236))
-        S.save(f"/root/w/out/ls_{nm}.jpg", quality=85)
+        S.save(f"work/out/ls_{nm}.jpg", quality=85)

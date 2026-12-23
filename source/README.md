@@ -1,13 +1,13 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 40 MB that needs no internet. Built December 22, 2026.
+Result: `../The_Yosemite_Handbook.html`, one file of about 40 MB that needs no internet. Last updated December 23, 2026.
 Until that evening it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 70 pages in 8 groups of tabs. 1,067 facts on 56 of these pages, each with a link to its source. 89 visitor questions,
-41 lines that need care and 15 that only sound wrong, 30 "what has changed" lines, a timeline of 86 dates, 23 things to
-carry and show, 15 ready programs and 8 learning paths.
+What it holds: 71 pages in 8 groups of tabs. 1,925 facts, each with a link to its source, 817 of them on 364 species cards.
+98 visitor questions, 43 lines that need care and 16 that only sound wrong, 31 "what has changed" lines, a timeline of
+86 dates, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
 ## What the handbook is meant to be
 
@@ -81,10 +81,20 @@ fact and finds it again by them (`app/src/kept.js`), so nothing has to be done.
 
 The other files came with version 2, which is not in this repository.
 
-`scripts/` is a record of how the data was made. Each file starts with what it reads and what it writes. The paths in the
-older ones (`/root/w/...`) belong to the machine that made the guide and have to be changed before a rerun.
+`scripts/` is a record of how the data was made. Each file starts with what it reads and what it writes. `work/` and
+`library/` in those paths stand for folders on the machine that made the guide: point them at your own copies before a rerun.
 
 `facts_v3.md` holds the notes from the research: what each source says, our own calculations, and what we left out and why.
+
+## Where the newer parts are
+
+| Part | Files |
+|---|---|
+| Species cards, and the searchable list on the Key species tab | `app/src/field/` (one file for each group; `cards.js` draws them) |
+| Photos on the cards (none yet) | `data/d_field.json` |
+| Long introductions | `app/src/facts/intros_long.js`, shown through `facts/intros.js` and `facts/overviews.js` |
+| Bear page | `app/src/facts/bear.js` |
+| Trivia quiz | `app/src/trivia*.js`. After a fact is rewritten, run `node scripts/trivia_snapshots.mjs` |
 
 ## Rules built into the data. Please keep them.
 

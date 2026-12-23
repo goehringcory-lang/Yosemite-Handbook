@@ -82,17 +82,26 @@ TOOLS.forEach(c => (by[c.id] = c));
 by.timeline = { ...TIMELINE, ...FACTS.timeline };
 
 export const GR = [
-  ['land', 'Land and sky', 'making rock ice rockfall climate snow rivers air night'.split(' ')],
+  ['land', 'Geology and climate', 'making rock ice rockfall climate snow rivers air'.split(' ')],
   ['life', 'Living park', 'fire forest plants birds mammals small water links'.split(' ')],
   ['key', 'Key species', SPC.map(c => c.id)],
-  ['human', 'Cultural history', 'timeline first battalion grant muir park army club borders hetch mather'.split(' ')],
-  ['parklife', 'Park life', 'rangers roads pictures oldvillage firefall climbing names minds people'.split(' ')],
+  ['astro', 'Astronomy', ['night']],
+  [
+    'human',
+    'Cultural history',
+    (
+      'timeline first battalion grant muir park army club borders hetch mather ' +
+      'rangers roads pictures oldvillage firefall climbing names minds people'
+    ).split(' '),
+  ],
   ['time', 'Time machine', 'sat oldmap lidar line'.split(' ')],
   ['look', 'Look it up', LOOK_IDS],
-  ['prog', 'Programs', ['craft', ...PROGRAM_IDS]],
+  ['prog', 'Program development', ['craft', ...PROGRAM_IDS]],
 ].map(([id, nav, ch]) => ({ id, nav, ch, ...GROUP[id] }));
 GR.forEach(g => g.ch.forEach(id => (by[id].g = g.id)));
 
+// Sections that were joined to another one. An old address still opens the right section.
+export const JOINED = { parklife: 'human' };
 export const ALL = GR.flatMap(g => g.ch.map(id => by[id]));
 export const get = id => by[id];
 // the pages that are about one subject of the park (the tools are not)

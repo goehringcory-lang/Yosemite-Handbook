@@ -5,6 +5,8 @@ import { GR, get } from './guide.js';
 import { env } from './kit.js';
 import { A } from './tool.js';
 import { LIST } from './facts/index.js';
+import { FIELD } from './field/index.js';
+import { slug } from './field/cards.js';
 import { MYTHS, SAFE } from './myths.js';
 import { QA } from './questions.js';
 import { NEWS, PROPS, PROGS, PATHS } from './teach.js';
@@ -63,7 +65,18 @@ function index() {
   );
   NEWS.forEach(n => add('news', 'What has changed', n[2], 'Before: ' + n[1], n[4], 'news', 2));
   D.names.forEach((n, i) => add('name', 'Place name', n[0], n[4], n[5], 'names.1.' + i, 3));
-  LZ('sp').sp.forEach(s => add('species', 'Plant or animal', s.n, s.t, s.s, 'now.' + s.id, 2));
+  // the species cards first, and then the other species of which the guide has a photograph
+  const carded = new Set();
+  for (const [page, field] of Object.entries(FIELD))
+    field.groups.forEach(g =>
+      g.cards.forEach(k => {
+        if (k.s) carded.add(k.s);
+        const to = `${page}.sp-${slug(k.n)}`,
+          more = [k.s, k.why, k.where, g.g].join(' ');
+        add('species', `Species card: ${get(page).nav}`, k.n, k.know || g.g, more, to, 6);
+      }),
+    );
+  LZ('sp').sp.forEach(s => carded.has(s.s) || add('species', 'Plant or animal', s.n, s.t, s.s, 'now.' + s.id, 2));
   D.notes.n.forEach((n, i) => add('note', 'Ranger notebook', `${n[3]} (${n[2]})`, n[4], n[5], 'day.n' + (i + 1), 1));
   PROPS.forEach(q => add('prop', 'Carry and show', q.t, q.do, [q.sees, ...q.need].join(' '), 'props.' + q.id, 1));
   PROGS.forEach(q => add('program', 'Ready-made program', q.t, q.th, q.w || '', 'build.' + q.id, 1));

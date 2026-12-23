@@ -1,5 +1,7 @@
 // Common claims, tested. [claim, verdict, why, say instead, confidence, page]
+import { BEAR_MYTHS } from './facts/bear.js';
 export const MYTHS = [
+  ...BEAR_MYTHS,
   [
     '“The high-country snowpack is holding steady or growing.”',
     'Not in recent decades',
@@ -330,7 +332,9 @@ export const MYTHS = [
   ],
 ];
 // Lines that sound wrong and are fine to say. [claim, why, page]
+import { BEAR_SAFE } from './facts/bear.js';
 export const SAFE = [
+  ...BEAR_SAFE,
   [
     '“Most of the black bears here are brown.”',
     'Black bear is the name of the species. In Yosemite most of them are brown or blond.',

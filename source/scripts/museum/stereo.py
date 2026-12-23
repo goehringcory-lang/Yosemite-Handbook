@@ -131,7 +131,7 @@ for k, (n, oy, L, R) in C.items():
     )
     print({q: len(v) // 1024 for q, v in OUT[k].items() if isinstance(v, str)}, OUT[k]["rng"], OUT[k]["lo"])
     cv2.imwrite(
-        f"/root/w/out/d_{k}.jpg",
+        f"work/out/d_{k}.jpg",
         np.hstack([ri(a), cv2.cvtColor(cv2.resize((n8 * 255).astype("u1"), (W2, H2)), cv2.COLOR_GRAY2BGR)]),
     )
 json.dump(OUT, open("stereo.json", "w"))

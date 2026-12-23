@@ -82,7 +82,7 @@ async def quizzes(page, say):
       await nap(60);
       return [n, end.slice(0, 90), !!document.querySelector('.qz-o')];
     }}"""
-    for address, before in [("names.2", ""), ("muir.4", ""), ("minds.1", ""), ("check", "button.main")]:
+    for address, before in [("names.2", ""), ("muir.4", ""), ("minds.1", ""), ("check", "button.main"), ("trivia", "")]:
         await go(page, address)
         if before:
             await page.evaluate("[...document.querySelectorAll('.quizp button')][0].click()")

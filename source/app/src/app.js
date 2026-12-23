@@ -1,5 +1,5 @@
 // Start the guide, draw the tabs, and open the pages.
-import { ALL, GR, STORY, get } from './guide.js';
+import { ALL, GR, JOINED, STORY, get } from './guide.js';
 import { load, LZ } from './data.js';
 import { Terrain } from './terrain.js';
 import { ST, init } from './stages.js';
@@ -26,6 +26,7 @@ import { FIREFALL_SCENES } from './firefall/scenes.js';
 import { COUNT_SCENES } from './counts/scenes.js';
 import { sheet, factSheet } from './print.js';
 import { name } from './name.json';
+import { reveal } from './field/cards.js';
 
 Object.assign(
   ST,
@@ -150,18 +151,20 @@ const address = (h, push) => {
 // y: the place on the page to return to
 function go(h, { push = true, y = 0 } = {}) {
   h = String(h || '') || 'home';
-  const id = h.split('.')[0],
-    rest = h.slice(id.length + 1),
+  const first = h.split('.')[0],
+    id = JOINED[first] || first,
+    rest = h.slice(first.length + 1),
     c = get(id),
     g = GR.find(q => q.id === id),
     open = c || g || { id: id === 'about' ? 'about' : 'home' },
     same = page && page.id === open.id;
   const fact = c && /^f\d+$/.test(rest),
+    card = c && rest.startsWith('sp-'),
     toTips = rest === 'tips',
     scene = c && c.kind === 'page' ? Math.min(c.s.length, Math.max(1, parseInt(rest) || 1)) - 1 : 0;
   address(open.id + (rest && c ? '.' + rest : ''), push && !same);
   const scrolled = same ? part.panel.scrollTop : 0;
-  if (!(same && (fact || toTips))) {
+  if (!(same && (fact || card || toTips))) {
     page = open;
     at = 0;
     setTabs(open.id);
@@ -187,6 +190,8 @@ function go(h, { push = true, y = 0 } = {}) {
     document.title = (open.nav ? open.nav + ' – ' : '') + name;
     if (!document.querySelector('.hit')) scrollTo(0, y);
   }
+  // a species card, or a fact that stands on one, has to be opened first
+  if (card || (fact && !document.getElementById(h))) reveal(h);
   if (fact && document.getElementById(h)) A.show(document.getElementById(h));
   if (toTips) part.tips.scrollIntoView();
   // a part of the page that has a name, such as numbers.tables

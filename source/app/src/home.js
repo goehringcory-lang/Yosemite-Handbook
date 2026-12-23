@@ -4,10 +4,12 @@ import { GR, get } from './guide.js';
 import { env } from './kit.js';
 import { A, para, btn } from './tool.js';
 import { HOME } from './facts/tools.js';
+import { OVERVIEW } from './facts/overviews.js';
 import { LIST, factNamed } from './facts/index.js';
-import { factCard, glance, section, tips } from './page.js';
+import { factCard, glance, overview, section, tips } from './page.js';
 import { wall } from './wall.js';
 import { name, line } from './name.json';
+import { allSpecies, countCards } from './field/cards.js';
 
 const shuffled = L =>
   L.map(v => [Math.random(), v])
@@ -80,13 +82,21 @@ export function home({ panel, below, band, find }) {
   tips(band, { nav: 'Yosemite', tips: HOME.tips });
 }
 
-// the opening page of a group: a picture for every page in it, then a few facts
+// the opening page of a group: a picture for every page in it, an overview, then a few facts
 export function group(g, { below, band }) {
+  // the Key species tab also holds every species card: say so above the pictures
+  if (g.id === 'key') {
+    const top = H('div', { class: 'bar sp-jump' }, below);
+    const to = () => document.getElementById('species').scrollIntoView();
+    btn(top, `Search all ${countCards()} species cards`, to, true);
+  }
   wall(H('div', { class: 'wallp' }, below), g, A, env.D);
+  overview(below, OVERVIEW[g.id]);
+  if (g.id === 'key') allSpecies(below);
   if (g.top)
     someFacts(below, 'Facts to start with', [
       ...g.top.map(factNamed),
-      ...LIST.filter(f => g.ch.includes(f.page) && !g.top.some(t => factNamed(t) === f)),
+      ...LIST.filter(f => g.ch.includes(f.page) && !f.card && !g.top.some(t => factNamed(t) === f)),
     ]);
   tips(band, { nav: g.nav, tips: g.tips });
 }

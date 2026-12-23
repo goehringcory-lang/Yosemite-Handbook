@@ -50,7 +50,8 @@ const numbers = (f, rows) => {
 
 // every fact on the page, with its sources numbered at the end
 const facts = c => f => {
-  const L = factsOf(c.id),
+  // the facts on the species cards would make the sheet many pages long
+  const L = factsOf(c.id).filter(q => !q.card),
     names = [...new Set(L.flatMap(q => q.sources.map(s => s[0])))];
   para(f, `${name}: fact sheet`, 'ck');
   H('h1', {}, f, c.title || c.nav);

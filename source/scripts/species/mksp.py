@@ -21,8 +21,8 @@ tax, obs, who = D["tax"], D["obs"], D["who"]
 G = json.load(open("G.json"))
 T = {nm: t for g, v in G.items() for n, nm, f, t in v}
 inv = {T[l[1]]: i for i, l in enumerate(L)}
-dem = np.load("/root/w/data/dem40.npy").astype("f4")
-park = np.load("/root/w/data/park.npy").reshape(2025, 1550) > 0
+dem = np.load("work/data/dem40.npy").astype("f4")
+park = np.load("work/data/park.npy").reshape(2025, 1550) > 0
 near = nd.distance_transform_edt(~park) * 40 < 1500
 K = [
     o
@@ -127,22 +127,22 @@ for nm in BL:
     dots[nm] = [x for a in sorted(r) for x in a]
 json.dump(
     dict(sp=out, all=allm.ravel().tolist(), dots=dots),
-    open("/root/w/data/d_sp.json", "w"),
+    open("work/data/d_sp.json", "w"),
     ensure_ascii=False,
     separators=(",", ":"),
 )
 import os
 
-print(len(out), os.path.getsize("/root/w/data/d_sp.json") / 1e6)
+print(len(out), os.path.getsize("work/data/d_sp.json") / 1e6)
 print(allm)
 s = Image.new("RGB", (20 * 96, 13 * 96))
 for k, o in enumerate(out):
     s.paste(
         Image.open(io.BytesIO(base64.b64decode(o["p"].split(",")[1]))).resize((94, 94)), ((k % 20) * 96, (k // 20) * 96)
     )
-s.save("/root/w/out/spall.jpg", quality=82)
+s.save("work/out/spall.jpg", quality=82)
 h = json.load(open("hero.json"))
 q = json.load(open("../si/pics.json"))
 st = json.load(open("../si/stereo.json"))
-json.dump(dict(hero=h, pics=q, stereo=st), open("/root/w/data/d_pics.json", "w"), ensure_ascii=False)
-print(os.path.getsize("/root/w/data/d_pics.json") / 1e6)
+json.dump(dict(hero=h, pics=q, stereo=st), open("work/data/d_pics.json", "w"), ensure_ascii=False)
+print(os.path.getsize("work/data/d_pics.json") / 1e6)

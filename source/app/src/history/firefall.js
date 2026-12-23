@@ -1,5 +1,5 @@
 // The Firefall at night: embers pushed over the edge of Glacier Point.
-// Used by the timeline. The page about the Firefall draws the real view: see firefall/evening.js.
+// Used by the timeline. The drawn show that was on the Firefall page is kept in scripts/firefall/removed_show.
 import { clamp, rng } from '../kit.js';
 
 const STARS = (() => {

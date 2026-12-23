@@ -119,5 +119,5 @@ for nm, fn in (("f", fc), ("n", nc)):
     print(nm, A.shape, len(b), sum(map(len, fr)), [len(f) // 1000 for f in fr])
     out[nm] = {"b": u(b), "d": [u(f) for f in fr]}
     np.save(f"A_{nm}.npy", A)
-json.dump(out, open("/root/w/data/d_sat.json", "w"))
-print(os.path.getsize("/root/w/data/d_sat.json") / 1e6)
+json.dump(out, open("work/data/d_sat.json", "w"))
+print(os.path.getsize("work/data/d_sat.json") / 1e6)

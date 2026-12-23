@@ -10,8 +10,9 @@ export const mixed = n => {
   return o;
 };
 export function quiz(host, Q, o = {}) {
-  let i = 0,
-    got = [];
+  // o.got: how each question went. Pass the same array again to carry on a round that was left half done.
+  let got = o.got || [],
+    i = got.length;
   const box = H('div', { class: 'qz' }, host);
   const dots = () => {
     const d = H(

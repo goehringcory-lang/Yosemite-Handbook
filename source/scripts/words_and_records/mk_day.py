@@ -7,7 +7,7 @@ Readings that NOAA flagged are left out. So are Valley readings that disagree wi
 
 import base64, json, zlib, numpy as np, pandas as pd
 
-R = "/mnt/user-data/uploads/Projects/Yosemite-DaDa/"
+R = "library/"
 Y0, Y1 = 1906, 2026
 NY = Y1 - Y0 + 1
 
@@ -71,10 +71,10 @@ d = pd.DataFrame([l.rstrip("\n").split("\t") for l in ls[2:]], columns=c)
 q = pd.Series(pd.to_numeric(d["9532_00060_00003"], errors="coerce").values, index=pd.to_datetime(d.datetime))
 Q = lay(q, 65535, np.uint16)
 out["q"] = pk(Q.astype("<u2"))
-json.dump(out, open("/root/w/data/d_day.json", "w"), separators=(",", ":"))
+json.dump(out, open("work/data/d_day.json", "w"), separators=(",", ":"))
 import os
 
-print("dropped", dropped, "readings;", os.path.getsize("/root/w/data/d_day.json") // 1024, "KB")
+print("dropped", dropped, "readings;", os.path.getsize("work/data/d_day.json") // 1024, "KB")
 for n in (0, 51, 356):
     print(
         n,

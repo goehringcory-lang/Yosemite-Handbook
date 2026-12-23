@@ -30,11 +30,11 @@ for q in (30, 40, 50):
     if q == 40:
         json.dump(
             {"img": "data:image/webp;base64," + base64.b64encode(b.getvalue()).decode(), "w": W, "h": H},
-            open("/root/w/data/d_old.json", "w"),
+            open("work/data/d_old.json", "w"),
         )
 im = Image.fromarray(M)
 s = Image.new("RGB", (1800, 1100))
 s.paste(im.resize((840, 1098)), (0, 0))
 s.paste(im.crop((300, 850, 1240, 1400)), (850, 0))
 s.paste(im.crop((800, 2350, 1740, 2900)), (850, 550))
-s.save("/root/w/out/old.jpg", quality=85)
+s.save("work/out/old.jpg", quality=85)

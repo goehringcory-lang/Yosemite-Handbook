@@ -70,4 +70,4 @@ if __name__ == "__main__":
             d.text((x0 + 3, y + 60), l[2][18:36], fill=(255, 255, 120))
             for q, p in enumerate(O[l[1]][:7]):
                 s.paste(sq(p[0], n - 2), (x0 + n + q * n, y))
-        s.save(f"/root/w/out/cs{k//N}.jpg", quality=72)
+        s.save(f"work/out/cs{k//N}.jpg", quality=72)

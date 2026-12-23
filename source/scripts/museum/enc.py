@@ -172,6 +172,6 @@ for k, (f, c, n, t, a, d, s) in P.items():
 im = Image.open("img/NPM-0_242263_15919.jpg").convert("RGB")
 w, h = im.size
 print(w, h)
-im.crop((int(w * 0.10), int(h * 0.03), int(w * 0.26), int(h * 0.19))).save("/root/w/out/stamp.jpg")
+im.crop((int(w * 0.10), int(h * 0.03), int(w * 0.26), int(h * 0.19))).save("work/out/stamp.jpg")
 json.dump(O, open("pics.json", "w"))
 print(sum(len(v["u"]) for v in O.values()) / 1e6)

@@ -30,7 +30,7 @@ const DATA = [
     [
       'Stars: places, brightness and distances from the Hipparcos satellite, prepared by the d3-celestial project (Olaf Frohn, BSD license) and the HYG database (David Nash, CC BY-SA 4.0).',
       'Sun, Moon and planets: worked out in this handbook with published formulas, and compared with a professional star program.',
-      'Skylines: worked out from USGS elevation data (AWS Terrain Tiles) for four places, without trees.',
+      'Skylines: worked out from USGS elevation data (AWS Terrain Tiles) for five places, without trees.',
     ],
   ],
   [
@@ -188,7 +188,7 @@ export function about(p, band) {
     'Your theme, the facts that you kept, your notes, the pictures you have opened, your scores, your program and your pack are kept in this browser only. Nothing is sent anywhere. On a shared computer, clear them before you leave.',
   );
   btn(mem, 'Forget everything', b => {
-    ['yg-seen', 'yg-ask', 'yg-news', 'yg-prog', 'yg-told', 'yg-know', 'yg-miss', 'yg-pack', 'yg-kept'].forEach(k =>
+    ['yg-seen', 'yg-ask', 'yg-news', 'yg-prog', 'yg-told', 'yg-know', 'yg-miss', 'yg-pack', 'yg-kept', 'yg-trivia'].forEach(k =>
       A.keep(k, null),
     );
     A.seen.clear();

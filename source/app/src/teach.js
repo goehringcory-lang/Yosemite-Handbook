@@ -60,7 +60,9 @@ export const PATHS = [
 ];
 // ---------- lines that need an update. [year, the old line, the new line, page, source, link]
 const N = 'https://www.nps.gov/yose/';
+import { BEAR_NEWS } from './facts/bear.js';
 export const NEWS = [
+  ...BEAR_NEWS,
   [
     '2026',
     'Nobody may gather plants in this park.',

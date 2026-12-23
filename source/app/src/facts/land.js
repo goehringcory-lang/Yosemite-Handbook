@@ -1,4 +1,4 @@
-// Facts, quick numbers and program tips for "Land and sky".
+// Facts, quick numbers and program tips for "Geology and climate".
 // A fact is [the fact in one short sentence, more about it, keys from sources.js].
 // scenes: plain titles for the pictures. tips: only what this page needs beyond its activity, question and story.
 export const LAND = {

@@ -10,6 +10,7 @@ import { PARK_HISTORY } from './parkhistory.js';
 import { CRAFT } from './craft.js';
 import { VILLAGE } from './village.js';
 import { FIREFALL } from './firefall.js';
+import { FIELD } from '../field/index.js';
 import { sourceOf } from './sources.js';
 
 export const FACTS = {
@@ -25,15 +26,25 @@ export const FACTS = {
   ...VILLAGE,
   ...FIREFALL,
 };
+// The facts on the species cards follow the facts of their page, under the name of the species. They are marked, so
+// that the list of facts on the page can leave them on the cards.
+for (const [page, field] of Object.entries(FIELD)) {
+  const more = field.groups
+    .flatMap(g => g.cards)
+    .filter(k => k.facts.length)
+    .map(k => [k.n, k.facts, true]);
+  FACTS[page] = { ...FACTS[page], facts: [...FACTS[page].facts, ...more] };
+}
 
 // one entry for each fact. id is the page and the number of the fact on it, for example bear.f12
 export const LIST = Object.entries(FACTS).flatMap(([page, c]) => {
   let n = 0;
-  return c.facts.flatMap(([heading, facts]) =>
+  return c.facts.flatMap(([heading, facts, card]) =>
     facts.map(([text, more, keys]) => ({
       id: `${page}.f${++n}`,
       page,
       heading,
+      card,
       text,
       more,
       sources: keys.split(' ').filter(Boolean).map(sourceOf),

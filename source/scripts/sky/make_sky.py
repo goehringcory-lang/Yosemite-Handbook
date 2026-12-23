@@ -1,4 +1,4 @@
-"""Makes data/d_sky.json for the page "Night sky": stars, constellation lines, the Milky Way and four real skylines.
+"""Makes data/d_sky.json for the page "Night sky": stars, constellation lines, the Milky Way and five real skylines.
 
     python3 make_sky.py CATALOG_FOLDER TILE_FOLDER OUT.json
 
@@ -28,6 +28,10 @@ STEP = 0.25  # degrees between two points of a skyline
 
 # name, latitude, longitude, elevation in feet to show, and what stands on the skyline: words -> place in d_places.json
 SPOTS = {
+    # the field beside Yosemite Valley School: from here the Big Dipper goes behind the wall next to Yosemite Falls
+    "school": ("Valley school ball field", 37.748367, -119.591487, {
+        "Yosemite Falls": "Upper Yosemite Falls", "Yosemite Point": "Yosemite Point", "Half Dome": "Half Dome",
+        "Sentinel Rock": "Sentinel Rock", "Eagle Peak": "Eagle Peak"}),
     "valley": ("Yosemite Valley", 37.7436, -119.5962, {
         "Half Dome": "Half Dome", "Glacier Point": "Glacier Point", "Sentinel Rock": "Sentinel Rock",
         "Yosemite Falls": "Yosemite Falls", "North Dome": "North Dome", "Eagle Peak": "Eagle Peak",
@@ -44,6 +48,8 @@ SPOTS = {
         "Wawona Dome": "Wawona Dome", "Wawona Point": "Wawona Point", "Mount Raymond": "Mount Raymond",
         "Devil Peak": "Devil Peak"}),
 }
+# a waterfall that is seen on the wall from a spot: the place in d_places.json where it lands
+FALLS = {"school": "Upper Yosemite Falls"}
 # three layers of land, so that near ground can be drawn darker than far mountains: up to how many meters away
 LAYERS = (2500, 9000, 95000)
 
@@ -110,6 +116,19 @@ def skyline(ground, lat, lon):
                 best[i] = np.maximum(best[i], part.max(axis=1))
             start = end
     return eye - 2, np.maximum(best, -8)
+
+
+def fall(ground, lat, lon, plat, plon):
+    """A fall on the far wall: its direction, the angle of its lip, and the angle below which nearer ground hides it."""
+    eye = float(ground.at(np.array([lat]), np.array([lon]), 14)[0]) + 2
+    north = math.radians(plat - lat)
+    east = math.radians(plon - lon) * math.cos(math.radians(lat))
+    az, foot = math.atan2(east, north), 6371000 * math.hypot(north, east)
+    r = np.arange(60, 2500, 9)
+    la = lat + np.degrees(r * math.cos(az) / 6371000)
+    lo = lon + np.degrees(r * math.sin(az) / 6371000 / math.cos(math.radians(lat)))
+    angle = np.degrees(np.arctan2(ground.at(la, lo, 14) - eye - r * r / (2 * EARTH), r))
+    return [round(math.degrees(az) % 360, 2), round(float(angle.max()), 2), round(float(angle[r < foot - 100].max()), 2)]
 
 
 def packed(numbers, kind):
@@ -200,31 +219,42 @@ def filled(ring, size):
     return shape
 
 
+def spot(ground, places, key):
+    """One viewpoint: its skyline, the names on it and, where there is one, the waterfall on the wall."""
+    name, lat, lon, marks = SPOTS[key]
+    to_degrees = Transformer.from_crs(32611, 4326, always_xy=True)
+
+    def where(place):
+        _, _, x, y = places[place]
+        plon, plat = to_degrees.transform(x + 242500, y + 4150000)
+        return plat, plon
+
+    height, layers = skyline(ground, lat, lon)
+    whole = layers.max(axis=0)
+    labels = []
+    for words, place in marks.items():
+        plat, plon = where(place)
+        az = math.degrees(math.atan2(math.radians(plon - lon) * math.cos(math.radians(lat)), math.radians(plat - lat))) % 360
+        # the top of the mountain is the highest point of the skyline close to that direction
+        near = [int(round(az / STEP) + k) % len(whole) for k in range(-10, 11)]
+        top = max(near, key=lambda i: whole[i] - abs((i * STEP - az + 180) % 360 - 180) * 0.35)
+        labels.append([words, round(top * STEP, 1), round(float(whole[top]), 1)])
+    out = {
+        "name": name, "lat": lat, "lon": lon, "feet": round(height * 3.28084),
+        "layers": [packed(np.round(l * 100), "<i2") for l in layers], "marks": labels,
+    }
+    if key in FALLS:
+        out["falls"] = fall(ground, lat, lon, *where(FALLS[key]))
+    print(name, round(height * 3.28084), "feet; open sky", round(float(100 * (1 - np.sin(np.radians(np.maximum(whole, 0))).mean())), 1), "%")
+    for l in labels + ([["falls", *out["falls"]]] if "falls" in out else []):
+        print("  ", l)
+    return out
+
+
 def main(catalogs, tiles, out):
     ground = Ground(tiles)
     places = {p[0]: p for p in json.load(open(os.path.join(os.path.dirname(out) or ".", "d_places.json"), encoding="utf8"))}
-    to_utm = Transformer.from_crs(4326, 32611, always_xy=True)
-    to_degrees = Transformer.from_crs(32611, 4326, always_xy=True)
-    spots = {}
-    for key, (name, lat, lon, marks) in SPOTS.items():
-        height, layers = skyline(ground, lat, lon)
-        whole = layers.max(axis=0)
-        labels = []
-        for words, place in marks.items():
-            _, _, x, y = places[place]
-            plon, plat = to_degrees.transform(x + 242500, y + 4150000)
-            az = math.degrees(math.atan2(math.radians(plon - lon) * math.cos(math.radians(lat)), math.radians(plat - lat))) % 360
-            # the top of the mountain is the highest point of the skyline close to that direction
-            near = [int(round(az / STEP) + k) % len(whole) for k in range(-10, 11)]
-            top = max(near, key=lambda i: whole[i] - abs((i * STEP - az + 180) % 360 - 180) * 0.35)
-            labels.append([words, round(top * STEP, 1), round(float(whole[top]), 1)])
-        spots[key] = {
-            "name": name, "lat": lat, "lon": lon, "feet": round(height * 3.28084),
-            "layers": [packed(np.round(l * 100), "<i2") for l in layers], "marks": labels,
-        }
-        print(name, round(height * 3.28084), "feet; open sky", round(float(100 * (1 - np.sin(np.radians(np.maximum(whole, 0))).mean())), 1), "%")
-        for l in labels:
-            print("  ", l)
+    spots = {key: spot(ground, places, key) for key in SPOTS}
     data = {"stars": stars(catalogs), "figures": figures(catalogs), "mw": milky_way(catalogs), "spots": spots, "step": STEP}
     with open(out, "w", encoding="utf8") as f:
         json.dump(data, f, separators=(",", ":"), ensure_ascii=False)

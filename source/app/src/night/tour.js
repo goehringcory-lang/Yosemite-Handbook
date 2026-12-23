@@ -1,7 +1,7 @@
 // What to find in the sky, season by season.
 //
 // when      month (0 is January), day and hour of the view
-// spot      where it is seen from; the Valley if nothing is said
+// spot      where it is seen from; the school ball field in the Valley if nothing is said
 // figures   constellations that are drawn in gold
 // show      stars that carry their names
 // at        right ascension and declination of the thing itself
@@ -122,6 +122,19 @@ export const TOUR = [
     find: 'High in the south, look for a question mark that is written backward. The bright star at its foot is Regulus, the heart of the Lion.',
     p: 'Regulus turns once in 16 hours. The Sun takes almost a month. It spins so fast that it is flattened like a pumpkin.',
     far: 79,
+  },
+  {
+    ...summer,
+    when: [6, 15, 21 + 2 / 3],
+    figures: ['dipper'],
+    show: ['Dubhe', 'Merak'],
+    at: [183.86, 57.03],
+    ring: 0,
+    wide: 80,
+    shift: 6,
+    t: 'Dipper at the Falls',
+    find: 'Stand on the school ball field and face Yosemite Falls. High above the rim, just left of the Falls, the Big Dipper is sliding down.',
+    p: 'On July 15 the two stars at the front of the bowl go behind the wall at about 9:55 and 10:20, and the tip of the handle follows around midnight. Every night this happens about four minutes earlier: by mid-August it is two hours sooner.',
   },
   {
     ...summer,

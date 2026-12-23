@@ -5,7 +5,7 @@ out: data/d_papers.json, rows of [subject, authors, year, title, journal, link, 
 
 import json, os, re
 
-D = "/root/w/data/"
+D = "work/data/"
 if not os.path.exists(D + "d_papers_v1.json"):
     os.rename(D + "d_papers.json", D + "d_papers_v1.json")
 P = [list(map(str, q)) for q in json.load(open(D + "d_papers_v1.json"))]
@@ -20,7 +20,8 @@ FIX = {
     172: {N: "One meadow population of frogs, marked and followed for years"},
     184: {N: "Frogs marked and followed at two Yosemite sites, 2004 to 2008"},
     178: {N: "Breeding and loss of eggs in Yosemite toads, 1996 to 2001"},
-    199: {N: "A new species of pseudoscorpion from caves in Yosemite Valley"},
+    # no link: the paper names the caves
+    199: {U: "", N: "A new species of pseudoscorpion from caves in Yosemite Valley"},
     281: {A: "Drexler, J.Z.; Fuller, C.C.; Orlando, J.; Moore, P.E.", Y: "2015"},
     285: {A: "van Wagtendonk, J.W.; Root, R.R."},
     255: {A: "van Wagtendonk, J.W."},

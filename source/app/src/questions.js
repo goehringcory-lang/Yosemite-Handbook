@@ -11,7 +11,9 @@ export const SUBJ = {
   sky: 'Stars and night',
   visit: 'Being here',
 };
+import { BEAR_QA } from './facts/bear.js';
 export const QA = [
+  ...BEAR_QA,
   [
     'What happened to the other half of Half Dome?',
     'There never was another half. More than half of the dome is still standing there. The flat face follows a crack that was already in the rock. Ice and falling rock pulled pieces off along that crack, and rockfall is still doing it.',
@@ -219,7 +221,7 @@ export const QA = [
     'What will you do with the evening if the glow does not come?',
     'The bank of the river between Cathedral Beach and Sentinel Beach is closed then, and so is the river. The fall needs water and a clear sky. Even a little haze can spoil it.',
     'water',
-    'firefall.3',
+    'firefall.2',
     'NPS, Horsetail Fall',
     N + 'planyourvisit/horsetailfall.htm',
   ],
@@ -229,7 +231,7 @@ export const QA = [
     'Would you have stopped it? Who would have been angry with you?',
     'The park had 5,414 visits in 1906 and more than two million in 1967. The last Firefall was on a Thursday in January 1968, and about 50 people saw it.',
     'people',
-    'firefall.2',
+    'firefall.1',
     'NPS, Greene 1987, and the Yosemite Sentinel, 1968',
     '',
   ],

@@ -6,6 +6,7 @@ import { TOOL } from './facts/tools.js';
 import { LIST } from './facts/index.js';
 import { LS2, TOOLS2 } from './learn2.js';
 import { LS3, TOOLS3 } from './build.js';
+import { TRIVIA_SCENES, TRIVIA_TOOL } from './trivia.js';
 import { dayScene, daySide } from './day.js';
 import { askPage, askPractice, checkPage, checkPractice, factsPage, newsPage, newsPractice } from './lookup.js';
 import { keptPage } from './kept.js';
@@ -104,7 +105,7 @@ function papersBelow(p) {
   run();
 }
 
-export const LS = { ...LS2, ...LS3, ...NUMBERS, day: dayScene, papers: papersScene };
+export const LS = { ...LS2, ...LS3, ...TRIVIA_SCENES, ...NUMBERS, day: dayScene, papers: papersScene };
 
 // kind: 'page' has a picture with facts or tables below it, 'wide' uses the whole width,
 // 'tool' grows as long as it needs beside its panel, 'fixed' keeps the picture in view
@@ -254,6 +255,7 @@ const PROGRAMS = [
   ...TOOLS3.map(t => ({ ...t, kind: 'tool' })),
   from2('props', { short: 'Twenty-three small demonstrations that fit in a daypack.' }),
   from2('eye', { short: 'A picture quiz on 260 plants and animals.' }),
+  TRIVIA_TOOL,
   from2('paths', { short: 'Eight routes through this handbook, for different jobs and seasons.' }),
 ];
 export const TOOLS = [...LOOK, ...PROGRAMS].map(t => ({ ...t, what: TOOL[t.id].what, tips: TOOL[t.id].tips }));

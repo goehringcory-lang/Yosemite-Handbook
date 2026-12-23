@@ -8,12 +8,6 @@ export const FIREFALL_PAGE = {
   short: 'A bonfire pushed off Glacier Point for almost a hundred years, and the waterfall that glows in February.',
   s: [
     {
-      k: 'firefall_evening',
-      t: 'One evening at Glacier Point',
-      b: ['890 feet', 'of falling coals'],
-      p: 'Press “Play” and wait for nine o’clock. Or pull the slider. With “From the side” you see the same evening with rulers.',
-    },
-    {
       k: 'firefall_years',
       t: '96 years, and who came to see it',
       b: ['413 times', 'as many visits in 1967 as in 1906'],

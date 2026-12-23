@@ -5,18 +5,18 @@ export const NIGHT_PAGE = {
   id: 'night',
   nav: 'Night sky',
   name: 'The night sky',
-  short: 'The sky for any night and hour, over the real skyline of four places.',
+  short: 'The sky for any night and hour, over the real skyline of five places.',
   s: [
     {
       k: 'sky_live',
       t: 'The sky over Yosemite, on any night',
-      b: ['4 places', 'and every hour of the year'],
+      b: ['5 places', 'and every hour of the year'],
       p: 'Choose a place, a date and an hour. Drag the sky to turn around, and tap a star to see how old its light is. “Find” turns you toward something. For use outdoors, press “Red light”: it stays on in the whole handbook until you turn it off.',
     },
     {
       k: 'sky_tour',
       t: 'What to look for in each season',
-      b: ['17 things', 'that you can find with your own eyes'],
+      b: ['18 things', 'that you can find with your own eyes'],
       p: 'Go through the seasons one step at a time. A ring shows where to look, and the text says how to get there from something easy.',
     },
     {

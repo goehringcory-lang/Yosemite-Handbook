@@ -6,7 +6,6 @@ import { credit } from './meet.js';
 import { pictureOf, creditOf, miniature } from './history/visuals.js';
 import { Dome, sky } from './night/dome.js';
 import { at } from './night/ephemeris.js';
-import { drawEvening, ready } from './firefall/evening.js';
 // where each tile finds its picture: a file and a key, or a piece of a map in kilometers [x0,z0,x1,z1]
 const PIC = {
   making: ['form', 'still'],
@@ -22,7 +21,6 @@ const PIC = {
   water: ['hero', 'frog'],
   pictures: ['pics', 'union'],
   oldvillage: ['hist', 'w_hotel'],
-  firefall: ['evening', 70],
   roads: ['hist', 'r_wawona'],
   army: ['stereo', 'cav'],
   names: ['old', '', [24, 45, 40, 56.5]],
@@ -116,12 +114,6 @@ export function art(b, id, c, D) {
       dome.lines = dome.names = dome.marks = dome.compass = false;
       dome.draw(cv.getContext('2d'), 1400, 420);
     });
-    return;
-  }
-  // the Firefall, at one second of the show
-  if (f === 'evening') {
-    const cv = H('canvas', { width: 800, height: 520, 'aria-hidden': 'true' }, b);
-    ready.then(() => drawEvening(cv.getContext('2d'), 800, 520, { t: k, near: true, talk: false }));
     return;
   }
   // the borders of two years on the relief map

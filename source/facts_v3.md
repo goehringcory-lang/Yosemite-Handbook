@@ -209,7 +209,7 @@ NPS ecorestoration https://www.nps.gov/yose/learn/nature/ecorestoration.htm : Ac
 
 ## The Old Village
 - Map: "Map of Yosemite Village", May 1, 1920, in Ansel F. Hall, Guide to Yosemite (public domain). It is a sketch. We fitted its Main Street to today's map at the chapel, the south end of Sentinel Bridge and the south end of the footbridge. Houses are good to about 60 ft.
-- Dates and sizes: L. C. Greene 1987 (Yosemite: the Park and its Resources), C. P. Russell 1947, Yosemite Nature Notes. New village dedicated November 1924. The last shop building of the old one came down in 1963. Several documents and web pages say that the village was gone in 1926: only the post office, the offices and the studios had moved by then.
+- Dates and sizes: L. C. Greene 1987 (Yosemite: the Park and its Resources), C. P. Russell 1947, Yosemite Nature Notes. New village dedicated November 1924. The last shop building of the old one came down in 1963. Several web pages say that the village was gone in 1926: only the post office, the offices and the studios had moved by then.
 - We do not say that the Old Village stood on a Native village site, and we map none.
 
 ## The Firefall
@@ -237,3 +237,4 @@ What public sources say where they differ:
 - Knapp, Stern, Powell and others watched 376 ranger programs in 24 national parks. Average length 48 minutes, average group 17.
 - Waiting time after a question: Mary Budd Rowe. From three seconds on, answers are longer and more people answer.
 - The 13 themes of the park: Long-Range Interpretive Plan 2012. One line that names a partner organization is left out.
+- Methods from naturalist handbooks are in our own words. Nothing about bookings, meeting points, staff or prices was used.

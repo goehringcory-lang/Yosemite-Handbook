@@ -2158,6 +2158,28 @@ details ul {
   font-style: italic;
   color: var(--mut);
 }
+.qz-r .fact {
+  margin: 4px 0 12px;
+}
+.qz-r .fact h3 {
+  font-size: 18.5px;
+  margin: 0 0 2px;
+}
+.qz-r .fact p {
+  font-size: 17px;
+  margin: 0 0 4px;
+}
+.qz-r .fact .fsrc {
+  font-size: 15px;
+}
+.tv-miss {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  font-size: 18.5px;
+}
+.tv-miss p {
+  margin: 0;
+}
 .duo .t .sci {
   margin-bottom: 8px;
 }
