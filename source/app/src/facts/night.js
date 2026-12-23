@@ -12,6 +12,7 @@ export const NIGHT = {
       ['5½ and 11¼ hours', 'of true darkness on the shortest and the longest night'],
     ],
     scenes: [
+      'The park among the city lights',
       'The sky over Yosemite, on any night',
       'What to look for in each season',
       'When it is truly dark',

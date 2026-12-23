@@ -519,7 +519,7 @@ Yosemite has wet winters and very dry summers. People have read a thermometer in
 
 ### What has changed
 
-- **The Valley has about 65 fewer freezing nights a year than it did a century ago.** The average was 164 a year from 1907 to 1936, and 99 a year from 1996 to 2025. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **The Valley has about 55 fewer freezing nights a year than it did a century ago.** The average was about 164 a year from 1907 to 1936, and about 108 a year from 1996 to 2025, by our own count of the daily readings. The count allows for days without a reading. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
 - **Hot days have not changed in the same way.** Over those same years, the number of days at 90 °F or more stayed close to 45. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
 - **At Hetch Hetchy the nights have warmed about 0.8 °F every ten years since 1950.** Afternoons hardly changed until about 1990. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
 - **The whole park warmed at a rate of 3.4 °F a century from 1950 to 2010.** Measured from 1895 to 2016, the rate is 1.6 °F a century. The warming has speeded up. ([NPS: Climate change](https://www.nps.gov/yose/learn/nature/climate-change.htm))

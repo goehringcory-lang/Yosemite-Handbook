@@ -10,6 +10,38 @@
 :root[data-theme="dark"] {
   --band: #12373a;
 }
+/* the stage: dark in both themes, so that the picture glows and the page around it is easy to read */
+#stage[data-theme="dark"] {
+  --panel: #0a1214;
+  --bg: #0a1214;
+  --ink: #edf4f1;
+  --mut: #a3b5b2;
+  --line: #26373a;
+  --sky: #0d1a20;
+  --c1: #57a9e2;
+  --c2: #e2943a;
+  --c3: #a88ee0;
+  --c4: #4cb487;
+  --hi: #8fd0cb;
+  --hit: #0a1214;
+  --soft: #18282b;
+  --glass: rgba(10, 18, 20, 0.86);
+  color: var(--ink);
+  color-scheme: dark;
+}
+:root.red #stage[data-theme="dark"] {
+  --bg: #100000;
+  --panel: #180606;
+  --ink: #fff;
+  --mut: #e0c0c0;
+  --line: #703838;
+  --sky: #180606;
+  --hi: #ff8a78;
+  --hit: #000;
+  --soft: #4a1c1c;
+  --c2: #ff8a50;
+  --glass: rgba(24, 6, 6, 0.94);
+}
 html {
   scroll-padding-top: calc(var(--hh) + 18px);
 }
@@ -136,30 +168,216 @@ header {
   );
 }
 
-/* ---------- the top of the page: words on the left, the picture on the right */
-#lead {
+/* ---------- the top of the page: a picture as wide as the window. The words about it come below */
+.k-wide:not(.k-hero) > #lead {
+  display: none;
+}
+#stage {
+  --peek: 46px; /* the first words below show that there is more */
+  position: relative;
+  min-height: calc(100dvh - var(--hh) - var(--peek));
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  /* The picture fills the window, but it is never lower than this. In a low window, or with many controls under the
+     picture, the page gets longer instead. A.room() asks for more */
+  grid-template-rows: auto minmax(var(--least, 384px), 1fr) auto;
+  min-width: 0;
+  background: var(--panel);
+  scroll-margin-top: -18px; /* the page already keeps 18 px below the tabs */
+}
+#bar {
+  display: flex;
+  align-items: center;
+  gap: 8px 26px;
+  padding: 9px 20px;
+  min-width: 0;
+}
+#bar:empty {
+  display: none;
+}
+#bar h1 {
+  margin: 0;
+  font-size: 27px;
+  flex: none;
+  max-width: 44%;
+}
+.picks {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  flex: 1 1 0;
+  min-width: 0;
+  position: relative;
+  padding: 3px; /* room for the ring around a button that has the focus */
+}
+.picks.tight button:not([aria-pressed="true"]) {
+  max-width: 270px;
+}
+.picks button {
+  flex: none;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  background: none;
+  color: var(--mut);
+  font: 600 16px/1.2 var(--disp);
+  padding: 7px 15px 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.picks button:hover {
+  color: var(--ink);
+  border-color: var(--mut);
+}
+.picks [aria-pressed="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--panel);
+}
+/* the name of the handbook, or of a section, over its large picture */
+#bar:has(.over) {
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  top: 0;
+  padding: 26px 34px;
+  max-width: min(640px, 62%);
+  pointer-events: none;
+  text-shadow: 0 1px 14px var(--panel), 0 0 40px var(--panel);
+}
+#bar:has(.over)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -90px -110px -80px -90px;
+  background: radial-gradient(closest-side, rgba(6, 13, 16, 0.62), rgba(6, 13, 16, 0.4) 55%, transparent);
+}
+/* what the picture shows right now steps aside for the name */
+#bar:has(.over) ~ #view:not(:has(.under-map)) #read {
+  left: auto;
+  right: 14px;
+  top: 58px;
+  max-width: min(400px, 34%);
+  background: none;
+  text-align: right;
+  text-shadow: 0 0 10px var(--panel), 0 0 3px var(--panel);
+}
+#bar:has(.over) ~ #view:not(:has(.under-map)) #read strong {
+  font-size: 24px;
+}
+#bar .bigfind {
+  pointer-events: auto;
+  width: min(430px, 100%);
+  margin: 18px 0 0;
+  background: var(--glass);
+  border: 1px solid var(--mut);
+  color: var(--ink);
+}
+#bar .hero {
+  font-size: clamp(40px, 5vw, 76px);
+  line-height: 0.98;
+  max-width: none;
+}
+#bar .under {
+  font-size: clamp(18px, 1.6vw, 24px);
+  margin: 10px 0 0;
+}
+#bar {
+  grid-row: 1;
+}
+#view {
+  grid-row: 2;
+}
+#bar:empty ~ #view,
+#bar:has(.over) ~ #view {
+  grid-row: 1 / 3;
+}
+#dock {
+  grid-row: 3;
+}
+.down {
+  display: block;
+  width: 100%;
+  height: var(--peek, 46px);
+  border: 0;
+  background: none;
+  color: var(--hi);
+  font: 600 17px/1 var(--disp);
+}
+.down::after {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-left: 12px;
+  border: solid currentColor;
+  border-width: 0 2.5px 2.5px 0;
+  transform: translateY(-3px) rotate(45deg);
+}
+.down:hover {
+  text-decoration: underline;
+}
+.k-page #panel,
+.k-home #panel {
+  max-width: 1640px;
+  margin: 0 auto;
+  padding: 0 var(--side) 34px;
+}
+.shown {
+  display: grid;
+  grid-template-columns: minmax(220px, 3fr) 8fr;
+  gap: 8px 44px;
+  align-items: start;
+  padding: 14px 0 26px;
+}
+.shown h2 {
+  font: 650 23px/1.2 var(--disp);
+  margin: 2px 0 6px;
+}
+.shown p {
+  margin: 0;
+  max-width: 78ch;
+  text-wrap: pretty;
+}
+.shown .big strong {
+  font-size: 40px;
+}
+.k-page .ptop {
+  border-top: 1px solid var(--line);
+  padding-top: 26px;
+}
+.k-page .ptop .lede,
+.k-home .ptop .lede {
+  font-size: 21px;
+  max-width: 74ch;
+}
+.k-page .glance,
+.k-home .glance {
+  grid-template-columns: repeat(auto-fit, minmax(178px, 1fr));
+  gap: 20px 30px;
+  margin-top: 24px;
+}
+.k-home .ptop {
+  padding-top: 14px;
+}
+.k-home .glance {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+/* a tool keeps its words on the left */
+.k-tool #lead {
   display: grid;
   grid-template-columns: minmax(380px, 450px) minmax(0, 1fr);
   align-items: start;
 }
-.k-wide > #lead {
-  display: none;
-}
-#panel {
+.k-tool #panel {
   padding: 24px 28px 34px;
   min-width: 0;
+  grid-area: 1 / 1;
 }
-#stage {
-  position: sticky;
-  top: var(--hh);
-  height: calc(100dvh - var(--hh));
-  min-height: 440px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: minmax(0, 1fr) auto;
-  min-width: 0;
+.k-tool #stage {
+  grid-area: 1 / 2;
   border-left: 1px solid var(--line);
-  scroll-margin-top: -18px; /* the page already keeps 18 px below the tabs */
 }
 main h1 {
   font: 700 34px/1.08 var(--disp);
@@ -228,6 +446,13 @@ main h1.hero {
 }
 .jump .btn {
   padding: 5px 11px;
+}
+.side h2 {
+  font: 650 20px/1.25 var(--disp);
+  margin: 0 0 8px;
+}
+.big strong {
+  font-size: 40px;
 }
 .pscn {
   margin-top: 26px;
@@ -356,6 +581,9 @@ main h1.hero {
   padding: 12px 24px 18px;
   min-height: 0;
   max-width: 100ch;
+}
+.k-tool #leg:not(:empty) {
+  padding: 10px 24px 0;
 }
 .k-tool #bigbtn {
   display: none;
@@ -594,8 +822,14 @@ main h1.hero {
   grid-column: span 2;
 }
 @media (min-width: 1260px) and (max-width: 1540px) {
-  .wall .wide3 {
+  .wall .wide3,
+  .wall.of-land > :first-child {
     grid-column: span 3;
+  }
+  /* wide tiles fill the last row */
+  .wall.of-land > :nth-last-child(-n + 2),
+  .wall.of-seq > :first-child {
+    grid-column: span 2;
   }
 }
 .overview > p:not(.fsrc) {
@@ -1109,7 +1343,7 @@ blockquote.tip-b small {
 @media (max-width: 900px) {
   #stage:has(.film:not([hidden])) {
     height: auto;
-    grid-template-rows: clamp(300px, 48dvh, 460px) auto;
+    grid-template-rows: auto clamp(300px, 48dvh, 460px) auto;
   }
   .filmt {
     padding-right: 0;
@@ -1391,7 +1625,7 @@ blockquote.tip-b small {
 @media (max-width: 900px) {
   /* tall trees need a tall picture */
   #stage:has(.climb:not([hidden])) {
-    grid-template-rows: clamp(380px, 57dvh, 560px) auto;
+    grid-template-rows: auto clamp(380px, 57dvh, 560px) auto;
   }
 }
 .climb .filmplay {
@@ -1463,11 +1697,6 @@ blockquote.tip-b small {
   box-shadow: none;
   filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.6));
   background: var(--mark);
-}
-@media (max-width: 1100px) {
-  .zoned .ribs b {
-    font-size: 14px;
-  }
 }
 @media (max-width: 700px) {
   .zoned input {
@@ -1732,6 +1961,15 @@ blockquote.tip-b small {
 .bigp #lead {
   display: block;
 }
+.bigp #bar {
+  display: none;
+}
+.bigp #view {
+  grid-row: 1;
+}
+.bigp #dock {
+  grid-row: 2;
+}
 .bigp #stage {
   position: fixed;
   inset: 0;
@@ -1779,8 +2017,30 @@ blockquote.tip-b small {
     padding-inline: 5px;
   }
 }
-/* and below a laptop's width give the tabs a row of their own */
-@media (max-width: 1365px) and (min-width: 901px) {
+/* a small laptop: the name of the handbook on two lines leaves room for all the tabs */
+@media (max-width: 1365px) and (min-width: 1256px) {
+  .top {
+    padding-block: 5px;
+  }
+  .top .brand {
+    font-size: 16px;
+    line-height: 1.05;
+    text-align: left;
+    white-space: normal;
+    width: min-content;
+    min-width: 6.4em;
+    padding: 0;
+  }
+  #grp button {
+    padding-inline: 4px;
+    font-size: 15px;
+  }
+  .util button {
+    padding-inline: 5px;
+  }
+}
+/* and below that the tabs get a row of their own */
+@media (max-width: 1255px) and (min-width: 901px) {
   .top {
     flex-wrap: wrap;
     row-gap: 2px;
@@ -1801,10 +2061,10 @@ blockquote.tip-b small {
   #grp button {
     padding-inline: 5px;
   }
-  #lead {
+  .k-tool #lead {
     grid-template-columns: 360px minmax(0, 1fr);
   }
-  #panel {
+  .k-tool #panel {
     padding-inline: 22px;
   }
 }
@@ -1827,39 +2087,68 @@ blockquote.tip-b small {
   .util button {
     padding-inline: 8px;
   }
-  /* name and quick numbers, then the picture, then the list of pictures */
-  #lead {
+  /* on a phone too the picture comes first, and its words after it */
+  #stage {
+    height: auto;
+    min-height: max(440px, calc(100dvh - var(--hh) - 46px));
+    grid-template-rows: auto minmax(var(--pic, 340px), 1fr) auto; /* long controls make the box taller and leave the picture alone */
+  }
+  #bar {
+    display: block;
+    padding: 9px var(--side) 8px;
+  }
+  #bar h1 {
+    font-size: 23px;
+    max-width: none;
+  }
+  .picks {
+    margin: 6px calc(-1 * var(--side)) 0;
+    padding-inline: var(--side);
+  }
+  #bar:has(.over) {
+    padding: 16px var(--side);
+    max-width: 100%;
+  }
+  #bar:has(.over)::before {
+    right: 0; /* or the page would be wider than the screen */
+  }
+  #map .nogl {
+    inset: 0;
+    max-width: none;
+    padding: 128px var(--side) 0;
+    font-size: 17px;
+  }
+  #bar:has(.over) ~ #view #map .nogl {
+    padding: 226px var(--side) 0;
+  }
+  #bar .hero {
+    font-size: 36px;
+  }
+  .shown {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #bar:has(.over) ~ #view:not(:has(.under-map)) #read {
+    display: none;
+  }
+  .k-page .glance,
+  .k-home .glance {
+    grid-template-columns: 1fr 1fr;
+  }
+  .k-page .ptop .lede,
+  .k-home .ptop .lede {
+    font-size: 18.5px;
+  }
+  /* the words of a tool, then the tool */
+  .k-tool #lead {
     display: flex;
     flex-direction: column;
     align-items: stretch;
   }
-  #panel {
-    padding: 0;
-    display: contents;
-  }
-  .ptop {
-    order: 1;
-    padding: 18px var(--side) 18px;
-  }
-  .side {
-    order: 1;
-    margin: 0;
-    padding: 0 var(--side) 18px;
-  }
-  #stage {
-    order: 2;
-    position: relative;
-    top: 0;
-    height: auto;
-    min-height: max(420px, 66dvh);
-    grid-template-rows: minmax(var(--pic, 340px), 1fr) auto; /* long controls make the box taller and leave the picture alone */
-    border: solid var(--line);
-    border-width: 1px 0;
-  }
-  .pscn {
-    order: 3;
-    margin: 0;
-    padding: 20px var(--side) 26px;
+  .k-tool #panel {
+    order: -1;
+    padding: 18px var(--side);
+    position: static;
+    max-height: none;
   }
   .k-tool #stage {
     height: auto;
@@ -2907,6 +3196,9 @@ figcaption small {
   line-height: 1.35;
   color: var(--mut);
 }
+.duo .al-t .btn + p {
+  margin-top: 16px;
+}
 .duo .al-t .al-cr {
   margin-top: 16px;
   font-size: 15px;
@@ -3057,7 +3349,7 @@ figcaption small {
   font: 600 clamp(19px, 2vw, 26px)/1.3 var(--disp);
   text-wrap: pretty;
 }
-.io {
+.duo > .io {
   overflow: auto;
   padding: 10px 18px;
 }
@@ -3187,14 +3479,24 @@ figcaption small {
   .law-p h3 {
     font-size: 20px;
   }
+  /* the whole table is open. What happened to the chosen place stays at the lower edge of the screen */
   .duo:has(> .io) {
     grid-template-columns: 1fr;
-    grid-template-rows: minmax(0, 1.9fr) minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    overflow: visible !important;
   }
-  #stage:has(#pane > .io) {
-    height: max(520px, calc(100dvh - var(--hh) - 4px));
+  .duo > .io + .t {
+    position: sticky;
+    bottom: 0;
+    padding: 12px 16px 14px;
+    background: var(--panel);
+    border-top: 1px solid var(--line);
   }
-  .io {
+  .duo > .io + .t h4,
+  .duo > .io + .t h4 + p {
+    display: none; /* every cell says what it means */
+  }
+  .duo > .io {
     padding: 6px 8px;
   }
   .io table {
@@ -3259,12 +3561,12 @@ figcaption small {
   #stage:has(> #view > .nightsky),
   #stage:has(> #view > .sunwalk) {
     height: auto;
-    grid-template-rows: clamp(330px, 54dvh, 520px) auto;
+    grid-template-rows: auto clamp(330px, 54dvh, 520px) auto;
   }
   #stage:has(> #view > .darkyear),
   #stage:has(> #view > .oldlight) {
     height: auto;
-    grid-template-rows: clamp(400px, 64dvh, 600px) auto;
+    grid-template-rows: auto clamp(400px, 64dvh, 600px) auto;
   }
 }
 /* red light: everything on the screen loses its green and its blue */
@@ -3417,11 +3719,11 @@ figcaption small {
 @media (max-width: 900px) {
   #stage:has(> #view > .shape) {
     height: auto;
-    grid-template-rows: clamp(420px, 66dvh, 600px) auto;
+    grid-template-rows: auto clamp(420px, 66dvh, 600px) auto;
   }
   #stage:has(> #view > .asking) {
     height: auto;
-    grid-template-rows: clamp(440px, 70dvh, 620px) auto;
+    grid-template-rows: auto clamp(440px, 70dvh, 620px) auto;
   }
   /* on a phone the controls stand between the meadow and the four checks */
   #stage:has(> #view .stand) {
@@ -4287,7 +4589,7 @@ figcaption small {
   --g-tuft: #6d8f3e;
   --g-spot: #fbfcfb;
 }
-:root[data-theme='dark'] .eco.ground {
+[data-theme='dark'] .eco.ground {
   --g-sky: #182a33;
   --g-far: #3b525a;
   --g-snow: #b9c8cd;
@@ -5055,12 +5357,12 @@ section.dl .btn:disabled {
 @media (max-width: 900px) {
   #stage:has(> #view > .astro.game) {
     height: auto;
-    grid-template-rows: clamp(420px, 68dvh, 640px) auto;
+    grid-template-rows: auto clamp(420px, 68dvh, 640px) auto;
   }
   /* the list and the planner grow with their words, so that the page scrolls as one */
   #stage:has(> #view > .astro.showers),
   #stage:has(> #view > .astro.plan) {
-    grid-template-rows: auto auto;
+    grid-template-rows: auto auto auto;
   }
   #pane.game.astro.showers,
   #pane.game.astro.plan {
@@ -5082,6 +5384,19 @@ section.dl .btn:disabled {
 }
 /* ---------- end of astronomy pictures */
 
+/* ---------- on a phone a picture that is made of words grows with them, so that the page scrolls as one */
+@media (max-width: 900px) {
+  #stage:has(> #view > .grow) {
+    grid-template-rows: auto auto auto;
+  }
+  #pane.grow {
+    position: relative;
+    min-height: 420px;
+  }
+  #view:has(> .grow) {
+    overflow: clip; /* unlike hidden, it lets words stick to the lower edge of the screen */
+  }
+}
 /* ---------- the photograph of the Firefall (CC BY-ND): whole, square cornered, never much larger than the file */
 .ff-pic {
   container-type: size;
@@ -5105,3 +5420,329 @@ section.dl .btn:disabled {
   color: inherit;
   text-decoration: underline;
 }
+
+/* ---------- pictures made of many years of records (src/look) */
+.under-map {
+  position: absolute;
+  inset: auto 0 0;
+  height: clamp(150px, 27%, 230px);
+  z-index: 2;
+  background: linear-gradient(transparent, rgba(6, 13, 16, 0.78) 16%, rgba(6, 13, 16, 0.94));
+}
+.under-map canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: pan-y;
+  cursor: ew-resize;
+}
+#view:has(.under-map) #read {
+  top: auto;
+  bottom: calc(clamp(150px, 27%, 230px) + 8px);
+  max-width: min(400px, calc(100% - 36px));
+}
+/* on the front page everything to read stands at the left, and the map has the rest */
+#bar:has(.bigfind) {
+  max-width: 580px;
+}
+#bar:has(.over) ~ #view:has(.under-map) #read {
+  left: 22px;
+  max-width: 460px;
+  background: none;
+  text-shadow: 0 0 10px var(--panel), 0 0 3px var(--panel);
+}
+@media (min-width: 901px) and (max-height: 830px), (min-width: 901px) and (max-width: 1240px) and (max-height: 900px) {
+  #bar:has(.bigfind) {
+    padding-top: 14px;
+  }
+  #bar .hero {
+    font-size: clamp(40px, 4.4vw, 58px);
+  }
+  #bar .bigfind {
+    margin-top: 12px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1240px) {
+  #bar:has(.bigfind) {
+    max-width: 400px;
+  }
+  #bar .bigfind {
+    width: 330px;
+  }
+}
+/* a low or narrow window has no room for both. The day also stands beside the slider */
+@media (min-width: 901px) and (max-height: 700px), (min-width: 901px) and (max-width: 1000px) and (max-height: 800px) {
+  #bar:has(.over) ~ #view:has(.under-map) #read {
+    display: none;
+  }
+}
+#bar:has(.over) ~ #view:has(.under-map) #tblbtn {
+  display: none;
+}
+#view:has(.under-map) #tblbtn {
+  top: auto;
+  bottom: calc(clamp(150px, 27%, 230px) + 12px);
+}
+.opener {
+  position: absolute;
+  inset: 0;
+}
+.opener canvas {
+  touch-action: pan-y;
+}
+.opener ~ #read {
+  background: none;
+  max-width: 58%;
+  text-shadow: 0 0 3px rgba(4, 12, 16, 0.9), 0 1px 14px rgba(4, 12, 16, 0.85);
+}
+.opener ~ #read span {
+  color: #e6efec;
+}
+/* a soft shade under the words, for pictures that are bright there */
+.opener ~ #read::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -40px -70px -36px -60px;
+  background: radial-gradient(closest-side, rgba(6, 13, 16, 0.66), rgba(6, 13, 16, 0.46) 60%, transparent);
+}
+#pane.opener ~ #read strong {
+  font-size: clamp(23px, 2.4vw, 36px);
+}
+.living-card {
+  position: absolute;
+  z-index: 3;
+  width: 250px;
+  padding: 10px;
+  border-radius: 12px;
+  background: var(--glass);
+  border: 1px solid var(--line);
+  pointer-events: none;
+}
+.living-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.35;
+  object-fit: cover;
+  border-radius: 7px;
+  margin-bottom: 8px;
+}
+.living-card strong {
+  font: 650 20px/1.15 var(--disp);
+  display: block;
+}
+.living-card span {
+  display: block;
+  line-height: 1.3;
+  color: var(--mut);
+  font-size: 15.5px;
+}
+@media (max-width: 900px) {
+  .opener ~ #read {
+    max-width: calc(100% - 36px);
+  }
+  #pane.opener ~ #read strong {
+    font-size: 20.5px; /* one line beside the button for the numbers */
+  }
+  .living-card {
+    width: 180px;
+  }
+}
+.k-hero #below {
+  padding-top: 26px;
+}
+@media (max-width: 900px) {
+  .under-map {
+    height: 132px;
+  }
+  #view:has(.under-map) #read {
+    bottom: auto;
+    top: 10px;
+    max-width: calc(100% - 36px);
+  }
+  #bar:has(.over) ~ #view:has(.under-map) #read,
+  #view:has(.under-map) #mapbtns {
+    display: none;
+  }
+  #view:has(.under-map) #tblbtn {
+    bottom: 140px;
+  }
+}
+/* ---------- a laptop with a low window */
+@media (min-width: 901px) and (max-height: 800px) {
+  .vote {
+    max-width: 1120px;
+    padding-block: 18px 0;
+  }
+  .vote .vq {
+    font-size: 25px;
+    margin-bottom: 11px;
+  }
+  .vote h4 {
+    font-size: 19px;
+    margin-bottom: 7px;
+  }
+  .vote blockquote {
+    font-size: 18px;
+    margin-bottom: 11px;
+  }
+  .io td {
+    padding-block: 2px;
+  }
+  .io td span,
+  .io button {
+    padding-block: 2px;
+  }
+}
+/* two map buttons in a row, so that they end above the date or the small chart under them */
+@media (min-width: 901px) and (max-height: 760px), (min-width: 901px) and (max-width: 1240px) and (max-height: 800px) {
+  #view:has(.under-map, > #inset:not([hidden])) > #mapbtns {
+    grid-template-columns: auto auto;
+  }
+}
+/* below 1240 pixels the tabs take two lines, which leaves the map buttons less room */
+@media (min-width: 901px) and (max-width: 1240px) and (max-height: 800px) {
+  #mapbtns {
+    gap: 3px;
+  }
+  #mapbtns button {
+    line-height: 1.35;
+  }
+}
+/* in a low window the bars above and below the picture give it room */
+@media (min-width: 901px) and (max-height: 760px) {
+  #stage,
+  .down {
+    --peek: 36px;
+  }
+  #bar {
+    padding-block: 4px;
+  }
+  #bar:has(.over) {
+    padding-block: 16px;
+  }
+  #bar .hero {
+    font-size: clamp(40px, 4.2vw, 60px);
+  }
+  #bar .bigfind {
+    margin-top: 13px;
+  }
+  .steps {
+    padding: 20px 44px 14px;
+  }
+  .st-y {
+    font-size: 48px;
+  }
+  .st-tx h3 {
+    font-size: 25px;
+    margin: 7px 0 5px;
+  }
+  .st-tx p {
+    font-size: 18.5px;
+    margin-bottom: 9px;
+  }
+  #dock {
+    padding-block: 6px 7px;
+    gap: 5px;
+    min-height: 0;
+  }
+}
+/* on a phone a map stands between its headline and its small chart, and neither of them covers it */
+@media (max-width: 639px) {
+  :is(.k-page, .k-home) #stage:has(#map:not([hidden])):not(:has(.under-map, .acres)) {
+    grid-template-rows: auto minmax(max(var(--pic, 340px), 450px), 1fr) auto;
+  }
+  :is(.k-page, .k-home) #stage:has(#map:not([hidden])):has(> #view > #inset:not([hidden], .acres)) {
+    grid-template-rows: auto minmax(max(var(--pic, 340px), 540px), 1fr) auto;
+  }
+  :is(.k-page, .k-home) #stage:has(#map:not([hidden])):has(> #view > #inset.wide:not([hidden])) {
+    grid-template-rows: auto minmax(max(var(--pic, 340px), 620px), 1fr) auto;
+  }
+  #view:has(> #inset:not([hidden], .acres)) {
+    --foot: 172px;
+  }
+  #view:has(> #inset.wide:not([hidden])) {
+    --foot: 222px;
+  }
+  #view:not(:has(.under-map, .acres)) > :is(#map, #wipe) {
+    top: var(--top, 0px);
+    bottom: var(--foot, 0px);
+  }
+  #view:not(:has(.under-map, .acres)) #map .nogl {
+    padding-top: 16px;
+  }
+  #view > #inset:not(.acres) {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    height: var(--foot);
+    border-radius: 0;
+    background: var(--panel);
+  }
+  #view:has(> #inset:not([hidden]):not(.acres)) > #tblbtn {
+    left: auto;
+    right: 8px;
+    bottom: calc(var(--foot) + 8px);
+  }
+}
+
+/* ---------- pictures from government data (app/src/gov) ---------- */
+/* a lower strip under the map, which leaves more of the picture free. The headline stands in the sky */
+.under-map.low {
+  height: clamp(112px, 25%, 190px);
+}
+#view:has(.under-map.low) #read {
+  top: 14px;
+  bottom: auto;
+}
+/* names on ground that glows */
+.labels .hotname {
+  padding: 1px 8px 2px;
+  background: rgba(12, 8, 16, 0.76);
+  border-radius: 6px;
+}
+/* a graph in front of the forest of the Valley: the trees stay in sight behind it */
+.under-map.low.thin {
+  background: linear-gradient(transparent, rgba(6, 13, 16, 0.5) 24%, rgba(6, 13, 16, 0.82));
+}
+.under-map.low.thin canvas {
+  pointer-events: none;
+}
+/* there the sky is the graph, so the headline goes down to the dark slope on the left */
+@media (min-width: 701px) {
+  #view:has(.under-map.low.thin) #read {
+    top: auto;
+    bottom: calc(clamp(112px, 25%, 190px) + 10px);
+    max-width: 330px;
+  }
+}
+/* the names of the three futures, in the sky over the Valley */
+.futures {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.futures span {
+  position: absolute;
+  transform: translateY(-50%);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  opacity: 0.88;
+  text-shadow: 0 0 4px rgba(20, 6, 2, 0.95), 0 1px 8px rgba(20, 6, 2, 0.9);
+  white-space: nowrap;
+}
+.futures span.on {
+  font-weight: 750;
+  opacity: 1;
+}
+@media (max-width: 700px) {
+  .futures span {
+    font-size: 15px;
+    white-space: normal;
+    line-height: 1.1;
+  }
+}
+/* ---------- end of the pictures from government data ---------- */

@@ -3,6 +3,7 @@
 import { H } from '../chart.js';
 import { canvas, calm, rng, words as label } from '../kit.js';
 import { A } from '../tool.js';
+import { photoBeside } from './common.js';
 import { CLIMB_SOURCES, OLD } from './sources.js';
 
 const SRC = { ...OLD, ...CLIMB_SOURCES, walls: ['NPS: Climbing rules', 'https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm'] };
@@ -77,11 +78,20 @@ export const VIEWS = [
   },
 ];
 
+// how it looks in real life, where there is a photograph
+const REAL = {
+  styles: ['cl_tf_coolaid', 'Aid, in 1961'],
+  lead: ['cl_tf_roof', 'A leader, 1961'],
+  follow: ['cl_follow', 'A real climber'],
+  sleep: ['cl_dinner', 'A real night out'],
+};
+
 let view = 'styles';
 
 export function rope() {
   let g,
     box,
+    real, // the photograph in the corner
     above = 6, // feet above the last piece, for the fall
     let_go = null,
     t0 = performance.now();
@@ -89,6 +99,7 @@ export function rope() {
     const v = H('div', { class: 'v cl-rope' }, host);
     box = H('div', { class: 't al-t' }, host);
     g = canvas(v, draw, { 'aria-label': 'Climbers on a wall of granite' });
+    real = photoBeside(v);
   }, 'duo story');
   const seg = A.seg(
     VIEWS.map(q => [q.id, q.tab]),
@@ -105,6 +116,7 @@ export function rope() {
   function open() {
     let_go = null;
     t0 = performance.now();
+    real.show(...(REAL[view] || []));
     const old = document.querySelector('#ctl .cl-extra');
     if (old) old.remove();
     if (view === 'fall') {
@@ -173,7 +185,7 @@ export function rope() {
     climber(x, edge(ly) - s * 0.62, ly, s, Math.sin(t * 2.6));
     tag(x, 'the leader', edge(ly) - s * 1.7, ly - s * 0.6, 'right');
     tag(x, 'gear in the crack', edge(pieces[1]) - 30, pieces[1] - 4, 'right');
-    tag(x, 'the belayer holds the rope', edge(by) - s * 1.8, by - s * 0.3, 'right');
+    tag(x, W < 520 ? 'the belayer' : 'the belayer holds the rope', edge(by) - s * 1.8, by - s * 0.3, 'right');
   }
   function follow(x, W, Hh, edge, t) {
     const s = Math.min(Hh * 0.075, 44),
@@ -189,8 +201,8 @@ export function rope() {
     piece(x, edge(top), top);
     piece(x, edge(top) - 2, top - 12);
     jumar(x, edge(sy) - s * 0.75, sy, s, Math.sin(t * 4));
-    tag(x, 'the leader at the anchor', edge(top) - s * 1.7, top - s * 0.3, 'right');
-    tag(x, 'the second on the fixed rope', edge(sy) - s * 1.7, sy - s * 0.2, 'right');
+    tag(x, W < 520 ? 'the leader' : 'the leader at the anchor', edge(top) - s * 1.7, top - s * 0.3, 'right');
+    tag(x, W < 520 ? 'the second' : 'the second on the fixed rope', edge(sy) - s * 1.7, sy - s * 0.2, 'right');
     tag(x, 'gear still to take out', edge(pieces[3]) - 30, pieces[3] - 2, 'right', sy - s > pieces[3]);
   }
   function haul(x, W, Hh, edge, t) {
@@ -207,7 +219,7 @@ export function rope() {
     belayer(x, edge(top + s * 1.3) - s * 0.8, top + s * 1.4, s);
     piece(x, edge(top), top - 10);
     bag(x, px - s * 0.3, by, s);
-    tag(x, 'pulley at the anchor', px - s * 0.6, top - 2, 'right');
+    tag(x, W < 520 ? 'pulley' : 'pulley at the anchor', px - s * 0.6, top - 2, 'right');
     tag(x, 'the haul bag', px - s * 1.2, by, 'right');
   }
   function sleep(x, W, Hh, edge, t) {
@@ -241,7 +253,8 @@ export function rope() {
     x.arc(left + s * 1.3, ly - s * 0.6, s * 2.6, 0, 7);
     x.fill();
     tag(x, 'anchor', ax - 16, ay - 4, 'right', true, '#e6eeeb', '#14201f');
-    tag(x, 'a portaledge', left - 12, ly + 12, 'right', true, '#e6eeeb', '#14201f');
+    if (W < 520) tag(x, 'a portaledge', right - 4, ly + s * 1.2, 'right', true, '#e6eeeb', '#14201f');
+    else tag(x, 'a portaledge', left - 12, ly + 12, 'right', true, '#e6eeeb', '#14201f');
   }
   function slip(x, W, Hh, edge) {
     const s = Math.min(Hh * 0.07, 40),
@@ -274,7 +287,7 @@ export function rope() {
     }
     climber(x, edge(y) - s * 0.62, y, s, 0);
     // the ruler
-    const rx = edge(py) - s * 4.2;
+    const rx = Math.max(92, edge(py) - s * 4.2);
     x.strokeStyle = '#18282b';
     x.lineWidth = 2;
     x.setLineDash([4, 4]);
@@ -286,8 +299,9 @@ export function rope() {
     });
     x.setLineDash([]);
     vline(x, rx, top, py, `${above} ft`);
-    vline(x, rx, py, end, `${above} ft + stretch`);
-    tag(x, 'last piece', edge(py) - s * 1.7, py - 8, 'right');
+    vline(x, rx, py, end, `${above} ft`, '+ stretch');
+    if (W < 520) tag(x, 'last piece', edge(py) + 14, py + 5, 'left');
+    else tag(x, 'last piece', edge(py) - s * 1.7, py - 8, 'right');
   }
   function styles(x, W, Hh, t) {
     const cols = [
@@ -545,7 +559,8 @@ function ledge(x, a, b, w) {
   x.closePath();
   x.fill();
 }
-function vline(x, a, b, c, text) {
+// a measuring line with its words at the left, in two lines where one has no room
+function vline(x, a, b, c, text, more = '') {
   x.strokeStyle = ORANGE;
   x.lineWidth = 3;
   x.beginPath();
@@ -556,7 +571,11 @@ function vline(x, a, b, c, text) {
   x.moveTo(a - 6, c);
   x.lineTo(a + 6, c);
   x.stroke();
-  label(x, text, a - 10, (b + c) / 2 + 5, { s: 17, w: 700, a: 'right', c: '#14201f', halo: '#eef3f4' });
+  const look = { s: 17, w: 700, a: 'right', c: '#14201f', halo: '#eef3f4' },
+    y = (b + c) / 2 + 5;
+  if (!more || a > 130) return label(x, `${text} ${more}`.trim(), a - 10, y, look);
+  label(x, text, a - 10, y - 10, look);
+  label(x, more, a - 10, y + 10, look);
 }
 // a name beside a thing; left out when it would not fit
 function tag(x, text, a, b, side = 'right', show = true, color = '#14201f', halo = '#eef3f4') {

@@ -17,7 +17,8 @@ export const INK = '#e8eef6',
 export const rgb = (c, a = 1) => `rgba(${c.map(Math.round)},${a})`;
 
 // words on the dark picture, with a dark edge so that stars and lines do not run through them
-export const say = (x, t, a, b, o = {}) => words(x, t, a, b, { c: INK, ...o, s: Math.max(15, o.s || 16), halo: o.halo === false ? null : HALO });
+export const say = (x, t, a, b, o = {}) =>
+  words(x, t, a, b, { c: INK, ...o, s: Math.max(15, o.s || 16), halo: o.halo === false ? null : HALO });
 
 // a dark pane for a sky picture. Gives back null when another picture was opened while the stars were loading.
 let turn = 0;
@@ -33,11 +34,7 @@ export async function opening(classes, fill) {
   return mine === turn && box.className === classes ? { A, box, data } : null;
 }
 
-// how far down the headline over the picture reaches
-export const headRoom = () => {
-  const r = document.getElementById('read');
-  return r && !r.hidden ? r.offsetTop + r.offsetHeight + 8 : 10;
-};
+export { headRoom } from '../kit.js';
 
 // a direction on the sphere for right ascension and declination, and back again
 export const vec = (ra, dec) => [cos(dec) * cos(ra), cos(dec) * sin(ra), sin(dec)];

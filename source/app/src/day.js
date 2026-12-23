@@ -272,7 +272,7 @@ export function dayScene(arg) {
     R = r;
     if (rec.isConnected) chart();
   });
-  const ro = new ResizeObserver(() => chart());
+  const ro = new ResizeObserver(() => requestAnimationFrame(() => rec.isConnected && chart()));
   ro.observe(rec);
   A.on(() => ro.disconnect());
 }

@@ -36,6 +36,8 @@ import { FIRE_SCENES } from './fire/scenes.js';
 import { TREE_SCENES } from './trees/scenes.js';
 import { sheet, factSheet } from './print.js';
 import { CLIMB_SCENES } from './climbing/scenes.js';
+import { LOOK_SCENES } from './look/scenes.js';
+import { GOV_SCENES } from './gov/scenes.js';
 import { name } from './name.json';
 import { reveal } from './field/cards.js';
 
@@ -63,6 +65,8 @@ Object.assign(
   FIRE_SCENES,
   WATER_SCENES,
   TREE_SCENES,
+  LOOK_SCENES,
+  GOV_SCENES,
 );
 
 const $ = q => document.querySelector(q),
@@ -81,7 +85,8 @@ let D,
   TR,
   find, // opens the search box
   page = null, // the page that is open: a subject, a tool or a group
-  at = 0; // the picture that is open on it
+  at = 0, // the picture that is open on it
+  shows = () => {}; // marks the button of the open picture and shows the words about it
 
 // ---------- small memory on this computer: theme, pages visited, scores, facts that were kept
 const keep = (key, value) => {
@@ -97,10 +102,17 @@ const remember = what => {
   seen.add(what);
   keep('yg-seen', [...seen].join(' '));
 };
+// A page that opens with a picture shows it on a dark stage, in both themes. A tool has the colors of the page around it.
+const dress = () => {
+  const immersive = page && !part.main.classList.contains('k-tool'),
+    t = immersive ? 'dark' : root.dataset.theme;
+  el.stage.dataset.theme = t;
+  if (TR) TR.fog(getComputedStyle(el.stage).getPropertyValue('--sky').trim(), t === 'dark');
+};
 const setTheme = t => {
   root.dataset.theme = t;
   keep('yg-theme', t);
-  if (TR) TR.fog(getComputedStyle(root).getPropertyValue('--sky').trim(), t === 'dark');
+  dress();
   A.redraw();
   $('#theme').textContent = t === 'dark' ? 'Light' : 'Dark';
   dispatchEvent(new Event('yg-theme'));
@@ -114,26 +126,18 @@ function draw(scene, arg) {
 }
 function openPicture(i, { quiet } = {}) {
   at = i;
-  const list = [...part.panel.querySelectorAll('.scenes article')],
-    head = list[i].querySelector('.sh'),
-    was = head.getBoundingClientRect().top;
-  list.forEach((a, j) => {
-    a.classList.toggle('on', i === j);
-    a.querySelector('.sh').setAttribute('aria-expanded', i === j);
-  });
+  shows(i);
   remember(page.id + '.' + i);
   draw(page.s[i].k);
   if (quiet) return;
   address(page.id + (i ? '.' + (i + 1) : ''));
-  // on a phone go to the picture; on a wide screen keep the line that was pressed where it is
-  if (narrow()) el.stage.scrollIntoView();
-  else scrollBy(0, head.getBoundingClientRect().top - was);
+  if (el.stage.getBoundingClientRect().top < 0) scrollTo(0, 0);
 }
 
 // ---------- pages
 function subjectPage(c, i) {
+  shows = scenes(part.panel, c, openPicture);
   top(part.panel, c, jumpsFor(c));
-  scenes(part.panel, c, i, openPicture);
   below(part.below, c);
   openPicture(i, { quiet: true });
 }
@@ -142,7 +146,7 @@ function toolPage(c, arg) {
   top(part.panel, c, []);
   const side = H('div', { class: 'side' }, part.panel);
   remember(c.id);
-  draw(c.k || 'home', arg);
+  draw(c.k || 'spot', arg);
   if (c.id === 'place' && spot) placeReport(side, spot);
   else if (c.side) c.side(side, arg);
   below(part.below, c);
@@ -186,14 +190,18 @@ function go(h, { push = true, y = 0 } = {}) {
     at = 0;
     setTabs(open.id);
     part.main.className =
-      'k-' + (c ? c.kind : g || open.id === 'about' ? 'wide' : 'home') + (c && c.full ? ' k-full' : '');
-    [part.panel, part.below, part.tips].forEach(e => (e.textContent = ''));
+      'k-' +
+      (c ? (c.kind === 'fixed' ? 'tool' : c.kind) : g || open.id === 'about' ? 'wide' : 'home') +
+      (c && c.full ? ' k-full' : '') +
+      (g && g.hero ? ' k-hero' : '');
+    [el.bar, part.panel, part.below, part.tips].forEach(e => (e.textContent = ''));
+    dress();
     if (c && c.open) c.open(rest);
     if (c && c.kind === 'page') subjectPage(c, scene);
     else if (c && c.kind === 'wide') widePage(c, rest);
     else if (c) toolPage(c, rest);
     else if (g) {
-      clear();
+      g.hero ? draw(g.hero) : clear();
       group(g, { below: part.below, band: part.tips, rest });
     } else if (open.id === 'about') {
       clear();
@@ -323,7 +331,7 @@ const noMap = () => {
   const no = () => {};
   return {
     ...Object.fromEntries(
-      'set view zoom bands draw points move label iceLine fog size paint addLidar lidar trees'
+      'set season riverLines turn fit view zoom bands draw points move label iceLine fog size paint addLidar lidar trees'
         .split(' ')
         .map(k => [k, no]),
     ),
@@ -339,6 +347,7 @@ async function begin() {
   D = await load();
   try {
     TR = new Terrain(el.map, D.G, D.V, D.im, D.mask, D.L);
+    TR.bnd = D.bnd;
   } catch (e) {
     console.error(e);
     H(

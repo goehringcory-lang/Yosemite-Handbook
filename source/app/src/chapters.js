@@ -9,6 +9,12 @@ export const CH = [
       'Yosemite’s granite is a crowd of separate magma batches that cooled miles underground, over millions of years.',
     s: [
       {
+        k: 'rockblock',
+        t: 'The park, cut out as a block',
+        b: ['11 kinds', 'of rock and loose ground, each in its own color'],
+        p: 'This is the geologic map of Yosemite, laid over the real shape of the ground and cut along the park boundary. Look for the blue bullseye at the back: the rocks under Tuolumne Meadows, dark and oldest at the rim, pale and younger inside, with a small pink spot that came last. The orange rock is El Capitan and its relatives. Purple is the oldest rock here, the seafloor and volcanoes that the granite pushed into. Press Play to see each family in order of age.',
+      },
+      {
         k: 'rockmap',
         t: 'A puzzle of buried rooms',
         b: ['About 35', 'separate bodies of granite in the park'],
@@ -67,6 +73,12 @@ export const CH = [
     nav: 'Ice',
     theme: 'Only 20,000 years ago, ice nearly 4,000 feet thick filled canyons you can walk through today.',
     s: [
+      {
+        k: 'icevalley',
+        t: 'The Valley under ice',
+        b: ['Halfway up', 'the walls: how high the last glacier filled the Valley'],
+        p: 'Stand in the air at the west end and look up the Valley. About 900,000 years ago the largest glacier rose almost to the top of Half Dome. The last one, 20,000 years ago, was much smaller. It filled the Valley only about halfway to the rim and ended near Bridalveil Meadow. Move the slider to melt it and watch the Valley you know appear. Point at the ice to see how deep it was.',
+      },
       {
         k: 'ice',
         t: 'Put the ice back',
@@ -148,6 +160,12 @@ export const CH = [
         b: ['Nearly ½ inch', 'how far one granite sheet swung open in a day'],
         p: 'Scientists wired a 20-ton flake of granite and watched it for years. Every hot afternoon it bowed away from the cliff, and every night it closed. Over seasons, the crack grew. That helps explain falls that seem to have no trigger. The chart shows what the record lists as the cause.',
       },
+      {
+        k: 'quakes',
+        t: 'The ground beneath your feet',
+        b: ['2,619', 'earthquakes located inside the park since 1977'],
+        p: 'Each light is an earthquake, at the depth where the rock broke. Turn the block and look at it from the south. Under the western foothills the rock is cold, and it can still snap 20 miles down and more. Under Mammoth Lakes, beside an old volcano, it is hot and soft a few miles down, and the quakes stay shallow. Inside the park, three of every four struck close to one mountain, Merced Peak. Most of them are far too small to feel. The strong ones of May 1980 shook rock off the walls of Yosemite.',
+      },
     ],
     tell: {
       hook: 'Stop and listen. Somewhere in this park, a cliff will probably drop rock this week.',
@@ -180,6 +198,10 @@ export const CH = [
       ['Stock and others 2013, USGS Data Series 746', 'https://pubs.usgs.gov/ds/746/'],
       ['NPS: Rockfall', 'https://www.nps.gov/yose/learn/nature/rockfall.htm'],
       ['Data: NPS rockfall database, 1857–2025', ''],
+      ['Data: Northern California Earthquake Data Center', 'https://registry.opendata.aws/northern-california-earthquakes/'],
+      ['USGS Open-File Report 92-387, earthquakes and rockfall', 'https://pubs.usgs.gov/of/1992/0387/report.pdf'],
+      ['Ryan and others 2020, Geosphere', 'https://experts.arizona.edu/en/publications/unusually-deep-earthquakes-in-the-central-sierra-nevada-californi/'],
+      ['Eos 2024: the lithosphere below the Sierra may be peeling away', 'https://eos.org/research-spotlights/deep-beneath-californias-sierra-nevada-earths-lithosphere-may-be-peeling-away'],
     ],
   },
 
@@ -189,10 +211,28 @@ export const CH = [
     theme: 'Yosemite is warming mostly after dark.',
     s: [
       {
+        k: 'everyday',
+        t: 'More than a hundred years of nights',
+        b: ['164 to 108', 'nights with frost in a year, a century ago and now'],
+        p: 'Each block of color is one night in Yosemite Valley. A row is a year, from January to December, and the oldest year is at the top. Blue nights were below freezing. Look at the edges of the blue: spring frost ends earlier, and fall frost starts later. Choose “Afternoons” to see the hot days gather in July.',
+      },
+      {
+        k: 'futures',
+        t: 'The sky of two centuries',
+        b: ['+2.3 °F', 'the last ten years, compared with 1895 to 1924'],
+        p: 'Each stripe of this sky is one year of the park’s weather. The blue years of the 1890s are on the left. The red gathers as you go right. After 2025 the sky splits into three futures, because nobody knows yet how much coal, oil and gas people will burn. Move the slider and stand in the light of any year. By the 2090s the park could be 6 to 12 degrees warmer than it was in the 1970s.',
+      },
+      {
         k: 'clim_year',
         t: 'A normal year, month by month',
         b: ['89 °F and 29 °F', 'an average July afternoon and an average January night in the Valley'],
         p: 'The bars run from the average low to the average high of each month. Below them are the rain and the melted snow. Winter brings nearly all of it, and summer is almost dry.',
+      },
+      {
+        k: 'heat',
+        t: 'One hot morning, seen from space',
+        b: ['111 °F and 69 °F', 'the ground of El Capitan Meadow and the water of Tenaya Lake, at the same moment'],
+        p: 'A satellite measured the heat of the ground at 11:34 on an August morning. This is not the air. It is what a lizard’s belly feels. Dry meadows, bare rock and burned slopes glow. Thick forest was 11 to 18 degrees cooler than open ground at the same height, because trees make shade and give off water. Lakes and old ice are the coldest places of all. Move the slider to see where the hottest ground is, or tap any place for its temperature.',
       },
       {
         k: 'temp',
@@ -237,6 +277,10 @@ export const CH = [
         'Data: NOAA GHCN-Daily, stations USC00049855 and USC00043939',
         'https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily',
       ],
+      ['Data: NOAA monthly temperature maps since 1895', 'https://registry.opendata.aws/noaa-nclimgrid/'],
+      ['Data: LOCA2 climate models for California', 'https://loca.ucsd.edu/loca-version-2-for-california-ca-may-2023/'],
+      ['IPCC 2021, summary: the paths of future emissions', 'https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/'],
+      ['Eos 2026: the highest path now looks unlikely', 'https://eos.org/research-and-developments/why-the-ipcc-seems-poised-to-eliminate-its-most-extreme-emissions-scenario'],
     ],
   },
 
@@ -245,6 +289,12 @@ export const CH = [
     nav: 'Snow',
     theme: 'Snow is Yosemite’s biggest reservoir, and it now swings between feast and famine.',
     s: [
+      {
+        k: 'winter',
+        t: 'One winter over the whole park',
+        b: ['61 inches', 'of water in the snow at Dana Meadows in early April 2023'],
+        p: 'Drag through a year and watch the snow line come down the mountains in fall and climb again in spring. As it climbs, the rivers fill. The graph under the map holds the measurements: snow above the line, river below it. Then choose 2026 and see the same months with hardly any snow. By April 12 half of that year’s river had already gone by.',
+      },
       {
         k: 'snowsat',
         t: 'Same week, two different planets',
@@ -302,6 +352,18 @@ export const CH = [
     theme: 'The Merced River is a clock, and it is running early.',
     s: [
       {
+        k: 'century',
+        t: 'A mountain range made of floods',
+        b: ['111 years', 'of the Merced River, one ridge for each'],
+        p: 'Every ridge is one year of the river. The tall part is the snow melting. Blue ridges are years when the water came late, orange ones when it came early. Look where the orange gathers. The spikes standing alone in winter are floods, like the one of January 1997, when warm rain fell on snow.',
+      },
+      {
+        k: 'rings',
+        t: 'What the trees remember',
+        b: ['1,113 years', 'of the Merced River, one ring for each'],
+        p: 'People have measured the lower Merced since 1901. Trees have done it for much longer. In a wet year a tree grows a wide ring, and in a dry year a narrow one. Scientists compared the rings of many trees with the measured river, and then read backward to the year 900. Here every ring is as wide as the river was full in that year. Follow the blue water from the heart of the tree to the bark. The driest ten years of all eleven centuries are not in the distant past. They are 1924 to 1933.',
+      },
+      {
         k: 'hydro',
         t: 'A hundred years of rivers',
         b: ['April 12', 'the day half of 2026’s water had passed Happy Isles'],
@@ -348,6 +410,8 @@ export const CH = [
         'https://waterdata.usgs.gov/monitoring-location/11264500/',
       ],
       ['Stewart, Cayan & Dettinger 2005, Journal of Climate', DOI + '10.1175/JCLI3321.1'],
+      ['Data: tree ring study for the California Department of Water Resources', 'https://catalog.data.gov/dataset/paleo-dendrochronological-tree-ring-hydroclimatic-reconstructions-for-northern-and-souther'],
+      ['TreeFlow: the Merced River from tree rings, 900 to 2012', 'https://www.treeflow.info/node/140'],
     ],
   },
 
@@ -404,10 +468,28 @@ export const CH = [
     theme: 'The strange thing about Yosemite’s forests is not that they burn. It is that we stopped them.',
     s: [
       {
+        k: 'storm',
+        t: 'A night of lightning',
+        b: ['86 flashes', 'in the park before breakfast on August 12, 2026'],
+        p: 'Press play. Every light is one real flash of lightning, seen from space. The storm crossed the park in the last hours of the night, and nine fires were found the same day. Most lightning fires stay tiny. Now switch to July 30, 2021: ten times as many flashes, in one afternoon. One of the fires that followed, the Tiltill Fire, grew to 2,323 acres.',
+      },
+      {
         k: 'firemap',
         t: 'Ninety-seven years of fire',
         b: ['1930 to 2026', 'every mapped fire of about 5 acres or more'],
         p: 'Press play. For four decades almost nothing happens, because crews put the fires out. From the 1970s, managers let some lightning fires burn and lit others on purpose. Then come the giants: Ackerson in 1996 and the Rim Fire in 2013. Switch to “Times burned” to see how much ground has never burned.',
+      },
+      {
+        k: 'domefire',
+        t: 'What the Dome Fire left behind',
+        b: ['54%', 'of the burned ground hardly changed or burned low'],
+        p: 'In September 2026 the Dome Fire burned 6,788 acres northeast of Wawona, and two pilots died fighting it. Slide the line across the slopes. A fire like this one does not leave a black hole. It leaves a patchwork: green forest beside brown, and a few places where hardly a tree is alive. The open patches fill with flowers, shrubs and woodpeckers, and the green ones send in the seeds of the next forest.',
+      },
+      {
+        k: 'smoke',
+        t: 'Smoke keeps the hours of the mountain',
+        b: ['8 of 8 nights', 'the smoke of the Washburn Fire sank downhill after dark, says the weather model'],
+        p: 'The sun warms the slopes, the air rises, and it carries the smoke up toward the crest. After sunset the air cools, gets heavy and drains down the canyons, and the smoke goes with it. Press play and watch the park breathe. It is why a clear evening in the high country can come with a thick morning in the Valley.',
       },
       {
         k: 'fireint',
@@ -494,6 +576,12 @@ export const CH = [
       ['Boisramé and others 2017, Forest Ecology and Management', DOI + '10.1016/j.foreco.2017.07.034'],
       ['N. D. Chamberlain 1936, The Call of Gold', 'https://www.yosemite.ca.us/library/call_of_gold/indian_anecdotes.html'],
       ['Data: NPS Yosemite fire history', 'https://irma.nps.gov/'],
+      ['Data: NOAA GOES satellites, lightning', 'https://registry.opendata.aws/noaa-goes/'],
+      ['NPS fire update, August 13, 2026', 'https://www.nps.gov/yose/learn/news/fire-update-for-august-13-2026.htm'],
+      ['NPS fire update, October 2, 2021 (Tiltill Fire)', 'https://www.nps.gov/yose/blogs/fire-update-october-2-2021.htm'],
+      ['Data: NOAA smoke and weather model (HRRR)', 'https://registry.opendata.aws/noaa-hrrr-pds/'],
+      ['Data: Copernicus Sentinel-2, the Dome Fire', 'https://registry.opendata.aws/sentinel-2-l2a-cogs/'],
+      ['CAL FIRE: Dome Fire', 'https://www.fire.ca.gov/incidents/2026/9/15/dome-fire/'],
     ],
   },
 

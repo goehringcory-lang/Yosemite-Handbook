@@ -63,6 +63,7 @@ const SEASONS = [
 ];
 
 export function year() {
+  A.room(510);
   let now = 1;
   const pick = i => {
     now = i;

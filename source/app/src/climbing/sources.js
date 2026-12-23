@@ -47,6 +47,17 @@ export const CLIMB_SOURCES = {
     'Tom Frost’s photographs on Wikimedia Commons',
     'https://commons.wikimedia.org/wiki/Category:Photographs_by_Tom_Frost',
   ],
+  frostCollection: ['The Tom Frost Collection, with Frost’s notes', 'https://frostworksclimbing.com/ThumbnailsA.htm'],
+  frostForum: [
+    'Photographer’s Forum, 2018: Tom Frost',
+    'https://pfmagazine.net/2018/magazine/tom-frost-reliving-the-golden-age',
+  ],
+  frostLife: ['American Alpine Journal: Tom Frost, a life', AAJ + 'tom-frost-1937-2018/'],
+  naWall: ['R. Robbins, “The North America Wall,” American Alpine Journal, 1965', AAJ + 'the-north-america-wall/'],
+  rurp: [
+    'Alpinist: the Realized Ultimate Reality Piton',
+    'https://alpinist.com/departments/tool-users-realized-ultimate-reality-piton/',
+  ],
 };
 
 // the sources that the story cards link to and that are already in facts/sources.js

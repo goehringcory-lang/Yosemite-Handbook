@@ -1,6 +1,23 @@
 // Hands-on scenes for fisher, bighorn, black oak, nutcracker and pika
 import { H, S, frame, mark, fmt } from './chart.js';
-import { env, canvas, css, dark, calm, clamp, rng, disc, oval, words, wrap, shape, aim, sheep, MO } from './kit.js';
+import {
+  env,
+  canvas,
+  css,
+  dark,
+  calm,
+  clamp,
+  rng,
+  disc,
+  oval,
+  words,
+  wrap,
+  shape,
+  aim,
+  sheep,
+  MO,
+  headRoom,
+} from './kit.js';
 import { meet } from './meet.js';
 import { LB } from './stages.js';
 const A = new Proxy({}, { get: (_, k) => env.A[k] });
@@ -577,6 +594,7 @@ export const S2 = {
         return q;
       });
     const left = p => [Math.round(100 - 93 * Math.pow(p, 0.72)), Math.round(100 - 33 * Math.pow(p, 0.8))];
+    A.tall(430);
     A.pane(h => {
       g = canvas(
         h,
@@ -590,7 +608,7 @@ export const S2 = {
           sk.addColorStop(1, '#eef0df');
           x.fillStyle = sk;
           x.fillRect(0, 0, W, Hh);
-          const top = nar ? 92 : Math.max(116, Hh * 0.24);
+          const top = nar ? headRoom() : Math.max(116, Hh * 0.24);
           x.fillStyle = '#8fa765';
           x.fillRect(0, top, W, Hh);
           const r = rng(2);

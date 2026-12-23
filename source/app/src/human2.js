@@ -412,7 +412,7 @@ export const HS = {
         ['The foothills', 5, 56.6],
       ],
     });
-    T.view([33, 46.5, 63, 196, 42]);
+    T.view([33, 46.5, innerWidth < 900 ? 78 : 63, 196, 42]); // the whole way, from the foothills to Mono Lake
     A.click(null);
     T.draw(x => {
       x.globalAlpha = 0.34;
@@ -667,6 +667,7 @@ export const HS = {
 
   road_race() {
     A.tall(540);
+    A.room(420);
     let h = 0,
       g;
     const say = () => {
@@ -856,7 +857,7 @@ export const HS = {
         ['To the mine', 61.2, 29.4],
       ],
     });
-    T.view([34, 41.5, 56, 188, 42]);
+    T.view([34, 41.5, innerWidth < 900 ? 70 : 56, 188, 42]); // the whole road
     A.click(null);
     const prof = Array.from({ length: 120 }, (_, i) => {
       const p = R.at(i / 119);

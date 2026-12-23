@@ -34,6 +34,7 @@ function film() {
     shown = '',
     spare = null; // a second canvas for the moment when one view gives way to the other
   const parts = {};
+  A.room(310); // the words under the film belong to it, and have to stay in sight
 
   A.pane(host => {
     const big = H('button', { type: 'button', class: 'filmplay' }, host, 'Play the film'),

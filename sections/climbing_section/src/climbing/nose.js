@@ -2,9 +2,10 @@
 // The shape of the cliff is measured. Its light, color and trees are drawn, and the line of the route is approximate.
 // Heights and dates follow Warren Harding's account in the American Alpine Journal (1959).
 import { H } from '../chart.js';
-import { LZ } from '../data.js';
+import { LZ, img } from '../data.js';
 import { calm, clamp, canvas, words as label } from '../kit.js';
 import { A } from '../tool.js';
+import { photoBeside } from './common.js';
 import { CLIMB_SOURCES } from './sources.js';
 
 const FOOT = 826, // rows of the drawing where the route starts and ends
@@ -62,12 +63,14 @@ export const PLACES = [
     tab: 'Towers',
     when: 'May 1958',
     p: 'The goal of the first push. The team reached these pinnacles ten months after they started.',
+    real: ['cl_tf_pratt', 'El Cap Tower, 1960'],
   },
   {
     ft: 1650,
     t: 'Boot Flake',
     when: 'Spring 1958',
     p: 'A flake of rock shaped like a boot. It was the high point when the spring of 1958 ended.',
+    real: ['cl_bootflake', 'The real one'],
   },
   {
     ft: 1700,
@@ -82,12 +85,14 @@ export const PLACES = [
     tab: 'Great Roof',
     when: '1958 and 1993',
     p: 'A huge overhang that the first team dreaded. They went around its right side and found it easier than they had feared. In 1993 Lynn Hill climbed it free on the first try of that climb.',
+    real: ['cl_greatroof', 'The real one'],
   },
   {
     ft: 2400,
     t: 'Camp VI',
     when: 'November 1958',
     p: 'A ledge below the last hard pitches. The first team sat out a storm here on their final push.',
+    real: ['cl_tf_diamond', 'Camp VI, 1960'],
   },
   {
     ft: 2500,
@@ -114,7 +119,6 @@ const feet = n => n.toLocaleString('en-US') + ' ft';
 
 export function nose() {
   const wall = LZ('climb').wall,
-    img = new Image(),
     say = H('span', { class: 'al-n', 'aria-live': 'polite' });
   let at = -1,
     zoomed = false,
@@ -127,7 +131,9 @@ export function nose() {
     strip,
     back,
     on,
-    map = null; // drawing pixels to screen pixels, from the last frame
+    real, // the photograph in the corner
+    map = null, // drawing pixels to screen pixels, from the last frame
+    cliff = null; // the drawing, once it is there
 
   A.pane(host => {
     const v = H('div', { class: 'v al' }, host);
@@ -142,8 +148,11 @@ export function nose() {
     });
   }, 'duo story');
   g = canvas(area, draw, { 'aria-label': 'El Capitan from the south, with the route of the Nose marked on it' });
-  img.onload = () => g.redraw();
-  img.src = wall.u;
+  real = photoBeside(area, 'high');
+  img(wall.u).then(i => {
+    cliff = i;
+    g.redraw();
+  });
   g.cv.style.cursor = 'pointer';
   g.cv.addEventListener('click', pick);
   back = A.btn('Back', () => set(at - 1));
@@ -173,6 +182,7 @@ export function nose() {
     const b = H('button', { type: 'button', class: 'btn' }, box, zoomed ? 'See the whole wall' : 'Look closer');
     b.addEventListener('click', () => {
       zoomed = !zoomed;
+      real.close();
       write();
       glide();
     });
@@ -184,6 +194,7 @@ export function nose() {
     if (i < 0 || i >= PLACES.length || i === at) return;
     const first = at < 0;
     at = i;
+    real.show(...(PLACES[i].real || []));
     write();
     box.scrollTop = 0;
     say.textContent = `${i + 1} of ${PLACES.length}`;
@@ -258,7 +269,7 @@ export function nose() {
     // beyond the edges of the drawing: forest below, sky above
     x.fillStyle = '#2f4633';
     x.fillRect(0, m.Y(wall.h) - 1, W, Hh);
-    if (img.complete && img.naturalWidth) x.drawImage(img, m.ox, m.oy, wall.w * m.s, wall.h * m.s);
+    if (cliff) x.drawImage(cliff, m.ox, m.oy, wall.w * m.s, wall.h * m.s);
 
     const line = (from, to) => {
       x.beginPath();

@@ -12,7 +12,10 @@ export const FIRE = {
     ['0', 'mature sequoias lost in the Washburn Fire, 2022'],
   ],
   scenes: [
+    'One lightning storm, flash by flash',
     'Every mapped fire since 1930',
+    'How hard the Dome Fire burned',
+    'Nine days of wildfire smoke',
     'Four centuries of fire scars',
     'How overdue each kind of forest is',
     'The Washburn Fire at the Mariposa Grove',
@@ -801,7 +804,7 @@ export const FIRE_QA = [
     'What other things here keep a record of what happened to them?',
     'In one old forest the rings show that fire came about every ten years before 1905 and almost never after.',
     'trees',
-    'fire.2',
+    'fire.5',
     'Scholl & Taylor 2010',
     'https://doi.org/10.1890/08-2324.1',
   ],
@@ -839,7 +842,7 @@ export const FIRE_MYTHS = [
     'Of the fire starts with a known cause from 1980 to 2019, lightning lit 1,550, people lit 825 and crews lit 215 on purpose. Our count, not published.',
     '“Lightning starts most of them. People start many, close to roads and lower down.”',
     'High',
-    'fire.7',
+    'fire.10',
   ],
 ];
 
@@ -848,7 +851,7 @@ export const FIRE_SAFE = [
   [
     '“Lightning starts fires here every summer.”',
     'Yes. Lightning strikes the park thousands of times a year, and most of its fires start in July, August and September.',
-    'fire.7',
+    'fire.10',
   ],
   [
     '“Fire can open the cones of giant sequoias.”',

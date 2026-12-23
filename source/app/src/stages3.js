@@ -96,7 +96,7 @@ function whenSmall() {
   A.chart(h => {
     const L = rows(),
       narrow = h.clientWidth < 620,
-      left = narrow ? 128 : 220,
+      left = narrow ? 146 : 220,
       f = frame(h, { x: [0, 12], y: [0, L.length], noX: true, noY: true, m: { l: left, r: 6, t: 26, b: 4 } }),
       cw = f.X(1) - f.X(0),
       rh = Math.min(40, (f.H - f.m.t - f.m.b) / L.length);

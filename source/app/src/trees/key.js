@@ -72,6 +72,7 @@ export function keyed() {
   let kind = KINDS[0],
     e = 7000;
   if (phone()) A.tall(520);
+  A.room(340);
 
   A.pane(host => {
     parts.host = host;
