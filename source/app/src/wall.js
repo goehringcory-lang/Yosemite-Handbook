@@ -44,6 +44,12 @@ const PIC = {
   lidar: ['lid', '', [24, 48.5, 33, 55]],
   place: ['im', 'summer', [22, 37, 46, 53]],
   craft: ['hist', 'p_guide'],
+  seq_clark: ['hist', 'r_clark'],
+  seq_emblem: ['hero', 'sq_cones_hand'],
+  seq_cone: ['hero', 'sq_cone_palm'],
+  seq_fire: ['hero', 'sq_seedlings_fire'],
+  seq_groves: ['hero', 'sq_tunnel_tree'],
+  seq_future: ['hero', 'sq_grizzly'],
 };
 // for some photographs, the part that shows the animal above the words: left, top, width, height in pixels
 const crop = {
@@ -206,15 +212,17 @@ export function photo(c) {
 }
 export function wall(h, g, A, D) {
   const t = H('div', { class: 'wtop' }, h);
-  H('h1', {}, t, g.nav);
+  H('h1', {}, t, g.title || g.nav);
   H('p', { class: 'lede' }, t, g.what);
-  const w = H('div', { class: 'wall n' + g.ch.length }, h);
-  g.ch.forEach(id => {
+  const pages = g.wall || g.ch,
+    w = H('div', { class: 'wall n' + pages.length }, h);
+  pages.forEach(id => {
     const c = get(id),
       b = H('button', { type: 'button', class: 'tile' }, w);
     art(b, id, c, D);
     const s = H('span', { class: 'tx' }, b);
-    H('strong', {}, s, c.nav);
+    // on the wall of Key species the sequoia goes by its own name, not by the name of its tab
+    H('strong', {}, s, (g.id === 'key' && c.wallName) || c.nav);
     // under a picture stands the first number of the page; where the tile already shows a number, the second one
     const q = c.glance && c.glance[b.classList.contains('num') ? 1 : 0],
       line = H('span', {}, s, q ? '' : c.short);

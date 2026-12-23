@@ -1,6 +1,6 @@
 # Every fact in The Yosemite Handbook, with its sources
 
-1,925 facts on 56 pages. This list is made by `scripts/facts_list.mjs`.
+1,981 facts on 62 pages. This list is made by `scripts/facts_list.mjs`.
 A source that says “our count” or “our calculation” is this project’s own arithmetic on public data. It has not been published.
 
 ## How Yosemite formed
@@ -2430,7 +2430,43 @@ Nearly all of Yosemite’s high lakes had no fish until people put them there. T
 
 ## How it all connects
 
-Snow, rivers, fire, forests, frogs and people are tied together here. This page shows which of those links have good evidence behind them, and lets you test your own ideas against the records.
+How the climate, the old ice, water, fire, living things and people work as one natural system. Follow any thread and see where it leads.
+
+### A Mediterranean climate
+
+- **The park has a Mediterranean climate, with cool, wet winters and hot, dry summers.** That rhythm is what gives rise to the forest of the lower mountains. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
+- **Rain and snow peak in January, but the Merced River peaks in late spring.** The snow waits in the mountains and works as a reservoir. At Happy Isles the highest month is May, in the middle year of 1991 to 2020. ([NPS: Weather](https://www.nps.gov/yose/planyourvisit/weather.htm); [USGS gauge at Happy Isles, our count](https://waterdata.usgs.gov/monitoring-location/11264500/); [NPS: Waterfalls](https://www.nps.gov/yose/planyourvisit/waterfalls.htm))
+- **By September the river at Happy Isles is down to a trickle.** In a middle year it carries about 1,200 cubic feet a second in May and about 15 in September. ([USGS gauge at Happy Isles, our count](https://waterdata.usgs.gov/monitoring-location/11264500/))
+
+### What the ice left behind
+
+- **Where the last glacier ran, it scoured away soil and weathered rock.** Slopes above its reach stayed covered in soil and plants. ([NPS: Researching past glaciers](https://www.nps.gov/yose/learn/nature/tiogaglaciers.htm))
+- **Peaks that stood above the ice gave living things a place to hold on.** Plants could survive on these islands while ice filled the country around them. ([NPS: Researching past glaciers](https://www.nps.gov/yose/learn/nature/tiogaglaciers.htm))
+- **The rock under the soil matters too.** Across the Sierra, tree cover changes sharply from one granite to the next, and rock that is poor in phosphorus can stay nearly bare. ([Hahm and others 2014, PNAS: bedrock and forest cover](https://pmc.ncbi.nlm.nih.gov/articles/PMC3948264))
+- **Glaciers left thousands of lakes, and waterfalls kept fish out of the high ones.** Frogs had the high lakes to themselves until people stocked trout. ([NPS: Fish](https://www.nps.gov/yose/learn/nature/fish.htm); [NPS: Aquatic restoration](https://www.nps.gov/yose/learn/nature/aquaticrestoration.htm))
+
+### Meadows
+
+- **Meadows are sponges.** They soak up water as the snow melts and hold it like an underground water tower. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Yosemite’s meadows filter most of the water that San Francisco drinks, the park says.** They also catch the sand and silt that wash off the slopes above. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **A healthy wet meadow holds water back for the dry months.** It slows floods, filters water and helps keep streams running in summer. Meadows cover only about 2% of the Sierra Nevada. ([Pope & Cummings 2023, California Fish and Wildlife Journal](https://journal.wildlife.ca.gov/2023/04/12/recovering-the-lost-potential-of-meadows-to-help-mitigate-challenges-facing-californias-forests-and-water-supply/))
+- **A meadow’s soil is a store of carbon, and heavy grazing can drain it.** Grazing in the 1800s replaced deep sedges at Tuolumne Meadows with shallow plants, and from 2017 to 2019 the meadow was still losing carbon. Scientists planted sedges, and about three in four lived through four years. ([Cooper and others 2026, JGR Biogeosciences: Tuolumne Meadows carbon](https://npshistory.com/publications/yose/jgrb-v131n10-2026.pdf))
+- **Wet ground can stay green in a hot fire.** Studies of wet valley floors elsewhere in the West found that many stayed green while the hills burned. This has not been tested in Yosemite. ([Pope & Cummings 2023, California Fish and Wildlife Journal](https://journal.wildlife.ca.gov/2023/04/12/recovering-the-lost-potential-of-meadows-to-help-mitigate-challenges-facing-californias-forests-and-water-supply/))
+
+### Fire in the system
+
+- **Without fire the forest fills in.** The lower mixed conifer forest now has too many trees, more kinds that fire kills easily and few gaps in the canopy. ([NPS: Fire ecology](https://www.nps.gov/yose/learn/nature/fireecology.htm))
+- **Fire keeps black oaks in the light.** Low fires keep the ground clear, so young oaks have room and sun. ([NPS: Black oak stewards](https://www.nps.gov/yose/learn/historyculture/blackoakstewards.htm))
+- **Old fires in the southern Sierra mostly burned late in summer and in fall.** Tree rings show it. By then the long dry summer has dried the fuels. ([NPS: Seasons of old fire scars, Sequoia and Kings Canyon](https://www.nps.gov/seki/learn/nature/fic_seasonalpositionfirescars.htm))
+
+### People tending the land
+
+- **People have tended this land with fire for thousands of years.** Cultural burns grow food, medicine and basket materials, clear brush and keep pests down. ([NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm); [NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm))
+- **The open oak woods that early settlers wrote about were orchards.** The park calls them orchards created and maintained by the Indigenous people who lived here. ([NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm))
+- **When the tending stopped, conifers moved in on the oaks.** Black oaks in the Valley have dropped by nine-tenths since 1920. The park traces much of that to the forced end of Native care for them. ([NPS: Black oak stewards](https://www.nps.gov/yose/learn/historyculture/blackoakstewards.htm))
+- **Tribes are burning here again.** Tribal crews lit the first burn of the Little Fires program in December 2025. The tribes and the park also care for black oaks together. ([NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm); [NPS: Black oak stewards](https://www.nps.gov/yose/learn/historyculture/blackoakstewards.htm))
+- **Burning did not keep every meadow open.** The park says that Native fires were probably not the key to all of them. Where a meadow sits is decided mostly by the shape of the ground. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Repair lets a meadow hold water again.** At Ackerson Meadow crews filled a gully 3.5 miles long and planted more than 457,000 wetland plants. A group that helped expects the meadow to store about 71 million gallons of groundwater a year. ([NPS: Ackerson Meadow restoration](https://www.nps.gov/yose/getinvolved/ackersonmeadow.htm); [American Rivers 2025: Restoring Ackerson Meadow](https://www.americanrivers.org/2025/09/restoring-ackerson-meadow-a-historic-milestone-in-headwaters-conservation/))
 
 ### Chains with good evidence
 
@@ -2540,45 +2576,6 @@ The American black bear is the only kind of bear in Yosemite, and most of them a
 - **In four years, 1937 to 1940, the Valley hospital treated 139 people for bear injuries.** The count was 67 in 1937 and 2 in 1940, the year the bear show ended. ([Yosemite Nature Notes 20-6 (1941)](https://www.yosemite.ca.us/library/yosemite_nature_notes/20/20-6.pdf))
 - **Rangers once marked released bears with a dab of white paint.** It showed which ones came back. Ear tags do that job now. ([A. Runte, Yosemite: The Embattled Wilderness](https://www.nps.gov/parkhistory/online_books/runte2/photo4-2.htm))
 
-## Giant sequoia
-
-A giant sequoia holds more wood in one trunk than any other tree on Earth. Yosemite has three groves of them: the Mariposa Grove, the Tuolumne Grove and the Merced Grove.
-
-### The tree
-
-- **It is the biggest tree, not the tallest or the oldest.** Coast redwoods grow taller. The oldest known sequoia lived 3,266 years, and one bristlecone pine has reached 4,844. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
-- **The Grizzly Giant is about 2,995 years old, give or take 250.** Nobody has counted all of its rings. Scientists worked it out in 2019 from its size and how fast it grows. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
-- **One of its branches is thicker than most trees.** Galen Clark measured it at 6 feet 7 inches across. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
-- **The bark is soft, thick and hard to burn.** On an old tree it can be two feet deep, and it has almost no resin. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
-- **The roots are shallow and very wide.** They can reach more than 100 feet from the trunk on every side. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
-- **In June 2026 scientists climbed the Grizzly Giant.** They found two small sugar pines growing on its branches and Douglas squirrels living in a hollow. The water pressure inside was that of a healthy tree. ([Save the Redwoods League 2026: climbing the Grizzly Giant](https://www.savetheredwoods.org/explore/stories/what-researchers-found-at-the-top-of-yosemites-grizzly-giant/))
-
-### From seed to giant
-
-- **A cone the size of a chicken’s egg holds about 200 seeds.** One big tree can carry 10,000 to 30,000 cones. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
-- **A cone can stay green and shut for 20 years.** The heat of a fire dries it, and then it opens. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
-- **Fire makes the seedbed.** Scientists counted more than 99,000 seedlings per hectare where a fire burned very hot, 18,500 where it burned lightly, and none where nothing burned. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
-- **Douglas squirrels help by being messy.** One can cut hundreds of cones in less than an hour. It eats the green scales, and the seeds fall out. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
-
-### The groves
-
-- **The Mariposa Grove has more than 500 full-grown trees. The other two have about two dozen each.** The Tuolumne and Merced Groves are each a walk of a mile or more, and it is uphill on the way out. ([NPS: Visiting the sequoias](https://www.nps.gov/yose/planyourvisit/sequoias.htm))
-- **The Mariposa Grove was protected by law in 1864, together with Yosemite Valley.** No sequoias had been protected by law before. ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
-- **For about a century people kept fire out, and hardly any young trees came up.** The park began to burn on purpose in 1970. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
-- **Every full-grown sequoia in the Mariposa Grove lived through the Washburn Fire of 2022.** Crews had burned around them for 50 years, so the fire had little to climb. ([Hankin and others 2023, Fire Ecology](https://doi.org/10.1186/s42408-023-00202-6))
-- **The tree that you could drive through fell in the winter of 1968 to 1969.** The hole was cut in 1881. You can still walk through the California Tree, which was cut in 1895 and is alive. ([NPS: Questions about the Tunnel Tree](https://home.nps.gov/seki/faqtunnel.htm))
-- **The Mariposa Grove closed for three years to give the roots a rest.** Roads became trails and the main parking lot moved two miles away. The grove opened again in June 2018. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm); [NPS: Ecological restoration](https://www.nps.gov/yose/learn/nature/ecorestoration.htm))
-
-### New dangers
-
-- **Since 2015 wildfires have killed about one in six of the large sequoias on Earth.** Those fires were much hotter than the ones these trees grew up with. ([Save the Redwoods League 2026: climbing the Grizzly Giant](https://www.savetheredwoods.org/explore/stories/what-researchers-found-at-the-top-of-yosemites-grizzly-giant/))
-- **Most of these trees died in two years, 2020 and 2021.** Counted from 1984, wildfires have killed about 17.6% of all large sequoias. ([US Geological Survey 2026: The state of the giant sequoias](https://pubs.usgs.gov/publication/70275369))
-- **From 2015 to 2024 wildfire burned through 82% of the area of all the groves on Earth.** In the hundred years before, it was 24%. ([US Geological Survey 2026: The state of the giant sequoias](https://pubs.usgs.gov/publication/70275369))
-- **Fire, drought and beetles together can kill a giant.** In 2025 scientists measured burns on 142 trees in five groves, one of them the Mariposa Grove, and searched 89 for bark beetles. The beetles win only when a fire has badly burned the base of a tree and a drought has weakened it. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
-- **A healthy sequoia can fight off the beetles.** Most trees that have not been badly burned still defend themselves well. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
-- **Sequoias seem to drink from deep in the ground.** That may help them when the soil near the top dries out. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
-- **In 2025 smokejumpers climbed burning sequoias and put them out.** It was during the Garnet Fire, at the McKinley Grove south of the park. Rain and cool air helped, and most of the old trees came through. ([Save the Redwoods League: McKinley Grove and the Garnet Fire](https://www.savetheredwoods.org/blog/why-firefighters-alone-arent-enough-to-save-every-sequoia/); “Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
-
 ## Sierra Nevada yellow-legged frog
 
 The Sierra Nevada yellow-legged frog was once the most common backboned animal in the high lakes. Trout and then a disease took about 95% of them. It is coming back. A second lost frog, the California red-legged frog, is back in Yosemite Valley.
@@ -2586,7 +2583,7 @@ The Sierra Nevada yellow-legged frog was once the most common backboned animal i
 ### The frog
 
 - **The yellow-legged frog is named for the undersides of its back legs.** They are yellow. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
-- **A tadpole needs several summers to become a frog.** The water is cold and summer is short, so its lake must never dry up or freeze to the bottom. ([NPS: Aquatic restoration](https://www.nps.gov/yose/learn/nature/aquaticrestoration.htm))
+- **A tadpole can take up to 4 years to become a frog.** The water in the high country is cold and summer is short. ([NPS: Sierra Nevada yellow-legged frog](https://www.nps.gov/yose/learn/nature/snylfrog.htm))
 - **It spends the winter at the bottom of a frozen lake.** Under water it takes in oxygen through its skin. ([San Diego Zoo: mountain yellow-legged frog](https://ielc.libguides.com/sdzg/factsheets/mountainyellow-leggedfrog/behavior))
 
 ### What went wrong
@@ -3792,3 +3789,137 @@ For almost a hundred years people pushed a bonfire off Glacier Point on summer n
 - **The same light comes back in October.** From about October 17 to 31 the Sun goes down in the same gap. But then the fall is usually dry. ([Worked out for this handbook from the shape of the land (AWS Terrain Tiles, USGS 3DEP)](https://registry.opendata.aws/terrain-tiles/); [NPS: Horsetail Fall](https://www.nps.gov/yose/planyourvisit/horsetailfall.htm))
 - **One photograph made it famous.** Galen Rowell took it in 1973, five years after the last bonfire. ([National Geographic: How to see the Yosemite firefall](https://www.nationalgeographic.com/environment/article/yosemite-firefall-national-park-horsetail-fall); [History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))
 - **Now this “firefall” has a crowd of its own.** On February 19, 2022, 2,433 people came. Riverbanks wear away under so many feet, and in 2017 one collapsed. Some places along the river are now closed on these evenings. ([NPS: Horsetail Fall](https://www.nps.gov/yose/planyourvisit/horsetailfall.htm))
+
+## Giant sequoia
+
+A giant sequoia holds more wood in one trunk than any other tree on Earth. Yosemite has three groves of them: the Mariposa Grove, the Tuolumne Grove and the Merced Grove.
+
+### Records
+
+- **It is the biggest tree, not the tallest or the oldest.** Coast redwoods grow taller. The oldest known sequoia lived 3,266 years, and one bristlecone pine has reached 4,844. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **The largest sequoia of all is the General Sherman, in Sequoia National Park.** Its trunk holds about 52,000 cubic feet of wood. ([US Forest Service, Silvics: giant sequoia](https://research.fs.usda.gov/silvics/giant-sequoia))
+- **The Grizzly Giant is about 2,995 years old, give or take 250.** Nobody has counted all of its rings. Scientists worked it out in 2019 from its size and how fast it grows. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **One of its branches is thicker than most trees.** Galen Clark measured it at 6 feet 7 inches across. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
+
+### Roots, wood and name
+
+- **The roots are shallow and very wide.** They can reach more than 100 feet from the trunk on every side. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **The biggest sequoias are not always the oldest.** Large sequoias are often large because they grew fast. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **Young sequoias can sprout from a stump, and old ones cannot.** Sprouting works up to about 20 years of age. ([US Forest Service, Silvics: giant sequoia](https://research.fs.usda.gov/silvics/giant-sequoia))
+- **Old sequoia wood is brittle.** Felled giants often shattered, so much of what was logged ended up as shingles and fence posts. ([US Forest Service, Silvics: giant sequoia](https://research.fs.usda.gov/silvics/giant-sequoia); [Hartesveldt and others, The Giant Sequoia of the Sierra Nevada, chapter 1](https://www.npshistory.com/series/science/hartesveldt/chap1.htm))
+- **The name of its genus means “sequoia tree”.** Why the first name, Sequoia, was chosen is not known. A link to the Cherokee scholar Sequoyah is possible and unproven. ([Natural History Museum, London: giant sequoia](https://www.nhm.ac.uk/discover/giant-sequoia-sequoiadendron-giganteum-worlds-biggest-tree.html))
+
+## seq_clark
+
+A sick man moved to the mountains, found giant trees above his home and became their first guardian.
+
+### Galen Clark
+
+- **Galen Clark went to the mountains expecting that he might die there.** He wrote that his chances of dying or growing better “were about even”. He lived more than fifty years longer. ([Wikipedia: Galen Clark](https://en.wikipedia.org/wiki/Galen_Clark); [NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
+- **The first guardian of the grove was Galen Clark.** He served from 1866 to 1880 and from 1889 to 1896. He was 75 when the second term began. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm); [Wikipedia: Galen Clark](https://en.wikipedia.org/wiki/Galen_Clark))
+- **Clark described what fire does for sequoia seed in 1907.** Where fire had burned away the dry covering, he wrote, “the young trees spring up as thick as grain in a field”. ([Galen Clark 1907, The Big Trees of California](https://archive.org/details/bigtreesofcalifo01clar))
+- **Clark was buried beside sequoias that he had planted.** He dug his own grave in the Valley cemetery and set seedlings from the Mariposa Grove around it. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
+- **A giant sequoia in the Mariposa Grove carries his name.** So do Mount Clark and the Clark Range. ([Wikipedia: Galen Clark](https://en.wikipedia.org/wiki/Galen_Clark))
+
+### The law of 1864
+
+- **A law of 1864 set aside the Mariposa Grove together with Yosemite Valley.** President Lincoln signed it on June 30, during the Civil War. The land was to be held for public use for all time. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm); [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf); [Wikipedia: Galen Clark](https://en.wikipedia.org/wiki/Galen_Clark))
+- **A man from a steamship company wrote the letter that asked for the law.** Israel Raymond wrote to Senator John Conness on February 20, 1864, and sent photographs along. ([H. Huth 1948, Yosemite: The Story of an Idea](https://www.yosemite.ca.us/library/yosemite_story_of_an_idea.html))
+
+## seq_emblem
+
+The cone on the ranger’s hat band and belt, the tree on the arrowhead patch, and why neither is on the badge.
+
+### Cones on the uniform
+
+- **The sequoia cone was the emblem of the Park Service before the arrowhead.** It was adopted around 1920 and used through the 1920s and 1930s. ([NPS: 50 Nifty Finds 37, Planting a Seed](https://www.nps.gov/articles/000/50-nifty-finds-37-planting-a-seed.htm))
+- **Sequoia cones have been on the ranger’s hat band since 1930.** The tooled leather band has a metal cone at each end: sterling silver at first, gold plate from 1981, solid brass since 1984. ([NPS: 50 Nifty Finds 37, Planting a Seed](https://www.nps.gov/articles/000/50-nifty-finds-37-planting-a-seed.htm); [NPS uniforms: badges and ornamentation (ornamentation)](https://npshistory.com/publications/nps-uniforms/1b/sec2.htm))
+- **The uniform belt is tooled with sequoia cones too.** It was written into the uniform rules in 1940 and is still worn. ([NPS: 50 Nifty Finds 37, Planting a Seed](https://www.nps.gov/articles/000/50-nifty-finds-37-planting-a-seed.htm))
+- **Rank was once counted in sequoia cones.** Sleeve patches from 1928 showed one, two or three cones for ranger, assistant chief and chief ranger. ([NPS: 50 Nifty Finds 37, Planting a Seed](https://www.nps.gov/articles/000/50-nifty-finds-37-planting-a-seed.htm))
+
+### The arrowhead and the badge
+
+- **A sequoia stands on the arrowhead patch.** The arrowhead was approved in 1951. The tree and the bison stand for plants and wildlife. ([NPS uniforms: badges and ornamentation (ornamentation)](https://npshistory.com/publications/nps-uniforms/1b/sec2.htm))
+- **The ranger badge has no sequoia on it.** It shows the buffalo seal of the Department of the Interior, with mountains and a rising sun. ([NPS uniforms: badges and ornamentation (badges)](https://npshistory.com/publications/nps-uniforms/1b/sec1.htm))
+
+## seq_cone
+
+A cone the size of a hen’s egg, seeds like flakes of oatmeal, and the four things that let them out.
+
+### Seeds
+
+- **A cone the size of a chicken’s egg holds about 200 seeds.** Averages run from 200 to 230. The most ever reported in one cone is 393. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig); [US Forest Service, Silvics: giant sequoia](https://research.fs.usda.gov/silvics/giant-sequoia))
+- **It takes about 5,000 sequoia seeds to make an ounce.** That is roughly 78,000 to a pound. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **The seed looks like a flake of oatmeal.** It is flat and pale gold, a few millimeters long, with a narrow wing around it. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig); [Galen Clark 1907, The Big Trees of California](https://archive.org/details/bigtreesofcalifo01clar))
+- **Once it is out of the cone, a seed does not last long.** Seed left lying on the ground went from 45 in 100 alive to none in 20 days. ([US Forest Service, Silvics: giant sequoia](https://research.fs.usda.gov/silvics/giant-sequoia))
+
+### Cones by the thousand
+
+- **One big tree can carry 10,000 to 30,000 cones.** At 200 seeds each, that is between 2 and 6 million seeds. The multiplication is ours. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **A tree may shed about 300,000 seeds a year.** That is an estimate: 1,500 cones with 200 seeds each. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **John Muir counted 480 cones on two small branches.** The branches were one and a half and two inches thick. ([J. W. McFarland 1949, Giant Sequoias of Yosemite](https://www.yosemite.ca.us/library/sequoias_of_yosemite/))
+- **The dust that falls with the seeds can be used as ink.** It is full of reddish tannin. Muir wrote letters with it in the Mariposa Grove. ([J. W. McFarland 1949, Giant Sequoias of Yosemite](https://www.yosemite.ca.us/library/sequoias_of_yosemite/))
+
+### Waiting and opening
+
+- **A cone can stay green and shut for 20 years.** Eight to twelve years is common. The oldest green cone on record was 22. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **Green cones keep the seeds alive while they wait.** In one study about 20 in 100 seeds sprouted from 2-year-old cones and 52 in 100 from 5-year-old cones. ([US Forest Service, Silvics: giant sequoia](https://research.fs.usda.gov/silvics/giant-sequoia))
+- **Douglas squirrels help by being messy.** One can cut hundreds of cones in less than an hour. It eats the green scales, and the seeds fall out. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **A small beetle opens cones too.** The young of a small long-horned beetle, Phymatodes nitidus, tunnel through the middle of the cone. It dries, and the scales open. ([NPS blog: Fallen green cones of the giant sequoia](https://www.nps.gov/yose/blogs/Wildlife-and-Other-Sightings-Fallen-Green-Cones-of-the-Giant-Sequoia.htm))
+
+## seq_fire
+
+Fire opens cones, clears a seedbed and lets in light. Which fire helps these trees, and which fire kills them.
+
+### What fire does
+
+- **Heat from a fire opens sequoia cones.** Hot air rising from the fire dries the cones high in the tree. They open, and seeds fall on bare ground. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm); [US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **Fire makes the seedbed.** Scientists counted more than 99,000 seedlings per hectare where a fire burned very hot, 18,500 where it burned lightly, and none where nothing burned. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **A sequoia seed needs to touch soil.** First-year seedlings were 30 to 150 times more numerous on burned or bulldozed ground than on the untouched forest floor. ([US Forest Service, Silvics: giant sequoia](https://research.fs.usda.gov/silvics/giant-sequoia))
+- **Hotter patches raise the trees that last.** After 7 to 9 years, 27 in 100 seedlings were alive on hot-burn ground, 3.5 in 100 on other treated ground, and none on undisturbed ground. ([US Forest Service, Silvics: giant sequoia](https://research.fs.usda.gov/silvics/giant-sequoia))
+
+### Built to live through it
+
+- **The bark is soft, thick and hard to burn.** It can be two feet deep or more on an old tree, and it has almost no resin. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **A fire used to reach the foot of each tree about every 15 to 17 years.** Fire scars in the rings record it. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **One grove’s rings hold about 3,000 years of fire.** In the Giant Forest, south of Yosemite, fire was most frequent in the warm, dry centuries from about 800 to 1300. ([Swetnam and others 2009, Fire Ecology](https://www.ltrr.arizona.edu/~tswetnam/tws-pdf/SwetnamEtAl_FireEcology_2009.pdf))
+
+### People and fire
+
+- **For about a century people kept fire out, and hardly any young trees came up.** The park began to burn on purpose in 1970. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **Every full-grown sequoia in the Mariposa Grove lived through the Washburn Fire of 2022.** Crews had burned around them since the 1970s, so the fire had less to climb. ([NPS: Washburn Fire suppression](https://www.nps.gov/articles/000/yosemite-washburn-fire-suppression.htm); [Hankin and others 2023, Fire Ecology](https://doi.org/10.1186/s42408-023-00202-6))
+
+## seq_groves
+
+Yosemite’s three groves, the first words written about them, and what people did to the trees and then undid.
+
+### The groves today
+
+- **The Mariposa Grove has more than 500 full-grown trees. The other two have about two dozen each.** The Tuolumne and Merced Groves are each a walk of a mile or more, and it is uphill on the way out. ([NPS: Visiting the sequoias](https://www.nps.gov/yose/planyourvisit/sequoias.htm))
+- **The Mariposa Grove closed for three years to give the roots a rest.** Roads became trails and the main parking lot moved two miles away. The grove opened again in June 2018. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm); [NPS: Ecological restoration](https://www.nps.gov/yose/learn/nature/ecorestoration.htm))
+
+### Early days
+
+- **The first written mention came from an expedition of 1833.** Zenas Leonard of the Walker party wrote of “trees of the redwood species, incredibly large”. His book came out in 1839. ([Hartesveldt and others, The Giant Sequoia of the Sierra Nevada, chapter 1](https://www.npshistory.com/series/science/hartesveldt/chap1.htm))
+- **Word of the big trees spread only after 1852.** A hunter, A. T. Dowd, came on the Calaveras Grove while following a bear. ([Hartesveldt and others, The Giant Sequoia of the Sierra Nevada, chapter 1](https://www.npshistory.com/series/science/hartesveldt/chap1.htm))
+- **A giant was stripped of its bark for a show.** The bark of the Mother of the Forest, in Calaveras, was taken off to 120 feet and shown in England. ([Hartesveldt and others, The Giant Sequoia of the Sierra Nevada, chapter 1](https://www.npshistory.com/series/science/hartesveldt/chap1.htm))
+- **The tree that you could drive through fell in the winter of 1968 to 1969.** The hole was cut in 1881. You can still walk through the California Tree, which was cut in 1895 and is alive. ([NPS: Questions about the Tunnel Tree](https://home.nps.gov/seki/faqtunnel.htm))
+
+## seq_future
+
+Fires hotter than these trees are built for, with drought and beetles, and what parks are trying.
+
+### What has been lost
+
+- **Since 2015 wildfires have killed about one in six of the large sequoias on Earth.** Those fires were much hotter than the ones these trees grew up with. ([Save the Redwoods League 2026: climbing the Grizzly Giant](https://www.savetheredwoods.org/explore/stories/what-researchers-found-at-the-top-of-yosemites-grizzly-giant/))
+- **Most of these trees died in two years, 2020 and 2021.** Counted from 1984, wildfires have killed about 17.6% of all large sequoias. ([US Geological Survey 2026: The state of the giant sequoias](https://pubs.usgs.gov/publication/70275369))
+- **From 2015 to 2024 wildfire burned through 82% of the area of all the groves on Earth.** In the hundred years before, it was 24%. ([US Geological Survey 2026: The state of the giant sequoias](https://pubs.usgs.gov/publication/70275369))
+- **Fire, drought and beetles together can kill a giant.** In 2025 scientists measured burns on 142 trees in five groves, one of them the Mariposa Grove, and searched 89 for bark beetles. The beetles win only when a fire has badly burned the base of a tree and a drought has weakened it. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+### What helps, and what comes next
+
+- **A healthy sequoia can fight off the beetles.** Most trees that have not been badly burned still defend themselves well. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Sequoias seem to drink from deep in the ground.** That may help them when the soil near the top dries out. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **In 2025 smokejumpers climbed burning sequoias and put them out.** It was during the Garnet Fire, at the McKinley Grove south of the park. Rain and cool air helped, and most of the old trees came through. ([Save the Redwoods League: McKinley Grove and the Garnet Fire](https://www.savetheredwoods.org/blog/why-firefighters-alone-arent-enough-to-save-every-sequoia/); “Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Crews are planting sequoias in some burned groves south of Yosemite.** About 65,000 seedlings went into Redwood Mountain Grove in 2024. ([NPS: Restoring giant sequoia groves, 2024](https://home.nps.gov/articles/000/restoring-giant-sequoia-groves-post-high-severity-wildfires-2024.htm))
+- **In June 2026 scientists climbed the Grizzly Giant.** They found two small sugar pines growing on its branches and Douglas squirrels living in a hollow. The water pressure inside was that of a healthy tree. ([Save the Redwoods League 2026: climbing the Grizzly Giant](https://www.savetheredwoods.org/explore/stories/what-researchers-found-at-the-top-of-yosemites-grizzly-giant/))

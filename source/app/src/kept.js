@@ -1,7 +1,7 @@
 // Facts that somebody kept: the button on each fact, the list on this computer, and the page that shows it.
 import { H } from './chart.js';
 import { get } from './guide.js';
-import { factById, factsOf } from './facts/index.js';
+import { factById, factsOf, LIST } from './facts/index.js';
 import { MOVED } from './moved.js';
 import { A, para, btn, saved, save } from './tool.js';
 import { name } from './name.json';
@@ -19,10 +19,14 @@ function findAgain({ id, words }) {
   const wanted = longWords(words);
   let best = id,
     most = 0;
-  factsOf(page).forEach(f => {
-    const shared = [...longWords(wordsOf(f))].filter(w => wanted.has(w)).length;
-    if (shared > most) [best, most] = [f.id, shared];
-  });
+  const closest = facts =>
+    facts.forEach(f => {
+      const shared = [...longWords(wordsOf(f))].filter(w => wanted.has(w)).length;
+      if (shared > most) [best, most] = [f.id, shared];
+    });
+  closest(factsOf(page));
+  // a fact can move to another page when a page grows into a section
+  if (most < wanted.size * 0.6) closest(LIST);
   return best;
 }
 let checked = false;

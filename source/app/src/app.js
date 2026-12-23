@@ -24,6 +24,8 @@ import { NIGHT_SCENES } from './night/scenes.js';
 import { VILLAGE_SCENES } from './village/scenes.js';
 import { FIREFALL_SCENES } from './firefall/scenes.js';
 import { COUNT_SCENES } from './counts/scenes.js';
+import { ECOLOGY_SCENES } from './ecology/scenes.js';
+import { SEQ_SCENES } from './sequoia/scenes.js';
 import { sheet, factSheet } from './print.js';
 import { name } from './name.json';
 import { reveal } from './field/cards.js';
@@ -42,6 +44,8 @@ Object.assign(
   VILLAGE_SCENES,
   FIREFALL_SCENES,
   COUNT_SCENES,
+  ECOLOGY_SCENES,
+  SEQ_SCENES,
 );
 
 const $ = q => document.querySelector(q),

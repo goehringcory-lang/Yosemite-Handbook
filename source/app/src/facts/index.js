@@ -11,6 +11,8 @@ import { CRAFT } from './craft.js';
 import { VILLAGE } from './village.js';
 import { FIREFALL } from './firefall.js';
 import { FIELD } from '../field/index.js';
+import { ECOLOGY } from '../ecology/facts.js';
+import { SEQ_FACTS } from '../sequoia/facts.js';
 import { sourceOf } from './sources.js';
 
 export const FACTS = {
@@ -25,6 +27,8 @@ export const FACTS = {
   ...CRAFT,
   ...VILLAGE,
   ...FIREFALL,
+  ...ECOLOGY,
+  ...SEQ_FACTS,
 };
 // The facts on the species cards follow the facts of their page, under the name of the species. They are marked, so
 // that the list of facts on the page can leave them on the cards.

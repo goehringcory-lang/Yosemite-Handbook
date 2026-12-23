@@ -3,6 +3,38 @@ import { BEAR_MYTHS } from './facts/bear.js';
 export const MYTHS = [
   ...BEAR_MYTHS,
   [
+    '“There is a sequoia on every ranger badge.”',
+    'Not on the badge',
+    'The cone is on the hat band and belt, and the tree is on the arrowhead patch. The badge has a buffalo.',
+    '“Look at the hat band and the patch: that is where the sequoia is.”',
+    'High',
+    'seq_emblem',
+  ],
+  [
+    '“Sequoia cones open only in fire.”',
+    'Not only',
+    'Squirrels, a small beetle and breakage open them too. Fire opens many at once and makes the ground ready.',
+    '“Fire is the great opener, but not the only one.”',
+    'High',
+    'seq_cone',
+  ],
+  [
+    '“Galen Clark alone saved the grove.”',
+    'Not alone',
+    'Clark was its early champion and first guardian. Others, among them Israel Raymond and Senator John Conness, got the law written and passed.',
+    '“Clark was its first champion and its first guardian.”',
+    'High',
+    'seq_clark',
+  ],
+  [
+    '“Big sequoias do not die in fires.”',
+    'Not anymore',
+    'Severe fires since 1984, most of them since 2015, have killed thousands of large trees.',
+    '“They are built for fire, but not for fires as hot as some are now.”',
+    'High',
+    'seq_future',
+  ],
+  [
     '“The high-country snowpack is holding steady or growing.”',
     'Not in recent decades',
     'All six automatic stations at or above 8,600 feet declined from 1990 to 2026.',

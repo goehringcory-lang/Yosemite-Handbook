@@ -2,175 +2,6 @@
 import { BEAR } from './bear.js';
 export const KEY = {
   bear: BEAR,
-  sequoia: {
-    what: 'A giant sequoia holds more wood in one trunk than any other tree on Earth. Yosemite has three groves of them: the Mariposa Grove, the Tuolumne Grove and the Merced Grove.',
-    glance: [
-      ['About 3,000 years', 'the best estimate of the Grizzly Giant’s age'],
-      ['209 feet', 'tall, and 96 feet around at the base'],
-      ['Over 500', 'full-grown sequoias in the Mariposa Grove'],
-      ['2 feet', 'thick: the bark of an old tree'],
-      ['78,000', 'seeds in one pound'],
-      ['1 in 6', 'of the world’s large sequoias killed by wildfire since 2015'],
-    ],
-    scenes: [
-      'Look closely at a giant sequoia',
-      'How many people fit around the Grizzly Giant',
-      'Three thousand years of rings',
-      'Seedlings after three kinds of fire',
-    ],
-    facts: [
-      [
-        'The tree',
-        [
-          [
-            'It is the biggest tree, not the tallest or the oldest.',
-            'Coast redwoods grow taller. The oldest known sequoia lived 3,266 years, and one bristlecone pine has reached 4,844.',
-            'seqres',
-          ],
-          [
-            'The Grizzly Giant is about 2,995 years old, give or take 250.',
-            'Nobody has counted all of its rings. Scientists worked it out in 2019 from its size and how fast it grows.',
-            'seqres',
-          ],
-          [
-            'One of its branches is thicker than most trees.',
-            'Galen Clark measured it at 6 feet 7 inches across.',
-            'galen',
-          ],
-          [
-            'The bark is soft, thick and hard to burn.',
-            'On an old tree it can be two feet deep, and it has almost no resin.',
-            'seqfs',
-          ],
-          [
-            'The roots are shallow and very wide.',
-            'They can reach more than 100 feet from the trunk on every side.',
-            'seqres',
-          ],
-          [
-            'In June 2026 scientists climbed the Grizzly Giant.',
-            'They found two small sugar pines growing on its branches and Douglas squirrels living in a hollow. The water pressure inside was that of a healthy tree.',
-            'league',
-          ],
-        ],
-      ],
-      [
-        'From seed to giant',
-        [
-          [
-            'A cone the size of a chicken’s egg holds about 200 seeds.',
-            'One big tree can carry 10,000 to 30,000 cones.',
-            'seqfs',
-          ],
-          ['A cone can stay green and shut for 20 years.', 'The heat of a fire dries it, and then it opens.', 'seqfs'],
-          [
-            'Fire makes the seedbed.',
-            'Scientists counted more than 99,000 seedlings per hectare where a fire burned very hot, 18,500 where it burned lightly, and none where nothing burned.',
-            'seqfs',
-          ],
-          [
-            'Douglas squirrels help by being messy.',
-            'One can cut hundreds of cones in less than an hour. It eats the green scales, and the seeds fall out.',
-            'seqfs',
-          ],
-        ],
-      ],
-      [
-        'The groves',
-        [
-          [
-            'The Mariposa Grove has more than 500 full-grown trees. The other two have about two dozen each.',
-            'The Tuolumne and Merced Groves are each a walk of a mile or more, and it is uphill on the way out.',
-            'seqvisit',
-          ],
-          [
-            'The Mariposa Grove was protected by law in 1864, together with Yosemite Valley.',
-            'No sequoias had been protected by law before.',
-            'founding',
-          ],
-          [
-            'For about a century people kept fire out, and hardly any young trees came up.',
-            'The park began to burn on purpose in 1970.',
-            'seqres',
-          ],
-          [
-            'Every full-grown sequoia in the Mariposa Grove lived through the Washburn Fire of 2022.',
-            'Crews had burned around them for 50 years, so the fire had little to climb.',
-            'hankin',
-          ],
-          [
-            'The tree that you could drive through fell in the winter of 1968 to 1969.',
-            'The hole was cut in 1881. You can still walk through the California Tree, which was cut in 1895 and is alive.',
-            'tunnel',
-          ],
-          [
-            'The Mariposa Grove closed for three years to give the roots a rest.',
-            'Roads became trails and the main parking lot moved two miles away. The grove opened again in June 2018.',
-            'seqres restore',
-          ],
-        ],
-      ],
-      [
-        'New dangers',
-        [
-          [
-            'Since 2015 wildfires have killed about one in six of the large sequoias on Earth.',
-            'Those fires were much hotter than the ones these trees grew up with.',
-            'league',
-          ],
-          [
-            'Most of these trees died in two years, 2020 and 2021.',
-            'Counted from 1984, wildfires have killed about 17.6% of all large sequoias.',
-            'seqstate',
-          ],
-          [
-            'From 2015 to 2024 wildfire burned through 82% of the area of all the groves on Earth.',
-            'In the hundred years before, it was 24%.',
-            'seqstate',
-          ],
-          [
-            'Fire, drought and beetles together can kill a giant.',
-            'In 2025 scientists measured burns on 142 trees in five groves, one of them the Mariposa Grove, and searched 89 for bark beetles. The beetles win only when a fire has badly burned the base of a tree and a drought has weakened it.',
-            'ys26',
-          ],
-          [
-            'A healthy sequoia can fight off the beetles.',
-            'Most trees that have not been badly burned still defend themselves well.',
-            'ys26',
-          ],
-          [
-            'Sequoias seem to drink from deep in the ground.',
-            'That may help them when the soil near the top dries out.',
-            'ys26',
-          ],
-          [
-            'In 2025 smokejumpers climbed burning sequoias and put them out.',
-            'It was during the Garnet Fire, at the McKinley Grove south of the park. Rain and cool air helped, and most of the old trees came through.',
-            'garnet ys26',
-          ],
-        ],
-      ],
-    ],
-    tips: {
-      fact: 'This tree was probably already growing before there was a city of Rome.',
-      where:
-        'The Mariposa Grove has the giants and flat trails. The Tuolumne and Merced Groves are smaller and quieter.',
-      care: 'Stay on the trail, because the roots are shallow and wide. Do not call it the tallest or the oldest tree on Earth.',
-      tricks: [
-        'Ask people to show you with their hands how big the cone is. Then show them one. It is the size of an egg.',
-      ],
-      school: [
-        ['Grade 2', '2-LS2-2', 'Act out how a squirrel, the wind and a fire each help the seeds.'],
-        ['Grade 3', '3-LS1-1', 'Put the life of a sequoia in order, and mark where fire comes in.'],
-        [
-          'Middle school',
-          'MS-LS2-5',
-          'The grove is dry and a lightning fire has started two miles away. Compare three plans.',
-        ],
-      ],
-      epc: 'III',
-    },
-  },
 
   frog: {
     what: 'The Sierra Nevada yellow-legged frog was once the most common backboned animal in the high lakes. Trout and then a disease took about 95% of them. It is coming back. A second lost frog, the California red-legged frog, is back in Yosemite Valley.',
@@ -178,7 +9,7 @@ export const KEY = {
       ['95%', 'of the yellow-legged frogs were gone'],
       ['12 times', 'more frogs, one year after the trout were taken out'],
       ['24', 'groups of frogs moved to new homes in 17 years'],
-      ['Several summers', 'to grow from a tadpole to a frog'],
+      ['Up to 4 years', 'to grow from a tadpole to a frog'],
       ['10,000', 'red-legged frogs released in the Valley by May 2026'],
       ['8,000', 'bullfrogs taken out to make room for them'],
     ],
@@ -193,9 +24,9 @@ export const KEY = {
         [
           ['The yellow-legged frog is named for the undersides of its back legs.', 'They are yellow.', 'amphib'],
           [
-            'A tadpole needs several summers to become a frog.',
-            'The water is cold and summer is short, so its lake must never dry up or freeze to the bottom.',
-            'aquatic',
+            'A tadpole can take up to 4 years to become a frog.',
+            'The water in the high country is cold and summer is short.',
+            'snylfrog',
           ],
           [
             'It spends the winter at the bottom of a frozen lake.',

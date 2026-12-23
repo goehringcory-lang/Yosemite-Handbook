@@ -108,7 +108,8 @@ export const SPC = [
     name: 'Giant sequoia',
     sci: 'Sequoiadendron giganteum',
     sp: 'Sequoiadendron giganteum',
-    pics: ['sequoia', 'sequp', 'cone'],
+    wallName: 'Sequoia',
+    pics: ['sequoia', 'sequp', 'cone', 'sq_grizzly', 'sq_root_wad', 'sq_fallen_log'],
     theme: 'A giant sequoia needs fire to be born, and centuries of luck to grow old.',
     spots: {
       sequoia: [
@@ -249,7 +250,7 @@ export const SPC = [
       {
         k: 'frog_meet',
         t: 'Meet the frog',
-        b: ['Several summers', 'to turn from tadpole to frog'],
+        b: ['Up to 4 years', 'to turn from tadpole to frog'],
         p: 'This was once one of the commonest animals in the high Sierra. A tadpole here grows slowly, because summer is short and the water is cold. It needs a lake that never dries, never freezes to the bottom, and has no fish. Tap the dots to look closer.',
       },
       {

@@ -2,11 +2,11 @@
 
 The science and stories of the park, for the people who share it.
 
-A reference on Yosemite National Park for rangers, naturalists and educators: geology and climate, living things, key species, the night sky, cultural history and ideas for programs. It is a single web page in one file, and it works without the internet.
+A reference on Yosemite National Park for rangers, naturalists and educators: geology and climate, living things, key species, giant sequoias, the night sky, cultural history and ideas for programs. It is a single web page in one file, and it works without the internet.
 
 ## Open it
 
-1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is about 40 MB.
+1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is over 40 MB.
 2. Open the downloaded file in a browser.
 
 GitHub cannot show a file this large on its own page.

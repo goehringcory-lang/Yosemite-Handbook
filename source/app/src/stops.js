@@ -69,7 +69,7 @@ export const STOPS = {
     leave: 'We put the fish in. What else have people brought here?',
   },
   links: {
-    act: 'Give everyone a card: snow, river, frog, trout, fire, black oak, bear, acorn, meadow, visitor. Pass a ball of string to someone you depend on, and say why. When the web is tight, “snow” lets go.',
+    act: 'Give everyone a card: glacier, snow, river, meadow, fire, black oak, acorn, bear, frog, trout, visitor. Pass a ball of string to someone you depend on, and say why. When the web is tight, “snow” lets go.',
     arrive: 'Pick one thing you can see from here. Now try to find something it does not touch.',
     leave: 'Nothing here stands alone. What will you do with that when you get home?',
   },

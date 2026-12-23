@@ -12,6 +12,8 @@ import { FIREFALL_PAGE } from './firefall/page.js';
 import { TIMELINE } from './history/timeline.js';
 import { HISTORY_PAGES } from './history/pages.js';
 import { TOOLS, LOOK_IDS, PROGRAM_IDS } from './learn.js';
+import { ECOLOGY_PAGE } from './ecology/page.js';
+import { SEQ_PAGES } from './sequoia/pages.js';
 import { STOPS } from './stops.js';
 import { FACTS } from './facts/index.js';
 import { GROUP } from './facts/tools.js';
@@ -26,7 +28,8 @@ const NAMES = {
   plants: ['Plants', 'Plants and meadows'],
   small: ['Reptiles and insects', 'Reptiles, butterflies and other small animals'],
   water: ['Fish and frogs', 'Lakes, fish and frogs'],
-  links: ['Connections', 'How it all connects'],
+  links: ['Ecology', 'Ecology'],
+  sequoia: ['The tree', 'Giant sequoia'],
   first: ['First people', 'The first people'],
   pictures: ['Pictures', 'Painters and photographers'],
   roads: ['Roads', 'Roads, stagecoaches and trains'],
@@ -77,6 +80,8 @@ const by = {};
   CRAFT_PAGE,
   VILLAGE_PAGE,
   FIREFALL_PAGE,
+  ECOLOGY_PAGE,
+  ...SEQ_PAGES,
 ].forEach(c => (by[c.id] = subject(c)));
 TOOLS.forEach(c => (by[c.id] = c));
 by.timeline = { ...TIMELINE, ...FACTS.timeline };
@@ -84,7 +89,8 @@ by.timeline = { ...TIMELINE, ...FACTS.timeline };
 export const GR = [
   ['land', 'Geology and climate', 'making rock ice rockfall climate snow rivers air'.split(' ')],
   ['life', 'Living park', 'fire forest plants birds mammals small water links'.split(' ')],
-  ['key', 'Key species', SPC.map(c => c.id)],
+  ['key', 'Key species', SPC.map(c => c.id).filter(id => id !== 'sequoia')],
+  ['seq', 'Sequoias', 'sequoia seq_clark seq_emblem seq_cone seq_fire seq_groves seq_future'.split(' ')],
   ['astro', 'Astronomy', ['night']],
   [
     'human',
@@ -99,6 +105,8 @@ export const GR = [
   ['prog', 'Program development', ['craft', ...PROGRAM_IDS]],
 ].map(([id, nav, ch]) => ({ id, nav, ch, ...GROUP[id] }));
 GR.forEach(g => g.ch.forEach(id => (by[id].g = g.id)));
+// the picture wall of Key species still shows the sequoia, which now has a section of its own
+GR.find(g => g.id === 'key').wall = SPC.map(c => c.id);
 
 // Sections that were joined to another one. An old address still opens the right section.
 export const JOINED = { parklife: 'human' };

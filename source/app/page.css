@@ -1161,8 +1161,8 @@ blockquote.tip-b small {
 }
 
 /* ---------- narrower windows */
-/* the eight section names are long: draw the name and the tabs smaller so that they all stay on one line */
-@media (max-width: 1639px) and (min-width: 901px) {
+/* the nine section names are long: draw the name and the tabs smaller so that they all stay on one line */
+@media (max-width: 1699px) and (min-width: 901px) {
   .top {
     gap: 4px 8px;
     padding-inline: 12px;
@@ -1180,6 +1180,19 @@ blockquote.tip-b small {
   }
   .util #findbtn {
     padding-inline: 9px;
+  }
+}
+/* a laptop: tighter still */
+@media (max-width: 1449px) and (min-width: 1366px) {
+  .top .brand {
+    font-size: 16px;
+  }
+  #grp button {
+    padding-inline: 4px;
+    font-size: 15px;
+  }
+  .util button {
+    padding-inline: 5px;
   }
 }
 /* and below a laptop's width give the tabs a row of their own */
@@ -1200,6 +1213,9 @@ blockquote.tip-b small {
 @media (max-width: 1180px) and (min-width: 901px) {
   :root {
     --side: 24px;
+  }
+  #grp button {
+    padding-inline: 5px;
   }
   #lead {
     grid-template-columns: 360px minmax(0, 1fr);
@@ -3290,3 +3306,269 @@ figcaption small {
     white-space: nowrap;
   }
 }
+
+/* ---------- Ecology: the web, the year and the ice ---------- */
+#chart.eco {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(250px, 32%, 340px);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 16px;
+}
+#chart.eco.net {
+  top: 16px;
+}
+.eco-pic {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+.eco-side {
+  position: relative;
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+#chart.eco.net.wide .eco-side {
+  margin-top: 36px; /* the button for the table sits above the words */
+}
+#chart.eco.mid,
+#chart.eco.slim {
+  display: block;
+  overflow-y: auto;
+}
+#chart.eco.net.mid,
+#chart.eco.net.slim {
+  top: 56px;
+}
+#chart.eco.net.mid .eco-pic {
+  height: 460px;
+}
+#chart.eco.ecoyear.slim .eco-pic {
+  height: 460px;
+}
+#chart.eco.ground.mid .eco-pic {
+  height: 420px;
+}
+#chart.eco .eco-tabs {
+  margin-bottom: 10px;
+}
+.eco-side h3 {
+  font: 650 22px var(--disp);
+  margin: 0 0 4px;
+}
+.eco-side h4 {
+  font: 650 17px var(--disp);
+  margin: 12px 0 2px;
+}
+.eco-side > p {
+  margin: 4px 0 8px;
+}
+.eco-side > .btn {
+  margin-top: 10px;
+}
+.eco-side .bar.eco-steps {
+  margin: 8px 0 4px;
+}
+.eco-side .btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.eco-side .lk b {
+  display: block;
+}
+.lksrc {
+  margin: 2px 0 0;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--mut);
+}
+.eco-end {
+  font-weight: 600;
+  color: var(--hi);
+}
+
+/* a thread through the web, and the list of places in the drawing */
+.eco-trail {
+  list-style: none;
+  margin: 8px 0;
+  padding: 0;
+  counter-reset: eco;
+}
+.eco-trail li {
+  counter-increment: eco;
+  border-top: 1px solid var(--line);
+  padding: 7px 0;
+}
+.eco-trail li > p {
+  margin: 4px 0 0 34px;
+}
+.eco-st {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  width: 100%;
+  border: 0;
+  background: none;
+  padding: 0;
+  text-align: left;
+  font-weight: 600;
+}
+.eco-st::before {
+  content: counter(eco);
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border: 1.5px solid var(--mut);
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  font-size: 15px;
+}
+.eco-trail li.on .eco-st::before {
+  background: var(--c2);
+  border-color: var(--c2);
+  color: var(--hit);
+}
+
+/* the web on a phone */
+.eco-head {
+  margin: 4px 0 6px;
+  text-align: center;
+  font-weight: 600;
+  color: var(--mut);
+}
+.eco-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+}
+.eco-chip {
+  border: 1.5px solid var(--c1);
+  border-radius: 999px;
+  background: var(--panel);
+  padding: 5px 13px;
+  font-size: 16px;
+}
+.eco-arrow {
+  text-align: center;
+  font-size: 22px;
+  line-height: 1.3;
+  color: var(--mut);
+}
+.eco-mid {
+  width: fit-content;
+  max-width: 100%;
+  margin: 2px auto;
+  padding: 7px 22px;
+  border-radius: 999px;
+  background: var(--c2);
+  color: var(--hit);
+  font: 650 20px var(--disp);
+}
+
+/* one year */
+.eco-pick {
+  fill: var(--soft);
+}
+.eco-bar,
+.eco-area {
+  fill: var(--c1);
+}
+.eco-area {
+  opacity: 0.22;
+}
+.eco-line {
+  fill: none;
+  stroke: var(--c1);
+  stroke-width: 2.2;
+}
+.eco-tab {
+  fill: var(--panel);
+  stroke: var(--line);
+}
+.eco-tab.on {
+  fill: var(--hi);
+  stroke: var(--hi);
+}
+.cht .eco-on {
+  fill: var(--hit);
+  font-weight: 650;
+}
+
+/* the drawing of the valley */
+.eco.ground {
+  --g-sky: #cfe2ec;
+  --g-far: #9fb4be;
+  --g-snow: #f5f8f9;
+  --g-dome: #c3c4bd;
+  --g-floor: #a8c675;
+  --g-polish: #e4e0d5;
+  --g-water: #4f93c4;
+  --g-rock: #bcb8ae;
+  --g-soil: #93a270;
+  --g-tree: #3f6b45;
+  --g-oak: #6f8f3a;
+  --g-trunk: #6b5236;
+  --g-moraine: #a99e87;
+  --g-stone: #d9d4c7;
+  --g-top: #6e5a3c;
+  --g-sand: #d5bd86;
+  --g-mud: #a98f69;
+  --g-gravel: #c3b293;
+  --g-bed: #8f8b81;
+  --g-fall: #ffffff;
+  --g-tuft: #6d8f3e;
+  --g-spot: #fbfcfb;
+}
+:root[data-theme='dark'] .eco.ground {
+  --g-sky: #182a33;
+  --g-far: #3b525a;
+  --g-snow: #b9c8cd;
+  --g-dome: #5a615d;
+  --g-floor: #486134;
+  --g-polish: #737a75;
+  --g-water: #4a8ec0;
+  --g-rock: #4f5654;
+  --g-soil: #4b5a36;
+  --g-tree: #2c4f33;
+  --g-oak: #5a742e;
+  --g-trunk: #8a6c4a;
+  --g-moraine: #6c6453;
+  --g-stone: #8d887c;
+  --g-top: #4a3b27;
+  --g-sand: #7d6b46;
+  --g-mud: #5c4e39;
+  --g-gravel: #6e6350;
+  --g-bed: #3c4140;
+  --g-fall: #d8ecf5;
+  --g-tuft: #8fb255;
+  --g-spot: #14201f;
+}
+.gsky { fill: var(--g-sky); }
+.gfar { fill: var(--g-far); }
+.gsnow { fill: var(--g-snow); }
+.gdome { fill: var(--g-dome); }
+.gfloor { fill: var(--g-floor); }
+.gpolish { fill: var(--g-polish); }
+.gwater { fill: var(--g-water); }
+.grock { fill: var(--g-rock); }
+.gsoil { fill: var(--g-soil); }
+.gtree { fill: var(--g-tree); }
+.goak { fill: var(--g-oak); }
+.gmoraine { fill: var(--g-moraine); }
+.gstone { fill: var(--g-stone); }
+.gtop { fill: var(--g-top); }
+.gsand { fill: var(--g-sand); }
+.gmud { fill: var(--g-mud); }
+.ggravel { fill: var(--g-gravel); }
+.gbed { fill: var(--g-bed); }
+.gspray { fill: var(--g-fall); opacity: 0.75; }
+.gline { stroke: var(--ink); stroke-width: 0.35; stroke-dasharray: 1.3 1; opacity: 0.75; }
+.gfall { stroke: var(--g-fall); stroke-width: 1.1; stroke-linecap: round; }
+.gstream { stroke: var(--g-water); stroke-width: 0.7; stroke-linecap: round; }
+.griver { stroke: var(--g-water); stroke-width: 1.9; stroke-linecap: round; }
+.gtuft { stroke: var(--g-tuft); stroke-width: 0.22; }
+.gtrunk { stroke: var(--g-trunk); stroke-width: 0.6; }
+.gspot { fill: var(--g-spot); stroke: var(--ink); stroke-width: 1.5; }
+.gspot.on { fill: var(--hi); stroke: var(--hit); stroke-width: 2.5; }

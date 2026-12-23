@@ -42,7 +42,7 @@ export const HOME = {
     'bear|In fall one bear can eat',
     'bear|No black bear has ever',
     'sequoia|The Grizzly Giant is about',
-    'sequoia|A cone can stay green',
+    'seq_cone|A cone can stay green',
     'frog|It spends the winter',
     'falcon|In 1974 only 324 pairs',
     'owl|It can catch a vole',
@@ -142,6 +142,33 @@ export const GROUP = {
       epc: 'III',
     },
   },
+  seq: {
+    title: 'Giant sequoias',
+    what: 'Galen Clark, the cone on the ranger’s hat, seeds and fire, how a tree gets this big, Yosemite’s groves and what is changing.',
+    top: [
+      'sequoia|The Grizzly Giant is about',
+      'seq_cone|A cone the size of',
+      'seq_fire|Heat from a fire opens sequoia',
+      'seq_groves|The Mariposa Grove has more',
+      'seq_future|Since 2015',
+      'seq_emblem|Sequoia cones have been',
+    ],
+    tips: {
+      where: 'The Mariposa Grove has the giants and flat trails. The Tuolumne and Merced Groves are smaller and quieter.',
+      care: 'Do not let anyone take cones or seed from a grove. Keep feet off the roots. Say plainly which fire helps and which kills.',
+      ask: 'What does this tree need that a fire can give it?',
+      tricks: [
+        'Open with the cone on your own hat or belt, or pass a cone around. Ask how many seeds are inside. Then ask what it would take for one of them to become the tree behind you.',
+        'A walk in this order works well: the tree, the cones, fire, what is changing. Each one raises the next question.',
+      ],
+      school: [
+        ['Grade 2', '2-LS4-1', 'Compare a sequoia cone with a pine cone. What does each one do with its seeds?'],
+        ['Grade 4', '4-LS1-1', 'Explain how thick bark and cones that wait help a sequoia to live with fire.'],
+        ['Middle school', 'MS-LS1-5', 'What lets one seed grow into the biggest tree on Earth? Sort what comes from the seed and what from its surroundings.'],
+      ],
+      epc: 'III',
+    },
+  },
   astro: {
     what: 'The night sky over Yosemite: how dark it gets, what stands in it through the year, and how to run a program under it.',
     top: [
@@ -193,7 +220,7 @@ export const GROUP = {
     what: 'Fourteen plants and animals that people ask about most, or that show best how the park works.',
     top: [
       'bear|Most black bears here',
-      'sequoia|A cone can stay green',
+      'seq_cone|A cone can stay green',
       'falcon|It is the fastest animal',
       'pika|It makes hay',
       'dipper|It walks on the bottom',

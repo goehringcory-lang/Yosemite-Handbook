@@ -1279,5 +1279,38 @@ export const SOURCES = {
   // ---------- long introductions
   matthessketch: ['F. E. Matthes, sketch of the origin of Yosemite and Hetch Hetchy (NPS)', 'https://npshistory.com/publications/yose/matthes/sec4.htm'],
   ar: ['NOAA Climate.gov: atmospheric rivers', 'https://www.climate.gov/news-features/featured-images/drought-busting-benefits-atmospheric-rivers'],
+  // ---------- the Ecology page
+  hahm: ['Hahm and others 2014, PNAS: bedrock and forest cover', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3948264'],
+  pope: [
+    'Pope & Cummings 2023, California Fish and Wildlife Journal',
+    'https://journal.wildlife.ca.gov/2023/04/12/recovering-the-lost-potential-of-meadows-to-help-mitigate-challenges-facing-californias-forests-and-water-supply/',
+  ],
+  cooper: ['Cooper and others 2026, JGR Biogeosciences: Tuolumne Meadows carbon', 'https://npshistory.com/publications/yose/jgrb-v131n10-2026.pdf'],
+  ackamr: [
+    'American Rivers 2025: Restoring Ackerson Meadow',
+    'https://www.americanrivers.org/2025/09/restoring-ackerson-meadow-a-historic-milestone-in-headwaters-conservation/',
+  ],
+  sekiscar: ['NPS: Seasons of old fire scars, Sequoia and Kings Canyon', 'https://www.nps.gov/seki/learn/nature/fic_seasonalpositionfirescars.htm'],
+  firestart: [
+    'NPS: Fire season begins, 2025',
+    Y + 'learn/news/yosemite-national-park-fire-crews-prepared-as-2025-fire-season-begins.htm',
+  ],
+  snylfrog: ['NPS: Sierra Nevada yellow-legged frog', NAT + 'snylfrog.htm'],
+  toadnps: ['NPS: Yosemite toad', 'https://www.nps.gov/articles/000/yosemitetoad.htm'],
+  white19: ['White and others 2019, Black-backed Woodpeckers and fire severity', 'https://www.birdpop.org/docs/pubs/White_et_al_2019_BBWO_and_Fire_Severity.pdf'],
+  // ---------- giant sequoias
+  clarkwiki: ['Wikipedia: Galen Clark', 'https://en.wikipedia.org/wiki/Galen_Clark'],
+  bigtrees: ['Galen Clark 1907, The Big Trees of California', 'https://archive.org/details/bigtreesofcalifo01clar'],
+  mcfarland: ['J. W. McFarland 1949, Giant Sequoias of Yosemite', 'https://www.yosemite.ca.us/library/sequoias_of_yosemite/'],
+  nifty: ['NPS: 50 Nifty Finds 37, Planting a Seed', 'https://www.nps.gov/articles/000/50-nifty-finds-37-planting-a-seed.htm'],
+  uniorn: ['NPS uniforms: badges and ornamentation (ornamentation)', 'https://npshistory.com/publications/nps-uniforms/1b/sec2.htm'],
+  unibadge: ['NPS uniforms: badges and ornamentation (badges)', 'https://npshistory.com/publications/nps-uniforms/1b/sec1.htm'],
+  silvics: ['US Forest Service, Silvics: giant sequoia', 'https://research.fs.usda.gov/silvics/giant-sequoia'],
+  conesblog: ['NPS blog: Fallen green cones of the giant sequoia', 'https://www.nps.gov/yose/blogs/Wildlife-and-Other-Sightings-Fallen-Green-Cones-of-the-Giant-Sequoia.htm'],
+  swetnam: ['Swetnam and others 2009, Fire Ecology', 'https://www.ltrr.arizona.edu/~tswetnam/tws-pdf/SwetnamEtAl_FireEcology_2009.pdf'],
+  wash: ['NPS: Washburn Fire suppression', 'https://www.nps.gov/articles/000/yosemite-washburn-fire-suppression.htm'],
+  hartes: ['Hartesveldt and others, The Giant Sequoia of the Sierra Nevada, chapter 1', 'https://www.npshistory.com/series/science/hartesveldt/chap1.htm'],
+  nhm: ['Natural History Museum, London: giant sequoia', 'https://www.nhm.ac.uk/discover/giant-sequoia-sequoiadendron-giganteum-worlds-biggest-tree.html'],
+  replant: ['NPS: Restoring giant sequoia groves, 2024', 'https://home.nps.gov/articles/000/restoring-giant-sequoia-groves-post-high-severity-wildfires-2024.htm'],
 };
 export const sourceOf = k => SOURCES[k];

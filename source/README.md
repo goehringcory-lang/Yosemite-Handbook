@@ -5,8 +5,8 @@ Until that evening it was called "Yosemite Fact Guide". The code and its comment
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 71 pages in 8 groups of tabs. 1,925 facts, each with a link to its source, 817 of them on 364 species cards.
-98 visitor questions, 43 lines that need care and 16 that only sound wrong, 31 "what has changed" lines, a timeline of
+What it holds: 77 pages in 9 groups of tabs. 1,981 facts, each with a link to its source, 817 of them on 364 species cards.
+104 visitor questions, 47 lines that need care and 16 that only sound wrong, 31 "what has changed" lines, a timeline of
 86 dates, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
 ## What the handbook is meant to be
@@ -94,6 +94,8 @@ The other files came with version 2, which is not in this repository.
 | Photos on the cards (none yet) | `data/d_field.json` |
 | Long introductions | `app/src/facts/intros_long.js`, shown through `facts/intros.js` and `facts/overviews.js` |
 | Bear page | `app/src/facts/bear.js` |
+| Giant sequoias tab | `app/src/sequoia/` |
+| Ecology page | `app/src/ecology/` |
 | Trivia quiz | `app/src/trivia*.js`. After a fact is rewritten, run `node scripts/trivia_snapshots.mjs` |
 
 ## Rules built into the data. Please keep them.

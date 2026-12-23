@@ -233,7 +233,7 @@ async def keys(page, say):
     await page.screenshot(path=OUT / "full_picture.jpg", type="jpeg", quality=70)
     await page.keyboard.press("ArrowRight")
     await page.keyboard.press("ArrowRight")
-    if await page.evaluate("location.hash") != "#sequoia":
+    if await page.evaluate("location.hash") != "#frog":
         say("keys: after the last picture", await page.evaluate("location.hash"))
     await page.keyboard.press("Escape")
     await page.wait_for_timeout(200)

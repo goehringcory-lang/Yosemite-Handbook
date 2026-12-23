@@ -1,4 +1,5 @@
 import { LONG } from './intros_long.js';
+import { SEQ_SECTION } from '../sequoia/intro.js';
 
 // The overview at the start of each section, shown between its pictures and its facts.
 // One entry for each section, by its id in guide.js: text is a list of paragraphs, and src is a list of keys from
@@ -26,4 +27,4 @@ const SHORT = {
 };
 
 // the five main sections have long introductions
-export const OVERVIEW = { ...SHORT, land: LONG.land, life: LONG.life, key: LONG.key, human: LONG.human, time: LONG.time };
+export const OVERVIEW = { ...SHORT, land: LONG.land, life: LONG.life, key: LONG.key, human: LONG.human, time: LONG.time, seq: SEQ_SECTION };
