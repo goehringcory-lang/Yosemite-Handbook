@@ -1,0 +1,1895 @@
+# Every fact in The Yosemite Handbook, with its sources
+
+1,067 facts on 56 pages. This list is made by `scripts/facts_list.mjs`.
+A source that says “our count” or “our calculation” is this project’s own arithmetic on public data. It has not been published.
+
+## How Yosemite formed
+
+Yosemite is very old rock in a young valley. The granite formed miles underground, below a chain of volcanoes. The land above it wore away, the range tilted, and then rivers and ice cut the Valley.
+
+### The sinking plate
+
+- **Yosemite’s story begins under the sea.** For hundreds of millions of years this was the quiet edge of a continent. Rivers from the east brought sand and mud, and sea animals added lime. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/); [NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+- **For about 150 million years the floor of the ocean slid under North America and fed the magma.** That piece of ocean floor is called the Farallon Plate. It began to go down about 215 million years ago. ([USGS: Geology of Yosemite National Park](https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-yosemite-national-park); [NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+- **Water made the rock melt.** The wet ocean floor heated up as it sank and gave off water. Water lowers the temperature at which hot rock melts. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/); [NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **A chain of volcanoes stood here.** It probably rose above 13,000 feet. Mount St. Helens and the rest of the Cascades stand above a sinking plate in the same way today. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/))
+- **The Farallon Plate has gone from under this part of California.** The last of it slid away by about 30 million years ago. The plate that took its place moves northwest, and the San Andreas Fault runs along its edge. ([USGS: Geology of Yosemite National Park](https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-yosemite-national-park); [N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/))
+
+### Magma, batch after batch
+
+- **Magma rises because it is lighter than solid rock.** The park compares it with oil that rises through salad dressing. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **A pool of magma three miles thick would turn to stone in about half a million years.** The rocks around Tuolumne Meadows took about 10 million years. New batches must have come again and again. ([Glazner and others 2004, GSA Today](https://rock.geosociety.org/gsatoday/archive/14/4/pdf/i1052-5173-14-4-4.pdf); [Coleman, Gray & Glazner 2004, Geology](https://doi.org/10.1130/G20220.1))
+- **There may never have been a giant lake of magma.** Many geologists now think that only a small part was liquid at any one time. The rest was hot crystals, close to solid. ([Glazner and others 2004, GSA Today](https://rock.geosociety.org/gsatoday/archive/14/4/pdf/i1052-5173-14-4-4.pdf))
+- **The magma stopped coming about 65 million years ago.** The plate probably began to slide in at a flatter angle, and the melting moved inland, into Nevada and beyond. ([NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm); [N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/))
+
+### Worn down and tilted
+
+- **The granite reached daylight about 50 million years ago.** It had formed as much as 6 miles down. Everything above it, volcanoes included, was worn away. ([Cuffey and others 2022 (UC Berkeley summary)](https://news.berkeley.edu/2022/10/20/how-old-is-yosemite-valley/))
+- **The missing mountains lie in the Central Valley.** Rivers carried them there as gravel, sand and mud. In places the layers are tens of thousands of feet thick. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/))
+- **Fifteen million years ago Yosemite was a land of low hills.** Slow rivers wound through wide valleys. There were no cliffs like those of today. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/))
+- **The whole range tipped to the west.** Faults lifted its east side. One estimate for Mount Dana is 11,000 feet in 25 million years. Other studies find that much of the height is older. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/); [Cuffey and others 2022 (UC Berkeley summary)](https://news.berkeley.edu/2022/10/20/how-old-is-yosemite-valley/))
+- **An old river lies buried on a mountain.** On Rancheria Mountain, near Hetch Hetchy, gravel of a Tuolumne River from 10 million years ago lies more than 1,500 feet above the river of today. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/))
+- **The youngest lava in the park is about 3.5 million years old.** It is one small flow, just south of Merced Pass. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/))
+
+### Cutting the Valley
+
+- **Five million years ago the rock at the foot of Half Dome was still more than half a mile underground.** Since then the canyon has become about 2,000 to 4,000 feet deeper. ([Cuffey and others 2022 (UC Berkeley summary)](https://news.berkeley.edu/2022/10/20/how-old-is-yosemite-valley/))
+- **Early glaciers did most of the digging.** The last one was too thin to scour out even the loose sand that already lay on the Valley floor. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/))
+- **There have been many Lake Yosemites.** One probably followed each glacier. The last lay behind a ridge of stones near the foot of Cathedral Rocks, and slowly filled with silt. ([N. K. Huber 1987, The Geologic Story of Yosemite (USGS)](https://www.yosemite.ca.us/library/geologic_story_of_yosemite/))
+
+## Rock
+
+Almost everything you see in Yosemite is granite or one of its close relatives. It began as molten rock that cooled slowly, miles underground, while dinosaurs were alive. Erosion has since carried away all that lay on top of it.
+
+### What the rock is
+
+- **“Granite” here covers several rocks.** Granite, granodiorite, tonalite and diorite differ in how much of each mineral they hold. More dark minerals make a darker rock. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **Granite never reached the surface as lava.** Rock melted 25 to 30 miles down, rose, and stopped 3 to 10 miles below ground. There it cooled slowly. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **Slow cooling grew big crystals.** The Cathedral Peak rock, in the Tuolumne high country, holds crystals of feldspar up to 3 inches long. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **The oldest rocks are not granite.** Along the edges of the park are remains of sea floor and shoreline, 400 to 500 million years old. The hot granite baked them. ([NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+- **A little of the park is lava.** Little Devils Postpile, a small set of columns beside the Tuolumne River, is about 8 million years old. ([NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+
+### How it was put together
+
+- **The granite arrived in separate bodies, called plutons.** About 35 are mapped in the park. One can cover more than 400 square miles. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **The plutons belong to seven families.** Geologists call each family an intrusive suite. One suite could take 10 million years to arrive. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **The Tuolumne family is the youngest and the largest.** It covers about a third of the park. It grew from the outside in: about 95 million years old at the rim, 85 million at the center. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm); [Coleman, Gray & Glazner 2004, Geology](https://doi.org/10.1130/G20220.1))
+- **Half Dome’s rock was built over about 4 million years.** Its crystals are 92.8 to 88.8 million years old. One body of magma that size would cool in less than half a million years, so it must have come in many batches. ([Coleman, Gray & Glazner 2004, Geology](https://doi.org/10.1130/G20220.1))
+- **Yosemite is a small piece of something huge.** The Sierra Nevada batholith, the great mass of granite under the range, is about 300 miles long and 70 miles wide. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **A sinking ocean floor made the magma.** From about 220 to 65 million years ago, the floor of the Pacific slid under North America. Rock melted far below and rose. ([NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+
+### El Capitan and Half Dome
+
+- **El Capitan is seven granites, not one.** They arrived in pulses over about 3 million years. Nobody had mapped its southeast face in detail until 2011 to 2013. ([Putnam and others 2015, Geosphere (news release)](https://www.eurekalert.org/news-releases/686424); [NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **The main rock of El Capitan is about 105.5 million years old.** Samples from its west end and from its summit match. ([Ingalls 2011, El Capitan zircon ages](https://our.unc.edu/abstract/ingalls-a-study-of-the-temporal-evolution-of-the-el-capitan-granite-using-u-pb-zircon-geochronology))
+- **The dark patch shaped like North America is younger than the wall around it.** It is diorite, a darker rock that pushed into the pale granite after the granite was already there. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **Half Dome was never cut in half.** More than half of the dome is still there. The flat face follows a crack that was already in the rock. ([NPS: Geology hut exhibits](https://www.nps.gov/yose/learn/nature/geology-exhibits.htm))
+- **Half Dome stands 8,842 feet above the sea.** That is about 4,700 feet above the Valley floor. ([NPS: Natural resource statistics](https://www.nps.gov/yose/learn/nature/natural-resource-statistics.htm))
+- **Domes form because granite peels.** It breaks into curved sheets, like the layers of an onion. The outside sheets slide off, and corners go first. ([Physics Today, on work by S. Martel](https://physicstoday.aip.org/news/explaining-sheeting-joints-on-yosemites-half-dome))
+
+### The range itself
+
+- **The Sierra Nevada is the largest tilted block of rock in the United States.** It is more than 300 miles long and 50 to 80 miles wide. Faults on its east side lifted it. ([NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+- **The Sierra Nevada is still going up.** Mount Dana gains about an inch and a half every hundred years. ([NPS: Geodiversity atlas](https://www.nps.gov/articles/nps-geodiversity-atlas-yosemite-national-park.htm))
+- **Yosemite’s top and bottom are more than two miles apart.** The park runs from about 2,000 feet in the west to 13,114 feet on Mount Lyell. ([NPS: Natural resource statistics](https://www.nps.gov/yose/learn/nature/natural-resource-statistics.htm); [NPS: Weather](https://www.nps.gov/yose/planyourvisit/weather.htm))
+
+## Ice and glaciers
+
+Glaciers filled Yosemite’s canyons many times in the past two to three million years. The last great advance was at its peak about 20,000 years ago. Two small glaciers are left, and only one of them still moves.
+
+### The last ice age here
+
+- **Ice covered most of the ground above 8,900 feet.** Geologists call this advance the Tioga. It began about 26,000 years ago and was at its peak 21,000 to 18,000 years ago. ([NPS: Researching past glaciers](https://www.nps.gov/yose/learn/nature/tiogaglaciers.htm); [NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm); [USGS SIM 3414, the last ice](https://pubs.usgs.gov/sim/3414/sim3414_pamphlet.pdf))
+- **The Tuolumne Glacier was the longest.** It ran nearly 50 miles, from Mount Lyell through Hetch Hetchy. In the canyon below Tuolumne Meadows it was nearly 4,000 feet thick. ([NPS: Researching past glaciers](https://www.nps.gov/yose/learn/nature/tiogaglaciers.htm))
+- **Tuolumne Meadows lay under more than 1,600 feet of ice.** Some of it spilled over the divide at Tenaya Lake and flowed toward Yosemite Valley. ([NPS: Researching past glaciers](https://www.nps.gov/yose/learn/nature/tiogaglaciers.htm))
+- **In Yosemite Valley the last glacier ended near Bridalveil Meadow.** It filled the Valley only about halfway to the rim. It had melted away by about 15,000 years ago. ([NPS: Researching past glaciers](https://www.nps.gov/yose/learn/nature/tiogaglaciers.htm); [NPS: Geology hut exhibits](https://www.nps.gov/yose/learn/nature/geology-exhibits.htm))
+- **Some peaks stood above the ice like islands.** Cathedral Peak, Matthes Crest and Clouds Rest did. Ice went right over Fairview Dome. ([NPS: Researching past glaciers](https://www.nps.gov/yose/learn/nature/tiogaglaciers.htm))
+- **Glaciers on the west side were about seven times longer than those on the east side.** ([USGS SIM 3414, the last ice](https://pubs.usgs.gov/sim/3414/sim3414_pamphlet.pdf))
+
+### How the Valley was made
+
+- **Most of the Valley’s depth was cut in the last 10 million years, and probably in the last 5.** The rock is about twenty times older than the canyon. ([Cuffey and others 2022 (UC Berkeley summary)](https://news.berkeley.edu/2022/10/20/how-old-is-yosemite-valley/))
+- **Rivers started the Valley.** Glaciers joined in about 2.5 million years ago, and made it deeper and wider. Since then, rockfall has shaped the walls. ([Cuffey and others 2022 (UC Berkeley summary)](https://news.berkeley.edu/2022/10/20/how-old-is-yosemite-valley/); [NPS: Geology hut exhibits](https://www.nps.gov/yose/learn/nature/geology-exhibits.htm))
+- **The earlier glaciers were larger.** The largest reached almost to the top of Half Dome. ([NPS: Geology hut exhibits](https://www.nps.gov/yose/learn/nature/geology-exhibits.htm))
+- **The flat floor is a fill.** The ice dug far deeper than today’s floor. Rivers and lakes then filled the hole with up to 2,000 feet of sand, gravel and mud. ([NPS: Geology hut exhibits](https://www.nps.gov/yose/learn/nature/geology-exhibits.htm))
+- **The shine on polished rock is a coating.** Ice ground the rock to paste and smeared it back on. The layer is only a few thousandths of a millimeter thick. ([Siman-Tov, Stock and others 2017 (summary)](https://www.sciencedaily.com/releases/2017/11/171115133850.htm))
+
+### The last two glaciers
+
+- **John Muir proved that the Maclure Glacier moves.** In August 1872 he set five stakes in a line across it. After 46 days the one near the middle had moved 47 inches. ([J. Muir 1872, Living Glaciers of California](https://www.walden.org/work/jmuir-living-glaciers-of-california-the-overland-monthly-dec1872/))
+- **The Maclure Glacier kept its speed for 140 years, and then it slowed.** It moved about 1 inch a day in 1872 and again in 2012. In 2022 it was about ¾ inch. ([NPS: Glaciers](https://www.nps.gov/yose/learn/nature/glaciers.htm))
+- **The Lyell Glacier has stopped.** Stakes set in it have not moved. Ice that does not flow is no longer a working glacier. ([NPS: Glaciers](https://www.nps.gov/yose/learn/nature/glaciers.htm); [NPS: Lyell and Maclure glaciers, 2013](https://www.nps.gov/yose/learn/news/lyellglacier.htm))
+- **The Lyell and Maclure Glaciers have lost more than nine-tenths of their volume since 1872.** The Lyell could be gone within about ten years. ([NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm); [NPS: Glaciers](https://www.nps.gov/yose/learn/nature/glaciers.htm))
+- **In 1933 the melting Lyell gave up a bighorn sheep.** It was dried and preserved like a mummy. Bighorn had been gone from the park for nearly 20 years. ([NPS: Glaciers](https://www.nps.gov/yose/learn/nature/glaciers.htm); [NPS: History of bighorn sheep](https://home.nps.gov/yose/learn/nature/sheep-history.htm))
+- **Ice may have been here without a break since the ice age.** A 2025 study found that Sierra glaciers lasted through every warm spell. If they go, people will see these mountains without ice for the first time. ([Jones and others 2025, Science Advances](https://doi.org/10.1126/sciadv.adx9442))
+
+## Rockfall
+
+Rock falls from Yosemite’s cliffs about once a week. Most falls are small and far from people. Together they are the main thing that shapes the Valley walls today.
+
+### How often, and how big
+
+- **The park records about 57 falls and slides a year.** That is the average from 2009 to 2025. The busiest year was 2017, with 85. ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **2025 was a quiet year.** There were 43 events, with a total of about 1,400 tons of rock. Both numbers are below the 20-year average. ([NPS: Rockfall](https://www.nps.gov/yose/learn/nature/rockfall.htm))
+- **The largest fall since 1900 was at Cookie Cliff, in April 1982.** About 48,000 cubic meters came down across the road to El Portal. Some of the boulders weighed thousands of tons. ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **The next largest was beside Half Dome, in March 2009.** About 46,000 cubic meters fell from Ahwiyah Point. The ground shook as much as it does in a magnitude 2.4 earthquake, and hundreds of trees went down. ([NPS: Ahwiyah Point rockfall](https://www.nps.gov/yose/learn/news/ahwiyahrockfall.htm); [NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **For thirty years the record belonged to the wrong fall.** The 1987 fall from Middle Brother was listed at 600,000 cubic meters. In 2020 scientists measured the scar and got about 20,000. ([Guerin and others 2020, Geomorphology](https://www.usgs.gov/publications/quantifying-40-years-rockfall-activity-yosemite-valley-historical-structure-motion); [NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **Much larger ones have happened.** Five rock avalanches ran out over the Valley floor in the last 15,000 years. One of them dammed Tenaya Canyon at Mirror Lake. ([USGS: Rock-fall hazards in the Valley, 1998](https://pubs.usgs.gov/of/1998/ofr-98-0467))
+
+### What sets them off
+
+- **Water is the most common trigger on record.** Rain and melting snow run into the cracks and push. ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/); [NPS: Rockfall](https://www.nps.gov/yose/learn/nature/rockfall.htm))
+- **Heat can set off a rockfall too.** Scientists watched a 20-ton sheet of granite for years. On hot afternoons it swung almost half an inch away from the cliff, and at night it closed again. The crack slowly grew. ([Collins & Stock 2016, Nature Geoscience](https://doi.org/10.1038/ngeo2686))
+- **In about a quarter of falls, experts looked and found no trigger.** Nothing was raining, melting, freezing or shaking. ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **Frost gets more credit than it has earned.** Freezing and thawing is listed for only 3 to 6% of events. ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **The big ones favor storms.** December to April has 56% of the large falls. For falls of every size the share is 47%, close to what chance would give. ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **An earthquake can shake many cliffs at once.** On March 26, 1872 rock fell all around the Valley. A man who lived below Nevada Fall said that the water stopped for half a minute. ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/); [J. Muir 1912, The Yosemite](https://www.yosemite.ca.us/john_muir_writings/the_yosemite/))
+
+### Rockfall and people
+
+- **The 1996 fall at Happy Isles made its own wind.** About 90,000 tons of granite came down. The blast of air reached up to 280 miles an hour, knocked over about 1,000 trees and killed one person. ([NPS: Rockfall](https://www.nps.gov/yose/learn/nature/rockfall.htm))
+- **The records list 19 deaths and 108 injuries since 1857.** In most years nobody is hurt. ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **About one fall in five reaches a road, and about one in six reaches a trail.** ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **The park moved buildings out of the way.** After a study of the danger, buildings closest to the cliffs were closed or removed. That cut the risk in the Valley by 95%. ([NPS: Rockfall](https://www.nps.gov/yose/learn/nature/rockfall.htm))
+- **You can help keep the record.** If you see or hear a fall, call the park at 209-379-1420. ([NPS: Rockfall](https://www.nps.gov/yose/learn/nature/rockfall.htm))
+
+## Weather and climate
+
+Yosemite has wet winters and very dry summers. People have read a thermometer in the Valley since 1905. The biggest change they have recorded is at night.
+
+### A normal year
+
+- **In the Valley an average July day reaches 89 °F. An average January night falls to 29 °F.** These are averages for 1991 to 2020, at 4,000 feet. ([NPS: Weather](https://www.nps.gov/yose/planyourvisit/weather.htm))
+- **Tuolumne Meadows is 17 degrees cooler in July.** Its average high is 72 °F and its average low is 39 °F. It sits 4,600 feet higher than the Valley. ([NPS: Weather](https://www.nps.gov/yose/planyourvisit/weather.htm))
+- **From October to May the park gets about 95% of its rain and snow.** Three-quarters of it falls from November to March. ([NPS: Weather](https://www.nps.gov/yose/planyourvisit/weather.htm))
+- **Summer can go months with no rain.** In 2026 the Valley had none that could be measured from May 29 to October 21. That is 146 days, one short of the record from 1954. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **One day can swing by almost 40 degrees.** In August the Valley’s high and low are about 37 °F apart. In January the gap is about 21 °F. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **It gets about 3.5 °F cooler for every 1,000 feet you climb.** From the Valley to Tioga Pass that adds up to about 20 degrees. ([NPS: Weather](https://www.nps.gov/yose/planyourvisit/weather.htm))
+
+### Wind that keeps a timetable
+
+- **The wind in a mountain valley turns around twice a day.** Late in the morning warm air starts to blow up the valley. Early in the night cool air begins to slide back down, and it keeps on until after sunrise. ([National Wildfire Coordinating Group: Valley winds](https://www.nwcg.gov/publications/pms425-1/7-convective-winds))
+- **Cold air collects on the floor of Yosemite Valley, above all in winter.** Then it can be warmer higher up. The stone walls also give back heat in the night, and that keeps the Valley from getting as cold as it might. ([Yosemite Nature Notes 46, 1977: Cool weather](https://www.yosemite.ca.us/library/yosemite_nature_notes/46/2/cool_weather.html))
+
+### Records in Yosemite Valley
+
+- **Hottest: 106 °F, on August 14, 1933.** The file also holds readings of up to 109 °F from the 1970s. They do not fit the park’s other station, so we left them out. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **Coldest: −6 °F, on January 2, 1924 and January 21, 1937.** ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **Wettest day: 6.92 inches, on December 23, 1955.** That is about a fifth of a normal year in one day. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **Wettest year: 61.1 inches, 1937 to 1938. Driest: 11.5 inches, 1976 to 1977.** A wet year can bring five times as much water as a dry one. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+
+### What has changed
+
+- **The Valley has about 65 fewer freezing nights a year than it did a century ago.** The average was 164 a year from 1907 to 1936, and 99 a year from 1996 to 2025. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **Hot days have not changed in the same way.** Over those same years, the number of days at 90 °F or more stayed close to 45. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **At Hetch Hetchy the nights have warmed about 0.8 °F every ten years since 1950.** Afternoons hardly changed until about 1990. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **The whole park warmed at a rate of 3.4 °F a century from 1950 to 2010.** Measured from 1895 to 2016, the rate is 1.6 °F a century. The warming has speeded up. ([NPS: Climate change](https://www.nps.gov/yose/learn/nature/climate-change.htm))
+- **By 2100 the park could be 6.7 to 10.3 °F warmer than it was in 2000.** That is the forecast if the world does not cut its emissions. ([NPS: Climate change](https://www.nps.gov/yose/learn/nature/climate-change.htm))
+
+## Snow
+
+Most of Yosemite’s water falls as snow and waits in the mountains until spring. The amount swings hugely from one winter to the next.
+
+### How much falls
+
+- **The Valley has averaged about 60 inches of snow a winter since 1905, and about 43 since 1991.** That is our count of the daily records. The park’s own page gives 29 inches as the average. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily); [NPS: Natural resource statistics](https://www.nps.gov/yose/learn/nature/natural-resource-statistics.htm))
+- **The Valley’s snowiest winter brought 192 inches, in 1992 to 1993.** The winter of 1968 to 1969 is next, with 186. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **The most in one day was 29 inches, on January 14, 1907.** Three days later the snow in the Valley was 60 inches deep. That is a record too. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **At the South Entrance the snow was 95 inches deep on March 1, 1969.** ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **Above 6,000 feet, most of what falls is snow.** In the red fir forest the snow can lie 6 feet deep until June. ([NPS: Hydrology](https://www.nps.gov/yose/learn/nature/hydrology.htm); [NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
+
+### Water in the bank
+
+- **On April 1, 2023 the snow at Tuolumne Meadows held 51 inches of water.** On the same date in 2026 it held a tenth of an inch. ([California snow pillows, our count](https://cdec.water.ca.gov/))
+- **The snow holds the most water around the start of April.** The Merced River is highest in early June. ([NPS: Hydrology](https://www.nps.gov/yose/learn/nature/hydrology.htm))
+- **Sierra snow gives California about 60% of its fresh water.** It supplies about 23 million people and three-quarters of the water used on farms. ([NPS: Snowpack and waterfalls](https://www.nps.gov/yose/learn/nature/ccsnowpack.htm))
+- **People have measured the snow here by hand since the late 1920s.** They push a hollow tube down to the ground and weigh what is in it. The tube was first used on Mount Rose, in Nevada, in 1909. ([NPS: Snow surveys](https://www.nps.gov/yose/learn/nature/snow-surveys.htm))
+- **The deepest April snow measured in the park was 233 inches, in 1969.** The most water was 96 inches, in 1983. ([NPS: Snow surveys](https://www.nps.gov/yose/learn/nature/snow-surveys.htm))
+- **In April 2015, 10 of the 17 places they measure had no snow at all.** ([NPS: Snow surveys](https://www.nps.gov/yose/learn/nature/snow-surveys.htm))
+- **The Central Valley below these mountains grows a quarter of the nation’s food.** The Merced and the Tuolumne both run down to it. ([USGS: California’s Central Valley](https://www.usgs.gov/centers/california-water-science-center/central-valley-regional-overview); [NPS: Watersheds](https://www.nps.gov/yose/learn/nature/watersheds.htm))
+
+### Rain or snow
+
+- **A few degrees decide.** In a cold storm the snow line is near 5,700 feet, and 87% of the park gets snow. In a warm storm it can be near 9,000 feet, and only 33% does. ([NPS: Hydrology](https://www.nps.gov/yose/learn/nature/hydrology.htm))
+- **About 40% of Yosemite lies between 5,000 and 8,000 feet.** That is where a little warming turns snow into rain. ([NPS: Snowpack and waterfalls](https://www.nps.gov/yose/learn/nature/ccsnowpack.htm))
+- **Wolf lichen marks the depth of the snow.** This yellow-green lichen does not like to be buried. Its lowest edge on a trunk shows about how deep the snow gets. ([NPS: Wolf lichen and snow](https://www.nps.gov/yose/blogs/mather-musings-wolf-lichen-and-snow.htm))
+
+### What has changed
+
+- **All six automatic snow scales at 8,600 feet or higher lost snow from 1990 to 2026.** The losses run from 2 to 16% every ten years. Winters differ so much that some of these trends are uncertain. ([California snow pillows, our count](https://cdec.water.ca.gov/))
+- **The two highest years at Tuolumne Meadows are 1983 and 2023. The two lowest are 2026 and 2015.** Both ends of the record are recent. ([California snow pillows, our count](https://cdec.water.ca.gov/))
+- **Winters with little snow are followed by more fires.** Lightning starts about six times as many as after winters with a lot of snow. ([NPS: Snowpack and waterfalls](https://www.nps.gov/yose/learn/nature/ccsnowpack.htm))
+- **The Merced River’s basin could lose about half of its snow by 2100.** One study gives 49%. ([NPS: Snowpack and waterfalls](https://www.nps.gov/yose/learn/nature/ccsnowpack.htm))
+
+## Rivers and waterfalls
+
+Two rivers carry nearly all of Yosemite’s water west. The Merced drains the south and runs through Yosemite Valley. The Tuolumne drains the north and fills Hetch Hetchy. Both run mostly on melting snow.
+
+### The waterfalls
+
+- **Yosemite Falls drops 2,425 feet in three steps.** The upper fall is 1,430 feet, the cascades in the middle are 675, and the lower fall is 320. It usually runs from November to July. ([NPS: Waterfalls](https://www.nps.gov/yose/planyourvisit/waterfalls.htm))
+- **Ribbon Fall, beside El Capitan, drops 1,612 feet.** Sentinel Falls drops about 2,000 in a series of steps. Both usually run only from March to June. ([NPS: Waterfalls](https://www.nps.gov/yose/planyourvisit/waterfalls.htm))
+- **Bridalveil, Vernal, Nevada and Illilouette Falls run all year.** They are 620, 317, 594 and 370 feet high. ([NPS: Waterfalls](https://www.nps.gov/yose/planyourvisit/waterfalls.htm))
+- **At its peak, more than 7,000 gallons a second go over Yosemite Falls.** ([NPS: Snowpack and waterfalls](https://www.nps.gov/yose/learn/nature/ccsnowpack.htm))
+- **In spring the river is highest in the middle of the night.** Snow melts in the afternoon, high up, and the water takes hours to arrive. The Merced leaves the Valley at its highest between about 11 at night and 3 in the morning. ([NPS: Rollercoaster rivers](https://www.nps.gov/yose/blogs/rollercoaster-rivers.htm))
+- **On cold spring nights the creek turns to slush.** Mist from the falls freezes in the air and drops into the water. It is called frazil ice, and it is most common in April. ([NPS: Frazil ice](https://www.nps.gov/yose/learn/nature/frazilice.htm))
+- **A full moon can make a rainbow.** Look near the lower Yosemite Fall in April, May or June. Your eyes will see it as white. A camera will see the colors. ([National Geographic: moonbows](https://www.nationalgeographic.com/travel/article/finding-moonbows-yosemite))
+
+### The two rivers
+
+- **The Tuolumne drains 669 square miles of the park. The Merced drains 499.** ([NPS: Watersheds](https://www.nps.gov/yose/learn/nature/watersheds.htm))
+- **The Merced falls about 8,000 feet in its first 24 miles.** More than 1,000 lakes and ponds feed it above Happy Isles. ([NPS: Watersheds](https://www.nps.gov/yose/learn/nature/watersheds.htm))
+- **Somebody has measured the river at Happy Isles since 1915.** The average is about 355 cubic feet a second. No dam stands above the gauge, so it records only rain and snow. ([NPS: Hydrology](https://www.nps.gov/yose/learn/nature/hydrology.htm); [NPS: Watersheds](https://www.nps.gov/yose/learn/nature/watersheds.htm); [USGS gauge at Happy Isles, our count](https://waterdata.usgs.gov/monitoring-location/11264500/))
+- **135 miles of the two rivers are protected as Wild and Scenic.** ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+
+### High water and low water
+
+- **The largest flood on record came on January 2, 1997.** Warm rain fell on deep snow. Nearly 25,000 cubic feet of water a second passed Pohono Bridge, at the west end of the Valley. ([NPS: Geology hut exhibits](https://www.nps.gov/yose/learn/nature/geology-exhibits.htm); [NPS: Watersheds](https://www.nps.gov/yose/learn/nature/watersheds.htm))
+- **At the same bridge the river has also dropped below 10 cubic feet a second.** ([NPS: Watersheds](https://www.nps.gov/yose/learn/nature/watersheds.htm))
+- **In 2026 half of the year’s water had passed Happy Isles by April 12.** That is the earliest of 110 measured years. The next earliest is 2022. ([USGS gauge at Happy Isles, our count](https://waterdata.usgs.gov/monitoring-location/11264500/))
+- **The halfway day now comes about 11 days earlier than it did 110 years ago.** That is our estimate, after allowing for wet and dry years. ([USGS gauge at Happy Isles, our count](https://waterdata.usgs.gov/monitoring-location/11264500/))
+- **Water is one of the most dangerous things here.** From 2002 to 2011, sixteen people died in the park’s creeks and rivers. ([NPS: Water safety](https://www.nps.gov/yose/planyourvisit/watersafety.htm))
+
+## Air and sound
+
+Instruments sample Yosemite’s air every hour. Summer smog has dropped sharply since the early 2000s. Smoke has not, and it now causes the worst days.
+
+### Smog
+
+- **Nobody releases ozone here. Sunlight makes it.** Exhaust drifts up from the Central Valley, and strong sun turns it into ozone on the way. ([NPS: Air quality](https://www.nps.gov/yose/learn/nature/airquality.htm))
+- **In 2002 the air at Turtleback Dome went over today’s limit on 101 days.** From 2019 to 2025 the average was about 5 days a year. ([EPA monitor at Turtleback Dome, our count](https://aqs.epa.gov/aqsweb/airdata/download_files.html))
+- **The highest levels are on slopes that face west, between 4,000 and 6,000 feet.** Crane Flat and Turtleback Dome are both in that band. ([NPS: Air quality](https://www.nps.gov/yose/learn/nature/airquality.htm))
+- **Pines show the damage.** In park surveys, up to 40% of ponderosa pines had needles hurt by ozone. Those trees grew more slowly. ([NPS: Air quality](https://www.nps.gov/yose/learn/nature/airquality.htm))
+- **Yosemite has the strongest protection that the Clean Air Act gives.** It has been a Class I area since 1977. ([NPS: Air quality](https://www.nps.gov/yose/learn/nature/airquality.htm))
+
+### Smoke
+
+- **Smoke from wildfires now causes the worst days.** One to three weeks of unhealthy air in August and September is common. ([NPS: Air quality](https://www.nps.gov/yose/learn/nature/airquality.htm); [NPS: Seasons](https://www.nps.gov/yose/planyourvisit/seasons.htm))
+- **Some smoke was always normal.** Before people began to put fires out, about 16,000 acres of the park may have burned in a typical year. ([NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm))
+- **Smoke and smog can add up.** Many of the days that still broke the ozone limit in 2020 and 2021 were smoky ones. ([EPA monitor at Turtleback Dome, our count](https://aqs.epa.gov/aqsweb/airdata/download_files.html))
+
+### Sound
+
+- **By day you can hear an aircraft about every three minutes, on average.** ([NPS: Soundscape](https://www.nps.gov/yose/learn/nature/soundscape.htm))
+- **A remote trail sounds about 16 times quieter than a suburb.** Extra noise makes it harder for animals to find mates, catch prey and call to each other. ([NPS: Soundscape](https://www.nps.gov/yose/learn/nature/soundscape.htm))
+
+## The night sky
+
+Half of the park’s life happens after dark. High up and far from cities, Yosemite still has a sky with thousands of stars, the Milky Way, and light that left its star before there was a park.
+
+### How dark it gets
+
+- **Only about one hour in five of the year is truly dark.** In 2027 the Sun is far enough down, and the Moon is down as well, for about 1,640 of 8,760 hours. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The shortest night has less than five and a half hours of true darkness.** Around June 21 it lasts from about 10:20 p.m. to 3:40 a.m. In December it is more than 11 hours. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **From Glacier Point you see about 800 more stars than from the floor of the Valley.** The cliffs around Cook’s Meadow hide more than a third of the sky. At Glacier Point they hide less than a tenth. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **City light reaches even the wilderness.** Most of it comes from the San Joaquin Valley, to the west. The Park Service measured it with a camera that takes in the whole sky. ([NPS: Night sky](https://www.nps.gov/yose/learn/nature/dark-night-sky.htm))
+- **Almost 80 percent of the people in North America cannot see the Milky Way from where they live.** Town light hides it. For many visitors, a night here is the first time. ([Falchi and others 2016](https://doi.org/10.1126/sciadv.1600377))
+- **Where people live, the night sky has been getting about 10 percent brighter every year.** More than 50,000 reports from volunteers, from 2011 to 2022, show it. A child who is born under 250 visible stars may see only about 100 by the age of 18. ([Kyba and others 2023](https://doi.org/10.1126/science.abq7781))
+
+### Your eyes at night
+
+- **Your eyes need 20 to 30 minutes in the dark.** A pigment has to build up in the back of the eye. A few seconds of white light break it down, and the wait begins again. ([NPS: Dark adaptation of the eye and red flashlights](https://www.nps.gov/articles/dark-adaptation-of-the-human-eye-and-the-value-of-red-flashlights.htm); [NPS: Stargazing](https://www.nps.gov/yose/planyourvisit/stargazing.htm))
+- **Dim red light does not spoil your night vision.** The pigment hardly reacts to it. Red foil over a flashlight is enough. Bright red light is still too much. ([NPS: Dark adaptation of the eye and red flashlights](https://www.nps.gov/articles/dark-adaptation-of-the-human-eye-and-the-value-of-red-flashlights.htm))
+- **To see something faint, look a little beside it.** The cells that work in the dark sit around the middle of your view, not in it. ([NPS: Dark adaptation of the eye and red flashlights](https://www.nps.gov/articles/dark-adaptation-of-the-human-eye-and-the-value-of-red-flashlights.htm))
+
+### What stands in the sky here
+
+- **The North Star stands 38 degrees high.** Its height is the same as your latitude, and Yosemite lies near 38 degrees north. Sailors found their way like this. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The Big Dipper almost never sets here, but its handle does.** When the Dipper is at its lowest, the last star of the handle is 3 degrees below a flat horizon. The other six stay above it all night, all year. Mountains hide more. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **The bright middle of the Milky Way is easiest to see from July to October.** It stands low in the south. On early summer evenings the south wall hides it from the floor of the Valley. ([NPS: Stargazing](https://www.nps.gov/yose/planyourvisit/stargazing.htm); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **Every single star that you can see belongs to our own galaxy.** The middle of it is about 26,000 light-years away. A black hole as heavy as 4 million Suns sits there. ([NASA JPL: The black hole of the Milky Way](https://www.jpl.nasa.gov/edu/news/2022/5/12/telescopes-get-extraordinary-view-of-milky-ways-black-hole))
+- **The Andromeda Galaxy is the farthest thing that most people ever see with their own eyes.** Its light is 2.5 million years old. Astronomers now see an even chance that it will merge with our galaxy in the next 10 billion years. ([NASA: Messier 31](https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-31/); [ESA/Hubble, June 2025](https://esahubble.org/news/heic2508/))
+- **The stars of the Pleiades are about as old as the rock of El Capitan.** The cluster is about 112 million years old, and the main granite of El Capitan about 105.5 million. ([Dahm 2015](https://doi.org/10.1088/0004-637X/813/2/108); [Ingalls 2011, El Capitan zircon ages](https://our.unc.edu/abstract/ingalls-a-study-of-the-temporal-evolution-of-the-el-capitan-granite-using-u-pb-zircon-geochronology))
+- **The orange star in Orion will explode one day.** Betelgeuse is about 700 times as wide as the Sun. In 2019 it faded by about 60 percent, because it had thrown out a cloud of dust. The end may still be 100,000 years away. ([NASA: What is Betelgeuse?](https://science.nasa.gov/universe/what-is-betelgeuse-inside-the-strange-volatile-star/))
+- **A “new star” may flare up in the Northern Crown any night.** T Coronae Borealis did so in 1866 and in 1946, bright enough for the bare eye. In September 2026 astronomers were still waiting for the next time. ([Pei and others 2026, preprint](https://arxiv.org/abs/2607.15245); [Wikipedia: T Coronae Borealis](https://en.wikipedia.org/wiki/T_Coronae_Borealis))
+
+### Moon, planets and satellites
+
+- **Six things have to be right for a rainbow by moonlight at Yosemite Falls.** A clear sky around the Moon, plenty of spray, darkness, bright moonlight, no cliff in the way, and the right angle. That happens on nights near the full Moon from April to June. ([Texas State University: Moonbows over Yosemite](https://news.txst.edu/about/news-archive/press-releases/2007/04/moonbow041207.html); [NPS: Stargazing](https://www.nps.gov/yose/planyourvisit/stargazing.htm))
+- **In April 2026 four people flew around the Moon.** They went as far as 252,756 miles from Earth, farther than anyone before them. ([NASA, April 2026](https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/))
+- **If the Sun were a softball, the next star would be as far away as Chicago.** Earth would be a poppy seed 34 feet from the ball, and Neptune a peppercorn at about 1,030 feet. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **You are riding east at about 820 miles an hour.** That is how fast the turning Earth carries Yosemite. It makes the stars move 15 degrees in an hour, about one and a half fists at arm’s length. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **More than 17,000 working satellites circle Earth.** That was the count in October 2026, and about two of three belong to one company. They shine because the Sun still reaches them, so most show up in the hours after dusk and before dawn. ([Aero Corner, from J. McDowell’s catalog](https://aerocorner.com/blog/how-many-satellites-are-in-space/))
+
+### Night in the park
+
+- **The small lights on El Capitan are climbers.** You can see them after dusk in spring and fall, when people spend the night on the wall. ([NPS: Stargazing](https://www.nps.gov/yose/planyourvisit/stargazing.htm))
+- **Animals need the dark.** They use it to hunt, to hide, to find their way and to breed. Artificial light takes that away from them. ([NPS: Night sky](https://www.nps.gov/yose/learn/nature/dark-night-sky.htm))
+- **A dark sky can come back.** Lost soil and lost species are hard to replace. Light stops when a lamp is turned down, shielded or switched off. The park wrote guidelines for its own lamps in 2011. ([NPS: Night sky](https://www.nps.gov/yose/learn/nature/dark-night-sky.htm))
+
+### Dates to look forward to
+
+- **In 2027 the Moon spoils two of the best meteor showers.** For the Perseids on August 12 it sets at 2:37 a.m., so the last hours of the night are good. The Geminids on December 13 come at full Moon. ([Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **On June 25, 2029, the Moon rises already dark and red.** It is a total eclipse of the Moon, and it ends at 9:13 p.m. You need a low, open view to the southeast, such as from Glacier Point. ([Orbital Radar: Lunar eclipse of June 2029](https://orbitalradar.com/eclipse/2029-june-26-lunar/san-francisco); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+- **On August 12, 2045, the Moon will cover about 95 percent of the Sun over Yosemite.** It happens at about 9:20 in the morning. The path of the total eclipse crosses northern California. ([NASA: Eclipse of August 12, 2045](https://eclipse.gsfc.nasa.gov/SEgoogle/SEgoogle2001/SE2045Aug12Tgoogle.html); [Hipparcos star catalog and USGS elevation data, our calculation](https://github.com/ofrohn/d3-celestial))
+
+## Fire
+
+Fire belongs in these forests. Before 1905 most of them burned every ten years or so, and the fires were small and low. Then people put fires out for most of a century. Since 1970 the park has been bringing fire back.
+
+### How often it burned
+
+- **Before 1905 fire came back to any one spot about every ten years.** Old trees keep the scars, and their rings give the exact years. In one old forest an area as big as the whole study site burned every 13 years. ([Scholl & Taylor 2010, Ecological Applications](https://doi.org/10.1890/08-2324.1))
+- **After 1905 fire nearly stopped.** At the new pace, burning that same area once would take 378 years. ([Scholl & Taylor 2010, Ecological Applications](https://doi.org/10.1890/08-2324.1))
+- **Burning roughly doubled in the late 1700s and early 1800s.** It is in a record of tree rings that goes back 400 years. ([Taylor & Scholl 2012](https://doi.org/10.1016/j.foreco.2011.11.026))
+- **Native people have used fire here for more than 4,000 years.** They burned to bring up milkweed and dogbane for string, sedge root for baskets, and grass seed for food. Mud from the Valley holds much more ash from the time after people settled there. ([NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm))
+- **In a normal year about 16,000 acres of the park may have burned.** That is about 2% of the park. ([NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm))
+- **Each kind of forest has its own pattern of fire.** Pine and mixed forests burned often and gently. Red fir and lodgepole forests burned less often and hotter, probably in dry years. ([NPS: Fire ecology](https://www.nps.gov/yose/learn/nature/fireecology.htm))
+
+### An old argument
+
+- **In 1898 the man in charge of the park wrote that putting out every fire was a mistake.** J. W. Zevely said that Native people used to light fires often. They did little harm, he wrote, because there was “so little accumulation on the ground.” ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **J. W. Zevely, who ran the park in 1898, asked the government to burn the forest on purpose.** Three Army officers who ran the park later agreed, in 1902, 1903 and 1904. It took until 1970. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+
+### Since 1930
+
+- **The park has mapped its fires since 1930.** For the first forty years the map is almost empty, because crews put nearly every fire out. ([NPS fire records since 1930, our count](https://irma.nps.gov/); [NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm))
+- **The Rim Fire of 2013 is the largest on record here.** It started on August 17 and burned more than 255,000 acres. About 77,000 of them were inside the park. ([NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm))
+- **Lightning strikes the park thousands of times a year.** It started about 550 recorded fires in the 1970s and about the same number in the 1980s. ([NPS: Fire ecology](https://www.nps.gov/yose/learn/nature/fireecology.htm); [NPS fire records since 1930, our count](https://irma.nps.gov/))
+- **From 1984 to 2005 four times as much land burned each year as from 1972 to 1984.** ([NPS: Climate change and fire](https://www.nps.gov/yose/learn/nature/ccfire.htm))
+- **More than half of the pine and mixed-conifer forest is badly overdue for fire.** We get 54% from the park’s own maps. High, cold forests are close to normal, because fire was always rare there. This is our calculation and it is not published. ([Park maps of missed fires, our count](https://irma.nps.gov/))
+
+### Bringing fire back
+
+- **The park has lit fires on purpose since 1970.** Crews have three tools: fires that they light, cutting small trees, and wildfires that they watch and leave alone. A fire started by people is always put out. ([NPS: Wildland fire](https://www.nps.gov/yose/learn/nature/wildlandfire.htm); [NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **Illilouette Creek shows what happens when lightning fires are allowed to burn.** After 40 years there was 22% less forest, 24% more shrubland and three times as much meadow. The creek carried at least as much water as before. ([Boisramé and others 2017, Ecosystems](https://doi.org/10.1007/s10021-016-0048-1); [Boisramé and others 2017, Forest Ecology and Management](https://doi.org/10.1016/j.foreco.2017.07.034))
+- **The Mariposa Grove came through the Washburn Fire in 2022.** About 4,900 acres burned in and around it. Crews had burned there on purpose for 50 years, so the fire found little to climb. No mature sequoia died. ([Hankin and others 2023, Fire Ecology](https://doi.org/10.1186/s42408-023-00202-6))
+- **Giant sequoias use fire to open their cones.** A cone can stay green and shut on the tree for years. The heat of a fire dries it, it opens, and seeds rain down on bare ash. ([NPS: Fire ecology](https://www.nps.gov/yose/learn/nature/fireecology.htm); [US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **Trees that lived through many fires carry a black scar at the base.** Every later fire adds a new line to the same scar. Scientists cut out a thin wedge and match its rings to the years. ([Scholl & Taylor 2010, Ecological Applications](https://doi.org/10.1890/08-2324.1))
+- **The tribes light fires here again.** Their crews burned 80 piles of branches in the Valley in December 2025. Native people had burned this land for thousands of years, until they were stopped. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025); [NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm))
+- **A planned fire can make a later wildfire up to 72% less severe.** It gives off much less of the finest smoke, about 17% as much as a wildfire. ([NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm))
+
+## Forest and trees
+
+About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pines bent low near the summits. Drought, beetles, crowding and fire are deciding which ones live.
+
+### The trees
+
+- **The largest known pine in the world grows in Yosemite.** It is a sugar pine 236 feet tall and 8.7 feet thick, measured in August 2024. No other pine is known to hold as much wood. ([Sugar Pine Foundation: largest sugar pine](https://sugarpinefoundation.org/blog/worlds-largest-sugar-pine-discovered-in-yosemite))
+- **You can sort the pines by counting needles.** Five in a bundle: sugar pine, western white pine or whitebark. Three: ponderosa, Jeffrey or gray pine. Two: lodgepole. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **Jeffrey pine smells sweet.** Put your nose in a crack of the bark. Some people say vanilla and some say pineapple. Its cones do not prick your hand the way ponderosa cones do. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **Some trees here live more than 1,000 years.** Giant sequoia, western juniper, whitebark pine and Douglas-fir all can. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **A big tree is not always an old one.** Large sequoias are often large because they grew fast. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **The sugar pine has the longest cones of any conifer.** Most are about a foot long. The longest on record was almost two feet. ([USGS: Incense-cedar and sugar pine](https://www.usgs.gov/news/12-days-conifers-tale-two-conifers-incense-cedar-and-sugar-pine))
+- **Pine needles grow in bundles. Fir needles grow one by one.** Ask that first about any tree with needles. ([USGS: Red firs](https://usgs.gov/news/12-days-conifers-red-firs-forest))
+- **The best wood of the incense-cedar goes into pencils.** It is soft, straight and easy to sharpen. The tree belongs to the cypress family and is no true cedar. ([US Forest Service: Incense-cedar](https://research.fs.usda.gov/silvics/incense-cedar); [USGS: Incense-cedar and sugar pine](https://www.usgs.gov/news/12-days-conifers-tale-two-conifers-incense-cedar-and-sugar-pine))
+- **Most lodgepole pines here open their cones without a fire.** In the Rocky Mountains many of them stay shut until one comes. ([USGS: Lodgepole pines and mountain meadows](https://www.usgs.gov/news/12-days-conifers-lodgepole-pines-and-mountain-meadows))
+- **Jeffrey pine helped to set the zero on the gasoline scale.** Its resin gives heptane, a liquid that makes an engine knock. In 1930 pure heptane became 0 on the octane scale, and early batches were made from this tree. ([National Bureau of Standards 1952: Heptane and the octane scale](https://nvlpubs.nist.gov/nistpubs/jres/048/1/V48.N01.A09.pdf); [Adams and Wright 2012: Oils of Jeffrey pine](https://www.fs.usda.gov/psw/publications/wright/psw_2012_wright001_adams.pdf))
+
+### What is changing
+
+- **Yosemite lost about a quarter of its large trees between the 1930s and the 1990s.** Two surveys of the whole park show it. That was before the long droughts of this century. ([Lutz, van Wagtendonk & Franklin 2009](https://doi.org/10.1016/j.foreco.2009.03.009); [NPS: Tree mortality](https://www.nps.gov/yose/learn/nature/cctreemortality.htm))
+- **Big ponderosa pines are far more common where fire has come back.** Scientists found about 8 for every hectare where fire had returned and one for every two hectares where it had not. A hectare is about two football fields. ([Lutz, van Wagtendonk & Franklin 2009](https://doi.org/10.1016/j.foreco.2009.03.009))
+- **California lost about 142 million trees from 2012 to 2018.** Drought weakened them and bark beetles finished the job. ([NPS: Tree mortality](https://www.nps.gov/yose/learn/nature/cctreemortality.htm))
+- **A thirsty tree cannot fight a beetle.** It pushes beetles out with sap, and sap takes water. Incense-cedar alone is home to at least six kinds of bark beetle. ([NPS: Tree mortality](https://www.nps.gov/yose/learn/nature/cctreemortality.htm))
+- **In one plot near Crane Flat the count went from 1,545 living trees to 59.** Scientists counted in 2008 and again in 2013. A fire burned there in 2009. Most of the trees that died were small. ([USGS forest plots, our count](https://www.sciencebase.gov/catalog/item/6941c550d4be0266e9e22fa7))
+- **About one in seven sugar pines was dead in 2023.** Crews measured 1,730 sugar pines in 59 plots. ([Sierra Nevada Network sugar pine survey 2023](https://irma.nps.gov/))
+- **Drought did not kill every dead tree you see.** Much of the dead wood in the park’s 2022 forest survey was left by fire. That is our own reading of the data and it is not published. ([Park forest health survey 2022, our count](https://irma.nps.gov/))
+- **The young of a tiny moth once killed whole forests.** Needleminers eat lodgepole needles from the inside. In the 1950s about 46,000 acres of gray, dead trees were called ghost forests. ([NPS: Yosemite’s ghost forests](https://www.nps.gov/yose/blogs/yosemites-ghost-forests.htm))
+- **Without fire, incense-cedar and fir fill in the shade.** Their young can wait in the dark under big pines. Their share of the forest has grown since fires were stopped, around 1900. ([US Forest Service: Incense-cedar](https://research.fs.usda.gov/silvics/incense-cedar); [USGS: Red firs](https://usgs.gov/news/12-days-conifers-red-firs-forest))
+- **In the drought of 2012 to 2016 beetles chose the biggest sugar pines.** They died whether they were short of water or not. Among incense-cedars it was the small, thirsty trees. Scientists followed both in Sequoia National Park. ([USGS: Incense-cedar and sugar pine](https://www.usgs.gov/news/12-days-conifers-tale-two-conifers-incense-cedar-and-sugar-pine))
+
+### How we know
+
+- **Scientists visit the same trees every five years.** Each one has a tag, down to saplings as thin as a finger. The first plots were set up in the early 1990s. ([USGS forest plots, our count](https://www.sciencebase.gov/catalog/item/6941c550d4be0266e9e22fa7))
+- **Crews measured trees all over the park in the 1930s.** Their notes are good enough to compare with today. ([Lutz, van Wagtendonk & Franklin 2009](https://doi.org/10.1016/j.foreco.2009.03.009))
+
+## Plants and meadows
+
+If you climb from the foothills to the summits, you walk through five belts of plants. The park has about 1,500 kinds of flowering plants, about a fifth of all the kinds in California.
+
+### From the bottom to the top
+
+- **Foothills, from about 1,800 feet.** Gray pine, blue oak, live oak, chamise and manzanita grow on hot, dry slopes around El Portal. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
+- **Lower mountain forest, from about 3,000 feet.** Black oak, ponderosa pine, incense-cedar and white fir. Yosemite Valley is in this belt, and so are the giant sequoias. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
+- **Upper mountain forest, from about 6,000 feet.** Red fir, lodgepole pine, Jeffrey pine and western juniper. Snow can lie six feet deep until June. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
+- **High forest, from about 8,000 feet.** Mountain hemlock, lodgepole and western white pine, in snow three to nine feet deep. This is the largest belt, with 297,000 acres. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
+- **Above about 9,500 feet, no trees.** The alpine belt covers about 54,000 acres. Plants there stay small and close to the ground. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
+
+### How they get by
+
+- **California buckeye drops its leaves at the start of summer.** They come out from March on, while the ground is wet, and in the Sierra foothills they are gone by late spring or early summer. What is left is bare branches with big brown seeds. The seeds are poisonous, and the flowers can kill honey bees. ([US Forest Service: California buckeye](https://www.fs.usda.gov/database/feis/plants/tree/aescal/all.html))
+- **Blue oaks can drop their leaves in a bad drought.** It saves water. Most of them leaf out again the next spring. ([UC Davis: Sierra oaks lose leaves early](https://www.ucdavis.edu/index%2Ephp/news/sierra-oaks-lose-leaves-early-year))
+- **Chamise sprouts again within six weeks of a fire.** Its buds are safe, an inch or less under the ground. One plant may live 100 to 200 years. ([US Forest Service: Chamise](https://www.fs.usda.gov/database/feis/plants/shrub/adefas/all.html))
+- **Deer brush seeds wait in the ground for a fire.** Some may wait more than a hundred years. Heat opens them. After one fire there were about 300,000 seedlings on an acre the next spring. ([US Forest Service: Deer brush](https://www.fs.usda.gov/database/feis/plants/shrub/ceaint/all.html))
+- **Deer brush feeds the ground it grows on.** Bacteria in its roots take nitrogen from the air. Deer eat its leaves all summer. ([US Forest Service: Deer brush](https://www.fs.usda.gov/database/feis/plants/shrub/ceaint/all.html))
+- **Plants near the summits hug the ground, because it is warmer there.** They make mats and cushions out of the wind. In winter the snow covers them and keeps the worst cold away. ([NPS: The alpine zone of Sequoia and Kings Canyon](https://www.nps.gov/seki/learn/nature/alpine.htm))
+- **The golden grass of the foothills came from somewhere else.** Most of it is annual grass that was brought to California in the 1800s and took over. ([NPS: The foothills of Sequoia and Kings Canyon](https://www.nps.gov/seki/learn/nature/foothills.htm))
+
+### Flowers
+
+- **Spring climbs the mountain.** Poppies and redbud open in the Merced canyon in March. Dogwood and western azalea open in the Valley in May. Shooting stars reach Tuolumne Meadows in late June. ([NPS: Wildflower viewing](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm))
+- **The highest flowers wait until July, and blue gentians close the year in late August.** ([NPS: Wildflower viewing](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm))
+- **An orchid new to science was found here in 2003.** The Yosemite bog-orchid grows in wet meadows. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **More than 160 kinds of plants here are rare.** We leave their places out of this handbook. ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+
+### Meadows
+
+- **Meadows cover about 3% of the park and may hold a third of its plant species.** There are almost 3,000 of them, from 3,300 feet to more than 12,000. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Many meadows here are thousands of years old.** They have been stable for about 10,000 years. The topsoil at Tuolumne Meadows is more than 2,000 years old. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm); [NPS: Tuolumne Meadows](https://www.nps.gov/yose/learn/nature/tuolumne.htm))
+- **Some meadows grow on their own dead plants.** They are called fens. The ground stays so wet that old plants never fully rot, and they pile up as peat at least 16 inches deep. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Yosemite Valley had more than 700 acres of meadow. Now it has just over 300.** Galen Clark wrote in 1894 that the open meadow he first saw in 1855 was four times as large. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Meadows can come back.** In 2002 crews filled four old ditches in Cook’s Meadow. From August 2023 to June 2025 they repaired 230 acres at Ackerson Meadow and put in more than 457,000 plants. It is the largest repair in the park’s history. ([NPS: Ecological restoration](https://www.nps.gov/yose/learn/nature/ecorestoration.htm); [NPS: Ackerson Meadow restoration](https://www.nps.gov/yose/getinvolved/ackersonmeadow.htm))
+- **In 1870 there were 12,000 to 15,000 sheep at Tuolumne Meadows.** The geologist Joseph LeConte wrote it down as he rode through. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Lodgepole pines are moving into high meadows.** Scientists are working out how much of it comes from warmer weather and how much from animals. ([USGS: Lodgepole pines and mountain meadows](https://www.usgs.gov/news/12-days-conifers-lodgepole-pines-and-mountain-meadows))
+- **A gully three and a half miles long had drained Ackerson Meadow.** It was up to 14 feet deep and 150 feet wide. Crews filled it with 162,000 cubic yards of soil and wood chips. ([NPS: Ackerson Meadow restoration](https://www.nps.gov/yose/getinvolved/ackersonmeadow.htm))
+- **Beavers build dams, so people copied them.** In 2025 crews set 20 small dams into the channels at Ackerson Meadow, built the way a beaver does it. They slow the water down. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Rare flowers can spread fast when the water is back.** Two rare kinds covered 43 acres of one meadow before it was repaired, and almost 98 acres after. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **An old parking lot beside Tenaya Lake is now a patch of native plants.** Crews from the tribes put in the last 2,500 in August 2025, on two and a half acres. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **A worn trail can harm a meadow so badly that it cannot heal alone.** At Kerrick Meadow, far out in the wilderness, crews moved 3,912 feet of trail in 2025 and repaired 626 feet of meadow. The work goes on until 2027. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+### Small and easy to miss
+
+- **The black stripes on the cliffs are alive.** They are lichens. They grow where water runs down the rock for part of the year. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
+- **The park probably has more than 500 kinds of lichen.** Fewer than 100 were known until experts, and climbers on the high walls, began to collect them in 2008. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
+- **Lichens show what is in the air.** Kinds that like extra nitrogen are becoming more common along the Merced River. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
+- **Some of the worst weeds are pretty.** Himalayan blackberry, oxeye daisy, bull thistle and velvet grass all push out plants that belong here. ([NPS: Invasive species](https://www.nps.gov/yose/learn/nature/invasive-species.htm); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+
+## Birds
+
+People have recorded 262 kinds of birds in Yosemite. About 165 of them live here or pass through every year, and each keeps to its own part of the mountain.
+
+### Who is here
+
+- **262 kinds have been recorded, and about 165 are regular.** 53 of them have been seen fewer than four times. A white-faced ibis turned up in the Valley in April 2011, and a Scott’s oriole in May. ([NPS: Birds](https://www.nps.gov/yose/learn/nature/birds.htm))
+- **The blue bird with the pointed head is a Steller’s jay.** The Blue Jay is a different bird, from the East. This one can copy other birds, squirrels, cats, dogs and machines. ([Cornell Lab: Steller’s Jay](https://www.allaboutbirds.org/guide/Stellers_Jay/overview))
+- **A century ago the raven was almost unknown here.** Scientists worked in this country from 1914 to 1920 and saw one. In recent counts ravens were at 44 of 75 places. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [Sierra Nevada Network bird counts, our count](https://irma.nps.gov/))
+- **Willow flycatchers no longer nest in the park.** California lists the bird as endangered. ([NPS: Birds](https://www.nps.gov/yose/learn/nature/birds.htm); [NPS: Natural resource statistics](https://www.nps.gov/yose/learn/nature/natural-resource-statistics.htm))
+- **More peregrine falcons nest here, for the space, than anywhere else in the Sierra Nevada.** ([NPS: Special status birds](https://www.nps.gov/yose/learn/nature/ss-bird-species.htm))
+
+### Birds to know
+
+- **A Mountain Chickadee weighs less than half an ounce and hides thousands of seeds every fall.** It finds them again by memory. In ten years of study in the Sierra, the birds with the best memory lived about two years longer than the birds with the worst. ([University of Nevada, Reno 2024: Memory and life span in chickadees](https://www.unr.edu/nevada-today/news/2024/memory-linked-to-lifespan-in-chickadees))
+- **The White-headed Woodpecker hangs under a pine cone to eat.** That way it keeps out of the sticky sap. It wedges each seed into a crack in the bark and hammers it open. ([Cornell Lab: White-headed Woodpecker](https://www.allaboutbirds.org/guide/White-headed_Woodpecker/overview))
+- **A big hole with square corners was made by a Pileated Woodpecker.** It digs for ants. Some holes are so big that a small tree breaks in half. Other birds come to eat there too. ([Cornell Lab: Pileated Woodpecker](https://www.allaboutbirds.org/guide/Pileated_Woodpecker/overview))
+- **White-throated Swifts sleep by the hundreds in cracks in the cliffs.** They swirl around in a crowd first and then pour in. ([Cornell Lab: White-throated Swift](https://www.allaboutbirds.org/guide/White-throated_Swift))
+- **The red on a Western Tanager comes from its food.** It is a rare color among birds. The tanager probably gets it from the insects that it eats. ([Cornell Lab: Western Tanager](https://www.allaboutbirds.org/guide/Western_Tanager/overview))
+- **The long feather on a Mountain Quail’s head shows its mood.** Leaning back, it is calm. Straight up, it is alarmed. ([Cornell Lab: Mountain Quail](https://www.allaboutbirds.org/guide/Mountain_Quail/overview))
+- **Experts once thought that the male and the female Williamson’s Sapsucker were two kinds of bird.** In 1873 somebody watched a pair at one nest. ([Cornell Lab: Williamson’s Sapsucker](https://www.allaboutbirds.org/guide/Williamsons_Sapsucker/overview))
+- **Black-headed Grosbeaks from Yosemite fly to northwestern Mexico in August to grow new feathers.** Tags lighter than a dime showed it for three birds. In November they went on to western Mexico. Both parents sit on the eggs, and both of them sing. ([NPS 2022: Where grosbeaks from Yosemite spend the year](https://www.nps.gov/articles/000/sfanblog_four-birds-from-golden-gate-and-yosemite-star-in-new-study.htm); [Cornell Lab: Black-headed Grosbeak](https://www.allaboutbirds.org/guide/Black-headed_Grosbeak/overview))
+
+### What they are saying
+
+- **A song is for holding ground and finding a mate. A call is for everything else.** Calls warn of danger, beg for food and keep a flock together. They are short, and you hear them all year. ([Audubon: Songs and calls](https://www.audubon.org/magazine/ask-kenn-there-difference-between-bird-songs-and-calls))
+- **Chickadees say how dangerous a hunter is.** They add more “dee” notes for the worst ones. One small owl drew 23 extra notes. A hunter in the air gets a different call, thin and high. The birds in this test were Black-capped Chickadees, close cousins of the ones here. ([University of Washington 2005: Chickadee alarm calls](https://www.washington.edu/news/2005/06/23/chickadees-alarm-calls-carry-information-about-size-threat-of-predator/))
+
+### How they live
+
+- **Many small birds leave the nest four weeks after the egg is laid.** They spend about two weeks in the egg and two in the nest. ([NPS: Birds](https://www.nps.gov/yose/learn/nature/birds.htm))
+- **In years with little snow, birds nest about 18 days earlier.** That compares the years with the least snow and the most. ([Saracco and others 2019, Global Change Biology](https://doi.org/10.1111/gcb.14538))
+- **After a big winter, most high-country birds are scarcer the next summer.** It was true for 28 of 32 common kinds above 5,900 feet. This is our own result and it is not published. ([Sierra Nevada Network bird counts, our count](https://irma.nps.gov/))
+- **Nests in the park have done slightly better since 1993.** The share that raise young grew by about 0.8% a year up to 2017. ([Saracco and others 2019, Global Change Biology](https://doi.org/10.1111/gcb.14538))
+- **Rosy-finches are about six times as common beside lakes that have no trout.** Trout eat the insects before the birds can. ([Epanchin and others 2010, Ecology](https://doi.org/10.1890/09-1974.1))
+
+### Caught, banded and let go
+
+- **People have caught birds here for science since 1990.** They open fine nets at the same meadows from May to August. Each bird gets a small numbered band and flies away. These are some of the oldest stations of this kind in the country. ([NPS: Bird banding in Yosemite](https://www.nps.gov/yose/blogs/bird-monitoring-and-research-about-the-maps-project-in-yosemite.htm); [Rowan and others 2014: Age records of nine birds in Yosemite](https://birdpop.org/docs/pubs/Rowan_et_al_North_American_Longevity_Records_for_Nine_Landbird_Sp.pdf))
+- **In 2025 the crews caught 2,667 birds.** 2,054 of them got a new band, and 502 already wore one. The other 111 went free without a band. Most of those were hummingbirds. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **The junco was caught most often.** In 2025 the nets held 381 of them. The song sparrow was close behind with 372. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **One Mountain Chickadee lived here for more than ten years.** It wore a band from 2003 to 2011. A White-headed Woodpecker reached eight. Nobody had known an older bird of either kind when that was written up in 2014. ([Rowan and others 2014: Age records of nine birds in Yosemite](https://birdpop.org/docs/pubs/Rowan_et_al_North_American_Longevity_Records_for_Nine_Landbird_Sp.pdf))
+- **Ackerson Meadow was full of birds in 2025, right after its repair.** Crews caught nearly 270 there. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+### Birds and fire
+
+- **Fire changes which birds live in a forest more than how many.** After three recent fires the total hardly changed. Hermit Warblers fell by about two-thirds, and Lazuli Buntings rose almost four times. This is our own result and it is not published. ([Sierra Nevada Network bird counts, our count](https://irma.nps.gov/))
+- **Black-backed Woodpeckers follow big fires.** They eat the beetles that move into burned trees. Counts jumped in 2016, three years after the Rim Fire. ([Sierra Nevada Network bird counts, our count](https://irma.nps.gov/))
+- **Where fire burned low, many birds stay more common for decades.** ([Ray and others 2025, Fire Ecology](https://doi.org/10.1186/s42408-025-00402-2))
+
+### How we know
+
+- **Observers stand still for seven minutes at sunrise and write down every bird.** They have done it 4,830 times since 2011, at 1,226 fixed points. ([Sierra Nevada Network bird counts, our count](https://irma.nps.gov/))
+- **The Golden-crowned Kinglet has become harder to find.** It was in 12 to 25 of every 100 counts from 2011 to 2021 and in 5 to 9 from 2022 to 2024. Nobody knows yet if that will last. ([Sierra Nevada Network bird counts, our count](https://irma.nps.gov/))
+
+## Mammals
+
+About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Scientists wrote down where each one lived a century ago, so we can measure what has changed.
+
+### Who lives here
+
+- **About 90 kinds of mammals live in the park.** Rodents are the largest group, and 17 kinds are bats. ([NPS: Mammals](https://www.nps.gov/yose/learn/nature/mammals.htm); [NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+- **The mammal that visitors see most is the California ground squirrel.** The noisy one in the trees is the Douglas squirrel, also called the chickaree. ([NPS: Mammals](https://www.nps.gov/yose/learn/nature/mammals.htm))
+- **Deer hurt more people here than bears do.** A deer has killed one person in the park. No black bear here has ever killed or badly hurt anyone. ([NPS: Mammals](https://www.nps.gov/yose/learn/nature/mammals.htm); [NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm))
+- **A ranger saw a wolverine in May 2023.** It was only the second one confirmed in California in more than a century. A wolverine can smell a dead animal under 20 feet of snow. ([NPS: Threatened mammals](https://www.nps.gov/yose/learn/nature/threatened-mammals.htm))
+- **A Sierra Nevada red fox was photographed here in December 2014.** It was the first one confirmed in the park in nearly a century. By the 1970s trappers in California were finding only about two a year, and trapping it was banned in 1974. ([NPS: Threatened mammals](https://www.nps.gov/yose/learn/nature/threatened-mammals.htm))
+- **California has no grizzlies any more.** The last one in this region was shot in the early 1920s. The bear on the state flag is a grizzly. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm))
+- **In 2021 a wolf with a radio collar came close to the park.** It was the first one tracked in this region in about 100 years. ([KQED: a wolf near Yosemite, 2021](https://www.kqed.org/news/11862584/wolf-tracked-near-yosemite-for-first-time-in-100-years))
+- **Elk once grazed in Yosemite Valley, behind a fence.** They were tule elk. The species had almost died out, so a few were brought to a paddock here in 1921. In 1933 the herd was moved to the Owens Valley. ([C. P. Russell, One Hundred Years in Yosemite (1947)](https://www.yosemite.ca.us/library/one_hundred_years_in_yosemite/); [Yosemite Nature Notes](https://www.yosemite.ca.us/library/yosemite_nature_notes/))
+
+### The red fox of the high country
+
+- **In 2025 cameras recorded red foxes 103 times, more than in any year before.** Twenty cameras stood along the crest and twelve of them saw a fox. Since 2015 there have been 205 records. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **One picture from 2025 shows two red foxes together.** No picture like it had ever been taken in the southern Sierra Nevada. They may be a pair. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **In Yosemite the red fox has only been found above 9,500 feet.** It stays in the high country all year. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025); [NPS: Sierra Nevada red fox](https://www.nps.gov/yose/learn/nature/redfox.htm))
+- **In winter the red fox eats jackrabbits, mice and even the seeds of pines.** Scientists found that in 296 droppings, collected in the mountains just north of the park. ([Rosburg-Francot and others 2025, Molecular Ecology: Food of the red fox](https://pmc.ncbi.nlm.nih.gov/articles/PMC12530287))
+- **Bobcats, coyotes, gray foxes, martens and cougars eat much the same food.** They share the Sierra Nevada mostly by keeping apart. ([Martin and others 2025, Oikos: Hunters of the Sierra Nevada](https://www.oikosjournal.org/blog/cover-december-2025))
+
+### A century of change
+
+- **From 1914 to 1920 Joseph Grinnell’s team recorded the animals from the foothills to the crest.** They kept careful notes so that somebody could come back and compare. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Scientists went back about 90 years later.** Of 30 small mammals, ten had lost ground, six had gained and fourteen had hardly moved. ([Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428))
+- **The alpine chipmunk had moved up the most from below.** It used to live as low as about 7,800 feet. Now it starts at about 9,800. ([Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428); [NPS: Climate change and ecosystems](https://www.nps.gov/yose/learn/nature/ccecosystems.htm))
+- **The montane shrew went the other way.** It has moved down, into Yosemite Valley. ([Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428))
+- **The nights had warmed by about 5 °F in that time.** Half of the small mammals had moved their upper limits higher. ([Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428))
+
+## Reptiles, butterflies and other small animals
+
+Most of the animals in Yosemite are small enough to miss. There are 22 kinds of reptiles, 12 kinds of amphibians, and so many insects that nobody has a full list.
+
+### Snakes, lizards and a turtle
+
+- **Only one of Yosemite’s 13 snakes is venomous.** It is the Northern Pacific rattlesnake, and it lives as high as about 9,000 feet. The park has no confirmed death from a bite. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm); [NPS: Rattlesnakes](https://www.nps.gov/yose/learn/nature/rattlesnake.htm))
+- **Kingsnakes eat rattlesnakes.** The venom does not hurt them. The Sierra mountain kingsnake has red, black and cream bands, so people take it for a coral snake. There are no coral snakes here. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm))
+- **The reptile you will see most is the fence lizard.** It runs over warm granite and does push-ups to show off. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm))
+- **The rubber boa looks like a giant earthworm.** It is gray, with a tail as blunt as its head. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm))
+- **Yosemite has one kind of turtle, the northwestern pond turtle.** Older lists call it the western pond turtle. Bullfrogs eat its young, so the park has taken the bullfrogs out of Yosemite Valley and is bringing the turtles back. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm); [US Fish and Wildlife Service: bullfrog removal](https://www.fws.gov/project/successful-bullfrog-eradication-yosemite))
+- **The snake you will most likely meet is a gartersnake.** Three kinds live here. The Sierra gartersnake swims after fish and frogs. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm))
+- **The coast horned lizard has been recorded here only once or twice.** ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm))
+
+### Butterflies
+
+- **About 60 kinds of butterflies fly above 10,000 feet.** About 35 of them live only in the high country. An adult lives for two to four weeks. ([NPS: Alpine butterflies](https://www.nps.gov/yose/learn/nature/butterflies.htm))
+- **On July 27, 2026 people counted 1,959 butterflies in one day.** There were 74 people and 67 kinds of butterflies. The California tortoiseshell was the most common, with 397. ([NPS: Butterfly count](https://www.nps.gov/yose/learn/nature/butterflycount.htm))
+- **Some butterflies depend on a single plant.** The Sierra Nevada parnassian lives where stonecrop grows. ([NPS: Alpine butterflies](https://www.nps.gov/yose/learn/nature/butterflies.htm))
+
+### Insects and spiders
+
+- **Big, hairy spiders cross the roads in fall.** They are male tarantulas looking for females. They can throw stinging hairs from their backs, so give them room. ([NPS: Insects](https://www.nps.gov/yose/learn/nature/insects.htm))
+- **Ants are among the main insects of Yosemite Valley.** In a sample from a meadow they are often the largest group. ([NPS: Insects](https://www.nps.gov/yose/learn/nature/insects.htm))
+- **A new kind of animal was discovered in Yosemite’s caves in 2010.** It is a pseudoscorpion, a relative of spiders. Scientists think that it lives nowhere else. ([NPS: Insects](https://www.nps.gov/yose/learn/nature/insects.htm))
+- **Mosquitoes are worst just after the snow melts.** They breed in standing water. Bats and dragonflies eat them. ([NPS: Insects](https://www.nps.gov/yose/learn/nature/insects.htm))
+- **Beetles clean up.** They break down dead plants and animals. Bees, flies and other insects carry pollen from flower to flower. ([NPS: Insects](https://www.nps.gov/yose/learn/nature/insects.htm))
+
+## Lakes, fish and frogs
+
+Nearly all of Yosemite’s high lakes had no fish until people put them there. That one change reached frogs, insects and birds. Now crews are taking fish out of some lakes, and the frogs are coming back.
+
+### Fish
+
+- **Waterfalls kept fish out of almost every high lake.** Six kinds of fish are native. Only rainbow trout and Sacramento suckers got as far as Yosemite Valley. ([NPS: Fish](https://www.nps.gov/yose/learn/nature/fish.htm))
+- **People carried trout into the mountains by hand, by mule and by airplane.** They used jugs and coffee cans at first. Airplanes joined in 1952. ([NPS: Fish](https://www.nps.gov/yose/learn/nature/fish.htm))
+- **More than 33 million fish were stocked from 1877 to 1990.** At least nine kinds that are not native live in the park today. ([NPS: Fish](https://www.nps.gov/yose/learn/nature/fish.htm))
+- **Trout now live in 245 of the 2,655 lakes and ponds.** They are in as many as half of the larger, deeper lakes. Only five waters have both trout and yellow-legged frogs. ([NPS: Fish](https://www.nps.gov/yose/learn/nature/fish.htm))
+- **Trout change more than frogs.** Lakes with trout have 98% fewer mayflies, so birds that eat mayflies go elsewhere. ([Epanchin and others 2010, Ecology](https://doi.org/10.1890/09-1974.1))
+- **The nature center at Happy Isles was built to raise trout.** It opened in 1927 with 52 troughs for young fish and a pond where visitors could look at the biggest ones. In 1957 it became a nature center. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### Frogs, toads and salamanders
+
+- **Eleven native kinds of amphibians live here.** The twelfth, the bullfrog, was brought in. ([NPS: Animals](https://www.nps.gov/yose/learn/nature/animals.htm); [NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
+- **The most common is the Pacific treefrog.** It lives at every height, even in cracks on El Capitan. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
+- **The Yosemite toad lives only in the Sierra Nevada.** It breeds in shallow pools of snowmelt, and males and females are different colors. It has disappeared from at least half of the places where it used to live. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
+- **The Mount Lyell salamander lives only in the Sierra Nevada too.** It was discovered in 1915. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Sierra newts walk to their breeding ponds between November and May.** ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
+- **In 1924 the shore of a high pool was noisy with frogs.** Two naturalists wrote that a person’s steps were “announced by a series of splashes ten to twenty-five feet ahead.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **In 2024 a zoo sent 118 Yosemite toads back to the park.** They grew up at the San Francisco Zoo. It was the first time that anybody had raised this toad and set it free. ([The Wildlife Society 2024: Yosemite toads](https://wildlife.org/yosemite-toads-reintroduced-to-national-park/))
+- **More toads came back in 2025, and some carried a radio.** That is how biologists learned that garter snakes eat many of them. So they moved the grown snakes out of the meadow. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+### Turtles
+
+- **The turtle that belongs here is the northwestern pond turtle.** California has two native kinds of freshwater turtle, and both are pond turtles. They are gone from more than half of the places where they used to live. ([University of California, Davis 2025: Turtles and bullfrogs in Yosemite](https://www.ucdavis.edu/climate/news/native-turtles-return-yosemite-removal-invasive-bullfrogs))
+- **Bullfrogs ate the baby turtles.** In ponds with bullfrogs scientists found only big, old turtles. In 2019 the bullfrogs were almost gone, and young turtles turned up again. ([University of California, Davis 2025: Turtles and bullfrogs in Yosemite](https://www.ucdavis.edu/climate/news/native-turtles-return-yosemite-removal-invasive-bullfrogs))
+- **Ponds without bullfrogs had between 2 and 100 times as many turtles.** Scientists compared four places in the park from 2016 to 2022. ([University of California, Davis 2025: Turtles and bullfrogs in Yosemite](https://www.ucdavis.edu/climate/news/native-turtles-return-yosemite-removal-invasive-bullfrogs))
+- **More than 210 turtles are known at one repaired meadow.** In 2025 biologists caught 72 of them. Twenty-nine had never been caught before. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **A turtle called Chomp came home in 2025.** Another animal had bitten it, and doctors took care of it for a year. Three babies came with it. They had hatched at the San Francisco Zoo, from a nest that was disturbed while the meadow was repaired. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+### The comeback
+
+- **Yellow-legged frogs increased by about 11% a year from 1993 to 2012.** That made seven times as many. Fish had been taken out of some lakes, and some frogs had become more resistant to a deadly fungus. ([Knapp and others 2016, PNAS](https://doi.org/10.1073/pnas.1600983113))
+- **Frogs can be moved to empty lakes.** Scientists did it 24 times at 12 sites over 17 years. Most of the new groups took hold. ([Knapp and others 2024, Nature Communications](https://doi.org/10.1038/s41467-024-53608-4))
+- **One well-studied meadow went the other way.** Crews caught 72 frogs per survey in 2013 and one per survey in 2022. ([USGS frog surveys in Yosemite 2003–2022, our count](https://www.sciencebase.gov/catalog/item/66be9541d34e0338828296e3))
+
+### The water itself
+
+- **Clear water is not always clean.** Boil it or filter it before you drink. ([NPS: Water safety](https://www.nps.gov/yose/planyourvisit/watersafety.htm))
+- **New Zealand mud snails can cover a whole stream bed.** They travel on boots, boats and fishing gear, so dry your gear before you change rivers. ([NPS: Invasive species](https://www.nps.gov/yose/learn/nature/invasive-species.htm))
+
+## How it all connects
+
+Snow, rivers, fire, forests, frogs and people are tied together here. This page shows which of those links have good evidence behind them, and lets you test your own ideas against the records.
+
+### Chains with good evidence
+
+- **Warm nights change the river.** A slightly warmer storm drops rain where snow used to fall. The river then runs high in winter, and low and warm in late summer. ([NPS: Hydrology](https://www.nps.gov/yose/learn/nature/hydrology.htm); [Stewart, Cayan & Dettinger 2005](https://doi.org/10.1175/JCLI3321.1))
+- **Little snow means more fires.** After a winter with little snow, lightning starts more than six times as many as after a winter with a lot. ([NPS: Climate change and fire](https://www.nps.gov/yose/learn/nature/ccfire.htm))
+- **Fire makes room for meadows, and meadows hold water.** In Illilouette Creek 40 years of fires tripled the area of meadow. The soil there got wetter. ([Boisramé and others 2017, Ecosystems](https://doi.org/10.1007/s10021-016-0048-1); [Boisramé and others 2017, Forest Ecology and Management](https://doi.org/10.1016/j.foreco.2017.07.034))
+- **A trout in a lake takes food from a bird in the sky.** It eats the young mayflies in the water, so they never fly. ([Epanchin and others 2010, Ecology](https://doi.org/10.1890/09-1974.1))
+- **A bird plants a tree at the top of the mountain.** Clark’s Nutcrackers bury whitebark pine seeds and forget some of them. The cones do not open by themselves. ([Cornell Lab: nutcracker and whitebark](https://www.allaboutbirds.org/news/?p=20971); [Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
+- **Exhaust from the Central Valley hurts pines in Yosemite.** Sunlight turns it into ozone on the way up. ([NPS: Air quality](https://www.nps.gov/yose/learn/nature/airquality.htm))
+- **Black oaks feed a crowd.** At least 45 kinds of wildlife depend on them, and so do people who still make food from the acorns. ([NPS: Black oak stewards](https://www.nps.gov/yose/learn/historyculture/blackoakstewards.htm))
+- **The snow plant lives on a pine that it never touches.** A fungus underground passes sugar from the roots of the tree to the plant. ([Bruns and others 2002: snow plant and its fungus](https://research.fs.usda.gov/treesearch/26097))
+
+### Be careful with matches
+
+- **Two lines that rise together prove nothing.** Rockfalls and visits both went up in our records. When we compared each year with the years around it, the link disappeared. ([NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/); [NPS visitor use statistics](https://irma.nps.gov/Stats/))
+- **A third thing can drive both.** Hot, sunny weather makes more ozone and it dries out the forest. Ozone and fires go up together, and neither one causes the other. ([NPS: Air quality](https://www.nps.gov/yose/learn/nature/airquality.htm); [NPS: Climate change and fire](https://www.nps.gov/yose/learn/nature/ccfire.htm))
+- **It is not proven that old trees feed or warn young ones through fungi.** Three scientists checked the evidence in 2023. In 26 studies most seedlings gained nothing from being linked to other trees, and no study in a real forest has shown a warning pass between them. One thing is certain: fungi on the roots bring a tree water and minerals. ([Karst and others 2023, Nature Ecology & Evolution (University of Alberta)](https://www.ualberta.ca/en/folio/2023/02/do-trees-really-talk-to-each-other-through-underground-fungal-networks.html))
+
+## American black bear
+
+The American black bear is the only kind of bear in Yosemite, and most of them are brown. Between 300 and 500 live here. They eat grass, berries, insects and acorns, and our food when they can get it.
+
+### The animal
+
+- **Most black bears here are not black.** They are brown, blond or cinnamon. “Black bear” is the name of the species. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm))
+- **The largest bear measured here weighed 690 pounds.** That is more than twice the usual weight of a male. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm))
+- **The oldest known bear in the park was a female of 32.** She was first caught at Tuolumne Meadows in the 1980s. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm))
+- **A bear stands up to see and smell better.** It is trying to work out what you are. ([US Forest Service: questions about bears](https://www.fs.usda.gov/visit/know-before-you-go/bears/faqs))
+- **Nobody has measured how far a bear can smell.** The park’s own estimate is more than a mile, and a few miles would be no surprise. The skin that smells inside its nose has 100 times the area of ours. ([NPS: A bear’s sense of smell](https://www.nps.gov/yose/blogs/bear-series-part-one-a-bears-sense-of-smell.htm))
+- **No black bear has ever killed or badly hurt a person in Yosemite.** ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm))
+- **Grizzlies are gone.** The last one known to be killed in the park was shot in about 1895. By the early 1920s there were none left in this region. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A bear’s teeth show about how old it is.** Biologists look at how far they are worn down. A bear of 16 is already old. ([NPS: How old is that bear?](https://www.nps.gov/yose/blogs/how-old-is-that-bear.htm))
+- **The oldest bear that is known to be alive here is a female of 24.** She was one of the first to wear a GPS collar, in 2014. Six bears wore one in 2025. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+### What it eats
+
+- **In fall one bear can eat 20,000 calories in a day.** That is about 11 pounds of acorns. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm); [NPS: Eleven pounds of acorns](https://www.nps.gov/yose/blogs/eleven-pounds-of-acorns-a-daily-feast-for-a-bear.htm))
+- **In spring it eats grass.** Fresh meadow grass comes first, and then ants, termites and other insects. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm))
+- **Its hair keeps a record of its meals.** Among bears that used human food, it made up 13% of the diet around 1915 and 35% from 1975 to 1985. By 2007 it was down to 13% again. ([Hopkins and others 2014 (UC Santa Cruz summary)](https://news.ucsc.edu/2014/03/yosemite-bears.html))
+- **People once fed the bears on purpose.** In the 1930s garbage was put on a platform every night for a show, and more than 40 bears came. The last show was in September 1940. ([M. E. Beatty 1943, Bears of Yosemite](https://www.yosemite.ca.us/library/bears/))
+
+### Winter
+
+- **Bears go into dens in late November or December.** Pregnant females go first. The den is often a hollow burned into a big tree or a cave between boulders. ([NPS: Where do bears go in winter?](https://home.nps.gov/yose/blogs/where-do-bears-go-in-winter.htm))
+- **A bear sleeps lightly and can wake up.** It does not pass any waste in the den, and it may lose a third of its weight by spring. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm); [NPS: Where do bears go in winter?](https://home.nps.gov/yose/blogs/where-do-bears-go-in-winter.htm))
+- **Cubs are born in the den in late January.** There are one to three of them. They stay with their mother until they are about 16 months old. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm); [NPS: Where do bears go in winter?](https://home.nps.gov/yose/blogs/where-do-bears-go-in-winter.htm))
+- **Some bears stay awake all winter.** If a bear keeps finding food it may go in late or not at all. ([NPS: Where do bears go in winter?](https://home.nps.gov/yose/blogs/where-do-bears-go-in-winter.htm))
+
+### Bears and people
+
+- **In 1998 bears got into cars, tents and cabins about 1,600 times.** The damage came to about $660,000. In 2015 it was less than $5,000. ([NPS: Record low bear incidents](https://www.nps.gov/yose/learn/news/human-bear-incidents-reach-record-low-in-yosemite-national-park.htm))
+- **Lockers and rules fixed it.** The park put in steel food lockers, asked hikers to carry hard canisters, and enforced the rules about food. In 2025 there were 34 incidents, 98% fewer than in 1998. ([NPS: Record low bear incidents](https://www.nps.gov/yose/learn/news/human-bear-incidents-reach-record-low-in-yosemite-national-park.htm); [NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
+- **Cars hit 28 bears in 2025.** In 2015 it was 39. Bears that are hit and never reported are not in the count. ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
+- **If a bear comes into a camp or a parking lot, yell at it.** Keep yelling until it leaves. Anywhere else, stay at least 50 yards away and let it be. To report a bear, call 209-372-0322. ([NPS: If you see a bear](https://www.nps.gov/yose/planyourvisit/scarebears.htm); [NPS: Wildlife safety](https://www.nps.gov/thingstodo/wildlife-safety-in-yosemite.htm))
+- **In 2025 the bear team talked with more than 13,000 visitors.** It also put right 3,500 cases of food left where a bear could get it. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+## Giant sequoia
+
+A giant sequoia holds more wood in one trunk than any other tree on Earth. Yosemite has three groves of them: the Mariposa Grove, the Tuolumne Grove and the Merced Grove.
+
+### The tree
+
+- **It is the biggest tree, not the tallest or the oldest.** Coast redwoods grow taller. The oldest known sequoia lived 3,266 years, and one bristlecone pine has reached 4,844. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **The Grizzly Giant is about 2,995 years old, give or take 250.** Nobody has counted all of its rings. Scientists worked it out in 2019 from its size and how fast it grows. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **One of its branches is thicker than most trees.** Galen Clark measured it at 6 feet 7 inches across. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
+- **The bark is soft, thick and hard to burn.** On an old tree it can be two feet deep, and it has almost no resin. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **The roots are shallow and very wide.** They can reach more than 100 feet from the trunk on every side. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **In June 2026 scientists climbed the Grizzly Giant.** They found two small sugar pines growing on its branches and Douglas squirrels living in a hollow. The water pressure inside was that of a healthy tree. ([Save the Redwoods League 2026: climbing the Grizzly Giant](https://www.savetheredwoods.org/explore/stories/what-researchers-found-at-the-top-of-yosemites-grizzly-giant/))
+
+### From seed to giant
+
+- **A cone the size of a chicken’s egg holds about 200 seeds.** One big tree can carry 10,000 to 30,000 cones. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **A cone can stay green and shut for 20 years.** The heat of a fire dries it, and then it opens. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **Fire makes the seedbed.** Scientists counted more than 99,000 seedlings per hectare where a fire burned very hot, 18,500 where it burned lightly, and none where nothing burned. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+- **Douglas squirrels help by being messy.** One can cut hundreds of cones in less than an hour. It eats the green scales, and the seeds fall out. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig))
+
+### The groves
+
+- **The Mariposa Grove has more than 500 full-grown trees. The other two have about two dozen each.** The Tuolumne and Merced Groves are each a walk of a mile or more, and it is uphill on the way out. ([NPS: Visiting the sequoias](https://www.nps.gov/yose/planyourvisit/sequoias.htm))
+- **The Mariposa Grove was protected by law in 1864, together with Yosemite Valley.** No sequoias had been protected by law before. ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+- **For about a century people kept fire out, and hardly any young trees came up.** The park began to burn on purpose in 1970. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **Every full-grown sequoia in the Mariposa Grove lived through the Washburn Fire of 2022.** Crews had burned around them for 50 years, so the fire had little to climb. ([Hankin and others 2023, Fire Ecology](https://doi.org/10.1186/s42408-023-00202-6))
+- **The tree that you could drive through fell in the winter of 1968 to 1969.** The hole was cut in 1881. You can still walk through the California Tree, which was cut in 1895 and is alive. ([NPS: Questions about the Tunnel Tree](https://home.nps.gov/seki/faqtunnel.htm))
+- **The Mariposa Grove closed for three years to give the roots a rest.** Roads became trails and the main parking lot moved two miles away. The grove opened again in June 2018. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm); [NPS: Ecological restoration](https://www.nps.gov/yose/learn/nature/ecorestoration.htm))
+
+### New dangers
+
+- **Since 2015 wildfires have killed about one in six of the large sequoias on Earth.** Those fires were much hotter than the ones these trees grew up with. ([Save the Redwoods League 2026: climbing the Grizzly Giant](https://www.savetheredwoods.org/explore/stories/what-researchers-found-at-the-top-of-yosemites-grizzly-giant/))
+- **Most of these trees died in two years, 2020 and 2021.** Counted from 1984, wildfires have killed about 17.6% of all large sequoias. ([US Geological Survey 2026: The state of the giant sequoias](https://pubs.usgs.gov/publication/70275369))
+- **From 2015 to 2024 wildfire burned through 82% of the area of all the groves on Earth.** In the hundred years before, it was 24%. ([US Geological Survey 2026: The state of the giant sequoias](https://pubs.usgs.gov/publication/70275369))
+- **Fire, drought and beetles together can kill a giant.** In 2025 scientists measured burns on 142 trees in five groves, one of them the Mariposa Grove, and searched 89 for bark beetles. The beetles win only when a fire has badly burned the base of a tree and a drought has weakened it. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **A healthy sequoia can fight off the beetles.** Most trees that have not been badly burned still defend themselves well. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Sequoias seem to drink from deep in the ground.** That may help them when the soil near the top dries out. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **In 2025 smokejumpers climbed burning sequoias and put them out.** It was during the Garnet Fire, at the McKinley Grove south of the park. Rain and cool air helped, and most of the old trees came through. ([Save the Redwoods League: McKinley Grove and the Garnet Fire](https://www.savetheredwoods.org/blog/why-firefighters-alone-arent-enough-to-save-every-sequoia/); “Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+## Sierra Nevada yellow-legged frog
+
+The Sierra Nevada yellow-legged frog was once the most common backboned animal in the high lakes. Trout and then a disease took about 95% of them. It is coming back. A second lost frog, the California red-legged frog, is back in Yosemite Valley.
+
+### The frog
+
+- **The yellow-legged frog is named for the undersides of its back legs.** They are yellow. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
+- **A tadpole needs several summers to become a frog.** The water is cold and summer is short, so its lake must never dry up or freeze to the bottom. ([NPS: Aquatic restoration](https://www.nps.gov/yose/learn/nature/aquaticrestoration.htm))
+- **It spends the winter at the bottom of a frozen lake.** Under water it takes in oxygen through its skin. ([San Diego Zoo: mountain yellow-legged frog](https://ielc.libguides.com/sdzg/factsheets/mountainyellow-leggedfrog/behavior))
+
+### What went wrong
+
+- **Trout eat the tadpoles.** In one test, trout in cages struck at tadpoles 65 times, and 63 tadpoles died. ([Vredenburg 2004, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC419660))
+- **Lakes without fish are three times as likely to have this frog, and they have six times as many.** Scientists checked more than 1,700 lakes and ponds in the Sierra. ([Knapp & Matthews 2000, Conservation Biology](https://research.fs.usda.gov/treesearch/9753))
+- **The warning came in 1924.** Grinnell and Storer wrote that “the advent of fish in a lake sooner or later nearly or quite eliminates the frogs.” Fish were stocked here until 1990. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [NPS: Fish](https://www.nps.gov/yose/learn/nature/fish.htm))
+- **Then came a disease.** Chytrid is a fungus that attacks the skin, and this frog breathes through its skin. ([NPS: Aquatic restoration](https://www.nps.gov/yose/learn/nature/aquaticrestoration.htm); [Knapp and others 2024, Nature Communications](https://doi.org/10.1038/s41467-024-53608-4))
+
+### How it comes back
+
+- **Take the trout out and the frogs return fast.** It was tried in five lakes in Kings Canyon. After a year they had 12 times as many frogs as lakes that kept their trout. After three years they were like lakes that never had any. ([Vredenburg 2004, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC419660))
+- **Frogs that survive the disease can start again somewhere else.** Scientists moved them 24 times, to 12 places. One of the leaders said: “You have a lake that’s alive again.” ([Knapp and others 2024, Nature Communications](https://doi.org/10.1038/s41467-024-53608-4); [UC Santa Barbara 2024: frogs come back](https://news.ucsb.edu/2024/021689/frog-populations-once-decimated-disease-mount-major-comeback))
+- **Across the park their number grew about sevenfold from 1993 to 2012.** ([Knapp and others 2016, PNAS](https://doi.org/10.1073/pnas.1600983113))
+- **In 2025 frogs bred at two meadows where people had brought them.** (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+### The red-legged frog
+
+- **The red-legged frog is the largest native frog in the western United States.** It grows two to five inches long. The jumping frog in Mark Twain’s story was one of these. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
+- **The red-legged frog was gone from the park for about 50 years.** Bullfrogs from the East had taken its place. They were first seen in 1955, in the pond at the Ahwahnee hotel. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm); [US Fish and Wildlife Service: bullfrog removal](https://www.fws.gov/project/successful-bullfrog-eradication-yosemite))
+- **Crews took more than 8,000 bullfrogs out of the Valley.** It took from 2005 to 2019 to find the last one. ([US Fish and Wildlife Service: bullfrog removal](https://www.fws.gov/project/successful-bullfrog-eradication-yosemite))
+- **The 10,000th red-legged frog was released on May 7, 2026.** Its name is Twain. ([California Fish and Wildlife: red-legged frogs, 2026](https://wildlife.ca.gov/News/Archive/california-red-legged-frog-recovery-reaches-10-year-milestone-in-yosemite))
+- **The red-legged frogs in the Valley can almost keep going without help.** Several generations have grown up there. In 2025 biologists found many clumps of eggs. ([California Fish and Wildlife: red-legged frogs, 2026](https://wildlife.ca.gov/News/Archive/california-red-legged-frog-recovery-reaches-10-year-milestone-in-yosemite); “Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+### A third frog on its way
+
+- **The foothill yellow-legged frog is next.** It is gone from the park. It used to live along streams lower down. In 2025 people collected eggs, and the young grew up at the San Francisco Zoo so that they could be set free in 2026. ([NPS: Animals](https://www.nps.gov/yose/learn/nature/animals.htm); “Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+## Peregrine Falcon
+
+The peregrine falcon is the fastest animal on Earth, and it nests on Yosemite’s cliffs. For 36 years nobody knew of a single nest here. People helped it to come back.
+
+### The bird
+
+- **It is the fastest animal on Earth.** It climbs high, folds its wings and drops at more than 200 miles an hour. In normal flight it goes 25 to 34 miles an hour. ([NPS: Peregrine falcons](https://www.nps.gov/yose/blogs/peregrine-falcons.htm); [Cornell Lab: Peregrine Falcon](https://www.allaboutbirds.org/guide/Peregrine_Falcon/overview))
+- **It lives almost entirely on other birds.** It takes ducks, doves and songbirds out of the air. ([NPS: Peregrine falcons](https://www.nps.gov/yose/blogs/peregrine-falcons.htm))
+- **The dark stripe under the eye may cut the glare.** In more than 2,000 photographs from around the world, the stripe was larger and darker where the sun is stronger. ([Vrettos and others 2021 (summary)](https://sciencedaily.com/releases/2021/06/210601194155.htm))
+- **It lives on every continent except Antarctica.** The oldest known wild one was almost 20 years old. ([Cornell Lab: Peregrine Falcon](https://www.allaboutbirds.org/guide/Peregrine_Falcon/overview))
+- **Reaching top speed takes about 16 seconds.** A falcon of two pounds would have to fall for more than half a mile. That comes from a model. Wild birds usually level out sooner. ([Tucker 1998, Journal of Experimental Biology](https://scilit.net/publications/92269e2167f93eca0d5de8e50066447a))
+- **Its old name was the duck hawk.** In 1924 Grinnell and Storer had found it only on an island in Mono Lake. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+
+### Gone, and back
+
+- **A bug killer nearly finished it.** DDT made the eggshells so thin that they broke under the parent. The United States banned it in 1972. ([NPS: Peregrine falcons](https://www.nps.gov/yose/blogs/peregrine-falcons.htm); [Smithsonian Magazine, 2024: Yosemite’s falcons](https://www.smithsonianmag.com/smart-news/yosemites-peregrine-falcons-are-rebounding-thanks-to-unlikely-allies-rock-climbers-180984819/))
+- **In 1974 only 324 pairs were known in the whole country, and none in Yosemite.** ([Smithsonian Magazine, 2024: Yosemite’s falcons](https://www.smithsonianmag.com/smart-news/yosemites-peregrine-falcons-are-rebounding-thanks-to-unlikely-allies-rock-climbers-180984819/))
+- **Climbers found the first pair again in 1978.** They saw it on El Capitan. The last pair before that had been seen in 1941. ([Smithsonian Magazine, 2024: Yosemite’s falcons](https://www.smithsonianmag.com/smart-news/yosemites-peregrine-falcons-are-rebounding-thanks-to-unlikely-allies-rock-climbers-180984819/))
+- **Scientists hatched the thin eggs in a laboratory.** Then the chicks went back to nests on the cliffs. ([NPS: Special status birds](https://www.nps.gov/yose/learn/nature/ss-bird-species.htm))
+- **In 2026 the park counted 18 pairs and 20 young.** In 2009 there were 8 pairs. Since then people have counted 428 young falcons here. No other part of the Sierra has as many pairs for its size. ([NPS: Yosemite raptor protection](https://www.nps.gov/yose/planyourvisit/climbingclosureprocess.htm); [Smithsonian Magazine, 2024: Yosemite’s falcons](https://www.smithsonianmag.com/smart-news/yosemites-peregrine-falcons-are-rebounding-thanks-to-unlikely-allies-rock-climbers-180984819/); [NPS: Special status birds](https://www.nps.gov/yose/learn/nature/ss-bird-species.htm))
+- **It came off the federal endangered list in 1999 and California’s in 2009.** ([NPS: Peregrine falcons](https://www.nps.gov/yose/blogs/peregrine-falcons.htm); [NPS: Special status birds](https://www.nps.gov/yose/learn/nature/ss-bird-species.htm))
+- **Climbers stay away from the nests.** Some routes close from about March 1 to July 15, and climbers report what they see. More than 95% of the routes stay open. ([NPS: Yosemite raptor protection](https://www.nps.gov/yose/planyourvisit/climbingclosureprocess.htm); [Smithsonian Magazine, 2024: Yosemite’s falcons](https://www.smithsonianmag.com/smart-news/yosemites-peregrine-falcons-are-rebounding-thanks-to-unlikely-allies-rock-climbers-180984819/))
+
+### One spring on the wall
+
+- **The eggs come at the start of April, the chicks hatch in early May, and they fly in the middle of June.** In 2025 the average dates were April 4, May 7 and June 16. They have hardly moved since 2009. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **The routes stay closed for a month after the first flight.** Young falcons still use the ledge while they learn to fly well. That is why most closures end on July 15. ([NPS: Yosemite raptor protection](https://www.nps.gov/yose/planyourvisit/climbingclosureprocess.htm))
+- **In 2025 people watched 58 cliffs for 342 hours.** They found 15 nests and saw 22 young birds fly. Seven of the nest places were new, more than in any year before. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **One of the new nests was inside an old nest of golden eagles.** (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **In 2025 nobody broke a closure.** The list of closed routes can change up to six times in a season, because the birds move. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025); [NPS: Yosemite raptor protection](https://www.nps.gov/yose/planyourvisit/climbingclosureprocess.htm))
+- **The count goes up and down.** Biologists saw 14 pairs breed in 2012, 12 in 2020, 18 in 2023 and 15 in 2025. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Ravens, helicopters and bird flu are the new worries.** In spring the park’s helicopters stay half a mile away from nests. Bird flu has been found in peregrines in counties next to the park. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+## Great Gray Owl
+
+The Great Gray Owl is one of the largest owls in North America. California has only 200 to 300 of them, and about two-thirds live in or near Yosemite. The state lists it as endangered.
+
+### The bird
+
+- **It looks huge and weighs little.** It stands about two feet tall and weighs about 2½ pounds. A Great Horned Owl looks smaller and weighs more. ([Cornell Lab: Great Gray Owl](https://www.allaboutbirds.org/guide/Great_Gray_Owl/overview))
+- **Yosemite’s birds are a group of their own.** Genetic work in 2010 showed that they have been cut off from the others for a very long time. ([NPS: Great gray owl](https://www.nps.gov/yose/learn/nature/great-gray-owl.htm))
+- **It may hunt at any hour of the day or night.** In winter it moves downhill to places with less snow. ([NPS: Great gray owl](https://www.nps.gov/yose/learn/nature/great-gray-owl.htm))
+- **A tiny kinglet gave it away.** In June 1915 scientists followed a scolding kinglet to a fir tree. Out flew a pair of owls, far south of where anyone thought they nested. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **The oldest one on record lived almost 19 years.** ([Cornell Lab: Great Gray Owl](https://www.allaboutbirds.org/guide/Great_Gray_Owl/overview))
+
+### How it hunts
+
+- **Its face is a dish for sound.** It has the widest face of any owl. One ear opening is higher than the other, which helps it tell up from down. ([Clark, Duncan & Dougherty 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9682441/); [Cornell Lab: Great Gray Owl](https://www.allaboutbirds.org/guide/Great_Gray_Owl/overview))
+- **It can catch a vole that it cannot see.** It dives through snow toward the sound. One broke through a crust that could hold a person of 176 pounds. ([Cornell Lab: Great Gray Owl](https://www.allaboutbirds.org/guide/Great_Gray_Owl/overview))
+- **Snow bends sound.** A vole can seem to be 10 degrees away from where it is. The owl hovers straight above it, where the error is close to zero, and then it drops. ([Clark, Duncan & Dougherty 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9682441/))
+- **Snow also swallows the high notes.** Little above 3,000 hertz gets out, so the owl hunts by low sounds. ([Clark, Duncan & Dougherty 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9682441/))
+- **In one study the holes that owls left in the snow were about 20 inches deep.** ([Clark, Duncan & Dougherty 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9682441/))
+
+### The other big owl: the spotted owl
+
+- **The spotted owl has dark brown eyes. The great gray owl has yellow ones.** The spotted owl is about 19 inches tall and brown with white spots. It hunts at night, mostly for flying squirrels and woodrats. ([NPS: California spotted owl](https://www.nps.gov/articles/000/california-spotted-owl.htm); [Cornell Lab: Great Gray Owl](https://www.allaboutbirds.org/guide/Great_Gray_Owl/overview))
+- **The spotted owl does not build a nest.** It uses a hole or the broken top of a very big, old tree. In the Sierra Nevada these trees are about four feet thick on average. ([NPS: California spotted owl](https://www.nps.gov/articles/000/california-spotted-owl.htm))
+- **After the Rim Fire of 2013 the owls stayed.** From 2015 to 2017 scientists found them nesting inside the burn. They kept away from places where more than 30% had burned very hot. ([Schofield and others 2020: Spotted owls after the Rim Fire](https://birdpop.org/docs/pubs/Schofield_et_al_2020_Habitat_Selection_by_SPOW_following_Megafire.pdf))
+- **By 2025 more than half of the sites in the burn were empty.** In 2015 owls lived at 93% of them, and in 2025 at 43%. At all 35 sites of the study, burned and unburned, it fell from 89% to 54%. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **The owls that are left did well in 2025.** Biologists counted 38 young at 22 sites. The year before it was 12 young at 7 sites. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **A small fire helps this owl. A very hot one takes its home away.** It needs the shade of big trees. Small fires clear the ground under them, so that a later fire stays low. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Recorders in the forest listen for it.** In 2025 people visited 43 sites, and recorders listened at 19 more. The crews also scanned the forest with lasers at 229 places. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+## Pacific fisher
+
+The fisher is a forest hunter in the weasel family, about as big as a house cat. Only 150 to 300 live in the southern Sierra Nevada, and some of those are in Yosemite. It has been on the federal endangered list since 2020.
+
+### The animal
+
+- **It hardly ever eats fish.** It hunts squirrels, birds and mice, and it eats berries. In summer up to half of its food may be mushrooms and other fungi. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
+- **One male uses about 7,400 acres of forest.** A female uses about 1,300. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
+- **A pregnancy takes almost a year, and most of that is waiting.** The young stop growing for about ten months. Then they grow for about 40 days and are born in March or April. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
+- **A mother usually has two kits.** She hides them in a hollow high in an old tree, and moves them from one tree to another. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
+- **In 1915 scientists surprised one at 11,000 feet on Mount Lyell.** They wrote: “It bounded lightly away over the rocks and snow with the agility of a cat.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+
+### Why it is rare
+
+- **Trappers took it for its fur until 1946.** It is gone from more than half of the places where it used to live. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
+- **For almost a century there was none north of the Merced River.** In 2017 one was found there. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
+- **It needs old trees with holes in them.** Mothers have used black oak, incense-cedar, white fir, ponderosa pine and sugar pine. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
+- **Hot fires, cars and rat poison kill fishers.** The poison comes from illegal marijuana farms. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
+- **Fishers go under roads through drain pipes.** When snowmelt fills the pipes in spring, they have to cross on top. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
+
+### What the collars show
+
+- **Since 2021 biologists have put collars on 46 fishers in and around the park.** The collars have given about 65,000 positions. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **About 45 fishers live in the park and in the forests around it.** They are the northern edge of a group that lives in the southern Sierra Nevada. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **The season of 2025 was the best so far.** Biologists caught 15 fishers and watched 15 dens. They know of seven kits that lived. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **A busy trail holds a fisher back as much as a busy road.** When traffic is heavy, a fisher is about two and a half times less likely to cross a road. When a trail is full of people, it is about three times less likely to cross that. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **In 2022 a den was found north of the Merced River.** It was the first in almost a century. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Small planned fires help fishers in the long run. Wildfires hurt them for years.** Scientists at Oregon State University worked it out from their counts. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Smoke leaves a mark in their fur.** Scientists found retene in it. That is a chemical from burned pines and firs. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **A fisher sleeps and eats in trees.** In 2025 the crew found 20 trees where fishers rest. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **One collared female probably died of a snake bite.** It may have been a rattlesnake. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+## Sierra Nevada bighorn sheep
+
+The Sierra Nevada bighorn sheep lives nowhere else on Earth. By 1914 there were none left in Yosemite. People have brought it back twice, and hard winters have cut it down twice.
+
+### The animal
+
+- **It lives only in the Sierra Nevada.** In summer it stays between 10,000 and 14,000 feet. ([California Fish and Wildlife: Sierra bighorn](https://wildlife.ca.gov/Conservation/Mammals/Bighorn-Sheep/Sierra-Nevada))
+- **The horns never stop growing.** A big ram weighs 220 pounds, and more than 15 of them are horns. ([California Fish and Wildlife: Sierra bighorn](https://wildlife.ca.gov/Conservation/Mammals/Bighorn-Sheep/Sierra-Nevada); [NPS: Bighorn sheep biology](https://www.nps.gov/yose/learn/nature/sheep-biology.htm))
+- **Its hooves have soft pads that grip rock like rubber.** ([NPS: Bighorn sheep biology](https://www.nps.gov/yose/learn/nature/sheep-biology.htm))
+- **A lamb can climb almost as well as its mother when it is one day old.** A ewe has one lamb, between late April and June. ([NPS: Bighorn sheep biology](https://www.nps.gov/yose/learn/nature/sheep-biology.htm))
+- **It chews its food twice.** Its stomach has four parts, so it can live on dry, tough plants. ([NPS: Bighorn sheep biology](https://www.nps.gov/yose/learn/nature/sheep-biology.htm))
+- **Rams live 10 to 12 years and ewes live 12 to 17.** ([NPS: Bighorn sheep biology](https://www.nps.gov/yose/learn/nature/sheep-biology.htm))
+
+### Gone, back, and in trouble
+
+- **Disease from domestic sheep killed most of them, and hunters shot others.** By 1914 there were none in the park. ([NPS: History of bighorn sheep](https://home.nps.gov/yose/learn/nature/sheep-history.htm))
+- **In 1986 people let 27 of them go just east of the park.** Eleven more came in 1988. After the hard winter of 1994 to 1995 only 34 were alive. ([NPS: History of bighorn sheep](https://home.nps.gov/yose/learn/nature/sheep-history.htm))
+- **The government listed them as endangered in 1999, when about 125 were left in the whole range.** ([California Fish and Wildlife: Sierra bighorn](https://wildlife.ca.gov/Conservation/Mammals/Bighorn-Sheep/Sierra-Nevada); [California Fish and Wildlife: recovery progress](https://wildlife.ca.gov/Conservation/Mammals/Bighorn-Sheep/Sierra-Nevada/Recovery-Program/Progress))
+- **In March 2015 nine ewes and three rams were flown into the middle of the park.** They were the first to live there in about a century. ([NPS: Bighorn returned to the park, 2015](https://www.nps.gov/yose/learn/news/endangered-sierra-nevada-bighorn-sheep-restored-to-yosemite-and-sequoia-national-parks.htm))
+- **The winter of 2022 to 2023 killed about 55% of all the bighorn in the Sierra.** Snowslides and hunger killed some. Others came down to escape the snow, and met mountain lions. ([California Fish and Wildlife: recovery progress](https://wildlife.ca.gov/Conservation/Mammals/Bighorn-Sheep/Sierra-Nevada/Recovery-Program/Progress))
+- **In 2026 the herds closest to the park had 14 ewes.** Nobody could say if any ewe was left in the herd that was flown in. ([California Fish and Wildlife: recovery progress](https://wildlife.ca.gov/Conservation/Mammals/Bighorn-Sheep/Sierra-Nevada/Recovery-Program/Progress))
+- **In 2025 the whole Sierra Nevada had more than 400 bighorn again.** About 38 of them lived in and beside the park. That was 44% more than the year before. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Two things helped after the hard winter.** Biologists brought in sheep from other herds. From 2022 to 2024 they also moved 14 mountain lions away from the sheep. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025); [California Fish and Wildlife: recovery progress](https://wildlife.ca.gov/Conservation/Mammals/Bighorn-Sheep/Sierra-Nevada/Recovery-Program/Progress))
+
+## California black oak and Acorn Woodpecker
+
+California black oak has fed people, bears, deer and woodpeckers in Yosemite for thousands of years. The Valley has only about a tenth of the black oaks that it had in 1920. Tribal members and the park are working to bring them back.
+
+### The tree
+
+- **Look for bristles on the leaves.** A black oak leaf has about seven deep lobes, and each lobe ends in sharp points like bristles. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/))
+- **The Valley has lost about nine-tenths of its black oaks since 1920.** From above it looks much the same, because the trees that are left grew larger. ([NPS: Black oak stewards](https://www.nps.gov/yose/learn/historyculture/blackoakstewards.htm); [NPS: Black oaks](https://www.nps.gov/yose/learn/nature/black-oaks.htm))
+- **Few young oaks grow up.** Deer eat them and conifers shade them out. At ten places in the Valley, 67 of every 100 seedlings lived inside a cage and 7 of every 100 without one. ([Tonenna & Vasquez 2022: tribal-led renewal of black oak](https://swcasc.arizona.edu/sites/default/files/documents/Tribal-Led%20Renewal%20of%20Black%20Oak%20Traditions%20for%20Climate%20Adaptation%28Sharable_1%29%20reduced.pdf))
+- **Native people kept the oaks healthy.** They burned under them, pruned them and planted them. When they were driven out, the fires stopped. ([NPS: Black oak stewards](https://www.nps.gov/yose/learn/historyculture/blackoakstewards.htm))
+- **People are caring for the black oaks again.** Tribal members, scientists and volunteers plant young oaks and put cages around them. ([NPS: Black oak stewards](https://www.nps.gov/yose/learn/historyculture/blackoakstewards.htm); [Tonenna & Vasquez 2022: tribal-led renewal of black oak](https://swcasc.arizona.edu/sites/default/files/documents/Tribal-Led%20Renewal%20of%20Black%20Oak%20Traditions%20for%20Climate%20Adaptation%28Sharable_1%29%20reduced.pdf))
+
+### The food
+
+- **At least 45 kinds of wildlife depend on black oaks.** Bears, deer, squirrels, jays and pigeons all eat the acorns. ([NPS: Black oak stewards](https://www.nps.gov/yose/learn/historyculture/blackoakstewards.htm))
+- **One family might store a ton of acorns for a year.** They kept them in tall baskets on posts, called chuckahs. ([NPS: Tools and trade](https://www.nps.gov/yose/learn/historyculture/tools-and-trade.htm))
+- **A pound of acorns has about 1,750 calories.** ([USDA food values for raw acorns](https://happyforks.com/food/acorns/4214))
+
+### The acorn woodpecker
+
+- **An Acorn Woodpecker drills one hole for each acorn.** The fit is so tight that a jay or a squirrel can hardly pull the acorn out. ([Cornell Lab: Acorn Woodpecker](https://www.allaboutbirds.org/guide/Acorn_Woodpecker/overview))
+- **One living pine in the Valley had about 10,500 holes.** Joseph Grinnell worked that out a century ago. The largest storage trees known have about 50,000. ([Yosemite Nature Notes](https://www.yosemite.ca.us/library/yosemite_nature_notes/); [Cornell Lab: Acorn Woodpecker](https://www.allaboutbirds.org/guide/Acorn_Woodpecker/overview))
+- **A family uses the same tree for generations.** A group can have up to seven breeding males and three breeding females. Their grown young stay to help. ([Cornell Lab: Acorn Woodpecker](https://www.allaboutbirds.org/guide/Acorn_Woodpecker/overview))
+- **The females share one nest and break each other’s eggs.** More than a third of the eggs in shared nests end that way. ([Cornell Lab: Acorn Woodpecker](https://www.allaboutbirds.org/guide/Acorn_Woodpecker/overview))
+- **In Arizona some Acorn Woodpeckers filled a wooden water tank with 485 pounds of acorns.** ([Cornell Lab: Acorn Woodpecker](https://www.allaboutbirds.org/guide/Acorn_Woodpecker/overview))
+- **The oldest Acorn Woodpecker on record lived more than 17 years.** It wore a band that it got in California. ([Cornell Lab: Acorn Woodpecker](https://www.allaboutbirds.org/guide/Acorn_Woodpecker/overview))
+
+## Clark’s Nutcracker and whitebark pine
+
+Clark’s Nutcracker is a gray, black and white bird of the high country. It buries tens of thousands of pine seeds every year. Whitebark pine, the tree at the top of the forest, depends on it for planting.
+
+### The bird
+
+- **It carries seeds in a pouch under its tongue.** In 1915 scientists found one that held 65 whitebark seeds, about 7% of the bird’s own weight. ([Cornell Lab: nutcracker and whitebark](https://www.allaboutbirds.org/news/?p=20971); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **It remembers places by their landmarks.** When scientists moved the landmarks eight inches, the birds dug about eight inches off. ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
+- **It nests in late winter, while the snow is deep.** It feeds its young on seeds that it buried in fall. ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
+- **Both parents sit on the eggs.** That way each of them can go and dig up its own seeds. ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
+- **It clicks a seed in its bill to find out if it is empty.** ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
+- **William Clark saw one in August 1805 and took it for a woodpecker.** The bird is named after him. ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
+- **The oldest nutcracker on record lived more than 17 years.** ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
+
+### The tree
+
+- **A whitebark cone never opens by itself, and its seeds have no wings.** It takes a bird with a strong bill to break the cone apart. ([Cornell Lab: nutcracker and whitebark](https://www.allaboutbirds.org/news/?p=20971))
+- **Several trunks are often several trees.** They grew from seeds that were buried together in one hole. ([Cornell Lab: nutcracker and whitebark](https://www.allaboutbirds.org/news/?p=20971))
+- **For their weight, whitebark seeds have more calories than chocolate.** ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
+- **Whitebark pine has been listed as threatened since December 2022.** Beetles and a fungus from overseas have killed much of it in the Rockies. In the Sierra it is healthier. ([NPS: High-elevation forests](https://www.nps.gov/im/sien/high-elevation-forests.htm))
+- **In the plot on Mount Gibbs the number of living stems has stayed near 1,040 since 2003.** ([USGS forest plots, our count](https://www.sciencebase.gov/catalog/item/6941c550d4be0266e9e22fa7))
+
+## American pika
+
+The pika is a small cousin of the rabbit. It lives in piles of broken rock in the high country and stays awake all winter under the snow. It eats hay that it cut in summer.
+
+### The animal
+
+- **It does not hibernate.** All winter it lives under the snow, in the spaces between the rocks. ([NPS, Yellowstone: Pika](https://www.nps.gov/yell/learn/nature/pika.htm))
+- **It makes hay.** It bites off flowers and grass, carries them home crosswise in its mouth and stacks them in the shade. It uses the same place year after year. ([NPS, Yellowstone: Pika](https://www.nps.gov/yell/learn/nature/pika.htm); [National Wildlife: the art of making hay](https://www.nwf.org/Magazines/National-Wildlife/1997/The-Art-of-Making-Hay))
+- **In 1915 a scientist found a pile of about a bushel, still green.** Some pieces of sedge in it were almost four feet long. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **It is picky.** It walks past plants that are close by to get the ones it wants. ([National Wildlife: the art of making hay](https://www.nwf.org/Magazines/National-Wildlife/1997/The-Art-of-Making-Hay))
+- **Pikas steal hay from each other, but not often.** In one study it was fewer than 4 trips in every 100. ([National Wildlife: the art of making hay](https://www.nwf.org/Magazines/National-Wildlife/1997/The-Art-of-Making-Hay))
+- **It eats some of its own droppings.** The food goes through twice, so nothing is wasted. ([NPS, Yellowstone: Pika](https://www.nps.gov/yell/learn/nature/pika.htm))
+- **Its call is a short, sharp squeak.** You will usually hear a pika before you see one. ([NPS, Yellowstone: Pika](https://www.nps.gov/yell/learn/nature/pika.htm))
+
+### Heat
+
+- **Air above about 78 °F can harm it.** The thick fur that keeps it alive in winter is too warm in summer. ([NPS, Yellowstone: Pika](https://www.nps.gov/yell/learn/nature/pika.htm))
+- **The rocks keep it cool.** Scientists put thermometers inside 44 rock piles in the northern Sierra. Only two ever reached 82 °F. ([Wright & Stewart 2018, California Fish and Game](https://escholarship.org/uc/item/6vf8775d))
+- **The trouble is outside, where the food is.** Places that have lost their pikas are more than 3 °F warmer outside than places that kept them. ([Wright & Stewart 2018, California Fish and Game](https://escholarship.org/uc/item/6vf8775d))
+- **Pikas have disappeared from about 64 square miles north of Lake Tahoe.** ([Stewart and others 2017 (UC Santa Cruz summary)](https://news.ucsc.edu/2017/08/pika-extinction.html))
+- **In Yosemite they seem to be holding on.** When scientists went back to the old sites, pikas were still at all but one. ([NPS: Climate change and ecosystems](https://www.nps.gov/yose/learn/nature/ccecosystems.htm))
+
+## Mule deer and mountain lion
+
+Mule deer look tame, and they hurt more people in Yosemite than any other animal. Mountain lions hunt them here. Hardly anyone ever sees a lion.
+
+### Mule deer
+
+- **By the park’s own count, deer injure more visitors than any other animal.** They look tame, people walk up to them, and they strike with sharp hooves. One person has died. ([NPS: Mammals](https://www.nps.gov/yose/learn/nature/mammals.htm))
+- **A mule deer’s ears are three-quarters as long as its head.** They turn one at a time, like the ears of a mule. ([NPS: Mule deer](https://www.nps.gov/articles/000/mule-deer.htm))
+- **A buck grows a new pair of antlers every year.** While they grow they are alive, and covered with soft skin called velvet. ([NPS: Mule deer](https://www.nps.gov/articles/000/mule-deer.htm))
+- **Fawns are born in early summer, with spots.** A doe has one or two, and feeds them milk for about two months. ([NPS: Mule deer](https://www.nps.gov/articles/000/mule-deer.htm))
+- **Does stay together with their mothers, sisters and daughters.** ([NPS: Mule deer](https://www.nps.gov/articles/000/mule-deer.htm))
+- **In 1924 nearly 20,000 deer were shot along the west side of the park.** They had caught foot-and-mouth disease, and people were trying to stop it. The number comes from a ranger. ([J. W. Bingaman, Guardians of the Yosemite (1961)](https://www.yosemite.ca.us/library/guardians_of_the_yosemite/))
+
+### Mountain lion
+
+- **A male weighs 130 to 150 pounds and a female 65 to 90.** ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
+- **A mountain lion cannot roar.** It can scream. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
+- **A mountain lion hunts at dusk, at night and at dawn.** In 1924 two naturalists guessed that one lion eats a deer a week. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A study in 2003 knew of 18 lions here.** That is about one for every 25 square miles. None of them threatened a visitor. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
+- **California paid a reward for dead lions from 1907 to 1963.** Voters protected them in 1990. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
+- **If you meet one, do not run.** Stand tall, wave your arms, shout in a low voice and pick up small children. If it attacks, fight back. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
+
+## American Dipper
+
+The American Dipper is the only songbird in North America that swims. It walks along the bottom of cold, fast rivers to find insects, and it stays all winter.
+
+### Under water
+
+- **It walks on the bottom of the river.** It grips the stones with its toes and swims with its wings. ([NPS, Rocky Mountain: American dipper](https://www.nps.gov/romo/learn/nature/american_dipper.htm))
+- **Its blood holds extra oxygen.** Its body also uses energy slowly, which helps it to live in freezing water. ([Cornell Lab: American Dipper](https://www.allaboutbirds.org/guide/American_Dipper/overview))
+- **A clear third eyelid works like a pair of goggles.** ([NPS: American dipper](https://home.nps.gov/articles/000/klmn_american-dipper.htm))
+- **It stays dry.** It spreads oil on its feathers from a very large gland above the tail. ([NPS: American dipper](https://home.nps.gov/articles/000/klmn_american-dipper.htm); [NPS, Rocky Mountain: American dipper](https://www.nps.gov/romo/learn/nature/american_dipper.htm))
+
+### Voice and eyes
+
+- **It sings higher than the river roars.** Its European cousin calls between 4,000 and 6,500 hertz, above most of the noise. ([Song pitch above river noise, Journal of Ornithology](https://link.springer.com/10.1007/s10336-018-1599-z))
+- **Where the river is louder, it sings louder.** This was measured in the European dipper. ([Blinking and noise in dippers, Lancaster University](https://eprints.lancs.ac.uk/231508/))
+- **Its eyelids are bright white.** They flash when it blinks. European dippers blink more when the river is loud and another dipper is near, so it may be a signal. ([NPS, Rocky Mountain: American dipper](https://www.nps.gov/romo/learn/nature/american_dipper.htm); [Blinking and noise in dippers, Lancaster University](https://eprints.lancs.ac.uk/231508/))
+
+### Through the year
+
+- **It stays all winter, as long as the water stays open.** ([NPS: American dipper](https://home.nps.gov/articles/000/klmn_american-dipper.htm))
+- **It builds a round nest of moss close to the water.** It can be on a boulder, a ledge or a beam under a bridge. ([Cornell Lab: American Dipper](https://www.allaboutbirds.org/guide/American_Dipper/overview))
+- **In late summer it drops all its flight feathers at once.** For a short time it cannot fly. ([Cornell Lab: American Dipper](https://www.allaboutbirds.org/guide/American_Dipper/overview))
+- **If you see a dipper, the river is clean.** It needs cold, clear, fast water full of insects. ([NPS: American dipper](https://home.nps.gov/articles/000/klmn_american-dipper.htm))
+- **John Muir called it the water ouzel, and wrote a whole chapter about it.** (J. Muir 1894, The Mountains of California)
+- **In August 1934 one turned up at a tiny garden brook, a quarter mile from any other water.** Charles Michael asked: “How did this Ouzel know that there was such a stream?” Nobody has answered him. ([Yosemite Nature Notes](https://www.yosemite.ca.us/library/yosemite_nature_notes/))
+
+## Seventeen kinds of bat
+
+Seventeen kinds of bats live in Yosemite, more than half of all the kinds in California. They find insects in the dark by calling out and listening to the echo.
+
+### The animals
+
+- **The largest bat in North America lives here.** It is the western mastiff bat. The smallest one in the park is the canyon bat, also called the western pipistrelle. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+- **A bat flies with its hands.** The struts in each wing are long finger bones. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+- **A mother has one pup, and it is born at a quarter of her weight.** For a person of 130 pounds that would be a baby of more than 30. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+- **The little brown bat is the only one here that raises its young as high as 8,000 feet.** It eats small water insects such as midges. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+- **At least six kinds sleep in the burned-out hollows of giant sequoias.** Others use cracks in the cliffs, caves, loose bark and attics. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+- **The spotted bat has three white spots on its back and huge ears.** ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+
+### Sound in the dark
+
+- **Most people can hear only three of the 17.** They are the spotted bat, the western mastiff bat and the Mexican free-tailed bat. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+- **Each kind has its own pitch.** The spotted bat calls at about 10,000 hertz. The Yuma myotis calls at about 49,000. Good human ears stop near 20,000. ([Blakey and others 2019, Ecology and Evolution](https://pmc.ncbi.nlm.nih.gov/articles/PMC6509396))
+- **In 1915 scientists watched bats pour out of a wall of the church in the Valley.** About four came out every minute at dusk. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A bat that flies close to you is after the insects around you.** It knows exactly where your head is. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+
+### Looking for bats
+
+- **Climbers look for bats in the cracks of the big walls.** They did it for three years. Before that almost nothing was known about bats on the cliffs. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **In 2025 biologists caught 81 bats of 14 kinds in the Valley.** They hang fine nets in the dark, look at each bat and let it go. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **All 17 kinds have been recorded at Ackerson Meadow.** (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **A radio tower in the park listens for bats that carry a tag.** It is part of Motus, a network that follows small animals across the continent. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+### In danger
+
+- **A disease has killed more than a million bats in the East.** It is called white-nose syndrome. By October 2024 the fungus that causes it had been found in five counties of California, but no bat in the state looked sick. After you visit a cave, clean your boots. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm); [US Fish and Wildlife Service, October 2024: The bat fungus in California](https://www.fws.gov/press-release/2024-10/invasive-bat-fungus-confirmed-five-california-counties))
+- **California watches five of the park’s kinds with special concern.** They are the western red, spotted, Townsend’s big-eared, pallid and western mastiff bats. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+- **So far every bat that was tested here is healthy.** In 2025 biologists took samples from 32 bats of ten kinds, and none had the fungus. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Four kinds here can get white-nose syndrome.** They are the big brown bat, the long-eared myotis, the fringed myotis and the Yuma myotis. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+## Snow plant
+
+The snow plant is bright red and has no green in it. It cannot make food from sunlight. A fungus feeds it with sugar, and the fungus gets the sugar from living trees.
+
+### The plant
+
+- **It comes up as the snow goes.** That is where the name comes from. Some push up beside the last patches. ([Photo records from iNaturalist, our count](https://www.inaturalist.org/))
+- **It makes no food from light.** It has scales where a leaf would be, and no green at all. ([Bruns and others 2002: snow plant and its fungus](https://research.fs.usda.gov/treesearch/26097))
+- **Living trees feed it.** A fungus wraps the roots of a conifer and passes sugar on to the snow plant. ([Bruns and others 2002: snow plant and its fungus](https://research.fs.usda.gov/treesearch/26097))
+- **The same fungus wakes up its seeds.** In a laboratory more seeds sprouted when the fungus was there. ([Bruns and others 2002: snow plant and its fungus](https://research.fs.usda.gov/treesearch/26097))
+- **Nobody knows if the snow plant gives anything back.** ([Bruns and others 2002: snow plant and its fungus](https://research.fs.usda.gov/treesearch/26097))
+- **Books had it wrong for a long time.** As late as 1980 a popular book said that it lives on rotting plants under the forest floor. (D. Morgenson 1980, Four Seasons in Yosemite)
+- **Other plants here live the same way.** Look for pinedrops, coralroot and sugar stick. ([Bruns and others 2002: snow plant and its fungus](https://research.fs.usda.gov/treesearch/26097))
+- **Picking one is against park rules.** It would not live anywhere else, because it needs its tree. ([Park rules, 2026](https://www.nps.gov/yose/learn/management/upload/yose-compendium.pdf))
+
+### Spring on the mountain
+
+- **Spring takes about three months to climb Yosemite.** Redbud blooms in April in the canyon. Alpine gold blooms in July on the highest ridges, about 8,000 feet higher. ([Photo records from iNaturalist, our count](https://www.inaturalist.org/))
+- **If you missed a flower here, drive uphill.** The same kind will often be open a few thousand feet higher. ([Photo records from iNaturalist, our count](https://www.inaturalist.org/); [NPS: Wildflower viewing](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm))
+
+## The first people
+
+People have lived in and around Yosemite for at least 8,000 years. Several tribes say: since time immemorial. Soldiers drove families out in 1851, and many came back. Seven tribes are tied to the park today.
+
+### People and place
+
+- **Seven tribes are tied to Yosemite.** They are the Bishop Paiute Tribe, the Bridgeport Indian Colony, the Mono Lake Kootzaduka’a Tribe, the North Fork Rancheria of Mono Indians, the Picayune Rancheria of the Chukchansi Indians, the Southern Sierra Miwuk Nation and the Tuolumne Band of Me-Wuk Indians. ([NPS: Traditionally associated tribes](https://home.nps.gov/yose/learn/historyculture/triberesources.htm))
+- **People have lived here for at least 8,000 years.** One of the tribes says that its people have been in this region for more than ten thousand. ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf); [NPS: Traditionally associated tribes](https://home.nps.gov/yose/learn/historyculture/triberesources.htm))
+- **The people of the Valley called their home Ahwahnee.** The word is often explained as a mouth, for the shape of the Valley. ([NPS: Destruction and disruption](https://www.nps.gov/yose/learn/historyculture/destruction-and-disruption.htm))
+- **Miwok, Miwuk and Me-Wuk are spellings of one word. It means “people”.** ([NPS: Traditionally associated tribes](https://home.nps.gov/yose/learn/historyculture/triberesources.htm); [NPS: Destruction and disruption](https://www.nps.gov/yose/learn/historyculture/destruction-and-disruption.htm))
+
+### Living with the land
+
+- **Every season had its own food.** Greens came in spring, seeds and berries in summer, acorns in fall and mushrooms in winter. Families still use many of these plants. ([NPS: Native American plant use](https://home.nps.gov/yose/learn/historyculture/plant-use.htm))
+- **Acorns were the daily bread.** One family might store 2,000 pounds of them. People pounded them into flour, washed out the bitter taste and cooked it with hot stones in a basket, in about 20 minutes. ([NPS: Tools and trade](https://www.nps.gov/yose/learn/historyculture/tools-and-trade.htm))
+- **Every piece of obsidian in the park’s old stores came from the east side of the mountains.** People crossed the passes in summer to trade. Acorns went east. Obsidian, salt and pine nuts came west. ([NPS: Tools and trade](https://www.nps.gov/yose/learn/historyculture/tools-and-trade.htm))
+- **People burned the land on purpose.** At three places in the park, old pollen and charcoal fit centuries of burning by people better than climate alone. Two of those records of fire end around 1850. ([Klimaszewski-Patterson 2023](https://doi.org/10.3389/fearc.2023.1251149))
+- **Lucy Telles wove a basket three feet wide.** It took about four years, and it was shown at the world’s fair in San Francisco in 1939. ([NPS: Eighty years of basketry](https://www.nps.gov/yose/learn/news/sharing-traditions-exhibit-in-yosemite-showcases-80-years-of-native-basketry-demonstrators-and-art.htm))
+
+### 1851 and after
+
+- **In 1851 the Mariposa Battalion came to drive the people out.** It was a force of armed men paid by the state. They burned homes and stores of food. ([NPS: Destruction and disruption](https://www.nps.gov/yose/learn/historyculture/destruction-and-disruption.htm))
+- **The ancestors of six of the seven tribes signed treaties. The Senate never approved them.** ([NPS: Tribal relations](https://home.nps.gov/yose/learn/historyculture/tribalrelations.htm))
+- **Many families came back.** They worked in the hotels and for the park, and raised their children here. ([NPS: Wahhoga village](https://www.nps.gov/yose/learn/historyculture/wahhoga.htm); [NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
+- **In about 1891 Native residents sent a petition to the president and Congress.** It says: “this valley was not given to us by our fathers for a day, or a year, but for all time.” ([Petition of about 1891, in R. H. Taylor, The Last Survivor (1932)](https://www.yosemite.ca.us/library/the_last_survivor/))
+- **The park tore down the last Native village in the Valley in 1969.** Families had lived there for more than 30 years. ([NPS: Wahhoga village](https://www.nps.gov/yose/learn/historyculture/wahhoga.htm); [NPS: Their lifeways](https://www.nps.gov/yose/learn/historyculture/their-lifeways.htm))
+
+### Now
+
+- **The village site is in use again. It is called Wahhoga.** The park and the Southern Sierra Miwuk Nation signed a 30-year agreement in 2018. The new roundhouse had its first ceremony in 2025. ([NPS: Wahhoga village](https://www.nps.gov/yose/learn/historyculture/wahhoga.htm))
+- **Native crews burned here in December 2025.** The Meh-Su Crew and the Tuolumne Me-Wuk Corps lit small fires to care for the plants. It was the first burn of a new program. ([NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm))
+- **That same month about 900 acres beside the park went back to the Southern Sierra Miwuk Nation.** It came 175 years after their families were driven out. ([Return of land at Henness Ridge, 2025](https://www.pacificforest.org/wp-content/uploads/2025/12/Yosemite-PR-12.2.25.pdf))
+- **Members of the seven tribes are working to gather plants in the park again.** The park finished its review in April 2026. At last word the agreement had not been signed. ([NPS: Plant gathering](https://www.nps.gov/yose/getinvolved/gathering.htm))
+- **“I tell the story of a people very much alive and present.”** So wrote Emily Dayhoff in 2023, a ranger and cultural demonstrator who is Southern Sierra Miwuk and Chukchansi. ([NPS: Emily Dayhoff](https://www.nps.gov/articles/000/emily-dayhoff.htm))
+- **Every summer a crew for young people from the seven tribes works in the park.** It began in 2023 and is called the Yosemite Ancestral Stewards. The crews have planted black oaks, repaired the roundhouse and put more than 2,400 plants in the ground at Tenaya Lake and Murphy Creek. ([NPS: Yosemite Ancestral Stewards](https://www.nps.gov/yose/learn/historyculture/yascrew.htm))
+
+### Little Fires
+
+- **The new program of cultural burning is called Little Fires, and the tribes lead it.** They choose the place, the time and the way. All seven tribes are partners, and ten of their members had jobs in it in 2025. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025); [NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm))
+- **In 2025 the crews made about eight acres in the Valley ready to burn.** They built 140 piles of branches and burned 80 of them in December. With the park’s fire crew they also burned piles on 80 acres in Foresta. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Only one or two of the park’s firefighters had to be there.** With the park’s help, members of several tribes have earned the card that lets them work on wildfires. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Tribal members also cleared branches from around the giant sequoias in the upper Mariposa Grove.** (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+
+## Painters and photographers
+
+Pictures made Yosemite famous before most people could get here. The first photographs were taken in 1859. Five years later a law protected the Valley.
+
+### The first pictures
+
+- **Thomas Ayres made the first known drawing of the Valley in 1855.** He came with the first party of tourists. James Hutchings led it and printed the picture. ([NPS: Paintings of Yosemite](https://www.nps.gov/yose/learn/historyculture/paintings-of-yosemite.htm); [NPS: James Hutchings](https://www.nps.gov/yose/learn/historyculture/hutchings.htm))
+- **Charles Weed took the first photographs in 1859.** ([The Metropolitan Museum: Carleton Watkins](https://www.metmuseum.org/essays/carleton-watkins-1829-1916-and-the-west-1860s-1870s))
+- **In 1861 Carleton Watkins brought in a camera as big as a crate, on mules.** Each picture needed a sheet of glass of 18 by 22 inches. Watkins had to coat it, expose it and develop it on the spot before it dried. ([The Metropolitan Museum: Carleton Watkins](https://www.metmuseum.org/essays/carleton-watkins-1829-1916-and-the-west-1860s-1870s); [National Gallery of Art: Carleton Watkins](https://www.nga.gov/features/slideshows/carleton-watkins.html))
+- **The New York Times wrote of those pictures: “As specimens of the photographic art they are unequaled.”** They were shown in New York in 1862. ([The Metropolitan Museum: Carleton Watkins](https://www.metmuseum.org/essays/carleton-watkins-1829-1916-and-the-west-1860s-1870s))
+- **Two photographs can make one deep picture.** Stereo cards held two views taken a few inches apart. Seen through a viewer, they looked solid. ([National Gallery of Art: Carleton Watkins](https://www.nga.gov/features/slideshows/carleton-watkins.html))
+
+### Pictures and the law
+
+- **A set of Watkins’s prints went to Senator John Conness with a letter.** Israel Raymond, who worked for a steamship company, sent them. Conness brought in the bill in March 1864. (Yosemite (journal) 61-3, on the law of 1864)
+- **Abraham Lincoln signed the Yosemite Grant in the middle of the Civil War.** Lincoln never saw Yosemite. The law gave the Valley and the Mariposa Grove to California to protect. (Yosemite (journal) 61-3, on the law of 1864; [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+- **With the Yosemite Grant the United States set land aside for everyone to enjoy, for the first time.** Yellowstone became the first national park eight years later. ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+
+### Painters and photographers
+
+- **Albert Bierstadt saw Watkins’s photographs in New York and came to paint the Valley the next year.** ([The Metropolitan Museum: Carleton Watkins](https://www.metmuseum.org/essays/carleton-watkins-1829-1916-and-the-west-1860s-1870s))
+- **Eadweard Muybridge cut down trees that blocked a good view.** Curators at the Smithsonian say so. Muybridge signed the early Yosemite pictures “Helios”. ([Smithsonian American Art Museum: Muybridge](https://americanart.si.edu/collections/search/artwork/?id=34076))
+- **Watkins lost his negatives in the 1870s, when his gallery failed.** The new owner printed them under his own name. ([The Metropolitan Museum: Carleton Watkins](https://www.metmuseum.org/essays/carleton-watkins-1829-1916-and-the-west-1860s-1870s))
+- **Ansel Adams got his first camera in 1916, at the age of 14.** That was the year that he read an old book about Yosemite and first came here. He made his most famous picture of Half Dome in 1927, with a dark red filter. ([NPS: Ansel Adams](https://www.nps.gov/yose/learn/historyculture/ansel-adams.htm))
+- **Ansel Adams also put up the cables on Half Dome.** He looked after them for the Sierra Club from 1919, when they were new. ([NPS: Ansel Adams](https://www.nps.gov/yose/learn/historyculture/ansel-adams.htm))
+
+## Roads, stagecoaches and trains
+
+The first visitors came on horses and mules. Wagon roads reached the Valley in 1874, a railroad reached the edge of the park in 1907, and the road up the Merced canyon opened in 1926. Chinese workers built much of the early road by hand.
+
+### Before the roads
+
+- **In 1859 the newspaper editor Horace Greeley rode the last 60 miles in one day, on a mule.** He started at six in the morning and arrived at one the next morning. He wrote: “I am confident no greenhorn ever did.” ([Hutchings 1886, In the Heart of the Sierras](https://www.yosemite.ca.us/library/in_the_heart_of_the_sierras/))
+- **The first toll trail opened in 1856.** The Mann brothers built 45 miles of it. ([NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm))
+- **People paid 75 cents to climb the ladders at Vernal Fall, and a dollar to walk the Four Mile Trail.** ([NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm))
+- **Before there were roads, a trip from San Francisco took at least ten days.** Six of them went by on the way, three were for the Valley and one was for the Big Trees. That was the advice of the Whitney Guide Book. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **In 1867 the state’s commissioners doubted that a wagon road could ever reach the Valley floor.** It had to come down 3,000 feet of granite. Seven years later there were two such roads. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### Building the roads
+
+- **Chinese crews built the last 23 miles of the Wawona Road in four and a half months.** They worked by hand, with blasting powder, through the winter of 1874 to 1875. The crew grew from 50 to 300. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The first stagecoach on that road was carried part of the way.** There was still a gap of about 300 yards. Workers took the coach apart, carried it across and put it together again while the passengers walked. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **About 250 Chinese workers and 90 others built the Tioga Road in 130 days.** It ran 56½ miles over the mountains to a silver mine. The mine closed the next summer. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm))
+- **Italian stone masons built the zigzag on the Big Oak Flat Road without any mortar.** ([NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm))
+- **Stephen Mather bought the old Tioga Road in 1915 for $15,500 and sold it to the government for $10.** He became the first director of the National Park Service. ([NPS: Transportation](https://home.nps.gov/yose/learn/historyculture/encroaching-civilization-transportation.htm))
+- **Two companies raced to reach the Valley in 1874.** The Coulterville Road won by a month, on June 18, and people celebrated with bonfires and cannon. The Big Oak Flat Road opened on July 17 and later became the more popular one. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Road surveyors came upon the Merced Grove.** The company moved its route so that travelers would pass the big trees. That cost $10,000 more. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The old Big Oak Flat Road was 13 feet wide and climbed up to 16 feet for every 100 feet.** A new road replaced it in 1940. In 1943 a rockslide destroyed its zigzags on the cliff. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### The people on them
+
+- **George Monroe drove stagecoaches here for about 20 years and never had an accident.** He was born to free Black parents in Georgia. He drove Presidents Grant, Hayes and Garfield. ([NPS: George Monroe](https://www.nps.gov/yose/learn/historyculture/george-monroe.htm))
+- **Ah You was head cook at the Wawona Hotel from 1886 to 1910.** In 1933 a new owner dismissed all of the hotel’s Chinese workers. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm))
+- **Sing Peak is named for a cook.** Tie Sing fed the government’s mapmakers in these mountains for about thirty years. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm); [Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **In July 1906 one man with a rifle held up five stagecoaches in a row.** It happened on the road to Wawona. A passenger had to go around with the hat. On the last coach they hid more than $500 under a seat cushion. ([C. P. Russell, One Hundred Years in Yosemite (1947)](https://www.yosemite.ca.us/library/one_hundred_years_in_yosemite/))
+- **The summer before, a robber let his passengers take his picture.** He looked down at his old clothes and said: “All right; go ahead.” ([Yosemite Nature Notes 34, 1955: The picture of a robber](https://www.yosemite.ca.us/library/yosemite_nature_notes/))
+
+### Trains, cars and planes
+
+- **The first car arrived in the summer of 1900. It ran on steam.** ([NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm))
+- **From 1907 a train ran from Merced to El Portal.** The last miles were by horse stage. The train stopped running in 1945. ([NPS: Transportation](https://home.nps.gov/yose/learn/historyculture/encroaching-civilization-transportation.htm); [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+- **When the road up the Merced canyon opened in 1926, visits almost doubled in a year.** They went from 274,000 to 490,000. ([Visits 1906–1978, compiled list](https://nationalparked.com/yosemite/visitation-statistics))
+- **The first airplane landed in Yosemite Valley on May 27, 1919.** It came down in Leidig Meadow. ([NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm))
+- **The park has four road tunnels and 29 bridges for cars.** It also has about 800 miles of trail and 102 footbridges. ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
+
+## The Army and the Buffalo Soldiers
+
+From 1891 to 1913 the United States Army looked after Yosemite every summer. In 1899, 1903 and 1904 many of the soldiers here came from Black regiments. They are often called Buffalo Soldiers.
+
+### The Army’s park
+
+- **The law that made the park in 1890 had no penalty for breaking its rules.** So soldiers found another way. They drove a herder’s sheep out on one side of the park and walked the herder out on the other. ([J. W. Bingaman, Guardians of the Yosemite (1961)](https://www.yosemite.ca.us/library/guardians_of_the_yosemite/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **In June 1891 the captain in charge guessed that nearly 90,000 sheep were waiting at the edge of the park.** ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **In 1898 the troops left for war, and local men took over for the summer.** They counted 189,000 sheep that they drove out. Two of them stayed on as the first rangers. ([J. W. Bingaman, Guardians of the Yosemite (1961)](https://www.yosemite.ca.us/library/guardians_of_the_yosemite/))
+- **Every May the troops rode about 250 miles from San Francisco.** It took two weeks. ([NPS: Buffalo Soldiers study](https://www.nps.gov/subjects/buffalosoldiers/upload/BUSO_SRS_508b.pdf))
+
+### The Buffalo Soldiers
+
+- **About 500 Black soldiers served in Yosemite and Sequoia.** They fought fires, stopped poachers, drove out sheep and built trails. In those same years much of the country kept Black people out of public places by law. ([NPS: Buffalo Soldiers](https://www.nps.gov/yose/learn/historyculture/buffalo-soldiers.htm))
+- **In 1904 soldiers of the 9th Cavalry made a plant garden with paths near Wawona.** One scholar calls it the first marked nature trail in a national park. ([NPS: Buffalo Soldiers](https://www.nps.gov/yose/learn/historyculture/buffalo-soldiers.htm))
+- **In 1903 Captain Charles Young was in charge of Sequoia National Park.** He was one of very few Black officers in the Army. ([NPS: Buffalo Soldiers](https://www.nps.gov/yose/learn/historyculture/buffalo-soldiers.htm))
+- **Park rangers still pinch their hats the way the Army did.** You can see it in the photograph of Troop D on this page. ([On the Army hat and the ranger hat](https://www.historynewsnetwork.org/article/136271))
+- **An old photograph brought the story back.** Ranger Shelton Johnson found it in Yosemite’s archive. It was taken in 1899 and shows five Black soldiers in the high country. Johnson has spent years telling their story. ([High Country News 2016: Shelton Johnson](https://www.hcn.org/articles/from-detroit-to-yosemite-the-journey-of-shelton-johnson-champion-of-the-buffalo-soldiers))
+
+### What they left on the map
+
+- **Officers named lakes for each other and passes for the soldiers who found them.** Benson Lake, Smedberg Lake, Fernandez Pass and Donohue Pass are four of them. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Isberg Pass was found by a soldier who was born in Norway.** He was looking for the trails that sheepherders used. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+
+## Place names
+
+The map of Yosemite is full of small stories. Its names come from Native words, soldiers, scientists, workers and somebody’s daughters. Many places had a name long before the one on the map.
+
+### Native names
+
+- **“Yosemite” was not what the people of the Valley called themselves.** Linguists read it as “those who kill”, a name that neighbors used. Older books say “grizzly bear”. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Tenaya Lake already had a name.** In June 1851 soldiers told Chief Tenaya that the lake would carry his. He answered: “It already has a name; we call it Py-we-ack.” ([L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+- **Hetch Hetchy was named for food.** It comes from a Central Miwok word for a plant with seeds that people ate. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/); [NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm))
+- **Vernal Fall was called Yan-o-pah, “a little cloud”.** The old trail went straight through its spray. It still does. ([L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/); [Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **The Royal Arches were called Scho-ko-ni.** It is the arched shade that covers a baby’s head on a cradle. ([L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/); [Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **El Capitan is the soldiers’ Spanish for an older name.** One scholar wrote the older name as To-to-kon oo-lah, from the word for a sandhill crane. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Nobody is sure what “Wawona” means.** Galen Clark said “big tree”. The linguist Alfred Kroeber doubted that the word came from here at all. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+
+### Everybody else’s names
+
+- **Regulation Peak is the wrong mountain.** In 1895 a soldier tacked the park rules to a tree on one summit, and mapmakers put the name on another. The right one is now called Volunteer Peak. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Dorothy Lake, Evelyn Lake and Polly Dome are sisters.** Their father, Major William Forsyth, ran the park from 1909 to 1912. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Dog Lake is named for a sheepdog.** A mapmaker found her there in 1898, left behind with a litter of puppies. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Tioga is an Iroquois word that means “where it forks”.** Miners brought it from New York. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Mount Lyell is named for a man who said that slow forces can move mountains.** He was Charles Lyell, a British geologist. The survey of 1863 thought that nobody could climb the peak. John Tileston did it alone in 1871. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Liberty Cap got its name from a coin.** In 1865 Governor Leland Stanford looked at a half-dollar and saw the same shape. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Clouds Rest was named for a storm.** In 1851 a party saw clouds settling on it and hurried back to camp. Then it snowed. ([L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+
+## John Muir
+
+John Muir first saw Yosemite in 1868. He herded sheep here, ran a sawmill, and proved that ice still moves in these mountains. His writing helped to make Yosemite a national park in 1890, and he led the Sierra Club until he died.
+
+### His life here
+
+- **His first visit to Yosemite lasted about ten days.** He was born in Scotland in 1838, grew up on a farm in Wisconsin, and landed in San Francisco in the spring of 1868. ([NPS: John Muir](https://www.nps.gov/yose/learn/historyculture/muir.htm); [Smithsonian magazine: John Muir’s Yosemite](https://www.smithsonianmag.com/history/john-muirs-yosemite-10737/))
+- **His first job in the high country was herding 2,000 sheep to Tuolumne Meadows.** That was in the summer of 1869. He was paid $30 a month. ([NPS: John Muir](https://www.nps.gov/yose/learn/historyculture/muir.htm))
+- **He climbed Cathedral Peak alone, without a rope, at the age of 31.** ([NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
+- **He built a sawmill in the Valley and ran it for about two years.** James Hutchings, who kept a hotel, hired him. Muir said that he cut only trees that storms had thrown down. ([NPS: John Muir](https://www.nps.gov/yose/learn/historyculture/muir.htm); [NPS: James Hutchings](https://www.nps.gov/yose/learn/historyculture/hutchings.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Water from Yosemite Creek ran through a corner of his cabin.** He had built it himself, and he liked the sound. ([Smithsonian magazine: John Muir’s Yosemite](https://www.smithsonianmag.com/history/john-muirs-yosemite-10737/))
+- **In May 1871 the most famous writer in America came to see him at the mill.** Ralph Waldo Emerson was 67. Muir asked him to camp under the sequoias. Emerson’s friends were afraid of the night air and said no. ([J. Muir on Emerson’s visit](https://www.sierraclub.org/john-muir-exhibit/ralph-waldo-emerson-writing))
+- **In 1903 he camped with President Theodore Roosevelt for three nights.** On one of them it snowed, and they slept in five feet of it near Sentinel Dome. ([NPS: Then and now](https://www.nps.gov/yose/learn/historyculture/thenandnow.htm))
+
+### The argument about the ice
+
+- **The state geologist said that the floor of the Valley had dropped.** Josiah Whitney called Muir a “mere sheepherder”. Muir said that ice had made the Valley. ([Yosemite (journal) 56-2, on Whitney and Muir](https://www.yosemite.ca.us/library/yosemite/56-2.pdf))
+- **The first article he published was about Yosemite’s glaciers.** The New York Tribune printed it in 1871. ([NPS: John Muir](https://www.nps.gov/yose/learn/historyculture/muir.htm))
+- **Muir proved that the ice was alive with five wooden stakes.** He set them in the Maclure Glacier in August 1872. After 46 days the line had bent. The stake near the middle had moved 47 inches and the one at the edge 11. ([J. Muir 1872, Living Glaciers of California](https://www.walden.org/work/jmuir-living-glaciers-of-california-the-overland-monthly-dec1872/))
+- **Scientists repeated his test in 2012.** The same glacier was moving at the same speed, about an inch a day. By 2022 it had slowed to about ¾ inch. ([NPS: Lyell and Maclure glaciers, 2013](https://www.nps.gov/yose/learn/news/lyellglacier.htm); [NPS: Glaciers](https://www.nps.gov/yose/learn/nature/glaciers.htm))
+- **Muir went too far as well.** He said that ice had done nearly all of it. Rivers had already cut deep before the ice came. ([Cuffey and others 2022 (UC Berkeley summary)](https://news.berkeley.edu/2022/10/20/how-old-is-yosemite-valley/); [François Matthes and the Marks of Time (1962)](https://www.yosemite.ca.us/library/matthes/))
+
+### What he wrote
+
+- **He gave the Sierra Nevada its other name: the Range of Light.** The Spanish words mean “snowy range.” Muir wrote that it should be called “not the Nevada or Snowy Range, but the Range of Light.” ([J. Muir 1890, The Treasures of the Yosemite](https://www.sierraclub.org/john-muir-exhibit/treasures-yosemite))
+- **His best-known sentence comes from his summer with the sheep.** “When we try to pick out anything by itself, we find it hitched to everything else in the universe.” He dated it July 27, 1869, and printed it in 1911. ([J. Muir 1911, My First Summer in the Sierra](https://www.gutenberg.org/ebooks/32540))
+- **In 1876 he asked in a newspaper how the forests could be saved.** The Sacramento Record-Union printed it under the title “God’s First Temples.” ([C. P. Russell, One Hundred Years in Yosemite (1947)](https://www.yosemite.ca.us/library/one_hundred_years_in_yosemite/); [F. P. Farquhar 1925, Exploration of the Sierra Nevada](https://www.yosemite.ca.us/library/exploration_of_the_sierra_nevada/))
+
+### Making the park, and defending it
+
+- **In 1889 he camped at Tuolumne Meadows with the editor Robert Underwood Johnson.** They planned a campaign for a national park. Congress made one the next year. ([NPS: John Muir](https://www.nps.gov/yose/learn/historyculture/muir.htm); [H. J. Taylor 1936, Yosemite Indians and Other Sketches](https://www.yosemite.ca.us/library/yosemite_indians_and_other_sketches/))
+- **In 1892 he became the first president of the Sierra Club.** He held the office for 22 years, until his death. ([NPS: John Muir](https://www.nps.gov/yose/learn/historyculture/muir.htm); [Sierra magazine: how the Sierra Club was founded](https://sierraclub.org/sierra/2016-3-may-june/green-life/10-things-you-didn-t-know-about-sierra-club-s-founding))
+- **He did not do it alone.** The Valley had been protected since 1864, four years before he first saw it. (Yosemite (journal) 61-3, on the law of 1864)
+- **In 1905 he asked a railroad millionaire for help.** He wrote to Edward Harriman, because California did not want to give the Valley back. The vote was won. ([J. Muir to E. H. Harriman, January 5, 1905 (draft)](https://scholarlycommons.pacific.edu/muir-correspondence/3190); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **He fought the dam at Hetch Hetchy and lost.** Congress voted for it in December 1913. He died a year later, on December 24, 1914. ([NPS: John Muir](https://www.nps.gov/yose/learn/historyculture/muir.htm); [NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm))
+
+### A harder look
+
+- **He wrote with contempt about some of the Native people he met.** He also made insulting remarks about Black people. The Sierra Club said so in public in 2020, and added that his views “evolved later in his life.” ([Sierra Club, July 22, 2020](https://sierraclub.org/michael-brune/2020/07/john-muir-early-history-sierra-club))
+- **He praised the meadows as gardens and named nature as the only gardener.** Native people had burned and tended these meadows for a very long time. He did not see their work, or did not write about it. ([R. Solnit 2021, John Muir in Native America, Sierra](https://sierraclub.org/sierra/2021-2-march-april/feature/john-muir-native-america); [NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm))
+
+## Hetch Hetchy, the valley under the water
+
+Hetch Hetchy is a valley inside the park that San Francisco turned into a reservoir. Congress allowed it in 1913, after a fight that reached the whole country. The water now supplies about 2.7 million people.
+
+### The valley before the dam
+
+- **Native people lived in this valley for more than 6,000 years.** Miwok and Paiute families still came in the 1860s, every fall, to gather acorns. ([NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm); [C. F. Hoffmann 1868, Notes on Hetch-Hetchy Valley](https://www.yosemite.ca.us/library/notes_on_hetch-hetchy_valley.html))
+- **Hetch Hetchy is named for a plant with seeds that people ate.** The word is Central Miwok. The seeds were beaten out of the grass and ground into meal. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Hetch Hetchy was a smaller Yosemite Valley.** It is three miles long and about half as wide as Yosemite Valley. Its walls are about two thirds as high. ([C. F. Hoffmann 1868, Notes on Hetch-Hetchy Valley](https://www.yosemite.ca.us/library/notes_on_hetch-hetchy_valley.html); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The way out of the valley was only 6 to 10 feet wide.** In spring the river could not get through fast enough. Water stood on the lower meadow, and trees could not take it over. ([C. F. Hoffmann 1868, Notes on Hetch-Hetchy Valley](https://www.yosemite.ca.us/library/notes_on_hetch-hetchy_valley.html))
+- **You can still see its two waterfalls.** Tueeulala Fall drops about 1,000 feet through the air and dries up in summer. Wapama Falls beside it roars in spring. In 1868 a visitor wrote that it “can be heard for miles.” ([C. F. Hoffmann 1868, Notes on Hetch-Hetchy Valley](https://www.yosemite.ca.us/library/notes_on_hetch-hetchy_valley.html); [NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm))
+- **John Muir first came here in November 1871.** He called it “one of Nature’s rarest and most precious mountain temples.” ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm))
+- **A map from the 1890s shows what is under the water.** The river wound across a flat floor, as the Merced does in Yosemite Valley. ([USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/))
+
+### The fight
+
+- **San Francisco first looked at this valley in 1882.** One private company sold the city its water, at high prices. The city wanted its own. ([NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **In 1901 the mayor filed for the water in his own name.** James Phelan did it quietly. He was afraid that somebody would buy up the rights and sell them to the city. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **In 1903 the answer from Washington was no.** The Secretary of the Interior said that the law of 1890 told him to keep the park in its “natural condition.” ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Then San Francisco burned.** After the earthquake and fire of 1906 the city pushed much harder. In 1908 a new Secretary of the Interior said yes. ([NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Two men who loved forests stood on opposite sides.** Gifford Pinchot, who had led the Forest Service, wanted “the greatest good for the greatest number.” For John Muir some places were not for sale. Their friendship ended. ([NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm); [NPS: The Hetch Hetchy timeline](https://www.nps.gov/jomu/learn/historyculture/the-hetch-hetchy-timeline.htm))
+- **The people of San Francisco voted for the dam, 20 to 1.** In January 1910 they agreed to borrow $45 million for it. ([NPS: The Hetch Hetchy timeline](https://www.nps.gov/jomu/learn/historyculture/the-hetch-hetchy-timeline.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Army engineers said that there was other water.** In 1913 they reported that Hetch Hetchy was about $20 million cheaper than any other place. That settled it for many in Congress. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Hundreds of groups and people sent petitions to Congress.** They came from all over the country. Most of the writers had never seen the place. ([National Archives: Hetch Hetchy petitions](https://www.archives.gov/legislative/features/hetch-hetchy))
+- **Newspapers called the people against it “a crowd of nature lovers and fakers.”** ([NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm))
+- **The House voted for the dam by 183 to 43. Another 194 members did not vote.** The Senate followed on December 6, 1913, by 43 to 25. President Wilson signed the law on December 19. ([Library of Congress: How a dam paved the way](https://blogs.loc.gov/law/2022/12/how-a-dam-paved-the-way-for-the-national-park-service/))
+- **Less than three years later Congress created the National Park Service.** Many historians think that losing this valley was one of the reasons. ([NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm); [Library of Congress: How a dam paved the way](https://blogs.loc.gov/law/2022/12/how-a-dam-paved-the-way-for-the-national-park-service/))
+
+### Building the dam
+
+- **First the trees had to go.** Workers began to clear the valley floor in September 1915. A sawmill cut the trees into boards. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **A railroad of 68 miles was built to carry the cement.** It ran from October 1917. Up to 500 people worked at the dam. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Dams and trains](https://www.nps.gov/yose/learn/historyculture/encroaching-civilization-dams-and-trains.htm))
+- **The dam was finished in 1923.** Sixty-seven men and one woman died building the dam and the pipes to the city. ([NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm); [Wikipedia: O’Shaughnessy Dam](https://en.wikipedia.org/wiki/O%27Shaughnessy_Dam_(California)))
+- **The first water reached San Francisco on October 28, 1934.** That was almost 21 years after the vote. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Wikipedia: O’Shaughnessy Dam](https://en.wikipedia.org/wiki/O%27Shaughnessy_Dam_(California)))
+- **The dam was made about 85 feet taller by 1938.** It is now 430 feet high, measured from the bottom of its foundation. ([Wikipedia: O’Shaughnessy Dam](https://en.wikipedia.org/wiki/O%27Shaughnessy_Dam_(California)); [NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm))
+
+### The water today
+
+- **About 2.7 million people drink it.** More than 260 million gallons a day run through 280 miles of pipe and 60 miles of tunnel. The water flows downhill all the way. ([NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm); [NPS: Dams and trains](https://www.nps.gov/yose/learn/historyculture/encroaching-civilization-dams-and-trains.htm))
+- **The water is so clean that it needs very little treatment.** It comes from high country with almost no roads. ([NPS: Tuolumne Meadows](https://www.nps.gov/yose/learn/nature/tuolumne.htm))
+- **The same water makes electricity on the way down.** Three power stations make about 1.6 billion kilowatt-hours a year. ([NPS: Dams and trains](https://www.nps.gov/yose/learn/historyculture/encroaching-civilization-dams-and-trains.htm))
+- **You may not swim or take a boat out on the reservoir.** ([NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm))
+- **Seventeen kinds of bats live around it.** It is one of the lowest and warmest parts of the park, and spring comes early. ([NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm))
+- **Some people want the valley back.** In November 2012 San Francisco voted on a plan to study it. Almost 77 percent said no. ([Ballotpedia: San Francisco, Proposition F, 2012](https://ballotpedia.org/San_Francisco_Hetch_Hetchy_Reservoir_Initiative,_Proposition_F_(November_2012)); [NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm))
+
+## Rangers
+
+Somebody has been paid to look after Yosemite since 1866. The first two rangers were hired in 1898, and nature programs for visitors began in 1920.
+
+### Firsts
+
+- **Galen Clark became guardian in 1866, before there were park rangers anywhere.** He held the job for 24 years in two periods. The second one began when he was 75. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
+- **Archie Leonard and Charles Leidig were the first rangers, in 1898.** ([J. W. Bingaman, Guardians of the Yosemite (1961)](https://www.yosemite.ca.us/library/guardians_of_the_yosemite/))
+- **Clare Marie Hodges was a ranger here in the summer of 1918.** Many men had gone to war. Hodges is usually called the first woman to be a ranger in the National Park Service. ([NPS: Clare Marie Hodges](https://www.nps.gov/articles/000/clare-marie-hodges.htm))
+- **Enid Michael was a ranger-naturalist for about 20 summers from 1921.** She wrote 537 articles and collected about 1,000 plants. ([NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
+- **George Meléndez Wright paid for the first survey of wildlife in the national parks himself.** He had been a naturalist here. His report recommended lockers that bears could not open, about 40 years before they came into use. ([NPS: George Meléndez Wright](https://www.nps.gov/yose/learn/historyculture/wright.htm))
+- **Stephen Mather paid for the Rangers’ Club with his own money.** After two years of service a ranger could nail a shoe of a favorite horse to the wall of the lounge. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### Teaching visitors
+
+- **Nature programs led by the park began here in 1920.** ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+- **Maggie Howard, a Paiute woman, showed visitors how to cook acorns and make baskets from 1929 to 1942.** Her Paiute name was written down as Ta-bu-ce. ([NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm); [NPS: Eighty years of basketry](https://www.nps.gov/yose/learn/news/sharing-traditions-exhibit-in-yosemite-showcases-80-years-of-native-basketry-demonstrators-and-art.htm))
+- **Julia Parker began to teach basket making at the museum in 1960.** She has said: “When visitors leave I want them to have a better understanding about the baskets and about the plants we have in Yosemite.” ([NPS: Eighty years of basketry](https://www.nps.gov/yose/learn/news/sharing-traditions-exhibit-in-yosemite-showcases-80-years-of-native-basketry-demonstrators-and-art.htm))
+- **Rangers printed what they saw in a small magazine.** Yosemite Nature Notes began in July 1922. Parts of it are in the notebook on this page. ([Yosemite Nature Notes](https://www.yosemite.ca.us/library/yosemite_nature_notes/))
+- **Carl Sharsmith was a ranger-naturalist for more than 60 summers.** He was still working in 1994, at the age of 91. ([Yosemite (journal) 64-4, 2002](https://www.yosemite.ca.us/library/yosemite/64-4.pdf))
+- **Shelton Johnson says: “I didn’t join the Park Service for money; I get paid in gasps.”** ([High Country News 2016: Shelton Johnson](https://www.hcn.org/articles/from-detroit-to-yosemite-the-journey-of-shelton-johnson-champion-of-the-buffalo-soldiers))
+- **The first summer school for ranger-naturalists opened here in 1925.** It lasted seven weeks. In the first four years up to 65% of the students were women. The park service hired the men and rarely the women. ([NPS: “We never hire women”](https://www.nps.gov/articles/000/did-you-know-we-never-hire-women.htm))
+
+### The work today
+
+- **In 2025 there were 210 searches and rescues, 715 medical calls and 309 car accidents.** ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
+- **The park has about 670 staff in summer and 500 in winter.** ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
+
+## Climbing
+
+Yosemite is one of the most famous places in the world to climb. The first known climb with tools was on Half Dome in 1875. El Capitan was first climbed in 1958. It took 45 days. The fastest time is now under two hours.
+
+### Half Dome
+
+- **A report from 1865 called Half Dome “perfectly inaccessible.”** Ten years later George Anderson stood on top. He had spent a week drilling holes for bolts up the smooth east side. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
+- **Sally Dutcher climbed Half Dome in the same month, October 1875.** Dutcher worked for the photographer Carleton Watkins. ([NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm); [NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
+- **The cables went up in 1919.** They cover the last 400 feet. Rangers put them up in May and take them down in October. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: Seasons](https://www.nps.gov/yose/planyourvisit/seasons.htm))
+- **The hike is 14 to 16 miles and climbs 4,800 feet.** You need a permit when the cables are up. Nearly all of the deadly falls there happened on wet rock. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm))
+
+### El Capitan
+
+- **The first climb took 45 days, spread over about 18 months.** Warren Harding, Wayne Merry and George Whitmore reached the top in November 1958. Some of their pitons were made from the legs of old stoves. ([NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours); [Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)))
+- **The second team climbed El Capitan in about a week, in 1960.** In 1975 three climbers did it in one day for the first time. ([Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)))
+- **Bev Johnson and Sibylle Hechtel were the first team of women to climb El Capitan, in 1973.** ([NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm))
+- **In 1993 Lynn Hill climbed the Nose using only hands and feet to move up.** The rope was there to stop a fall. No man or woman had done that before. A year later it took Hill 23 hours. ([Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)))
+- **On June 6, 2018 Alex Honnold and Tommy Caldwell needed 1 hour, 58 minutes and 7 seconds.** ([NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours))
+- **One person has climbed El Capitan alone without a rope.** Alex Honnold did it in 2017, in less than four hours. ([NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours))
+
+### How it is done
+
+- **Climbers sleep on ledges or on cots that hang from the wall.** They must carry everything up with them, and that includes their waste. Nothing may be thrown off. ([NPS: Climbing rules](https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm))
+- **A permit to spend the night on a wall is free, and there is no limit on the number.** ([NPS: Climbing rules](https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm))
+- **Ropes came late.** Until a professor from Harvard taught Californians to use them in 1931, most people climbed here without one. ([NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
+- **Camp 4 is on the National Register of Historic Places.** Climbers have lived there since the 1950s and 1960s. They are said to have invented slacklining there. ([NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
+- **A few climbing routes close each spring so that falcons can nest.** ([NPS: Yosemite raptor protection](https://www.nps.gov/yose/planyourvisit/climbingclosureprocess.htm))
+
+## Ideas that changed
+
+Many things that people did in Yosemite seemed right at the time and look wrong now. This page shows what they did, when they stopped, and what changed their minds.
+
+### What people did, and when they stopped
+
+- **On summer nights a bonfire was pushed off Glacier Point.** It was called the Firefall. It began in about 1872 and ended on January 25, 1968. The director who stopped it said that it suited the Valley like “horns on a rabbit.” ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))
+- **Bears were fed garbage under electric lights as a show.** More than 40 came on some nights. It ended in 1940. ([M. E. Beatty 1943, Bears of Yosemite](https://www.yosemite.ca.us/library/bears/))
+- **The Valley had a zoo.** It began in 1918 with three orphaned mountain lion cubs. By the late 1920s the park had doubts about it. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Tule elk lived here behind an eight-foot fence.** Twelve were brought in 1921 to save the species. By 1933 there were 27, and all of them were moved to the Owens Valley. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Yosemite Nature Notes](https://www.yosemite.ca.us/library/yosemite_nature_notes/))
+- **Crews put out every fire they could.** The park began to light its own in 1970. ([NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm); [NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **Planes dropped trout into lakes that had never had fish.** More than 33 million fish went in before it stopped in 1990. ([NPS: Fish](https://www.nps.gov/yose/learn/nature/fish.htm))
+- **Forests were sprayed with poison to kill moths.** In 1953 airplanes spread DDT over 11,000 acres of the high country. It did little good. Other sprays went on into the 1980s. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Yosemite’s ghost forests](https://www.nps.gov/yose/blogs/yosemites-ghost-forests.htm))
+- **Mirror Lake was dug out for years to keep it a lake.** The digging stopped in about 1971. Without it, the lake fills with sand and turns into a meadow. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### What changed their minds
+
+- **Often somebody changed a rule by counting.** Counts of frogs, bears, seedlings and falcons showed what the old rules were doing. ([Knapp & Matthews 2000, Conservation Biology](https://research.fs.usda.gov/treesearch/9753); [NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **Some people saw the mistakes early.** In 1924 Grinnell and Storer warned that trout wipe out frogs, and argued for keeping mountain lions. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+
+### The other “firefall”
+
+- **In February the sun can light up Horsetail Fall like fire.** It lasts a few minutes at sunset, for about two weeks, and only with water in the fall and a clear sky. ([NPS: Horsetail Fall](https://www.nps.gov/yose/planyourvisit/horsetailfall.htm))
+
+## Visitors and hotels
+
+Yosemite had about 4.3 million visits in 2025. In its first ten years as a place for tourists, 653 people came in all.
+
+### How many
+
+- **From 1855 to 1864, 653 tourists came.** James Hutchings kept a hotel in the Valley and wrote the numbers down. ([Hutchings 1886, In the Heart of the Sierras](https://www.yosemite.ca.us/library/in_the_heart_of_the_sierras/))
+- **Visits passed one million in 1954, four million in 1996 and five million in 2016.** ([Visits 1906–1978, compiled list](https://nationalparked.com/yosemite/visitation-statistics); [NPS visitor use statistics](https://irma.nps.gov/Stats/))
+- **July is the busiest month.** In 2025 it had 617,000 visits, about one in seven for the whole year. ([NPS visitor use statistics](https://irma.nps.gov/Stats/))
+- **Winter is growing.** January 2025 had 136,000 visits, twice as many as January 1980. ([NPS visitor use statistics](https://irma.nps.gov/Stats/))
+- **The war almost emptied the park.** Visits fell from 598,000 in 1941 to 117,000 in 1943. ([Visits 1906–1978, compiled list](https://nationalparked.com/yosemite/visitation-statistics))
+- **More than half of the summer visitors in 2009 were here for the first time.** It was 57% in a survey that year. Three-quarters lived in the United States, and most of those in California. ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
+- **About 48,000 people spent a night in the wilderness in 2025.** In 2016 it was about 73,000. ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
+
+### What they came to do
+
+- **The first public campground in the Valley opened in 1878.** Aaron Harris ran it. He sold vegetables, butter, eggs and milk, and he had a pasture for the campers’ horses. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **In 1929 Yosemite asked to hold the Winter Olympics of 1932.** The Valley had a ski school, a toboggan slide and an ice rink made by sprinkling a parking lot. Lake Placid, New York, got the games. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The ski lodge at Badger Pass opened in December 1935.** The new tunnel and the road to Glacier Point had made it easy to reach. Yosemite is one of the oldest ski centers in the West. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### Seeing it coming
+
+- **In 1865 Frederick Law Olmsted warned that millions would come.** He wrote that the small harm done by a few hundred visitors “would not be slight, if it should be repeated by millions.” ([F. L. Olmsted’s report of 1865](https://www.yosemite.ca.us/library/olmsted/))
+- **Olmsted’s report was put away and not printed until 1952.** It also says: “It is the will of the Nation… that this scenery shall never be private property.” ([F. L. Olmsted’s report of 1865](https://www.yosemite.ca.us/library/olmsted/))
+
+### Where people stayed
+
+- **In the first hotel, sheets of cotton were the walls between the beds.** Four miners began to build it in 1856. ([NPS: Early lodging](https://www.nps.gov/yose/learn/historyculture/lodging.htm))
+- **James Hutchings built a hotel room around a living tree.** It was an incense-cedar 175 feet tall. Guests called it the Big Tree Room. ([NPS: James Hutchings](https://www.nps.gov/yose/learn/historyculture/hutchings.htm))
+- **The Ahwahnee looks like wood, but its beams are concrete.** They were poured into rough boards and stained. The hotel opened on July 14, 1927. ([NPS: National Historic Landmarks](https://home.nps.gov/yose/learn/historyculture/nhl-yose.htm))
+- **In the Second World War the Ahwahnee was a Navy hospital.** It had a bowling alley and a beer hall. The first patients came in July 1943. ([NPS: Navy hospital](https://www.nps.gov/yose/learn/historyculture/navy-hospital.htm))
+- **Five places here are National Historic Landmarks.** They are the Ahwahnee, the Wawona Hotel with Thomas Hill’s studio, the Rangers’ Club, the Parsons Memorial Lodge, and the old LeConte Memorial Lodge. ([NPS: National Historic Landmarks](https://home.nps.gov/yose/learn/historyculture/nhl-yose.htm))
+- **Yosemite has been a World Heritage Site since 1984.** ([NPS: Nature](https://www.nps.gov/yose/learn/nature/index.htm))
+
+## Timeline of Yosemite
+
+Eighty-six dates, each with a picture and a source. Move along the line to skim them, or follow one story at a time.
+
+### Before 1850
+
+- **At least 8,000 years ago: People are living here.** They move with the seasons between the foothills, the Valley and the high country, and they trade across the passes. Several tribes say that their people have been here since time immemorial. ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf); [NPS: Traditionally associated tribes](https://home.nps.gov/yose/learn/historyculture/triberesources.htm); [NPS: Tools and trade](https://www.nps.gov/yose/learn/historyculture/tools-and-trade.htm))
+- **April 2, 1776: A priest writes down the words “sierra nevada”.** Pedro Font sees the range from near San Francisco Bay, “about forty leagues off.” The words mean a great snow-covered mountain range. In time they become its name. ([Rivera & Devine 2009, in the journal Yosemite 71-3](https://www.yosemite.ca.us/library/yosemite/71-3.pdf); [F. P. Farquhar 1925, Exploration of the Sierra Nevada](https://www.yosemite.ca.us/library/exploration_of_the_sierra_nevada/))
+- **1806: Spanish soldiers name the Merced River.** Gabriel Moraga’s party has crossed forty miles of dry plain when it comes to clear water. They name it for Our Lady of Mercy: El Río de Nuestra Señora de la Merced. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **Fall 1833: Trappers cross the mountains and find no way down.** Joseph Walker’s party looks over the edge of cliffs that “appeared to us to be more than a mile high.” They were probably above the Cascades, just west of the Valley. They also saw giant sequoias. ([F. P. Farquhar 1925, Exploration of the Sierra Nevada](https://www.yosemite.ca.us/library/exploration_of_the_sierra_nevada/))
+- **January 1848: Gold is found in the Sierra foothills.** Miners pour in and take land, water, fish and game. About 150,000 Native people lived in California in 1846. By 1870 about 30,000 were left. Disease, hunger and killing took the rest. ([B. Madley, UCLA: the genocide of California’s Indians](https://newsroom.ucla.edu/stories/ucla-faculty-voice-its-time-to-acknowledge-the-genocide-of-californias-indians); [NPS: Destruction and disruption](https://www.nps.gov/yose/learn/historyculture/destruction-and-disruption.htm))
+
+### 1850 to 1863: soldiers, miners and the first tourists
+
+- **April 22, 1850: A state law makes forced labor legal.** Any white person can accuse a Native person of loitering. A judge can then sell that person’s work for up to four months, without pay. The law was not taken off the books until the 1900s. ([PBS: California’s law of 1850](https://www.pbs.org/wgbh/americanexperience/features/goldrush-act-for-government-and-protection-of-indians/))
+- **March 27, 1851: Soldiers paid by the state come into the Valley.** The Mariposa Battalion has orders to move the people of the Valley to a reservation. The soldiers burn homes and stores of food. They also give the Valley the name that it still carries. ([NPS: Destruction and disruption](https://www.nps.gov/yose/learn/historyculture/destruction-and-disruption.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+- **May and June 1851: Families are captured at the lake called Py-we-ack.** Soldiers surprise 35 people at the lake and march them to a reservation on the Fresno River. They name the lake for the group’s leader, Tenaya. Tenaya answers that it already has a name. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+- **July 1852: The Senate rejects 18 treaties and keeps it secret.** Leaders of more than a hundred Native groups in California had signed them and been promised land. Nobody told them about the vote. The papers stayed sealed until January 1905. ([National Archives: the 18 secret treaties](https://www.archives.gov/publications/prologue/2013/fall-winter/treaties.pdf); [NPS: Tribal relations](https://home.nps.gov/yose/learn/historyculture/tribalrelations.htm))
+- **June 1855: The first tourists arrive, with an artist.** James Hutchings follows two Native guides into the Valley with a few friends. One of them, Thomas Ayres, draws Yosemite Falls. Hutchings prints the picture in October, and people begin to come. ([Hutchings 1886, In the Heart of the Sierras](https://www.yosemite.ca.us/library/in_the_heart_of_the_sierras/); [NPS: James Hutchings](https://www.nps.gov/yose/learn/historyculture/hutchings.htm); [NPS: Paintings of Yosemite](https://www.nps.gov/yose/learn/historyculture/paintings-of-yosemite.htm))
+- **1856: A toll trail and the first hotel.** The Mann brothers cut 45 miles of trail and charge people to use it. Below Sentinel Rock four miners begin a hotel. Its bedroom walls are sheets of cotton. ([NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm); [NPS: Early lodging](https://www.nps.gov/yose/learn/historyculture/lodging.htm))
+- **1857: Galen Clark settles at Wawona and explores the big trees.** Clark has come to the mountains with bleeding lungs, hoping to get well. He lives to be 95, and for the rest of that long life the Mariposa Grove has a friend. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm); [S. Sargent, Wawona’s Yesterdays (1961)](https://www.yosemite.ca.us/library/wawonas_yesterdays/stages.html))
+- **June 18, 1859: The first photograph of Yosemite.** Charles Weed sets up a camera and photographs Yosemite Falls. Every plate has to be coated, exposed and developed while it is still wet. ([C. P. Russell, One Hundred Years in Yosemite (1947)](https://www.yosemite.ca.us/library/one_hundred_years_in_yosemite/); [The Metropolitan Museum: Carleton Watkins](https://www.metmuseum.org/essays/carleton-watkins-1829-1916-and-the-west-1860s-1870s))
+- **August 1859: A famous editor rides in on a mule.** Horace Greeley of the New York Tribune arrives after one in the morning, with one foot swollen from a bad stirrup. He tells his readers: “I know no single wonder of nature on earth which can claim superiority over the Yosemite.” ([H. Greeley 1860, An Overland Journey](https://www.yosemite.ca.us/library/greeley/))
+- **December 1860: A Boston newspaper prints letters from Yosemite.** Thomas Starr King is a preacher whom New England trusts. He writes eight letters about the trip. People who had laughed at tall tales from California believe this one. ([T. Starr King, A Vacation among the Sierras](https://www.yosemite.ca.us/library/vacation_among_the_sierras/))
+- **Summer 1861: Carleton Watkins photographs the Valley on giant plates.** Mules carry in a camera as big as a crate and sheets of glass of 18 by 22 inches. The pictures are shown in New York the next year, and a set goes to a senator. ([The Metropolitan Museum: Carleton Watkins](https://www.metmuseum.org/essays/carleton-watkins-1829-1916-and-the-west-1860s-1870s); [National Gallery of Art: Carleton Watkins](https://www.nga.gov/features/slideshows/carleton-watkins.html))
+- **July 2, 1863: The state survey finds the work of glaciers.** William Brewer writes: “We cross great slopes all polished like glass by former glaciers.” The survey names Mount Dana and Mount Lyell for two geologists, and starts the first real map of the high country. ([W. H. Brewer, Up and Down California](https://www.yosemite.ca.us/library/up_and_down_california/))
+- **August 1863: Albert Bierstadt comes to paint.** He had seen Watkins’s photographs in New York. His paintings are huge, golden and not very exact. They make rich people in the East want to see the place. ([The Metropolitan Museum: Carleton Watkins](https://www.metmuseum.org/essays/carleton-watkins-1829-1916-and-the-west-1860s-1870s); [NPS: Paintings of Yosemite](https://www.nps.gov/yose/learn/historyculture/paintings-of-yosemite.htm))
+
+### 1864 to 1889: the state’s park
+
+- **June 30, 1864: Lincoln signs the Yosemite Grant.** In the middle of the Civil War the Valley and the Mariposa Grove go to California, “for public use, resort, and recreation,” for all time. It is the first time that the United States protects wild land for everyone. ([NPS: The Yosemite Grant Act of 1864](https://www.nps.gov/yose/learn/management/yosemite-grant-act-of-1864.htm); [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **August 1865: Olmsted writes a plan that nobody prints.** Frederick Law Olmsted, who designed Central Park, says that beautiful places belong to everyone and that the state must guard them. His report is put away. It is not printed until 1952. ([F. L. Olmsted’s report of 1865](https://www.yosemite.ca.us/library/olmsted/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **1866: California accepts the gift and hires a guardian.** Galen Clark becomes the first person who is paid to look after a park like this. The legislature gives $2,000 for the whole job. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Spring 1868: John Muir walks into Yosemite.** He lands in San Francisco at the age of 29 and asks for the way out of town, “to any place that is wild.” Then he walks there. He stays about ten days this time, and comes back the next year. ([J. Muir 1912, The Yosemite](https://www.yosemite.ca.us/john_muir_writings/the_yosemite/); [Smithsonian magazine: John Muir’s Yosemite](https://www.smithsonianmag.com/history/john-muirs-yosemite-10737/))
+- **Summer 1869: Muir’s first summer in the Sierra.** Muir follows 2,000 sheep to Tuolumne Meadows for $30 a month, and fills a notebook with words and drawings. He climbs Cathedral Peak alone. The notes become a book 42 years later. ([NPS: John Muir](https://www.nps.gov/yose/learn/historyculture/muir.htm); [NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
+- **May 1871: Emerson comes to see Muir.** Ralph Waldo Emerson, the most admired writer in the country, climbs a steep plank ladder to Muir’s room in the sawmill. Muir asks him to camp under the sequoias, and he says yes. His friends say no. ([J. Muir on Emerson’s visit](https://www.sierraclub.org/john-muir-exhibit/ralph-waldo-emerson-writing))
+- **About 1872: The first Firefall.** James McCauley pushes the embers of a bonfire over the edge of Glacier Point for tourists below. It becomes a show that lasts, with breaks, for 96 years. ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **August 1872: Muir proves that the ice is moving.** He sets five stakes in a straight line across the Maclure Glacier. After 46 days the line has bent, and the stake near the middle has moved 47 inches. The state geologist calls Muir a mere sheepherder. ([J. Muir 1872, Living Glaciers of California](https://www.walden.org/work/jmuir-living-glaciers-of-california-the-overland-monthly-dec1872/); [Yosemite (journal) 56-2, on Whitney and Muir](https://www.yosemite.ca.us/library/yosemite/56-2.pdf))
+- **Winter 1872 to 1873: The Supreme Court keeps the Valley public.** James Hutchings claims 160 acres of the Valley as his own farm. The court says no. Yellowstone had become the first national park that same year. ([Supreme Court: The Yosemite Valley Case](https://supreme.justia.com/cases/federal/us/82/77/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **June and July 1874: Two wagon roads reach the Valley a month apart.** The Coulterville Road comes through the Merced Grove and gets there in June. The Big Oak Flat Road follows in July. Now people can come sitting down. ([NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **1875: Chinese crews finish the Wawona Road.** They build the last 23 miles in four and a half months, by hand, through the winter. The crew grows from 50 to 300. Stagecoaches use the road for 40 years. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **October 1875: George Anderson stands on top of Half Dome.** Ten years before, a report had called it “perfectly inaccessible.” Anderson drills holes in the rock for a week, sets bolts and climbs from one to the next. Sally Dutcher goes up that same month. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm); [NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm))
+- **September 1883: A road across the top of the Sierra.** About 250 Chinese workers and 90 others build 56½ miles in 130 days, to reach a silver mine at Tioga. The mine closes the next summer. The road is still there. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm); [K. A. Trexler 1961, The Tioga Road](https://www.yosemite.ca.us/library/tioga_road/))
+- **June 1889: Two men plan a park beside a campfire.** John Muir shows the editor Robert Underwood Johnson what sheep have done to Tuolumne Meadows. Johnson says: write about it, and I will take it to Congress. Muir writes two articles. ([NPS: John Muir](https://www.nps.gov/yose/learn/historyculture/muir.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [J. Muir 1890, The Treasures of the Yosemite](https://www.sierraclub.org/john-muir-exhibit/treasures-yosemite))
+
+### 1890 to 1915: a national park, and the fight over it
+
+- **October 1, 1890: Congress makes Yosemite National Park.** It covers about 1,500 square miles, in a ring around the Valley. The Valley and the Mariposa Grove stay with the state. The law never says “park.” It says “reserved forest lands.” ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm))
+- **About 1891: Native residents write to the president and Congress.** They ask to be paid for the land that was taken, and describe what fences, cattle and hotels have done to it. ([Petition of about 1891, in R. H. Taylor, The Last Survivor (1932)](https://www.yosemite.ca.us/library/the_last_survivor/))
+- **Spring 1891: The Army rides in.** The new park has no rangers and no money for any, so soldiers guard it every summer until 1913. In June Captain Abram Wood guesses that nearly 90,000 sheep are waiting at its edge. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **May 28, 1892: The Sierra Club begins in a lawyer’s office.** Professors, lawyers and mountain lovers meet in San Francisco and make John Muir their president. Galen Clark is the oldest charter member. The first fight is to stop Congress from making Yosemite smaller. ([Sierra magazine: how the Sierra Club was founded](https://sierraclub.org/sierra/2016-3-may-june/green-life/10-things-you-didn-t-know-about-sierra-club-s-founding); [Teaching American History: the club’s founding](https://teachingamericanhistory.org/john-muir-founds-the-sierra-club/))
+- **Summer 1898: The first two rangers.** The soldiers leave for the war with Spain. Archie Leonard and Charles Leidig are hired to take their place and ride patrol for $50 a month. ([J. W. Bingaman, Guardians of the Yosemite (1961)](https://www.yosemite.ca.us/library/guardians_of_the_yosemite/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Summer 1899: Black soldiers guard the park.** Troops of the 24th Infantry come in 1899, and the 9th Cavalry in 1903 and 1904. They fight fires, stop poachers and build trails, at a time when much of the country keeps Black people out of public places. ([NPS: Buffalo Soldiers](https://www.nps.gov/yose/learn/historyculture/buffalo-soldiers.htm); [NPS: Buffalo Soldiers study](https://www.nps.gov/subjects/buffalosoldiers/upload/BUSO_SRS_508b.pdf))
+- **June 1899: Camp Curry opens with seven tents.** Two teachers, Jennie and David Curry, cook for guests with help from college students. More than 290 people come in the first summer, and 18 more tents go up. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Summer 1900: The first car drives in.** It runs on steam. Cars are soon forbidden, because they scare the horses on the narrow roads. They are let back in on August 23, 1913. ([NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **July 1901: The Sierra Club goes camping together.** William Colby leads the first outing, to Tuolumne Meadows. The idea is simple: people who have walked in the mountains will fight for them. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **October 1901: San Francisco asks for Hetch Hetchy.** Mayor James Phelan files for the right to dam a valley inside the national park. The Secretary of the Interior says no in 1903, twice. After the earthquake and fire of 1906 the city tries again. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm))
+- **May 1903: President Roosevelt camps with John Muir.** They sleep outdoors for three nights, once under new snow. Muir asks him to take the Valley back from the state. Three years later Roosevelt signs the law that does it. ([NPS: Then and now](https://www.nps.gov/yose/learn/historyculture/thenandnow.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **February 7, 1905: Congress cuts the park down by more than a quarter.** Mines, timber and private land are cut out along the west and southeast sides. The park loses the Ritter Range and Devils Postpile and gains some land in the north. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm))
+- **June 11, 1906: The Valley joins the national park.** California gives back the Valley and the Mariposa Grove, and Congress accepts them. For the first time all of it is one park with one manager. The border now looks almost as it does today. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm))
+- **May 15, 1907: A train runs to the edge of the park.** The Yosemite Valley Railroad climbs the Merced canyon from Merced to El Portal. A stage takes people the last miles, in any season. The shaking and the dust of the wagon roads are over. ([NPS: Transportation](https://home.nps.gov/yose/learn/historyculture/encroaching-civilization-transportation.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **May 11, 1908: The fight over Hetch Hetchy reaches the whole country.** A new Secretary of the Interior gives San Francisco a permit. Muir and the Sierra Club answer with articles, pictures and letters, and women’s clubs across the country join them. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm); [National Archives: Hetch Hetchy petitions](https://www.archives.gov/legislative/features/hetch-hetchy))
+- **December 19, 1913: Congress lets San Francisco dam Hetch Hetchy.** The House votes 183 to 43 and the Senate 43 to 25, and President Wilson signs. It is the first great battle over a national park, and the park loses. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Library of Congress: How a dam paved the way](https://blogs.loc.gov/law/2022/12/how-a-dam-paved-the-way-for-the-national-park-service/))
+- **Fall 1914: Scientists begin to count the animals.** Joseph Grinnell’s team walks and traps from the foothills to Mono Lake until 1920 and writes everything down. A century later others repeat the work and see what has moved. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428))
+- **December 24, 1914: John Muir dies, a year after the vote.** Muir was 76. That same year civilian rangers had taken over from the Army. ([NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **April 1915: Stephen Mather buys a road for the park.** Mather made his money selling borax and now works in Washington for Secretary Lane. He and his friends pay $15,500 for the old Tioga Road and sell it to the government for $10. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Transportation](https://home.nps.gov/yose/learn/historyculture/encroaching-civilization-transportation.htm))
+
+### 1916 to 1945: the Park Service
+
+- **August 25, 1916: The National Park Service begins.** Until now nobody in Washington had been in charge of the national parks. Stephen Mather becomes the first director. Many people think that losing Hetch Hetchy helped to bring the law about. ([NPS: The law of August 25, 1916](https://www.nps.gov/yell/learn/management/national-park-service-organic-act-1916.htm); [NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm); [NPS: Stephen Tyng Mather](https://www.nps.gov/people/stephen-tyng-mather.htm))
+- **Summer 1918: Clare Marie Hodges rides patrol.** Many rangers have gone to war. Hodges, a teacher in the Valley school, asks for the job and gets it. She is usually called the first woman to be a ranger in the National Park Service. ([NPS: Clare Marie Hodges](https://www.nps.gov/articles/000/clare-marie-hodges.htm))
+- **1919: Cables go up Half Dome, and a plane lands in a meadow.** The Sierra Club pays for the cables. The airplane comes down in Leidig Meadow on May 27. Work on the dam at Hetch Hetchy begins the same year. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Summer 1920: The first nature walks led by the park.** Harold Bryant and Loye Miller lead walks and talk at campfires. Mather had seen guides at Lake Tahoe and wanted the same here. It is the start of ranger programs in all the national parks. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+- **July 7, 1923: The dam at Hetch Hetchy is finished.** Water covers the meadows, the oaks and the river. San Francisco gets its first glass of it in 1934. In 1938 the dam is made 85 feet taller. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Wikipedia: O’Shaughnessy Dam](https://en.wikipedia.org/wiki/O%27Shaughnessy_Dam_(California)); [NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm))
+- **July 31, 1926: The road up the Merced opens, and visits almost double.** It is low enough to stay open all winter. Visits go from 274,000 to 490,000 in one year. The park’s museum opens the same summer. ([Visits 1906–1978, compiled list](https://nationalparked.com/yosemite/visitation-statistics); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **1927: Ansel Adams photographs Half Dome through a red filter.** The sky turns nearly black. Adams wants to show what it feels like to stand there, and not how it looks. In July the Ahwahnee hotel opens. ([NPS: Ansel Adams](https://www.nps.gov/yose/learn/historyculture/ansel-adams.htm); [North Carolina Museum of Art: Monolith](https://learn.ncartmuseum.org/artwork/monolith-the-face-of-half-dome-yosemite-national-park-california/); [NPS: National Historic Landmarks](https://home.nps.gov/yose/learn/historyculture/nhl-yose.htm))
+- **August 13, 1932: Wawona becomes part of the park.** About 8,800 acres are added in the south. Five years later the Carl Inn land is added in the west, to save its sugar pines from being cut. ([NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **June 10, 1933: A tunnel opens onto the famous view.** The Wawona Tunnel is 4,230 feet long. It was dug so that the road would not scar the cliff, and placed so that the Valley appears all at once. That summer five camps of young men from the CCC go to work in the park. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **December 1937: A flood covers the Valley floor.** It pours for four days. The river makes a lake of the Valley floor, carries off bridges and closes the road to El Portal. It happens again in 1950, 1955 and 1997. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Hydrology](https://www.nps.gov/yose/learn/nature/hydrology.htm))
+- **September 1940: The last bear show.** For years garbage was put out under electric lights so that people could watch the bears eat. More than 40 bears came on some nights. ([M. E. Beatty 1943, Bears of Yosemite](https://www.yosemite.ca.us/library/bears/))
+- **July 1943: The Ahwahnee becomes a Navy hospital.** Sailors and Marines from the Pacific war get well below the cliffs until December 1945. Visits to the park drop to 117,000. ([NPS: Navy hospital](https://www.nps.gov/yose/learn/historyculture/navy-hospital.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Visits 1906–1978, compiled list](https://nationalparked.com/yosemite/visitation-statistics))
+
+### 1946 to 1979: crowds and second thoughts
+
+- **1954: One million visits in a year.** It took 48 years to get from 5,000 visits a year to one million. It took 13 more to reach two million. ([Visits 1906–1978, compiled list](https://nationalparked.com/yosemite/visitation-statistics))
+- **November 12, 1958: El Capitan is climbed for the first time.** Warren Harding, Wayne Merry and George Whitmore reach the top after 45 days on the wall, spread over 18 months. In 2017 Alex Honnold climbs it alone, without a rope, in less than four hours. ([Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)); [NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours))
+- **June 24, 1961: A new Tioga Road opens.** It is wide and smooth, and it cuts across bare rock beside Tenaya Lake. Ansel Adams had stopped the work for a short time to save the domes, and lost. ([K. A. Trexler 1961, The Tioga Road](https://www.yosemite.ca.us/library/tioga_road/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **March 1963: Scientists tell the parks to let nature work.** A. Starker Leopold and four other scientists write that parks should look after whole natural systems, with fire in them. It changes the rules for every national park. ([NPS: History of fire policy](https://www.nps.gov/subjects/fire/upload/wildland-fire-history.pdf); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **January 25, 1968: The last Firefall.** The crowds jam the roads and trample the meadows, and the park’s director says that the show suits the Valley like “horns on a rabbit.” The last one falls on a winter night with few people to see it. ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **1969: The last Native village in the Valley is torn down.** The park had moved families there in the early 1930s. Later only people with park jobs could stay, and each cabin was removed when it stood empty. Now the last family is moved out and the village is burned. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Wahhoga village](https://www.nps.gov/yose/learn/historyculture/wahhoga.htm); [National Parks Conservation Association: Reclaiming Wahhoga](https://www.npca.org/articles/7475-reclaiming-wahhoga))
+- **July 3 and 4, 1970: Rangers and young people clash in Stoneman Meadow.** Rangers on horseback try to clear about 300 people from the meadow. Nearly 150 police are called in and 174 people are arrested. Afterward the government starts real training for rangers in police work. ([M. Childers: the Stoneman Meadow riots](https://foresthistory.org/wp-content/uploads/2017/10/Childers_Stoneman.pdf))
+- **1970: The park lights its first fire on purpose.** Without fire hardly any young sequoias had come up for about a century. Free shuttle buses start the same year, and roads at the east end of the Valley close to cars. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm); [NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### 1980 to today
+
+- **Fall 1984: Most of the park becomes wilderness by law.** New roads and buildings are not allowed there. In the same season the Tuolumne becomes a protected river, and Yosemite is put on the World Heritage list. ([NPS: Wilderness](https://www.nps.gov/yose/learn/wilderness.htm); [NPS: World Heritage listing](https://home.nps.gov/subjects/internationalcooperation/upload/YOSE.pdf); [US Fish and Wildlife Service: Tuolumne River](https://www.fws.gov/rivers/river/tuolumne))
+- **March 1986: Bighorn sheep come back.** Hunters and the diseases of domestic sheep had wiped them out here by about 1914. Twenty-seven animals are caught near Independence and set free just east of the park. ([NPS: History of bighorn sheep](https://home.nps.gov/yose/learn/nature/sheep-history.htm))
+- **November 2, 1987: The Merced River is protected.** Congress makes it a Wild and Scenic River. No new dam can be built on 122½ miles of it. The Tuolumne had been protected three years earlier, above and below the reservoir. ([National Wild and Scenic Rivers: Merced](https://rivers.gov/river/merced); [US Fish and Wildlife Service: Tuolumne River](https://www.fws.gov/rivers/river/tuolumne))
+- **July 10, 1996: A cliff falls at Happy Isles.** About 90,000 tons of granite drop from below Glacier Point. The wind from the fall knocks over about 1,000 trees. One person dies. ([NPS: Rockfall](https://www.nps.gov/yose/learn/nature/rockfall.htm))
+- **January 2, 1997: The largest flood on record.** Warm rain falls on deep snow. Water stands in half of the Valley’s campsites and in more than 350 rooms and cabins of the lodge. The road to El Portal breaks in 19 places. The damage comes to $178 million. ([NPS: Geology hut exhibits](https://www.nps.gov/yose/learn/nature/geology-exhibits.htm); [NPS: Planning update after the flood, 1997](https://www.nps.gov/yose/learn/management/pu3.htm))
+- **August 17, 2013: The Rim Fire starts west of the park.** It burns for more than two months and covers more than 255,000 acres. About 77,000 of them are in the park. It is the largest fire on record here. ([NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm))
+- **January 14, 2015: Two climbers free the Dawn Wall.** Tommy Caldwell and Kevin Jorgeson live on the side of El Capitan for 19 days and climb its smoothest wall with fingers and toes. The rope is there only to catch a fall. ([National Geographic: the Dawn Wall](https://www.nationalgeographic.com/adventure/article/tommy-caldwell-kevin-jorgeson))
+- **September 7, 2016: A meadow is added to the park.** Ackerson Meadow brings 400 acres on the west side. It is the largest addition since 1949. That year visits pass five million for the first and only time. ([NPS: Ackerson Meadow](https://www.nps.gov/yose/learn/news/ackersonaddition.htm); [NPS visitor use statistics](https://irma.nps.gov/Stats/))
+- **2018: A 30-year agreement for Wahhoga.** The village site in the Valley is in use again. The park and the Southern Sierra Miwuk Nation sign an agreement to look after it together. The new roundhouse has its first ceremony in 2025. ([NPS: Wahhoga village](https://www.nps.gov/yose/learn/historyculture/wahhoga.htm))
+- **June 2018: The Mariposa Grove opens again after three years.** About four miles of pavement are gone from the grove. Water runs over the roots again, and the cars stay two miles away. ([NPS: Mariposa Grove restoration](https://www.nps.gov/yose/getinvolved/mgrove.htm); [NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **March 20, 2020: The park stands empty.** The virus closes Yosemite for almost three months. In April and May there is not one visit. It opens again on June 11, at about half of its normal number of cars. ([NPS visitor use statistics](https://irma.nps.gov/Stats/); [NPS: Reopening, June 2020](https://www.nps.gov/yose/learn/news/yosemite-national-park-continues-a-phased-reopening-on-thursday-june-11-2020.htm))
+- **July 7, 2022: Fire comes to the Mariposa Grove, and the big trees live.** The Washburn Fire burns about 4,900 acres in and around the grove. Crews had burned there on purpose for 50 years, so the flames stay low. No full-grown sequoia dies. ([Hankin and others 2023, Fire Ecology](https://doi.org/10.1186/s42408-023-00202-6))
+- **February 25, 2023: Snow closes the park for three weeks.** More than 15 feet of snow falls at Tuolumne Meadows in a few days. On April 1 the snow there holds 51 inches of water. In 2026, on the same date, it holds a tenth of an inch. ([National Parks Traveler: the snow of 2023](https://nationalparkstraveler.org/2023/03/yosemite-national-park-plans-slowly-reopen-saturday); [California snow pillows, our count](https://cdec.water.ca.gov/))
+- **December 2025: Land beside the park goes back to its first people.** The Southern Sierra Miwuk Nation receives nearly 900 acres. In the same month Native crews burn in the Valley to care for its plants, the first fires of a new program. ([Return of land at Henness Ridge, 2025](https://www.pacificforest.org/wp-content/uploads/2025/12/Yosemite-PR-12.2.25.pdf); [NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm))
+- **May 7, 2026: The 10,000th red-legged frog goes back into the Valley.** Its name is Twain. The species had been gone from the park for about 50 years. Bullfrogs, which people had brought in, had taken its place. ([California Fish and Wildlife: red-legged frogs, 2026](https://wildlife.ca.gov/News/Archive/california-red-legged-frog-recovery-reaches-10-year-milestone-in-yosemite); [US Fish and Wildlife Service: bullfrog removal](https://www.fws.gov/project/successful-bullfrog-eradication-yosemite))
+
+## The Mariposa Battalion, 1851
+
+In March 1851 a battalion paid for by the state of California marched into Yosemite Valley to remove the people who lived there. The soldiers burned homes and food. What they told afterward made the Valley known to outsiders.
+
+### Why it happened
+
+- **The war of 1851 began with the Gold Rush.** Thousands of miners took over the rivers and hills west of Yosemite. Native people there lost their land and their food. Some fought back. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The man who led the battalion was a trader.** James Savage had come to California in 1846. He had learned Native languages and married into several communities. Many people dug gold for him, and many resented how he used them. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Two of his trading posts were attacked in 1850.** The first stood on the Merced River. At the second, on the Fresno River, three clerks were killed in December. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The Army refused to step in. It said that it had no authority.** So Governor John McDougal let the county raise its own battalion. Savage became its major, with three captains under him. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Three men from Washington offered treaties and land on the plains.** Some leaders signed. The people of Yosemite Valley did not want to leave their home. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### The march
+
+- **Tenaya, the leader of the people in the Valley, came to the soldiers’ camp alone.** He said that his people would die on the plains. Savage threatened to destroy them if they did not come. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+- **Halfway to the Valley the soldiers met 72 people walking through the snow.** Most were old women, mothers and children. The young men were not with them. Savage sent the group on to his camp and marched ahead. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **On March 27, 1851, the soldiers walked down into Yosemite Valley.** They are the first outsiders known to have stood on its floor. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The soldiers found one person in the Valley: a very old woman.** She had not been able to keep up when the others fled. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+- **The next day the soldiers burned the homes and the stores of acorns.** Hunger was meant to drive the people out. Lafayette Bunnell, one of the soldiers, guessed that 400 to 600 bushels of acorns burned. ([NPS: Destruction and disruption](https://www.nps.gov/yose/learn/historyculture/destruction-and-disruption.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+- **The march failed. Tenaya and his people got away in the night before they reached the treaty camp.** ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **In May Captain John Boling came back with a second company.** Two prisoners were shot when they tried to escape. One of them was Tenaya’s youngest son. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+- **The last 35 people were caught at Tenaya Lake. They were hungry and worn out.** The soldiers named the lake for the leader they had defeated. He told them that it already had a name, Py-we-ack. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+
+### The name
+
+- **The soldiers named the Valley after the people whom they had come to remove.** Bunnell suggested the name. Neighbors called these people the Yosemites. They themselves called their home Ahwahnee. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+- **The word “Yosemite” probably means “those who kill.”** Older books say “grizzly bear.” Few people were left who could explain it, and nobody can be certain today. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **The spelling comes from an Army report of 1852.** Bunnell had written “Yosemity.” Lieutenant Tredwell Moore put an e at the end. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+
+### What came after
+
+- **The battalion was sent home on July 1, 1851.** Tenaya’s people were held on a reservation on the Fresno River. He asked to go home again and again, and in the end he was allowed to. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **In 1852 the Army shot five Native men in the Valley.** Two gold seekers had been killed there. Accounts of the reason do not agree. The people of the Valley fled over the mountains to Mono Lake. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Tenaya was killed in 1853.** There are two very different stories about how. After that his people went separate ways. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Native people came back. About 35 lived in the park in 1891.** Women cooked, washed and sold baskets. Men worked on roads and trails and cut wood. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **About 1891 their leaders asked the United States for one million dollars.** They had never signed a treaty that gave up the Valley. They got no payment. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Petition of about 1891, in R. H. Taylor, The Last Survivor (1932)](https://www.yosemite.ca.us/library/the_last_survivor/))
+- **Nearly 900 acres came home in December 2025.** The land lies on Henness Ridge, beside the park. It belongs to the Southern Sierra Miwuk Nation now. ([Return of land at Henness Ridge, 2025](https://www.pacificforest.org/wp-content/uploads/2025/12/Yosemite-PR-12.2.25.pdf))
+
+### How we know
+
+- **Most of the story comes from two soldiers.** Private Robert Eccleston kept a diary on the march. It was printed in 1957. Lafayette Bunnell published his book in 1880. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+- **The two do not agree on the day.** Bunnell says March 25, the diary says March 27. Historians trust the diary. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **A lost hunter had seen the Valley before them.** In October 1849 William Abrams, who built mills, looked down from the rim at Half Dome and Bridalveil Fall. He wrote it in his diary. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **A girl who was driven out came back 78 years later.** To-tu-ya, also called Maria Lebrado, visited in July 1929 and told what she remembered. ([NPS: Destruction and disruption](https://www.nps.gov/yose/learn/historyculture/destruction-and-disruption.htm))
+- **A historian has counted the killing in California.** Benjamin Madley found that state militia expeditions killed at least 1,340 Native people between 1850 and 1861. ([B. Madley, UCLA: the genocide of California’s Indians](https://newsroom.ucla.edu/stories/ucla-faculty-voice-its-time-to-acknowledge-the-genocide-of-californias-indians))
+
+## The Yosemite Grant, 1864
+
+On June 30, 1864, Abraham Lincoln signed a law that gave Yosemite Valley and the Mariposa Grove to California, to keep for everyone and for all time. It was the first time that the United States set aside wild land for its beauty.
+
+### How it came about
+
+- **A man from a steamship company wrote the letter that asked for it.** Israel Raymond worked for a line that carried passengers to California. He wrote to Senator John Conness on February 20, 1864, and sent photographs along. ([H. Huth 1948, Yosemite: The Story of an Idea](https://www.yosemite.ca.us/library/yosemite_story_of_an_idea.html); Yosemite (journal) 61-3, on the law of 1864)
+- **Much of his letter went straight into the law.** He asked for land “for public use, resort and recreation.” Those words are in the law. ([H. Huth 1948, Yosemite: The Story of an Idea](https://www.yosemite.ca.us/library/yosemite_story_of_an_idea.html); [NPS: The Yosemite Grant Act of 1864](https://www.nps.gov/yose/learn/management/yosemite-grant-act-of-1864.htm))
+- **The senator told the Senate that the land was worthless.** John Conness called it “for all public purposes worthless.” It held, he added, “perhaps, some of the greatest wonders of the world.” ([The Senate debate on the grant, May 17, 1864](https://encyclopedia.com/environment/energy-government-and-defense-magazines/debate-senate-bill-203-38th-congress-1864))
+- **Photographs spoke for a place that hardly anybody in Congress had seen.** Raymond sent some with his letter. Carleton Watkins had carried a giant camera into the Valley in 1861, and his prints were shown in New York the next year. ([H. Huth 1948, Yosemite: The Story of an Idea](https://www.yosemite.ca.us/library/yosemite_story_of_an_idea.html); [The Metropolitan Museum: Carleton Watkins](https://www.metmuseum.org/essays/carleton-watkins-1829-1916-and-the-west-1860s-1870s); [National Gallery of Art: Carleton Watkins](https://www.nga.gov/features/slideshows/carleton-watkins.html))
+- **The Civil War was in its fourth summer.** The law cost the government nothing. The Senate passed it on May 17, 1864, after a short debate. ([The Senate debate on the grant, May 17, 1864](https://encyclopedia.com/environment/energy-government-and-defense-magazines/debate-senate-bill-203-38th-congress-1864))
+- **California read about it in the newspaper on August 9, 1864.** The law was almost six weeks old by then. (Yosemite (journal) 61-3, on the law of 1864)
+
+### What the law says
+
+- **Nobody may ever sell this land.** It is “inalienable for all time.” Leases were allowed for ten years at most. ([NPS: The Yosemite Grant Act of 1864](https://www.nps.gov/yose/learn/management/yosemite-grant-act-of-1864.htm))
+- **The grant has two parts: the Valley with a mile of land behind its rim, and four square miles of giant sequoias.** Nobody knew exactly how much that was. Published sizes for both together run from about 49 to 60 square miles. ([NPS: The Yosemite Grant Act of 1864](https://www.nps.gov/yose/learn/management/yosemite-grant-act-of-1864.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **All income had to go back into the place and its roads.** ([NPS: The Yosemite Grant Act of 1864](https://www.nps.gov/yose/learn/management/yosemite-grant-act-of-1864.htm))
+- **The word “park” is not in it.** It speaks only of “premises” and of “public use, resort and recreation.” ([NPS: The Yosemite Grant Act of 1864](https://www.nps.gov/yose/learn/management/yosemite-grant-act-of-1864.htm))
+- **The law does not mention the people who had been driven out 13 years before.** ([NPS: The Yosemite Grant Act of 1864](https://www.nps.gov/yose/learn/management/yosemite-grant-act-of-1864.htm); [NPS: Destruction and disruption](https://www.nps.gov/yose/learn/historyculture/destruction-and-disruption.htm))
+
+### The first years
+
+- **The first chairman was one of the two designers of Central Park in New York.** Frederick Law Olmsted paid for the first survey himself. Clarence King and James Gardiner drew the borders in the fall of 1864. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [F. L. Olmsted’s report of 1865](https://www.yosemite.ca.us/library/olmsted/))
+- **Olmsted’s report of 1865 was not printed until 1952.** He wrote that a government has a “political duty” to keep great scenery open for everybody, and not only for the rich. He asked for a road, footpaths and five cabins that anyone could use for free. ([F. L. Olmsted’s report of 1865](https://www.yosemite.ca.us/library/olmsted/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The first guardian was Galen Clark.** From 1866 he was paid at most $500 a year. He was the first person paid to protect this land. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **From 1866 it was a crime to cut a tree here or to set a fire.** You could lose $500 or go to jail for six months. For thousands of years Native people had used fire to keep the meadows open. The meadows began to fill with young trees. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Little Fires](https://www.nps.gov/yose/learn/historyculture/littlefires.htm))
+- **A hotel owner fought the law up to the Supreme Court.** James Hutchings said that 160 acres of the Valley were his. He lost in 1872. Two years later the state paid $60,000 to settle his claim and three others. ([Supreme Court: The Yosemite Valley Case](https://supreme.justia.com/cases/federal/us/82/77/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **By 1889 critics said that the Valley was turning into a farm.** The painter Charles Robinson accused the commissioners of 22 wrongs. Meadows were plowed and fenced, he said, and trees were sold. The commissioners denied it. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### What came of it
+
+- **In 1865 a newspaper editor saw that other places would follow.** Samuel Bowles wrote that Yosemite “furnishes an admirable example for other objects of natural curiosity and popular interest all over the Union.” ([H. Huth 1948, Yosemite: The Story of an Idea](https://www.yosemite.ca.us/library/yosemite_story_of_an_idea.html))
+- **Yellowstone followed in 1872 as the first national park.** That land lay in territories, not in a state. So the United States kept it. ([H. Huth 1948, Yosemite: The Story of an Idea](https://www.yosemite.ca.us/library/yosemite_story_of_an_idea.html))
+- **California gave the Valley and the grove back in 1906.** They became part of the national park that had grown up around them. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm))
+
+## Yosemite becomes a national park, 1890
+
+On October 1, 1890, Congress set aside 1,512 square miles of mountains around Yosemite Valley. That was the beginning of the national park. The Valley itself stayed with the state of California for another 16 years.
+
+### How it came about
+
+- **The plan was made at Tuolumne Meadows in June 1889.** John Muir showed the high country to Robert Underwood Johnson, an editor of The Century Magazine in New York. Sheep had eaten the meadows bare. Muir would write, and Johnson would talk to the lawmakers. ([H. J. Taylor 1936, Yosemite Indians and Other Sketches](https://www.yosemite.ca.us/library/yosemite_indians_and_other_sketches/); [A. F. Hall 1921, Handbook of Yosemite National Park](https://www.yosemite.ca.us/library/handbook_of_yosemite_national_park/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The sheep were the reason.** The law of 1864 stopped at the rim of the Valley. The land that feeds its waterfalls was open to every herder. “Desolation follows them,” Muir wrote about the flocks. ([J. Muir 1890, The Treasures of the Yosemite](https://www.sierraclub.org/john-muir-exhibit/treasures-yosemite); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Were the sheep really that bad? A park historian has doubts.** James Snyder went through the records for many years. He found that Muir made the damage sound larger than it was. ([Yosemite, spring 2005: James Snyder, park historian](https://www.yosemite.ca.us/library/yosemite/67-2.pdf))
+- **Muir’s two articles came out in August and September 1890.** They were called “The Treasures of the Yosemite” and “Features of the Proposed Yosemite National Park.” ([J. Muir 1890, The Treasures of the Yosemite](https://www.sierraclub.org/john-muir-exhibit/treasures-yosemite); [J. Muir 1890, Features of the Proposed Park](https://www.sierraclub.org/john-muir-exhibit/features-proposed-yosemite-national-park))
+- **The first bill was much too small.** William Vandever’s bill of March 1890 left out Tuolumne Meadows, Tenaya Lake and most of the land that drains into the Tuolumne River. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **A new and far larger bill passed on the last day of September.** Both houses of Congress voted for it on the same day. The President signed it on the next. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm))
+- **A railroad wanted the park.** The Southern Pacific hoped for passengers. Farmers wanted the rivers to keep running in summer. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Many people fought the plan for a park.** Owners of sheep and cattle, lumber companies, settlers, a company with a toll road, and the state’s own Yosemite commissioners. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### What the law says
+
+- **The law never says “Yosemite National Park.”** It speaks of “reserved forest lands.” The Secretary of the Interior used the name. The law of 1905, the one that made the park smaller, uses it too. ([NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm); [A. F. Hall 1921, Handbook of Yosemite National Park](https://www.yosemite.ca.us/library/handbook_of_yosemite_national_park/))
+- **The border was drawn with a ruler.** It followed 42 squares of the land survey, straight across peaks and canyons. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Timber, minerals and “natural curiosities” had to stay “in their natural condition.”** ([NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm))
+- **The Valley and the Mariposa Grove were left out.** California kept them. For 16 years there were two Yosemites with two sets of rules, one inside the other. ([NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The committee called the park a duty to people who were not born yet.** In its own words, to keep such a region is “a duty to the present and to future generations.” ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### The first years
+
+- **The park had no staff, so the Army came.** Captain Abram Wood brought the first soldiers in the spring of 1891. He had to buy a map in San Francisco to find out where the borders were. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Buffalo Soldiers](https://www.nps.gov/yose/learn/historyculture/buffalo-soldiers.htm))
+- **About 60,000 acres inside the park belonged to somebody.** There were mines, ranches and claims on the best timber. That became the reason to cut the park down in 1905. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Yosemite was not alone. Congress made three parks within a week.** Sequoia came on September 25. Yosemite and General Grant came on October 1. General Grant is a part of Kings Canyon National Park today. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+## The Sierra Club, from 1892
+
+The Sierra Club began on May 28, 1892, in a lawyer’s office in San Francisco. It wanted people to enjoy the mountains and to stand up for them. John Muir was its president until he died. Yosemite was its first cause and its summer home.
+
+### The beginning
+
+- **It began in the office of Warren Olney, a lawyer in San Francisco.** John Muir became president. He held the office for 22 years, until his death. ([Sierra magazine: how the Sierra Club was founded](https://sierraclub.org/sierra/2016-3-may-june/green-life/10-things-you-didn-t-know-about-sierra-club-s-founding); [Teaching American History: the club’s founding](https://teachingamericanhistory.org/john-muir-founds-the-sierra-club/))
+- **A third of the first members were students or professors.** Their average age was 37. ([Sierra magazine: how the Sierra Club was founded](https://sierraclub.org/sierra/2016-3-may-june/green-life/10-things-you-didn-t-know-about-sierra-club-s-founding))
+- **The oldest member was Galen Clark. The youngest was a daughter of John Muir.** Clark, the guardian of Yosemite, was 78. She was 11. ([Sierra magazine: how the Sierra Club was founded](https://sierraclub.org/sierra/2016-3-may-june/green-life/10-things-you-didn-t-know-about-sierra-club-s-founding))
+- **Its first purpose was to “explore, enjoy, and render accessible” the mountains.** It also wanted to print reliable information about them, and to win people and the government over to protecting the forests of the Sierra Nevada. ([Teaching American History: the club’s founding](https://teachingamericanhistory.org/john-muir-founds-the-sierra-club/))
+
+### What it did in Yosemite
+
+- **It kept the park from being cut down when the park was two years old.** In January 1893 it sent Congress a petition and a map. The bill failed. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Sierra magazine: how the Sierra Club was founded](https://sierraclub.org/sierra/2016-3-may-june/green-life/10-things-you-didn-t-know-about-sierra-club-s-founding))
+- **It drew maps.** Joseph N. LeConte’s map of the mountains around Yosemite came out in 1893. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **In 1898 it opened an information office in the Valley.** William Colby was the first to look after it. He later served as the club’s secretary for 44 years. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Sierra magazine: how the Sierra Club was founded](https://sierraclub.org/sierra/2016-3-may-june/green-life/10-things-you-didn-t-know-about-sierra-club-s-founding))
+- **About 100 people came on its first summer trip, in 1901.** They camped at Tuolumne Meadows. The next summer 200 signed up, for Kings Canyon. ([Sierra Club outings from 1901](https://www.sierraclub.org/articles/2026/09/journey-through-time-sierra-club-outings-1901-today); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **It built a stone lodge in the Valley in 1903.** The lodge was named for the geologist Joseph LeConte, who had died at Camp Curry two years before. It cost $4,714. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Yosemite Conservation Heritage Center: history](https://sierraclub.org/yosemite-heritage-center/history))
+- **Ansel Adams was the caretaker of that lodge when he was about 20.** Later he sat on the board of the club for 37 years. ([NPS: Ansel Adams](https://www.nps.gov/yose/learn/historyculture/ansel-adams.htm); [Yosemite Conservation Heritage Center: history](https://sierraclub.org/yosemite-heritage-center/history))
+- **In 1912 it bought the land around Soda Springs at Tuolumne Meadows.** It wanted to keep buildings away. The land belongs to the park now. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: National Historic Landmarks](https://home.nps.gov/yose/learn/historyculture/nhl-yose.htm))
+- **The cables on Half Dome were its idea.** M. Hall McAllister of the Sierra Club paid for them in 1919. ([National Register form: Half Dome cables](https://npgallery.nps.gov/GetAsset/06350420-4a88-45d1-8d38-972d2af5db23))
+
+### What it fought for
+
+- **One park instead of two.** In January 1905 the club asked California to give the Valley back. Muir wrote to the railroad owner Edward Harriman, and Harriman’s railroad helped in secret. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [J. Muir to E. H. Harriman, January 5, 1905 (draft)](https://scholarlycommons.pacific.edu/muir-correspondence/3190); [W. E. Colby to J. Muir, January 7, 1905](https://scholarlycommons.pacific.edu/muir-correspondence/3194))
+- **The Devils Postpile.** In 1910 somebody wanted to blast part of it and use the stones for a dam. With help from Muir and others in the club it became a national monument in 1911. ([NPS: Devils Postpile, making of a monument](https://www.nps.gov/depo/learn/historyculture/making-of-a-monument.htm))
+- **Hetch Hetchy. It lost that one.** The fight split the club. In 1910 its members voted 589 to 161 against the dam. Warren Olney was for it, and he left. ([Sierra Club: Warren Olney and the club](https://sierraclub.org/library/advise-and-dissent-warren-olney-and-club))
+
+### A hard look back
+
+- **In 2020 the club wrote about its own past.** It said that Muir “made derogatory comments about Black people and Indigenous peoples that drew on deeply harmful racist stereotypes,” and that his views changed later in his life. ([Sierra Club, July 22, 2020](https://sierraclub.org/michael-brune/2020/07/john-muir-early-history-sierra-club))
+- **In 2016 the lodge got a new name.** Joseph LeConte had promoted the idea that other races stand below white people. The club asked for a new name: Yosemite Conservation Heritage Center. ([Yosemite Conservation Heritage Center: Joseph LeConte](https://sierraclub.org/yosemite-heritage-center/dr-joseph-leconte); [Yosemite Conservation Heritage Center: history](https://sierraclub.org/yosemite-heritage-center/history))
+
+## How the borders moved, 1864 to today
+
+The border of Yosemite has moved many times. The park was largest in 1890. It lost more than a third of its land in 1905. In 1906 the Valley and the Mariposa Grove came in, and pieces have come back since then.
+
+### 1905: the park shrinks
+
+- **Congress took 543 square miles out of the park on February 7, 1905.** It added 114 in the north. The park had about 1,082 square miles after that. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm))
+- **The reason was private land.** About 60,000 acres inside the park belonged to miners, ranchers and loggers. A commission saw no hope that Congress would ever pay to buy them out. After the cut about 20,000 were left. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The park lost Mount Ritter, the Minarets and the Devils Postpile.** They have never come back. The Postpile became a national monument of its own in 1911. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Devils Postpile, making of a monument](https://www.nps.gov/depo/learn/historyculture/making-of-a-monument.htm))
+- **In 1905 the park also lost its best forests of sugar pine.** Some of them were logged. Others were bought back in the 1930s, at a high price. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Owners inside the park had rights. One of them beat the Army in court.** John Curtin’s family had owned the meadow at Gin Flat since the 1880s. The Army kept his cattle off it. He sued, and in 1911 the Supreme Court decided for him. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **An Army officer argued against the cut.** Major John Bigelow was in charge of the park in 1904. He wanted it to stay whole. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### 1906: the park becomes whole
+
+- **California gave the Valley and the Mariposa Grove back on March 3, 1905.** Governor George Pardee signed the law. The Sierra Club had asked for it. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **A railroad owner helped to win the vote.** On January 5, 1905, John Muir asked Edward Harriman of the Southern Pacific Railroad for help. The railroad worked for the plan in secret. ([J. Muir to E. H. Harriman, January 5, 1905 (draft)](https://scholarlycommons.pacific.edu/muir-correspondence/3190); [W. E. Colby to J. Muir, January 7, 1905](https://scholarlycommons.pacific.edu/muir-correspondence/3194); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Some people in California were against it.** The San Francisco Examiner and State Senator John Curtin led them and called on the pride of the state. Curtin was a rancher. His own family’s summer pasture, Gin Flat, lay inside the national park. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [W. E. Colby to J. Muir, January 7, 1905](https://scholarlycommons.pacific.edu/muir-correspondence/3194))
+- **Congress accepted on June 11, 1906. The state handed the Valley over on August 1.** The Army moved its camp from Wawona to the Valley. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: The laws that made the park](https://www.nps.gov/yose/learn/management/enabling_leg.htm))
+- **The same law cut a strip out of the southwest.** A company wanted to build an electric railroad to Wawona. It never came. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### Since then
+
+- **In 1930 John D. Rockefeller Jr. paid for half of a sugar pine forest.** Congress paid the other half. Loggers were already at work next to the road. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Wawona joined the park in 1932.** It brought 8,785 acres, a hotel, a golf course and a little town. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The last great stand of sugar pine near Carl Inn was bought back after 1937.** It had 7,200 acres. Logging ended in 1942. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Ackerson Meadow came in on September 7, 2016.** Its 400 acres of meadow and forest are the largest addition since 1949. ([NPS: Ackerson Meadow](https://www.nps.gov/yose/learn/news/ackersonaddition.htm))
+
+### How large is the park?
+
+- **You will find two numbers: 747,956 acres and 759,620 acres.** That is 1,169 or 1,187 square miles. The land has been measured in different ways. ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm); [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+- **Yosemite is about as large as Rhode Island.** About 94 percent of it is wilderness by law. ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm); [NPS: Wilderness](https://www.nps.gov/yose/learn/wilderness.htm))
+- **The grant of 1864 was about 25 times smaller than the park of 1890.** Published sizes for it run from about 49 to 60 square miles. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+## Stephen Mather and the National Park Service
+
+Stephen Mather made a fortune selling borax. In 1915 he went to Washington and turned a handful of separate parks into one National Park Service. He led it until 1929. Yosemite was his favorite park, and he spent his own money on it.
+
+### Who he was
+
+- **He was born in San Francisco on July 4, 1867.** He became rich in the borax business. Borax is a mineral that people used for washing. ([NPS: Stephen Tyng Mather](https://www.nps.gov/people/stephen-tyng-mather.htm); [NPS: Director Stephen Mather](https://www.nps.gov/articles/director-stephen-mather.htm))
+- **An old college friend brought him to Washington.** Franklin Lane, the Secretary of the Interior, gave him the parks to look after in January 1915. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Director Stephen Mather](https://www.nps.gov/articles/director-stephen-mather.htm))
+- **He had one condition: a young lawyer named Horace Albright had to help him.** Albright was 25. He ran the new Park Service when Mather was ill, and became its second director in 1929. ([NPS: Horace Albright](https://nps.gov/articles/000/horace-albright-s-national-park-service-legacy.htm); [NPS: Director Stephen Mather](https://www.nps.gov/articles/director-stephen-mather.htm))
+- **He lived with a serious illness of the mind.** It is called bipolar disorder today. At times he could not work for months. He built the Park Service all the same. ([NPS: Director Stephen Mather](https://www.nps.gov/articles/director-stephen-mather.htm))
+
+### What he did in Yosemite
+
+- **He bought the Tioga Road and sold it to the nation for ten dollars.** It had been built for silver mines and was falling apart. He and some friends paid $15,500 for it in 1915. It opened to cars that summer. ([K. A. Trexler 1961, The Tioga Road](https://www.yosemite.ca.us/library/tioga_road/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **He took 18 important people into the mountains for two weeks.** In July 1915 writers, editors, politicians, businessmen and scientists slept outdoors in the Sierra. Tie Sing, a famous mountain cook, served fresh bread on white linen tablecloths. Many of the guests helped to win the law of 1916. ([NPS: The mountain party of 1915](https://home.nps.gov/articles/000/50-nifty-finds-12-glamping-gear.htm); [NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm))
+- **He paid for the Rangers’ Club himself.** It cost $39,380 and was opened in 1920. He wanted park buildings to look as if they belonged to the place. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: National Historic Landmarks](https://home.nps.gov/yose/learn/historyculture/nhl-yose.htm))
+- **He brought the first nature guides to the park.** In 1919 he saw Harold Bryant and Loye Miller lead walks for hotel guests at Lake Tahoe. In the summer of 1920 they did the same in Yosemite, as rangers. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **He moved the village.** The old one was crowded, and the river could flood it. A place on the north side was chosen in 1918 and 1919, and most of the new village went up in the 1920s. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **He merged the companies that ran the hotels.** They had fought each other for years. From 1925 there was one company. The Ahwahnee opened in 1927. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Early lodging](https://www.nps.gov/yose/learn/historyculture/lodging.htm))
+- **Visits grew almost 14 times while he was in charge.** There were 33,452 in 1915 and 461,257 in 1929. The road up the Merced canyon, open all year since 1926, brought most of them. ([NPS visitor use statistics](https://irma.nps.gov/Stats/); [Visits 1906–1978, compiled list](https://nationalparked.com/yosemite/visitation-statistics))
+
+### The Park Service
+
+- **Before 1916 nobody was in charge of all the parks.** The Interior Department had 14 national parks and 21 national monuments, and no office to run them. ([NPS: History of the National Park Service](https://home.nps.gov/casa/learn/historyculture/history-of-the-national-park-service.htm))
+- **One sentence of the law is still the rule for every park.** Keep the scenery, the nature, the history and the wildlife, and let people enjoy them so that they stay “unimpaired for the enjoyment of future generations.” ([NPS: The law of August 25, 1916](https://www.nps.gov/yell/learn/management/national-park-service-organic-act-1916.htm))
+- **The lost fight for Hetch Hetchy helped to pass it.** Many people saw that the parks needed somebody to speak for them in Washington. ([Library of Congress: How a dam paved the way](https://blogs.loc.gov/law/2022/12/how-a-dam-paved-the-way-for-the-national-park-service/); [NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm))
+- **Bronze plates in many parks remember him.** The last sentence on them reads: “There will never come an end to the good he has done.” ([NPS: The Mather plaques](https://www.nps.gov/places/stephen-mather-memorial-plaque-lake-view.htm))
+
+## Yosemite from space
+
+Satellites have photographed Yosemite every summer since 1984. This page holds 42 of their pictures, one from each late summer, so you can watch fires burn and plants grow back.
+
+### What the pictures show
+
+- **The biggest change in all 42 pictures is the Rim Fire of 2013.** It burned 79,151 acres inside the park by the park’s own fire map. That year’s picture was taken on August 24, one week after the fire began. ([NASA and USGS Landsat pictures, our measurements](https://www.usgs.gov/landsat-missions); [NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm))
+- **The Ackerson Fire of 1996 comes second.** It burned 46,875 acres in the park. Third is the Ferguson Fire of 2018, with 11,124. ([NPS: Fire history](https://www.nps.gov/yose/learn/nature/firehistory.htm))
+- **One hillside above Foresta burned to nothing twice.** Its plant reading fell from 65 to 0 in the fire of 1990, and took 12 years to climb back to 60. In 2009 it burned to 0 again. That time it was back in six years. ([NASA and USGS Landsat pictures, our measurements](https://www.usgs.gov/landsat-missions))
+- **Green comes back long before the forest does.** Grass and brush can turn a burn green in a few years. Shade and big trees take a lifetime or more. ([NASA and USGS Landsat pictures, our measurements](https://www.usgs.gov/landsat-missions))
+- **A forest near the Merced Grove faded without any fire.** Between the summers of 2015 and 2016 its reading fell from 72 to 54. Drought had weakened the trees, and bark beetles were killing pines all over the Sierra. Ten years later it has not come back. ([NASA and USGS Landsat pictures, our measurements](https://www.usgs.gov/landsat-missions); [NPS: Tree mortality](https://www.nps.gov/yose/learn/nature/cctreemortality.htm))
+- **You can see the wet years and the dry ones.** Late in the summer of 2015 there is almost no snow. At the end of August 2023 the high country is still white. ([NASA and USGS Landsat pictures, our measurements](https://www.usgs.gov/landsat-missions))
+
+### The satellites
+
+- **Landsat 5 was built to last three years. It worked for almost twenty-nine.** It took more than 2.5 million pictures of the Earth. ([NASA: Landsat 5 sets a world record](https://science.nasa.gov/missions/landsat/landsat-5-sets-guinness-world-record-for-longest-operating-earth-observation-satellite/))
+- **The pictures became free in 2008, and then everybody wanted them.** Before that people used about 53 a day. After it they used 5,775. ([USGS: Free, open Landsat data](https://www.usgs.gov/news/free-open-landsat-data-unleashed-power-remote-sensing-decade-ago))
+- **The satellites see light that we cannot.** Healthy leaves bounce back a kind of infrared light. Burned ground sends back a different kind. Comparing the two shows how much is alive in each dot. ([NASA and USGS Landsat pictures, our measurements](https://www.usgs.gov/landsat-missions); [USGS: Normalized burn ratio](https://www.usgs.gov/landsat-missions/landsat-normalized-burn-ratio))
+- **Since 2015 two more satellites, from Europe, have helped.** Their dots can be as small as 10 meters. ([Copernicus Sentinel-2](https://registry.opendata.aws/sentinel-2-l2a-cogs/))
+
+## The map from the 1890s
+
+The first detailed government map of Yosemite was made between 1891 and 1909 by people who climbed the summits with a drawing board. Slide it away, and today’s satellite picture is underneath.
+
+### How it was made
+
+- **Before airplanes, making a map meant climbing.** A surveyor carried a drawing board to a summit and drew a line toward every peak in sight. Then came another summit, and more lines. Where two lines crossed, the peak went on the map. ([François Matthes and the Marks of Time (1962)](https://www.yosemite.ca.us/library/matthes/); [USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/))
+- **R. B. Marshall drew most of the park in four summers.** He worked on the Yosemite sheet in 1893 and 1894, and on the Mount Lyell sheet in 1898 and 1899. ([USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/); [Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **The slopes between the measured points were sketched by eye.** A creek or a ridge can be off by several hundred feet. ([USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/))
+- **Until about 1935 the government drew all of its detailed maps outdoors like this.** ([François Matthes and the Marks of Time (1962)](https://www.yosemite.ca.us/library/matthes/))
+
+### What it shows
+
+- **Yosemite Valley was not in the national park.** California ran it from 1864 to 1906. The park of 1890 went around it like a doughnut. ([USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/); [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+- **Hetch Hetchy was still a valley with a river in it.** The dam came about 25 years after the surveyors. ([USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/); [NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm))
+- **The Lyell Glacier was one wide sheet of ice.** Two small patches are left, and they no longer creep downhill. ([USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/); [NPS: Lyell and Maclure glaciers, 2013](https://www.nps.gov/yose/learn/news/lyellglacier.htm))
+- **The park was bigger.** In 1905 Congress cut about twelve townships from its east and west sides and added about three in the north. A township is 36 square miles. ([A. F. Hall, Handbook of Yosemite (1921)](https://www.yosemite.ca.us/library/handbook_of_yosemite_national_park/); [USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/))
+- **Mirror Lake was dammed and dug out to keep it a lake.** A low dam went up in 1889. The last digging was in 1971. Now the lake is turning into a meadow. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The names Tenaya and Hetch Hetchy are on the map.** Nothing on it says whose names they were, or that people still lived here. ([USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/))
+
+### Mistakes that stayed
+
+- **The map says “Lambert Dome”.** It should be Lembert, for John Lembert, who settled in Tuolumne Meadows in 1885 and sold butterflies to museums. ([USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/); [Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+- **The name Regulation Peak was printed on the wrong mountain.** It is still there. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/); [USGS historical maps, our reading](https://ngmdb.usgs.gov/topoview/))
+
+## The ground under the trees
+
+In October 2019 an airplane measured the ground of Yosemite with pulses of laser light. With the trees taken off the picture you can see the edges of old glaciers, lost river bends and piles of fallen rock.
+
+### What the ground shows
+
+- **About 3,600 years ago part of El Capitan fell.** Eight million tons of rock ran almost half a mile out from the cliff. The pile pushed the Merced River into a bend that is still there. ([Stock & Uhrhammer 2010](https://doi.org/10.1002/esp.1982); [NPS rockfall records 1857–2025, our count](https://pubs.usgs.gov/ds/746/))
+- **An earthquake probably set off this rockfall from El Capitan.** Four of five boulders date to between 3,400 and 3,700 years ago. A fault in the Owens Valley moved at about the same time. ([Stock & Uhrhammer 2010](https://doi.org/10.1002/esp.1982))
+- **The long, low ridge across the Valley floor is a glacier’s front edge.** It is the El Capitan moraine. The ice stood there for a while and piled up rubble. ([USGS laser scan of October 2019, our measurements](https://www.usgs.gov/3d-elevation-program); [NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+- **In 1879 Galen Clark blasted boulders out of that ridge.** He wanted to drain the meadow above it. The river has cut deeper since then. ([François Matthes and the Marks of Time (1962)](https://www.yosemite.ca.us/library/matthes/))
+- **Two glaciers met near Happy Isles.** Each carried rubble along its edge, and where they joined it ran down the middle. The ridge is still there. ([USGS laser scan of October 2019, our measurements](https://www.usgs.gov/3d-elevation-program))
+- **The Merced River has moved again and again.** Curved grooves in the meadows are its old bends. In a wet spring they fill first. ([USGS laser scan of October 2019, our measurements](https://www.usgs.gov/3d-elevation-program); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Yosemite Creek has built a fan.** Below the fall it slows down, drops its gravel, blocks its own path and finds another one. ([USGS laser scan of October 2019, our measurements](https://www.usgs.gov/3d-elevation-program))
+- **Some gutters have raised rims on both sides.** Mud and boulders made them, moving together like wet concrete. Water alone does not leave rims. ([USGS laser scan of October 2019, our measurements](https://www.usgs.gov/3d-elevation-program))
+
+### How it works
+
+- **The laser times how long each pulse takes to come back.** Most pulses hit leaves. A few slip through the gaps and reach the soil, and those draw the ground. ([USGS laser scan of October 2019, our measurements](https://www.usgs.gov/3d-elevation-program))
+- **The tree heights did not come from the laser.** A computer estimated them from satellite pictures. Any single tree can be off by many feet. ([Canopy height maps, our measurements](https://ai.meta.com/ai-for-good/datasets/canopy-height-maps/))
+- **In 1906 a survey crew found one of these ridges with their feet.** They used it as a ramp to haul a heavy drawing table up Moraine Dome. François Matthes wrote that it rose “with steady, uninterrupted grade, as if laid by a careful engineer.” ([François Matthes and the Marks of Time (1962)](https://www.yosemite.ca.us/library/matthes/))
+
+## All of time on one line
+
+El Capitan’s granite is about 105 million years old. If you squeeze that time into one year, people arrive less than an hour before midnight on the last day.
+
+### The first 364 days
+
+- **El Capitan’s granite turned solid about 105 million years ago.** It cooled miles underground, below a line of volcanoes. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm); [NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+- **Half Dome’s rock is younger.** It hardened between about 93 and 89 million years ago. On the one-year clock that is the middle of February. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm); [Coleman, Gray & Glazner 2004, Geology](https://doi.org/10.1130/G20220.1))
+- **The dinosaurs died out 66 million years ago.** On this clock it is only the middle of May. ([NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+- **The Valley is much younger than its rock.** It began to cut deep about 5 million years ago, or as many as 10. That is the last two weeks or so of December. ([Cuffey and others 2022 (UC Berkeley summary)](https://news.berkeley.edu/2022/10/20/how-old-is-yosemite-valley/))
+- **The first glaciers came about 2.5 million years ago.** It is December 23. ([NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm))
+
+### The last day
+
+- **The last great ice was at its peak about 20,000 years ago.** That is 10:20 at night on December 31. By 10:45 the ice had left the Valley. ([NPS: Geology](https://www.nps.gov/yose/learn/nature/geology.htm); [NPS: Glaciers](https://www.nps.gov/yose/learn/nature/glaciers.htm))
+- **People were here by at least 8,000 years ago, at 11:20 p.m.** The North Fork Rancheria of Mono Indians says that its people have been here for more than 10,000 years. That would be 11:10. ([NPS: Traditionally associated tribes](https://home.nps.gov/yose/learn/historyculture/triberesources.htm); [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+- **Part of El Capitan fell at 11:42 p.m., about 3,600 years ago.** ([Stock & Uhrhammer 2010](https://doi.org/10.1002/esp.1982))
+- **The Grizzly Giant began to grow at 11:45 p.m.** The tree is about 2,995 years old, give or take 250. ([US Forest Service review of giant sequoia](https://research.fs.usda.gov/feis/species-reviews/seqgig); [NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+
+### The last minute
+
+- **Soldiers drove the people out of the Valley 52 seconds before midnight, in 1851.** ([NPS: Destruction and disruption](https://www.nps.gov/yose/learn/historyculture/destruction-and-disruption.htm))
+- **The law of 1864 came at 49 seconds, and the national park at 41.** (Yosemite (journal) 61-3, on the law of 1864; [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+- **A person who lives to be 80 gets 24 seconds.** The dates are real. The seconds are plain arithmetic. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+
+### How we know
+
+- **Granite holds tiny crystals that keep time.** Uranium inside them turns into lead at a steady rate. ([NPS: Granite](https://www.nps.gov/yose/learn/nature/granite.htm))
+- **Rays from space date the ice and the rockfalls.** They make rare atoms in fresh rock from the day that it is uncovered. ([Stock & Uhrhammer 2010](https://doi.org/10.1002/esp.1982); [Cuffey and others 2022 (UC Berkeley summary)](https://news.berkeley.edu/2022/10/20/how-old-is-yosemite-valley/))
+- **Tree rings date the trees, and letters and laws date the last 175 years.** ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+
+## How to run a program
+
+What researchers and a hundred years of rangers have learned about good talks, walks and campfire programs, and a way to plan your own.
+
+### What works
+
+- **Researchers sat in on 376 ranger programs in 24 national parks.** Then they compared what they had seen with what 3,603 visitors said afterward. ([M. J. Stern and R. B. Powell 2013, What leads to better visitor outcomes in live interpretation?](https://frec.vt.edu/content/dam/frec_vt_edu/documents/jir_stern.pdf); [Virginia Tech, 2013: Better interpretive programs in national parks](https://news.vt.edu/articles/2013/02/021113-cnre-nationalparkstudy.html))
+- **The best programs came from people who cared, and showed it.** Honest feeling mattered most. After that came confidence, good order, and choosing the right things for the people who were there. ([R. B. Powell and M. J. Stern 2013, Good enough and great programs in the national parks](https://frec.vt.edu/content/dam/frec_vt_edu/documents/diffgoodenoughandgreat.pdf))
+- **Programs that were built on facts alone left visitors less satisfied.** Programs that tried to make people care did better than programs that only tried to teach. The facts are what you build with. They are not the building. ([M. J. Stern and R. B. Powell 2013, What leads to better visitor outcomes in live interpretation?](https://frec.vt.edu/content/dam/frec_vt_edu/documents/jir_stern.pdf); [Virginia Tech, 2013: Better interpretive programs in national parks](https://news.vt.edu/articles/2013/02/021113-cnre-nationalparkstudy.html))
+- **People changed what they do only when the ranger had set out to change it.** It helped to say openly what the change would cost them in time or trouble. ([Virginia Tech, 2013: Better interpretive programs in national parks](https://news.vt.edu/articles/2013/02/021113-cnre-nationalparkstudy.html); [M. J. Stern and R. B. Powell 2013, What leads to better visitor outcomes in live interpretation?](https://frec.vt.edu/content/dam/frec_vt_edu/documents/jir_stern.pdf))
+- **Wrong guesses about the audience hurt.** Where a ranger had misjudged who was listening, people were less satisfied, and more of them walked away. ([M. J. Stern and R. B. Powell 2013, What leads to better visitor outcomes in live interpretation?](https://frec.vt.edu/content/dam/frec_vt_edu/documents/jir_stern.pdf))
+- **School groups got more out of a day outdoors than out of a day indoors.** The study covered 334 field trips in 24 states. Places that were wild, and new to the students, helped the most. ([R. G. Dale and others 2020, Natural settings and school field trips](https://par.nsf.gov/servlets/purl/10191241))
+
+### Questions
+
+- **Most teachers wait one second or less for an answer.** When they waited three seconds or more, the answers became several times as long, and more people joined in. ([M. B. Rowe 1987, Wait time: slowing down may be a way of speeding up](https://castle.eiu.edu/~scienced/5660/options/Op-4-R-4.html))
+- **The best questions have no wrong answer.** The Park Service teaches rangers to ask about something that only the visitor can know, from their own life. ([NPS workbook, 2018: Audience centered experience](https://static1.squarespace.com/static/5bb1590ba0cd27445d75e70f/t/60f5c72452215a50f8e62a4c/1626720039868/ACE+Interp+Workbook+-+2018+-+Spring.pdf))
+- **A talk about a hard subject goes in four steps.** Get to know each other. Share what you have lived through yourselves. Look beyond that. Bring it together at the end. ([International Coalition of Sites of Conscience: Dialogue overview](https://archive.sitesofconscience.org/wp-content/uploads/2018/11/Dialogue-Overview.pdf); [NPS workbook, 2018: Audience centered experience](https://static1.squarespace.com/static/5bb1590ba0cd27445d75e70f/t/60f5c72452215a50f8e62a4c/1626720039868/ACE+Interp+Workbook+-+2018+-+Spring.pdf))
+- **A sign that said how many people steal made more people steal.** At Petrified Forest National Park about 8 percent of the test pieces disappeared beside that sign. Beside one that only asked people not to take any, it was less than 2 percent. ([R. B. Cialdini and others 2006, Managing social norms for persuasive impact](https://research.fs.usda.gov/treesearch/45277); [Psychology Today, 2019: The petrified wood principle](https://www.psychologytoday.com/za/blog/the-shaping-us/201909/the-petrified-wood-principle))
+
+### Walks and campfires
+
+- **On a walk, plan for seven stops at most, with five to seven minutes for each.** That is the advice of California State Parks for walks of 45 to 90 minutes. The place where you meet, the first stop and the last one come on top. ([California State Parks: Guided walks](https://ohp.parks.ca.gov/pages/735/files/bilsmodule07walks.pdf))
+- **Keep the Sun out of their eyes, even if it has to be in yours.** An old Park Service lesson adds: take off your sunglasses, and do not walk and talk at the same time. ([NPS lesson: The guided walk](https://www.nps.gov/idp/interp/210/prewalklp.pdf))
+- **Stay in sight of the start for the first five minutes.** People who come late can still catch up. After that, go as fast as the slowest person. ([NPS lesson: The guided walk](https://www.nps.gov/idp/interp/210/prewalklp.pdf); [California State Parks: Guided walks](https://ohp.parks.ca.gov/pages/735/files/bilsmodule07walks.pdf))
+- **In a campfire program of an hour the main story takes only 15 to 20 minutes.** The rest is welcome, songs and games, and time to grow quiet. Fast songs come first and slow ones last. ([California State Parks: Campfire programs](https://www.parks.ca.gov/pages/735/files/BILS_Module8%20ADA%20passed.pdf))
+- **No picture should stay on the screen for more than 45 seconds.** ([California State Parks: Campfire programs](https://www.parks.ca.gov/pages/735/files/BILS_Module8%20ADA%20passed.pdf))
+
+### Where the job comes from
+
+- **In 1889 a teenager from Colorado met John Muir on a beach in San Francisco.** Enos Mills went home, guided almost 300 trips up Longs Peak, helped to create Rocky Mountain National Park, and opened the first school for nature guides. ([NPS: Enos Mills](https://www.nps.gov/home/learn/historyculture/enos-mills.htm); [NPS: Foundations of interpretation](https://www.nps.gov/idp/interp/101/FoundationsCurriculum.pdf))
+- **Yosemite’s first two naturalists were asked about 45 questions an hour.** In 1920 and 1921 Loye Miller and Harold Bryant led a walk in the morning, taught children in the afternoon and gave a talk at night. ([C. P. Russell, One Hundred Years in Yosemite (1947)](https://www.yosemite.ca.us/library/one_hundred_years_in_yosemite/))
+- **The job has always been full of surprises.** At Crater Lake in 1926 Miller’s work included “directing traffic, comforting crying babies, rounding up stray dogs.” ([C. P. Russell, One Hundred Years in Yosemite (1947)](https://www.yosemite.ca.us/library/one_hundred_years_in_yosemite/))
+- **Freeman Tilden was 59 when he turned to national parks.** He had been a reporter and had written novels. In 1957 he wrote the small book that rangers still learn from. One of its six rules says: “The chief aim of Interpretation is not instruction, but provocation.” ([NPS: Second wind](https://www.nps.gov/articles/000/50-nifty-finds-23-second-wind.htm); [NPS: Foundations of interpretation](https://www.nps.gov/idp/interp/101/FoundationsCurriculum.pdf))
+- **A good theme joins something you can touch to something you can only feel.** The Park Service calls the two halves tangible and intangible. Best of all is an idea that everybody knows from their own life, such as home, loss or hope. ([NPS: Foundations of interpretation](https://www.nps.gov/idp/interp/101/FoundationsCurriculum.pdf))
+- **Yosemite has 13 themes of its own.** They run from beauty and granite to climbing. They are listed below, with the pages of this handbook that belong to each one. ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
+
+## The Old Village
+
+For 70 years the center of Yosemite Valley was one short street on the south side of the river. It had hotels, a saloon, a bakery, a dance floor and four studios. Then the village moved to the sunny side, and the street was taken away, house by house.
+
+### Life on Main Street
+
+- **The first guests slept in two rooms: women upstairs, men and boys downstairs.** The hotel was 20 feet wide and 60 feet long. Doors, windows and inner walls were cloth, until James Hutchings put in wooden ones after 1864. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **From one bed you could see Yosemite Falls.** Helen Hunt slept there in 1872. Her room by the river had no chair, no table, no curtain and no key, and the bed was “a sack stuffed with ferns.” She loved it. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **You could take a hot bath and play billiards.** The Cosmopolitan opened in 1871. Its mirrors, bottles and billiard tables came about 20 miles on mules, and nothing broke. The guest book is a foot thick and belongs to the park museum. ([C. P. Russell, One Hundred Years in Yosemite (1947)](https://www.yosemite.ca.us/library/one_hundred_years_in_yosemite/))
+- **Bridget Degnan began with 50 loaves a day.** She and John came from Ireland in 1884. She baked in a portable oven over hot coals. Later they bought a brick oven for 100 loaves at a time. The family sold the business in 1974. ([NPS: Degnan’s](https://home.nps.gov/yose/learn/historyculture/degnans.htm))
+- **Four studios sold pictures on this street in 1920.** Two of them sold photographs, and two sold paintings as well. One was Harry Best’s. It moved across the river and is the Ansel Adams Gallery today. ([A. F. Hall, Guide to Yosemite (1920)](https://www.yosemite.ca.us/library/guide_to_yosemite/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **A house on Main Street was painted to look like stone.** Best’s first wooden studio was covered with roofing paper. Snow crushed it in 1921. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **An Army officer said that the village looked like Coney Island.** Major Harry Benson took charge in August 1906. He wrote about the shops: “In my opinion most of these concessions are totally unnecessary and should not be renewed.” ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The village store was in business for 88 years.** The Park Service estimates that it served about 23 million people. Today’s Village Store took over in 1959. ([NPS: The Village Store of 1959](https://www.nps.gov/yose/learn/historyculture/village-store-m66.htm))
+- **A famous composer played the organ in the chapel.** Arthur Sullivan wrote operas such as “The Pirates of Penzance.” He was in the Valley in 1885 when people met to remember President Grant, who had died. ([Yosemite Chapel, Yosemite Nature Notes 24-12 (1945)](https://www.yosemite.ca.us/library/yosemite_nature_notes/24-12.pdf))
+
+### Why the village moved
+
+- **In late December the Old Village gets less than three hours of sun.** The south wall is in the way until about one o’clock. Today’s village gets about seven hours on the same day. We worked this out from the shape of the cliffs, without trees and clouds. ([USGS elevation data and the path of the Sun, our calculation](https://www.usgs.gov/3d-elevation-program))
+- **The Hutchings family gave up after one winter in the shade.** In the 1860s they built a cabin on the north side and planted an orchard there. The hotel stayed where it was. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: The Hutchings orchard](https://www.nps.gov/articles/000/hutchings-orchard.htm))
+- **Every camper had to register on Main Street.** When people came by car, the street was jammed. There was no room to grow, the houses looked shabby, and the river could flood them. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **One man spent seven and a half months looking for a better place.** Charles Punchard was the first landscape engineer of the Park Service. He worked in the Valley in 1918 and 1919. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The new village was made to look like the cliffs behind it.** The buildings have rough stone below, and logs and wooden shingles above. The lines are long and low. Other parks copied the style. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: National Historic Landmarks](https://home.nps.gov/yose/learn/historyculture/nhl-yose.htm))
+- **Its museum was the first building in any national park that was made to be a museum.** It opened on May 29, 1926. ([NPS: The Yosemite Museum](https://home.nps.gov/yose/learn/historyculture/yosemite-museum.htm))
+- **A big hotel was begun in the middle of the Valley and never finished.** The foundation of the Grizzly Hotel was laid in 1916. Then the company ran into money trouble. In 1924 park workers dug out the stones and filled the hole. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### How a village disappears
+
+- **It took almost 40 years to take Main Street down.** The park office went in 1925 and three studios in 1926. The last shop building, the old dance floor, was removed in 1963. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **The oldest house in the park was torn down on purpose.** Cedar Cottage dated from 1859. Some people fought for it. The minutes of a meeting in April 1940 say: “This is one park which is manifestly not an historical park.” A year later it was gone. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Three of the houses are in Wawona today.** The transportation office, Chris Jorgensen’s log bungalow and the Degnans’ bakery were moved to the history center there. The boards of the old park office became a small house with four rooms. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: The Yosemite History Center in Wawona](https://www.nps.gov/yose/learn/historyculture/historycenter.htm); [NPS: Degnan’s](https://home.nps.gov/yose/learn/historyculture/degnans.htm))
+- **The chapel has moved, too.** It was built farther down the Valley in 1879, partly with money that children gave, and came to Main Street in 1901. Later it was raised by three feet, because of floods. It is the oldest building in the Valley. ([NPS: The Yosemite Valley Chapel](https://www.nps.gov/yose/learn/historyculture/chapel.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### What people planted
+
+- **The Valley has apple trees from 1859.** James Lamon, the first settler, planted them. The Park Service calls it the largest orchard from the years after the Gold Rush that is left in California. ([NPS: Historic orchards in Yosemite](https://www.nps.gov/articles/000/historic-orchards-in-yosemite-national-park.htm))
+- **The parking lot at Curry Village is an orchard.** Lamon planted it in 1860. In 1927 every third row of trees was taken out for cars. A laboratory tested 88 of the trees in 2016 and 2017. Eleven kinds are rare ones from the 1800s. ([NPS: The Curry orchard](https://www.nps.gov/articles/000/curry-orchard.htm))
+- **James Hutchings had about 200 fruit trees, and 27 are left.** He told Congress about them in 1867. The first ones came into the Valley on mules. In 2016 and 2017 people counted 26 apple trees and one pear tree. ([NPS: The Hutchings orchard](https://www.nps.gov/articles/000/hutchings-orchard.htm))
+- **Elms from Massachusetts and maples from Vermont grew here.** Hutchings raised the elms from seed and planted them along the road north of the river. The maples stood beside Julius Boysen’s studio. In 1946 one of those elms and two maples were left. ([C. F. Brockman 1946, Introduced trees, Yosemite Nature Notes 25-7](https://www.yosemite.ca.us/library/yosemite_nature_notes/25-7.pdf))
+- **In 1908 a club planted a giant sequoia on Main Street.** The Native Sons of the Golden West did it, a club for people born in California. The map of 1920 shows the tree as number 13. ([Yosemite Sentinel, 1942](https://www.yosemite.ca.us/library/yosemite_sentinel/1942.pdf); [A. F. Hall, Guide to Yosemite (1920)](https://www.yosemite.ca.us/library/guide_to_yosemite/))
+
+## The Firefall
+
+For almost a hundred years people pushed a bonfire off Glacier Point on summer nights, and it looked like a waterfall of fire. It ended in 1968. The “firefall” that people photograph today is a real waterfall in the last light of the Sun.
+
+### The fire
+
+- **It was made of red fir bark, burned down to coals.** A worker gathered the bark from fallen trees near Glacier Point. One fire took a quarter to a half of a cord. By nine o’clock the coals were about as big as walnuts. ([Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13-6.pdf); [Self-guiding Auto Tour of Yosemite National Park (1956)](https://www.yosemite.ca.us/library/auto_tour/); [Yosemite Sentinel, 1942](https://www.yosemite.ca.us/library/yosemite_sentinel/1942.pdf))
+- **A person pushed the coals over the edge slowly, with a long rake.** Done well, it gave one unbroken stream of light. It was a job, and the paper of the park’s employees called the person who did it the “Firefallman.” ([Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13-6.pdf); [Self-guiding Auto Tour of Yosemite National Park (1956)](https://www.yosemite.ca.us/library/auto_tour/); [Yosemite Sentinel, 1946](https://www.yosemite.ca.us/library/yosemite_sentinel/1946.pdf))
+- **The coals did not fall into the Valley. They fell 890 feet to a ledge.** On August 27, 1949, rangers let down a string with a weight on it and measured 890 feet and 4 inches. The postcards of that time said 2,000 feet. The way to the Valley floor is about 3,200 feet. ([Yosemite Nature Notes, December 1949: rangers measure the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/28-12.pdf))
+- **A laser has found the rangers’ ledge again.** In 2019 an airplane measured the shape of the Valley with light. Straight under the edge of Glacier Point its map shows a sloping ledge 880 to 895 feet down. It is about 100 feet wide. ([USGS laser scan of October 2019, our measurements](https://www.usgs.gov/3d-elevation-program))
+- **It began with a shout from Camp Curry, 3,200 feet below.** “Hello Glacier Point, is the fire ready?” “The fire is ready.” “Let the fire fall!” David Curry had such a loud voice that he called himself the Stentor of Yosemite, after a Greek with a famous voice. ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park); [Yosemite Sentinel, 1943](https://www.yosemite.ca.us/library/yosemite_sentinel/1943.pdf))
+- **The crowd sang.** “Indian Love Call” and “America the Beautiful” belonged to the show for many years. ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))
+
+### How it began, stopped and started again
+
+- **Nobody knows for certain who had the idea.** Most people name James McCauley, who ran the hotel at Glacier Point, and the year 1871 or 1872. In one story he kicks his campfire over the edge because he is angry with his guests. Fred Zimmerman said that he was the first, in 1883. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13-6.pdf); [L. Degnan and D. Hubbard, Yosemite Yarns (1962)](https://www.yosemite.ca.us/library/yosemite_yarns/firefall.html))
+- **In the 1870s one Firefall cost $1.50.** McCauley’s twin sons used to collect the money in the camps of the Valley and climb back up to light the fire. Sometimes there were burning sacks and dynamite, too. ([Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13-6.pdf); [Yosemite Nature Notes 45-3: Yosemite in 1876](https://www.yosemite.ca.us/library/yosemite_nature_notes/45-3.pdf); [L. Degnan and D. Hubbard, Yosemite Yarns (1962)](https://www.yosemite.ca.us/library/yosemite_yarns/firefall.html))
+- **In 1913 the government took it away to punish one man.** David Curry had quarreled with the Department of the Interior about his camp. An Assistant Secretary stopped the Firefall. It came back in 1917. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **It did not stop during the Second World War.** Some accounts say that it did. But the employees’ newspaper wrote about it in every summer from 1942 to 1945. In May 1943 there was no regular fire tender, and somebody else had to do it. ([Yosemite Sentinel, 1942](https://www.yosemite.ca.us/library/yosemite_sentinel/1942.pdf); [Yosemite Sentinel, 1943](https://www.yosemite.ca.us/library/yosemite_sentinel/1943.pdf); [Yosemite Sentinel, 1944](https://www.yosemite.ca.us/library/yosemite_sentinel/1944.pdf); [Yosemite Sentinel, 1945](https://www.yosemite.ca.us/library/yosemite_sentinel/1945.pdf))
+- **It was almost never late.** It may have waited only once, for President John F. Kennedy. ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))
+
+### Why it ended
+
+- **The crowd grew, and the meadows paid for it.** The park had 5,414 visits in 1906 and 2,238,300 in 1967. On Firefall evenings cars stood along all the roads of the Valley, and on the meadows. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Visits 1906–1978, compiled list](https://nationalparked.com/yosemite/visitation-statistics); [History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))
+- **The director of the National Park Service thought that it did not belong here.** George Hartzog wrote: “It was a spectacular sight, but as appropriate to the majesty of Yosemite Valley as horns on a rabbit.” ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))
+- **The last one fell on a Thursday in January, and almost nobody was there.** The employees’ newspaper wrote: “It was a dandy Firefall, fat and long.” And: “There weren’t many people around to watch. Maybe fifty. Hardly any congestion at all.” ([Yosemite Sentinel, 1968](https://www.yosemite.ca.us/library/yosemite_sentinel/1968.pdf))
+- **A pile of its bark helped to burn down the hotel.** On July 10, 1969, a fire began in the wiring of the empty Glacier Point Hotel. The red fir bark that was left beside it fed the flames. The hotel of 1917 and the old Mountain House were lost. ([NPS: From historic to ashes, Glacier Point Hotel 1969](https://www.nps.gov/articles/historic-ashes-glacier-point-hotel-1969.htm))
+
+### The waterfall that glows
+
+- **In the second half of February, Horsetail Fall can glow orange at sunset.** It runs over the eastern edge of El Capitan, usually only in winter. It needs water in the fall and a clear sky. “Even some haze or minor cloudiness” can spoil it, says the park. ([NPS: Horsetail Fall](https://www.nps.gov/yose/planyourvisit/horsetailfall.htm))
+- **El Capitan hides most of the west from its own waterfall. One narrow gap stays open.** Only when the Sun goes down in this gap does the last red light reach the fall. The horizon in the gap lies about 100 miles away, beyond the Central Valley. On the way through so much low, thick air the blue light gets lost, and orange and red are left. ([Worked out for this handbook from the shape of the land (AWS Terrain Tiles, USGS 3DEP)](https://registry.opendata.aws/terrain-tiles/))
+- **In February a strip of light closes in on the fall.** In early January the last sun lights up about 2,200 feet of the wall beside the fall. On February 12 it is about 900 feet, and by February 20 about 600. The fall stands in this strip. A week later El Capitan cuts off the light while it is still yellow. ([Worked out for this handbook from the shape of the land (AWS Terrain Tiles, USGS 3DEP)](https://registry.opendata.aws/terrain-tiles/))
+- **The best evenings are about February 10 to 23.** This is our own calculation, for clear air. Then the light is red and the strip is narrow. For 2026 the park expected the crowds from February 10 to 26. ([Worked out for this handbook from the shape of the land (AWS Terrain Tiles, USGS 3DEP)](https://registry.opendata.aws/terrain-tiles/); [NPS: Horsetail Fall viewing in 2026](https://www.nps.gov/yose/learn/news/yosemite-national-park-prepares-for-2026-horsetail-fall-viewing.htm))
+- **The same light comes back in October.** From about October 17 to 31 the Sun goes down in the same gap. But then the fall is usually dry. ([Worked out for this handbook from the shape of the land (AWS Terrain Tiles, USGS 3DEP)](https://registry.opendata.aws/terrain-tiles/); [NPS: Horsetail Fall](https://www.nps.gov/yose/planyourvisit/horsetailfall.htm))
+- **One photograph made it famous.** Galen Rowell took it in 1973, five years after the last bonfire. ([National Geographic: How to see the Yosemite firefall](https://www.nationalgeographic.com/environment/article/yosemite-firefall-national-park-horsetail-fall); [History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))
+- **Now this “firefall” has a crowd of its own.** On February 19, 2022, 2,433 people came. Riverbanks wear away under so many feet, and in 2017 one collapsed. Some places along the river are now closed on these evenings. ([NPS: Horsetail Fall](https://www.nps.gov/yose/planyourvisit/horsetailfall.htm))

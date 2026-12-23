@@ -1,0 +1,262 @@
+t|Sequoiadendron giganteum|Giant sequoia|Bark up to two feet thick, almost no resin, and cones the size of a chicken’s egg.
+t|Calocedrus decurrens|Incense cedar|Flat, lacy sprays and stringy red bark. Crush a sprig and it smells like pencils.
+t|Quercus chrysolepis|Canyon live oak|Evergreen oak of the talus. The underside of a young leaf is dusted gold.
+t|Quercus kelloggii|California black oak|Deep lobes tipped with bristles. New spring leaves come out pink and velvety.
+t|Acer macrophyllum|Bigleaf maple|Leaves can be a foot across, the largest of any maple.
+t|Pinus contorta|Lodgepole pine|Two needles to a bundle. The only two-needled pine in the high country.
+t|Pinus lambertiana|Sugar pine|The longest cones of any pine, often over a foot, hanging from the branch tips.
+t|Juniperus grandis|Sierra juniper|Twisted cinnamon trunks growing straight out of cracks in the granite.
+t|Abies concolor|White fir|Flat needles that point up in rows. Cones fall apart on the tree, so you rarely find one whole.
+t|Umbellularia californica|California bay|Crush a leaf, sniff gently, and stand back.
+t|Tsuga mertensiana|Mountain hemlock|Look for the drooping tip. It bends under snow instead of breaking.
+t|Pseudotsuga menziesii|Douglas-fir|Every cone scale has a three-pointed tag, like the back end of a hiding mouse.
+t|Pinus ponderosa|Ponderosa pine|Three long needles, and cone prickles that point out and jab your palm.
+t|Abies magnifica|Red fir|Bark like dark red bricks. Often ringed with yellow-green wolf lichen above the snow line.
+t|Pinus albicaulis|Whitebark pine|The tree at timberline. Its cones do not open on their own. It depends on a bird.
+t|Pinus jeffreyi|Jeffrey pine|Put your nose in a bark crack: many people smell vanilla or butterscotch.
+t|Pinus monticola|Western white pine|Five needles, and old bark broken into small neat squares.
+t|Populus tremuloides|Quaking aspen|Flat leaf stems make the leaves tremble in the slightest breeze.
+t|Pinus sabiniana|Gray pine|See-through, forked foothill pine with cones that can weigh over a pound.
+t|Cornus nuttallii|Pacific dogwood|The “petals” are leaves in disguise. The real flowers are the green button in the middle.
+t|Aesculus californica|California buckeye|Drops its leaves in summer to wait out the drought.
+t|Populus trichocarpa|Black cottonwood|Sticky spring buds that scent the riverbank.
+t|Torreya californica|California nutmeg|Needles so sharp they feel like a stapler. Its nearest relatives grow in Florida and Asia.
+t|Cercis occidentalis|Western redbud|Magenta flowers burst straight from bare twigs. Prized by basket weavers for its red bark.
+s|Rhododendron occidentale|Western azalea|You often smell it before you see it, along streams in early summer.
+s|Chamaebatia foliolosa|Mountain misery|Ferny, sticky and strong-smelling. Also called kit-kit-dizze, from a Native name.
+s|Arctostaphylos viscida|Whiteleaf manzanita|Smooth red bark that peels in curls, and pale leaves held on edge to the sun.
+s|Arctostaphylos patula|Greenleaf manzanita|Sprouts back from a burl after fire.
+s|Arctostaphylos nevadensis|Pinemat manzanita|A manzanita that lies flat, safe under the winter snow.
+s|Ceanothus cordulatus|Mountain whitethorn|Thorny low mounds. Its roots host bacteria that add nitrogen to poor soil.
+s|Ceanothus integerrimus|Deer brush|White to blue plumes in late spring, and a favorite food of deer.
+s|Ceanothus parvifolius|Littleleaf ceanothus|Low, thornless blue-flowered carpet of the mid-elevation forest.
+s|Ribes roezlii|Sierra gooseberry|A berry armed like a mace. Its flowers hang like tiny red and white fuchsias.
+s|Chrysolepis sempervirens|Bush chinquapin|Leaves gold underneath, with nuts inside a spiny bur.
+s|Rubus parviflorus|Thimbleberry|Leaves as soft as flannel, and a red berry that slips off like a thimble.
+s|Spiraea splendens|Mountain spiraea|Flat-topped pink fuzz along streams and lake edges.
+s|Calycanthus occidentalis|Western spicebush|Dark red flowers that smell like old wine and draw in beetles.
+s|Phyllodoce breweri|Red mountain heather|Pink bells with long stamens around high lakes in July.
+s|Cassiope mertensiana|White mountain heather|John Muir’s favorite. White bells with red caps on whip-like stems.
+s|Kalmia microphylla|Alpine laurel|Touch a stamen and it springs up, dusting a visiting bee with pollen.
+s|Sambucus cerulea|Blue elderberry|Berries dusted powder blue. Its hollowed stems make flutes and clapper sticks.
+s|Quercus vacciniifolia|Huckleberry oak|A shrub oak that rarely grows above your waist.
+s|Cornus sericea|Red osier dogwood|Bright red winter stems along the water.
+s|Philadelphus lewisii|Mock orange|White flowers with an orange-blossom smell on foothill cliffs.
+s|Eriodictyon californicum|Yerba santa|Sticky, shiny leaves with a sweet medicinal smell.
+s|Toxicodendron diversilobum|Poison oak|Leaves of three. Even the bare winter twigs carry the oil. Seldom seen above 5,000 feet.
+s|Rhododendron columbianum|Western Labrador tea|White clusters in wet places. The leaves smell strong, and are poisonous.
+s|Ribes nevadense|Sierra currant|A thornless cousin of the gooseberry, with pink clusters.
+s|Holodiscus discolor|Cream bush|Foaming white sprays that turn rusty and stay on all winter.
+f|Sarcodes sanguinea|Snow plant|Bright red, with no green at all. It takes its food from fungi that live on tree roots.
+f|Pterospora andromedea|Pinedrops|Sticky red stalks, up to three feet tall, that also live by borrowing from a fungus.
+f|Corallorhiza maculata|Spotted coralroot|An orchid with no leaves and no need of sunlight.
+f|Goodyera oblongifolia|Rattlesnake plantain|An orchid you notice for its leaves: white-striped, flat to the forest floor.
+f|Pyrola picta|White-veined wintergreen|Leaves veined like marble in deep shade.
+f|Penstemon newberryi|Mountain pride|Hot pink mats spilling from cracks in the granite.
+f|Calochortus leichtlinii|Leichtlin’s mariposa lily|Three white petals, each with a dark thumbprint above the yellow center.
+f|Calochortus venustus|Butterfly mariposa lily|No two look alike: white, pink, yellow or deep red, with an eye on each petal.
+f|Asclepias speciosa|Showy milkweed|Fuzzy pink globes. Monarch caterpillars can eat nothing but milkweeds.
+f|Asclepias cordifolia|Purple milkweed|Dark flowers and heart-shaped leaves, among the first milkweeds up in spring.
+f|Aquilegia formosa|Crimson columbine|Five red spurs with nectar at the tips, just right for a hummingbird.
+f|Aquilegia pubescens|Sierra columbine|Pale, upright and long-spurred: built for hawkmoths that feed at dusk.
+f|Veratrum californicum|Corn lily|Pleated leaves in wet meadows. Poisonous to people and livestock.
+f|Lupinus stiversii|Harlequin lupine|Pink and yellow on one flower, on dry slopes in May.
+f|Lupinus breweri|Brewer’s lupine|A lupine pressed flat as a mat, silver against gravel.
+f|Chamaenerion angustifolium|Fireweed|Opens from the bottom up. First color on burned or scraped ground.
+f|Sedum obtusatum|Sierra stonecrop|Fat leaves that store water and blush red on bare rock.
+f|Dudleya cymosa|Canyon dudleya|A succulent that roots in a cliff.
+f|Calyptridium monospermum|Pussypaws|Furry pink pads. Stems rise by midday and lie down on the sand by evening.
+f|Epilobium canum|California fuchsia|Scarlet tubes in late summer, when hummingbirds have few other flowers left.
+f|Epilobium obcordatum|Rockfringe|Big magenta hearts wedged in high granite.
+f|Silene laciniata|Cardinal catchfly|Red petals cut into ribbons.
+f|Lilium parvum|Sierra tiger lily|Small orange lilies held sideways or up, on stems that can reach six feet, along streams.
+f|Lilium washingtonianum|Washington lily|Large white trumpets, fragrant at dusk, in chaparral and open forest.
+f|Pedicularis groenlandica|Elephant’s head|Look at one flower closely: ears, forehead and raised trunk.
+f|Pedicularis attollens|Little elephant’s head|The smaller, woollier version of the same trick.
+f|Gentiana newberryi|Alpine gentian|White goblets with bronze stripes, close to the ground in late summer.
+f|Gentianopsis holopetala|Sierra gentian|Four deep blue twisted petals. A sign the high-country summer is ending.
+f|Frasera speciosa|Monument plant|Grows as a rosette for decades, flowers once, as tall as you are, and dies.
+f|Bistorta bistortoides|Western bistort|White tufts on long stems that cover high meadows, with a smell some compare to old socks.
+f|Castilleja lemmonii|Lemmon’s paintbrush|Magenta brushes that color whole subalpine meadows.
+f|Castilleja applegatei|Applegate’s paintbrush|The red is mostly leaves. The plant taps the roots of its neighbors.
+f|Triteleia ixioides|Pretty face|Pale yellow stars with a dark stripe down each petal.
+f|Ivesia santolinoides|Mousetail ivesia|Silver leaves that look and feel like mouse tails.
+f|Rudbeckia californica|California coneflower|Tall yellow rays around a cone like a thumb.
+f|Allium validum|Swamp onion|Pink heads in wet meadows. The whole place can smell of onion.
+f|Erythranthe primuloides|Primrose monkeyflower|One yellow flower on a thread, over a mat that often holds beads of water.
+f|Erythranthe cardinalis|Scarlet monkeyflower|Red, narrow and nectar-rich, for hummingbirds.
+f|Erythranthe erubescens|Pink monkeyflower|Wide and pink with a landing pad, for bumble bees. A close cousin of the scarlet one.
+f|Maianthemum racemosum|False Solomon’s seal|White plume at the end of an arching stem, then speckled red berries.
+f|Asarum hartwegii|Hartweg’s wild ginger|Look under the heart-shaped leaves for a brown, long-tailed flower on the ground.
+f|Iris hartwegii|Hartweg’s iris|Pale and small, of the dry pine woods.
+f|Iris missouriensis|Western blue flag|Blue iris of wet spring meadows that dry out by summer.
+f|Phlox diffusa|Spreading phlox|Mats so packed with bloom that the leaves disappear.
+f|Platanthera dilatata|White bog orchid|A white spike with a scent of cloves, in seeps and wet meadows.
+f|Eriogonum nudum|Nude buckwheat|Bare stems like green wire, topped with white pompoms.
+f|Eriogonum ovalifolium|Cushion buckwheat|A felted silver cushion on windy high gravel.
+f|Clarkia rhomboidea|Diamond clarkia|Four pink petals, each shaped like a diamond.
+f|Clarkia williamsonii|Williamson’s clarkia|Foothill slopes turn pink with it as the grass turns gold.
+f|Collomia grandiflora|Grand collomia|Salmon-colored flowers with bright blue pollen.
+f|Dicentra formosa|Pacific bleeding heart|Pink hearts in damp shade. Ants carry off its seeds for the fatty handle.
+f|Helenium bigelovii|Bigelow’s sneezeweed|Yellow meadow daisies around a brown ball.
+f|Ipomopsis aggregata|Scarlet gilia|Red trumpets for hummingbirds on dry slopes. The leaves smell a little of skunk.
+f|Hulsea algida|Alpine gold|A big yellow daisy where almost nothing else grows. Woolly, sticky and tough.
+f|Polemonium eximium|Sky pilot|Blue globes near the highest summits, usually above 10,000 feet.
+f|Oxyria digyna|Alpine sorrel|Kidney-shaped leaves in the shelter of high rocks, with a sharp lemony taste.
+f|Rhodiola integrifolia|Western roseroot|Dark red high-country succulent. A bruised root smells of roses.
+f|Caltha leptosepala|Marsh marigold|White bowls in icy water at the edge of melting snow.
+f|Mertensia ciliata|Mountain bluebells|Pink buds that turn blue as they open, along cold streams.
+f|Viola lobata|Pine violet|Yellow violet whose leaves may be cut like a hand.
+f|Nemophila menziesii|Baby blue eyes|Sky-blue bowls of the foothill spring.
+f|Eschscholzia californica|California poppy|The state flower. It closes at night and on cloudy days.
+f|Darmera peltata|Umbrella plant|Pink flowers first, then dinner-plate leaves over the stream.
+f|Monardella odoratissima|Mountain pennyroyal|Rub a leaf: strong mint. A butterfly magnet on dry slopes.
+f|Agastache urticifolia|Giant hyssop|Pink bottle-brush mints busy with bees.
+f|Heracleum maximum|Cow parsnip|Head-high white umbrellas. The sap can burn skin in sunlight.
+f|Achillea millefolium|Yarrow|Feathery leaves and flat white tops, from the foothills to the alpine.
+f|Anaphalis margaritacea|Pearly everlasting|Papery white flowers that keep their shape all winter.
+f|Erysimum capitatum|Western wallflower|Four orange or yellow petals and a sweet smell.
+f|Cirsium andersonii|Anderson’s thistle|A native thistle, rose red, that hummingbirds visit.
+f|Aconitum columbianum|Monkshood|Purple hoods in wet places. Very poisonous.
+f|Senecio triangularis|Arrowleaf ragwort|Yellow streamside clusters over leaves shaped like spearheads.
+f|Trillium angustipetalum|Giant wakerobin|Three leaves, three narrow dark petals, in deep spring shade.
+f|Wyethia mollis|Woolly mule’s ears|Big soft gray leaves in wide patches on dry slopes.
+f|Nuphar polysepala|Yellow pond lily|Floating leaves on lakes that are slowly turning into meadows.
+f|Streptanthus tortuosus|Mountain jewelflower|The round “shields” on the stem are leaves it appears to grow through.
+f|Horkelia fusca|Pinewoods horkelia|Small white flowers in tight heads over gray fernlike leaves.
+f|Verbascum thapsus|Woolly mullein|From Europe. A flannel rosette one year, a six-foot spike the next.
+f|Cirsium vulgare|Bull thistle|From Europe. A weed that park crews work to remove.
+f|Digitalis purpurea|Foxglove|A garden escape from Europe. Pretty, and poisonous.
+n|Pteridium aquilinum|Bracken fern|Gold in fall. Weavers use its black root fibers in baskets.
+n|Woodwardia fimbriata|Giant chain fern|The largest fern here, taller than a person at a good seep.
+n|Adiantum aleuticum|Five-finger fern|Black stems, like polished wire, beside waterfalls.
+n|Pentagramma triangularis|Goldback fern|Press the underside to a dark sleeve and it leaves a gold print.
+n|Equisetum hyemale|Scouring rush|Stems full of silica, rough enough to scrub a pot or sand wood.
+b|Cyanocitta stelleri|Steller’s Jay|Can imitate a hawk well enough to fool you. Buries acorns and forgets some.
+b|Corvus corax|Common Raven|Wedge-shaped tail and a deep croak. Only one was recorded in the Grinnell survey.
+b|Junco hyemalis|Dark-eyed Junco|White outer tail feathers flash when it flies. Look down: it nests on the ground.
+b|Turdus migratorius|American Robin|Common in Valley meadows, and in high ones just after snowmelt.
+b|Euphagus cyanocephalus|Brewer’s Blackbird|Yellow-eyed males walk the picnic areas looking for crumbs.
+b|Dendragapus fuliginosus|Sooty Grouse|In spring, a hoot so low you feel it more than hear it.
+b|Leuconotopicus albolarvatus|White-headed Woodpecker|The only one with a white head. A specialist in big pine cones.
+b|Setophaga coronata|Yellow-rumped Warbler|Birders call it “butterbutt.” Common in the conifers all summer.
+b|Melanerpes formicivorus|Acorn Woodpecker|A clown face, a family group, and a tree full of acorns.
+b|Dryocopus pileatus|Pileated Woodpecker|Crow-sized. Its rectangular holes house many other animals later.
+b|Anas platyrhynchos|Mallard|The usual duck of the slow Merced.
+b|Poecile gambeli|Mountain Chickadee|White eyebrow. It says “cheeseburger.”
+b|Pheucticus melanocephalus|Black-headed Grosbeak|Sings like a robin that has had voice lessons. Among the few birds that eat monarchs.
+b|Nucifraga columbiana|Clark’s Nutcracker|Harsh voice, gray body, and a memory for thousands of buried seeds.
+b|Mergus merganser|Common Merganser|A fish-catching duck with a saw-edged bill and a ragged red-brown crest (female).
+b|Leuconotopicus villosus|Hairy Woodpecker|Bill nearly as long as its head. The smaller Downy’s is stubby.
+b|Piranga ludoviciana|Western Tanager|The male’s red comes from pigment in the insects it eats.
+b|Agelaius phoeniceus|Red-winged Blackbird|Marsh and meadow edges. The red shoulder is a warning to other males.
+b|Cinclus mexicanus|American Dipper|A songbird that walks underwater.
+b|Oreortyx pictus|Mountain Quail|Two straight head plumes. It migrates up and down the mountain, mostly on foot.
+b|Colaptes auratus|Northern Flicker|A woodpecker that hunts ants on the ground. Salmon-red under the wings.
+b|Zonotrichia leucophrys|White-crowned Sparrow|A whistled song around high meadows and willows.
+b|Sialia currucoides|Mountain Bluebird|All sky blue. It hovers over high meadows to hunt insects.
+b|Sialia mexicana|Western Bluebird|Rusty chest. Lower down, in oaks and open pine.
+b|Sitta canadensis|Red-breasted Nuthatch|Sounds like a tiny tin horn. Walks down trunks head first.
+b|Certhia americana|Brown Creeper|A scrap of bark that moves. Always climbs up, then flies to the base of the next tree.
+b|Melospiza melodia|Song Sparrow|Streaky, with a dark spot on the chest, in wet thickets.
+b|Passerella iliaca|Fox Sparrow|Kicks leaves backward with both feet at once.
+b|Haemorhous cassinii|Cassin’s Finch|The male wears a bright red cap in the high forest.
+b|Sayornis nigricans|Black Phoebe|Pumps its tail. Plasters mud nests under bridges.
+b|Contopus sordidulus|Western Wood-Pewee|A tired, buzzy “peeer” through the hottest part of the day.
+b|Sphyrapicus thyroideus|Williamson’s Sapsucker|Male and female look so different they were first named as two species.
+b|Sphyrapicus ruber|Red-breasted Sapsucker|Drills neat rows of sap wells that hummingbirds and insects also use.
+b|Pipilo chlorurus|Green-tailed Towhee|Rusty cap, mewing call, mountain brush.
+b|Geothlypis tolmiei|MacGillivray’s Warbler|Gray hood and broken white eye ring, low in wet thickets.
+b|Corthylio calendula|Ruby-crowned Kinglet|Tiny and restless, flicking its wings. Mostly a winter bird in the Valley.
+b|Ardea herodias|Great Blue Heron|Stands still beside the river, and hunts gophers in the meadows too.
+b|Spizella passerina|Chipping Sparrow|Rusty cap, dry trill, short grass.
+b|Leucosticte tephrocotis|Gray-crowned Rosy-Finch|Picks frozen insects off snowfields near the highest summits.
+b|Actitis macularius|Spotted Sandpiper|Bobs as it walks the shore. The father does most of the child care.
+b|Aix sponsa|Wood Duck|Nests in tree holes. Ducklings jump to the ground the day after they hatch.
+b|Picoides arcticus|Black-backed Woodpecker|Black against black: made for burned forest.
+b|Aeronautes saxatalis|White-throated Swift|Flying cigars around the big walls. They sleep in the cracks.
+b|Patagioenas fasciata|Band-tailed Pigeon|The native pigeon, following the acorn crop.
+b|Calypte anna|Anna’s Hummingbird|The male’s dive ends in a chirp made by his tail feathers.
+b|Pipilo maculatus|Spotted Towhee|Red eye, rusty sides, and lots of noise in dry leaves.
+b|Myadestes townsendi|Townsend’s Solitaire|Winters on juniper berries, and sings while guarding them.
+b|Catharus guttatus|Hermit Thrush|One long clear note, then a spiral of flutes, at dusk.
+b|Passerina amoena|Lazuli Bunting|Turquoise and rust. Moves in as shrubs grow back after fire.
+b|Hesperiphona vespertina|Evening Grosbeak|A yellow and black finch with a bill that can crack cherry pits.
+b|Setophaga occidentalis|Hermit Warbler|Yellow face, high in the tall green conifers. It leaves after a severe burn.
+b|Catherpes mexicanus|Canyon Wren|A song that tumbles down the cliff, note by note.
+m|Odocoileus hemionus|Mule deer|Ears like a mule. Bucks grow new antlers every year.
+m|Ursus americanus|American black bear|In the Sierra, more often brown than black.
+m|Otospermophilus beecheyi|California ground squirrel|Speckled back. Adults have proteins in their blood that resist rattlesnake venom.
+m|Callospermophilus lateralis|Golden-mantled ground squirrel|Stripes on the body, none on the face. Chipmunks have both.
+m|Urocitellus beldingi|Belding’s ground squirrel|“Picket pins” of Tuolumne Meadows. They sleep about eight months of the year.
+m|Tamiasciurus douglasii|Douglas squirrel|The chickaree. Cuts cones and scolds anyone who walks by.
+m|Sciurus griseus|Western gray squirrel|Silver, with a tail as long as its body.
+m|Neotamias speciosus|Lodgepole chipmunk|Stripes on the face too. The common chipmunk of high-country campgrounds.
+m|Neotamias quadrimaculatus|Long-eared chipmunk|Big ears with a bright white patch behind each.
+m|Neotamias alpinus|Alpine chipmunk|Small and pale, above treeline. Its lower limit has moved up about 2,000 feet in a century.
+m|Marmota flaviventris|Yellow-bellied marmot|Naps on warm rocks, whistles at danger, and hibernates more than half the year.
+m|Ochotona princeps|American pika|A rabbit relative that makes hay and never hibernates.
+m|Canis latrans|Coyote|Hunts voles in the meadows. Feeding one usually ends badly for the coyote.
+m|Lynx rufus|Bobcat|Short tail, spotted legs, and often hunting in Valley meadows in winter.
+m|Martes caurina|Pacific marten|A chocolate weasel with an orange throat, hunting on and under the snow.
+m|Procyon lotor|Raccoon|Paws so sensitive that it feels for food underwater without looking.
+m|Bassariscus astutus|Ringtail|A night climber with ankles that turn all the way around, so it can go down head first.
+m|Urocyon cinereoargenteus|Gray fox|The fox that climbs trees.
+h|Sceloporus occidentalis|Western fence lizard|“Blue belly.” Something in its blood kills the Lyme disease bacteria in young ticks.
+h|Sceloporus graciosus|Sagebrush lizard|Smaller scales than the fence lizard, and found higher up.
+h|Crotalus oreganus|Western rattlesnake|The only venomous snake here to watch for. It would rather leave than bite.
+h|Plestiodon gilberti|Gilbert’s skink|Young ones have bright tails that break off and keep wriggling.
+h|Thamnophis elegans|Mountain garter snake|Follows frogs and fish into high meadows.
+h|Thamnophis couchii|Sierra garter snake|Usually in or beside water, hunting fish.
+h|Elgaria coerulea|Northern alligator lizard|Gives birth to live young, an advantage where nights are cold.
+h|Elgaria multicarinata|Southern alligator lizard|Lays eggs, and lives lower and warmer than its northern cousin.
+h|Aspidoscelis tigris|Western whiptail|Never still. A tail twice as long as its body.
+h|Pituophis catenifer|Gopher snake|Hisses, flattens its head and shakes its tail, but has no venom.
+h|Charina bottae|Rubber boa|A small gentle boa that looks like wet clay and hunts in the cool of night.
+h|Taricha sierrae|Sierra newt|Orange belly means poison. Look, do not touch.
+h|Pseudacris regilla|Pacific chorus frog|The “ribbit” Hollywood made famous. It can turn from green to brown.
+h|Lithobates catesbeianus|American bullfrog|Brought from the East. Crews spent years removing it from the Valley so native frogs could return.
+i|Adelpha californica|California sister|Orange wing tips. Glides around oaks, where its caterpillars feed.
+i|Nymphalis californica|California tortoiseshell|Some years they pour over the passes by the million.
+i|Papilio eurymedon|Pale swallowtail|Cream and black, along canyon trails and ridge tops.
+i|Papilio rutulus|Western tiger swallowtail|The big yellow one along the river.
+i|Parnassius clodius|Clodius parnassian|Half see-through wings, seen around bleeding hearts.
+i|Celastrina echo|Echo azure|The first small blue butterfly of spring.
+i|Agriades podarce|Sierra blue|A small gray-blue butterfly tied to wet meadows and shooting stars.
+i|Argynnis mormonia|Mormon fritillary|Orange, freckled, on high meadow asters in August.
+i|Euphydryas editha|Edith’s checkerspot|A famous test case for how butterflies respond to a changing climate.
+i|Lycaena cupreus|Lustrous copper|A flying spark on high rocky slopes.
+i|Danaus plexippus|Monarch|Western numbers have crashed. Every milkweed patch counts.
+i|Limenitis lorquini|Lorquin’s admiral|Orange wing tips again, but on willows. Chases birds from its perch.
+i|Vanessa cardui|Painted lady|Crosses the state in huge waves after wet desert winters.
+i|Hyles lineata|White-lined sphinx|A moth the size of a hummingbird that hovers like one.
+i|Lophocampa argentata|Silver-spotted tiger moth|Fuzzy black and gold caterpillars that feed in conifers through winter.
+i|Hippodamia convergens|Convergent lady beetle|Gathers by the thousands under logs to pass the winter.
+i|Chrysochus cobaltinus|Blue milkweed beetle|Metallic blue, and at home on a poisonous plant.
+i|Trichodes ornatus|Ornate checkered beetle|Red and black, on yellow flowers.
+i|Chalcophora angulicollis|Western sculptured pine borer|A bronze beetle as long as your thumb joint.
+i|Monochamus scutellatus|White-spotted sawyer|Antennae longer than its body. Young ones tunnel in dying conifers.
+i|Bombus vosnesenskii|Yellow-faced bumble bee|Shakes pollen loose by buzzing at just the right pitch.
+i|Bombus sylvicola|Forest bumble bee|A high-country bee with an orange band, on flowers in cold weather.
+i|Xylocopa californica|California carpenter bee|Big, dark and shiny blue. Nests in dead wood.
+i|Camponotus modoc|Western carpenter ant|Does not eat wood. It carves rooms in it, and bears dig it out.
+i|Aquarius remigis|Water strider|Stands on the skin of the water and feels ripples through its feet.
+i|Libellula quadrimaculata|Four-spotted skimmer|A dragonfly with a dark dot halfway along each wing.
+i|Sympetrum pallipes|Striped meadowhawk|Small red dragonfly of late summer.
+i|Trimerotropis verruculata|Crackling forest grasshopper|Vanishes on bark, then snaps its wings as it flies.
+i|Uroctonus mordax|Western forest scorpion|Under logs and bark in the forest. It glows blue-green under a UV light.
+i|Phidippus johnsoni|Red-backed jumping spider|Stalks its prey like a cat and jumps many times its own length.
+u|Letharia vulpina|Wolf lichen|Neon yellow-green. Its lower edge on a trunk often marks the depth of winter snow.
+u|Cryptoporus volvatus|Veiled polypore|Like a small pale ball on a tree that beetles have recently killed.
+u|Laetiporus conifericola|Conifer chicken of the woods|Orange shelves on old stumps and logs.
+u|Neolentinus ponderosus|Giant sawgill|A pale mushroom as big as a dinner plate, growing out of pine stumps.
+u|Phyllotopsis nidulans|Mock oyster|Pretty orange shelves with a smell like rotten cabbage.
+u|Amanita muscaria|Fly agaric|Red with white warts. Poisonous.
+u|Boletus edulis|King bolete|Sponge, not gills, under the cap.
+u|Caloscypha fulgens|Snowbank orange cup|Orange bowls bruised blue-green, at the edge of melting snow.
+u|Trametes versicolor|Turkey tail|Thin striped fans breaking down dead wood.
+u|Morchella snyderi|Snyder’s morel|Pitted spring mushroom of the conifer forest.
+u|Calvatia sculpta|Sculptured puffball|A white ball covered in pyramids, like a small geodesic dome.
+w|Salvelinus fontinalis|Brook trout|From eastern North America. Stocked in high lakes that had no fish.
+w|Oncorhynchus mykiss|Rainbow trout|Native only to the lower rivers here, below the big falls.
+w|Salmo trutta|Brown trout|Brought from Europe. Now one of the main fish of the Valley’s river.

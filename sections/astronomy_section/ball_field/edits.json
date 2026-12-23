@@ -1,0 +1,86 @@
+{
+ "app/src/night/dome.js": [
+  [
+   "  constructor(data) {\n    this.d = data;\n    this.spot = data.spots.valley;\n    this.ms = Date.now();\n    this.az = 180;\n",
+   "  constructor(data) {\n    this.d = data;\n    this.spot = data.spots.school || data.spots.valley;\n    this.ms = Date.now();\n    this.az = 180;\n"
+  ],
+  [
+   "      x.fill('evenodd');\n    });\n  }\n\n",
+   "      x.fill('evenodd');\n    });\n    if (this.spot.falls) this.drawFalls(x, n, light);\n  }\n\n  // a waterfall on the wall: the water starts at the skyline, and nearer ground hides its lower part\n  drawFalls(x, n, light) {\n    const [az, lip, hidden] = this.spot.falls,\n      corners = [\n        [-0.22, lip],\n        [0.22, lip],\n        [0.6, hidden],\n        [-0.6, hidden],\n      ].map(([d, alt]) => this.onGround(az + d, alt));\n    if (corners.some(q => !q)) return;\n    const c = [204, 222, 240],\n      fade = x.createLinearGradient(...corners[0], ...corners[3]),\n      a = 0.62 + 0.3 * light + 0.08 * n.moonlight;\n    fade.addColorStop(0, `rgba(${c},${a})`);\n    fade.addColorStop(1, `rgba(${c},${a * 0.35})`);\n    x.fillStyle = fade;\n    x.beginPath();\n    corners.forEach((q, i) => (i ? x.lineTo(...q) : x.moveTo(...q)));\n    x.closePath();\n    x.fill();\n  }\n\n"
+  ],
+  [
+   "        x.lineTo(q[0], q[1] + 15);\n        x.stroke();\n        put(name, q[0], q[1] + 31, { align: 'center', color: '#c3d3cf', weight: 500 });\n      });\n    // where north, east, south and west are, below the skyline\n",
+   "        x.lineTo(q[0], q[1] + 15);\n        x.stroke();\n        // the falls hang below their label point, so their name goes beside them\n        const beside = name === 'Yosemite Falls' && this.spot.falls;\n        put(name, q[0] + (beside ? 9 : 0), q[1] + 31, { align: beside ? 'left' : 'center', color: '#c3d3cf', weight: 500 });\n      });\n    // where north, east, south and west are, below the skyline\n"
+  ]
+ ],
+ "app/src/night/scenes.js": [
+  [
+   "    list();\n  };\n  A.select(\n    'Stand in',\n    Object.entries(data.spots).map(([k, s]) => [k, s.name]),\n    'valley',\n    k => {\n      dome.spot = data.spots[k];\n",
+   "    list();\n  };\n  const stand = A.select(\n    'Stand in',\n    Object.entries(data.spots).map(([k, s]) => [k, s.name]),\n    'school',\n    k => {\n      dome.spot = data.spots[k];\n"
+  ],
+  [
+   "    },\n  );\n  A.btn('Lines and names', b => {\n    dome.lines = dome.names = !dome.names;\n",
+   "    },\n  );\n  // a summer evening from the ball field: the Dipper on its way down into the Falls\n  A.btn('Dipper at the Falls', () => {\n    stand.value = 'school';\n    dome.spot = data.spots.school;\n    away = what = null;\n    dome.lit = ['dipper'];\n    dome.ring = null;\n    setDay(dayOfYear(6, 15));\n    setHour(21 + 2 / 3);\n    g.turn(322, 41, 82);\n    say();\n  });\n  A.btn('Lines and names', b => {\n    dome.lines = dome.names = !dome.names;\n"
+  ],
+  [
+   "  addEventListener('yg-red', redNow);\n  A.on(() => removeEventListener('yg-red', redNow));\n  A.slider({\n    k: 'hour',\n    label: 'Hour',\n",
+   "  addEventListener('yg-red', redNow);\n  A.on(() => removeEventListener('yg-red', redNow));\n  const setHour = A.slider({\n    k: 'hour',\n    label: 'Hour',\n"
+  ],
+  [
+   "    },\n  });\n  A.slider({\n    k: 'day',\n    label: 'Date',\n",
+   "    },\n  });\n  const setDay = A.slider({\n    k: 'day',\n    label: 'Date',\n"
+  ],
+  [
+   "    const s = TOUR[i],\n      [month, day, hour] = s.when;\n    dome.spot = data.spots[s.spot || 'valley'];\n    dome.ms = at(YEAR, month, day, hour);\n    dome.lit = s.figures;\n",
+   "    const s = TOUR[i],\n      [month, day, hour] = s.when;\n    dome.spot = data.spots[s.spot || 'school'];\n    dome.ms = at(YEAR, month, day, hour);\n    dome.lit = s.figures;\n"
+  ]
+ ],
+ "app/src/night/tour.js": [
+  [
+   "//\n// when      month (0 is January), day and hour of the view\n// spot      where it is seen from; the Valley if nothing is said\n// figures   constellations that are drawn in gold\n// show      stars that carry their names\n",
+   "//\n// when      month (0 is January), day and hour of the view\n// spot      where it is seen from; the school ball field in the Valley if nothing is said\n// figures   constellations that are drawn in gold\n// show      stars that carry their names\n"
+  ],
+  [
+   "  {\n    ...summer,\n    figures: ['triangle'],\n    show: ['Vega', 'Deneb', 'Altair'],\n",
+   "  {\n    ...summer,\n    when: [6, 15, 21 + 2 / 3],\n    figures: ['dipper'],\n    show: ['Dubhe', 'Merak'],\n    at: [183.86, 57.03],\n    ring: 0,\n    wide: 80,\n    shift: 6,\n    t: 'Dipper at the Falls',\n    find: 'Stand on the school ball field and face Yosemite Falls. High above the rim, just left of the Falls, the Big Dipper is sliding down.',\n    p: 'On July 15 the two stars at the front of the bowl go behind the wall at about 9:55 and 10:20, and the tip of the handle follows around midnight. Every night this happens about four minutes earlier: by mid-August it is two hours sooner.',\n  },\n  {\n    ...summer,\n    figures: ['triangle'],\n    show: ['Vega', 'Deneb', 'Altair'],\n"
+  ]
+ ],
+ "app/src/night/page.js": [
+  [
+   "  nav: 'Night sky',\n  name: 'The night sky',\n  short: 'The sky for any night and hour, over the real skyline of four places.',\n  s: [\n    {\n      k: 'sky_live',\n      t: 'The sky over Yosemite, on any night',\n      b: ['4 places', 'and every hour of the year'],\n      p: 'Choose a place, a date and an hour. Drag the sky to turn around, and tap a star to see how old its light is. “Find” turns you toward something. For use outdoors, press “Red light”: it stays on in the whole handbook until you turn it off.',\n    },\n",
+   "  nav: 'Night sky',\n  name: 'The night sky',\n  short: 'The sky for any night and hour, over the real skyline of five places.',\n  s: [\n    {\n      k: 'sky_live',\n      t: 'The sky over Yosemite, on any night',\n      b: ['5 places', 'and every hour of the year'],\n      p: 'Choose a place, a date and an hour. Drag the sky to turn around, and tap a star to see how old its light is. “Find” turns you toward something. For use outdoors, press “Red light”: it stays on in the whole handbook until you turn it off.',\n    },\n"
+  ],
+  [
+   "      k: 'sky_tour',\n      t: 'What to look for in each season',\n      b: ['17 things', 'that you can find with your own eyes'],\n      p: 'Go through the seasons one step at a time. A ring shows where to look, and the text says how to get there from something easy.',\n    },\n",
+   "      k: 'sky_tour',\n      t: 'What to look for in each season',\n      b: ['18 things', 'that you can find with your own eyes'],\n      p: 'Go through the seasons one step at a time. A ring shows where to look, and the text says how to get there from something easy.',\n    },\n"
+  ]
+ ],
+ "app/src/about.js": [
+  [
+   "      'Stars: places, brightness and distances from the Hipparcos satellite, prepared by the d3-celestial project (Olaf Frohn, BSD license) and the HYG database (David Nash, CC BY-SA 4.0).',\n      'Sun, Moon and planets: worked out in this handbook with published formulas, and compared with a professional star program.',\n      'Skylines: worked out from USGS elevation data (AWS Terrain Tiles) for four places, without trees.',\n    ],\n  ],\n",
+   "      'Stars: places, brightness and distances from the Hipparcos satellite, prepared by the d3-celestial project (Olaf Frohn, BSD license) and the HYG database (David Nash, CC BY-SA 4.0).',\n      'Sun, Moon and planets: worked out in this handbook with published formulas, and compared with a professional star program.',\n      'Skylines: worked out from USGS elevation data (AWS Terrain Tiles) for five places, without trees.',\n    ],\n  ],\n"
+  ]
+ ],
+ "scripts/sky/make_sky.py": [
+  [
+   "\"\"\"Makes data/d_sky.json for the page \"Night sky\": stars, constellation lines, the Milky Way and four real skylines.\n\n    python3 make_sky.py CATALOG_FOLDER TILE_FOLDER OUT.json\n",
+   "\"\"\"Makes data/d_sky.json for the page \"Night sky\": stars, constellation lines, the Milky Way and five real skylines.\n\n    python3 make_sky.py CATALOG_FOLDER TILE_FOLDER OUT.json\n"
+  ],
+  [
+   "# name, latitude, longitude, elevation in feet to show, and what stands on the skyline: words -> place in d_places.json\nSPOTS = {\n    \"valley\": (\"Yosemite Valley\", 37.7436, -119.5962, {\n        \"Half Dome\": \"Half Dome\", \"Glacier Point\": \"Glacier Point\", \"Sentinel Rock\": \"Sentinel Rock\",\n",
+   "# name, latitude, longitude, elevation in feet to show, and what stands on the skyline: words -> place in d_places.json\nSPOTS = {\n    # the field beside Yosemite Valley School: from here the Big Dipper goes behind the wall next to Yosemite Falls\n    \"school\": (\"Valley school ball field\", 37.748367, -119.591487, {\n        \"Yosemite Falls\": \"Upper Yosemite Falls\", \"Yosemite Point\": \"Yosemite Point\", \"Half Dome\": \"Half Dome\",\n        \"Sentinel Rock\": \"Sentinel Rock\", \"Eagle Peak\": \"Eagle Peak\"}),\n    \"valley\": (\"Yosemite Valley\", 37.7436, -119.5962, {\n        \"Half Dome\": \"Half Dome\", \"Glacier Point\": \"Glacier Point\", \"Sentinel Rock\": \"Sentinel Rock\",\n"
+  ],
+  [
+   "        \"Devil Peak\": \"Devil Peak\"}),\n}\n# three layers of land, so that near ground can be drawn darker than far mountains: up to how many meters away\nLAYERS = (2500, 9000, 95000)\n",
+   "        \"Devil Peak\": \"Devil Peak\"}),\n}\n# a waterfall that is seen on the wall from a spot: the place in d_places.json where it lands\nFALLS = {\"school\": \"Upper Yosemite Falls\"}\n# three layers of land, so that near ground can be drawn darker than far mountains: up to how many meters away\nLAYERS = (2500, 9000, 95000)\n"
+  ],
+  [
+   "            start = end\n    return eye - 2, np.maximum(best, -8)\n\n\n",
+   "            start = end\n    return eye - 2, np.maximum(best, -8)\n\n\ndef fall(ground, lat, lon, plat, plon):\n    \"\"\"A fall on the far wall: its direction, the angle of its lip, and the angle below which nearer ground hides it.\"\"\"\n    eye = float(ground.at(np.array([lat]), np.array([lon]), 14)[0]) + 2\n    north = math.radians(plat - lat)\n    east = math.radians(plon - lon) * math.cos(math.radians(lat))\n    az, foot = math.atan2(east, north), 6371000 * math.hypot(north, east)\n    r = np.arange(60, 2500, 9)\n    la = lat + np.degrees(r * math.cos(az) / 6371000)\n    lo = lon + np.degrees(r * math.sin(az) / 6371000 / math.cos(math.radians(lat)))\n    angle = np.degrees(np.arctan2(ground.at(la, lo, 14) - eye - r * r / (2 * EARTH), r))\n    return [round(math.degrees(az) % 360, 2), round(float(angle.max()), 2), round(float(angle[r < foot - 100].max()), 2)]\n\n\n"
+  ],
+  [
+   "\n\ndef main(catalogs, tiles, out):\n    ground = Ground(tiles)\n    places = {p[0]: p for p in json.load(open(os.path.join(os.path.dirname(out) or \".\", \"d_places.json\"), encoding=\"utf8\"))}\n    to_utm = Transformer.from_crs(4326, 32611, always_xy=True)\n    to_degrees = Transformer.from_crs(32611, 4326, always_xy=True)\n    spots = {}\n    for key, (name, lat, lon, marks) in SPOTS.items():\n        height, layers = skyline(ground, lat, lon)\n        whole = layers.max(axis=0)\n        labels = []\n        for words, place in marks.items():\n            _, _, x, y = places[place]\n            plon, plat = to_degrees.transform(x + 242500, y + 4150000)\n            az = math.degrees(math.atan2(math.radians(plon - lon) * math.cos(math.radians(lat)), math.radians(plat - lat))) % 360\n            # the top of the mountain is the highest point of the skyline close to that direction\n            near = [int(round(az / STEP) + k) % len(whole) for k in range(-10, 11)]\n            top = max(near, key=lambda i: whole[i] - abs((i * STEP - az + 180) % 360 - 180) * 0.35)\n            labels.append([words, round(top * STEP, 1), round(float(whole[top]), 1)])\n        spots[key] = {\n            \"name\": name, \"lat\": lat, \"lon\": lon, \"feet\": round(height * 3.28084),\n            \"layers\": [packed(np.round(l * 100), \"<i2\") for l in layers], \"marks\": labels,\n        }\n        print(name, round(height * 3.28084), \"feet; open sky\", round(float(100 * (1 - np.sin(np.radians(np.maximum(whole, 0))).mean())), 1), \"%\")\n        for l in labels:\n            print(\"  \", l)\n    data = {\"stars\": stars(catalogs), \"figures\": figures(catalogs), \"mw\": milky_way(catalogs), \"spots\": spots, \"step\": STEP}\n    with open(out, \"w\", encoding=\"utf8\") as f:\n",
+   "\n\ndef spot(ground, places, key):\n    \"\"\"One viewpoint: its skyline, the names on it and, where there is one, the waterfall on the wall.\"\"\"\n    name, lat, lon, marks = SPOTS[key]\n    to_degrees = Transformer.from_crs(32611, 4326, always_xy=True)\n\n    def where(place):\n        _, _, x, y = places[place]\n        plon, plat = to_degrees.transform(x + 242500, y + 4150000)\n        return plat, plon\n\n    height, layers = skyline(ground, lat, lon)\n    whole = layers.max(axis=0)\n    labels = []\n    for words, place in marks.items():\n        plat, plon = where(place)\n        az = math.degrees(math.atan2(math.radians(plon - lon) * math.cos(math.radians(lat)), math.radians(plat - lat))) % 360\n        # the top of the mountain is the highest point of the skyline close to that direction\n        near = [int(round(az / STEP) + k) % len(whole) for k in range(-10, 11)]\n        top = max(near, key=lambda i: whole[i] - abs((i * STEP - az + 180) % 360 - 180) * 0.35)\n        labels.append([words, round(top * STEP, 1), round(float(whole[top]), 1)])\n    out = {\n        \"name\": name, \"lat\": lat, \"lon\": lon, \"feet\": round(height * 3.28084),\n        \"layers\": [packed(np.round(l * 100), \"<i2\") for l in layers], \"marks\": labels,\n    }\n    if key in FALLS:\n        out[\"falls\"] = fall(ground, lat, lon, *where(FALLS[key]))\n    print(name, round(height * 3.28084), \"feet; open sky\", round(float(100 * (1 - np.sin(np.radians(np.maximum(whole, 0))).mean())), 1), \"%\")\n    for l in labels + ([[\"falls\", *out[\"falls\"]]] if \"falls\" in out else []):\n        print(\"  \", l)\n    return out\n\n\ndef main(catalogs, tiles, out):\n    ground = Ground(tiles)\n    places = {p[0]: p for p in json.load(open(os.path.join(os.path.dirname(out) or \".\", \"d_places.json\"), encoding=\"utf8\"))}\n    spots = {key: spot(ground, places, key) for key in SPOTS}\n    data = {\"stars\": stars(catalogs), \"figures\": figures(catalogs), \"mw\": milky_way(catalogs), \"spots\": spots, \"step\": STEP}\n    with open(out, \"w\", encoding=\"utf8\") as f:\n"
+  ]
+ ]
+}

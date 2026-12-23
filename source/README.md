@@ -1,0 +1,125 @@
+# The Yosemite Handbook: working files for the third version
+
+Result: `../The_Yosemite_Handbook.html`, one file of about 40 MB that needs no internet. Built December 22, 2026.
+Until that evening it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
+
+Two earlier versions and their working files are not in this repository.
+
+What it holds: 70 pages in 8 groups of tabs. 1,067 facts on 56 of these pages, each with a link to its source. 89 visitor questions,
+41 lines that need care and 15 that only sound wrong, 30 "what has changed" lines, a timeline of 86 dates, 23 things to
+carry and show, 15 ready programs and 8 learning paths.
+
+## What the handbook is meant to be
+
+- Facts first. Every page opens with what the subject is, quick numbers and pictures, and then the facts.
+- At the bottom of every page, one colored band with tips for programs and classes. Nothing about teaching above it.
+- For any educator in the park. No organization is named as its maker, and nothing in it belongs to one employer.
+- Tabs across the top. One large picture on each page. Plain, direct words.
+
+## Build the page again
+
+Copy this folder to a local disk first. The project folder is a network drive and too slow for `npm`.
+
+```
+cd app
+npm install
+python3 assemble.py ../The_Yosemite_Handbook.html
+```
+
+Needs Node 18 or newer and Python 3.9 or newer. After `npm install` this step uses no internet.
+
+## Where to change things
+
+| To change | Open |
+|---|---|
+| The name and the line under it | `app/src/name.json` |
+| Facts, quick numbers and program tips | `app/src/facts/`: `land`, `night`, `life`, `key`, `human`, `history`, `parkhistory`, `time`, `craft`, `village`, `firefall` |
+| Sources: one short key for each | `app/src/facts/sources.js` |
+| Words on the tool pages, the front page and the group pages | `app/src/facts/tools.js` |
+| Visitor questions | `app/src/questions.js` |
+| Common mistakes | `app/src/myths.js` |
+| What has changed, things to carry, programs, learning paths | `app/src/teach.js` |
+| Captions of the pictures | `app/src/chapters.js`, `species.js`, `human.js`, `time.js`, and `page.js` in each folder below |
+| Order of the tabs | `app/src/guide.js` |
+| How a subject page is laid out | `app/src/page.js` |
+| About page and credits | `app/src/about.js` |
+| Layout, colors, printing | `app/style.css`, `app/page.css` |
+
+A fact is written `['The fact in one sentence.', 'What stands behind it.', 'source keys']`. The first sentence has to be
+clear without the page around it, because the search and the printed lists show it alone.
+
+The moving pictures have their own folders:
+
+| Folder | Pictures |
+|---|---|
+| `app/src/making/` | The film "How Yosemite formed", and one magma chamber to heat and cool |
+| `app/src/history/` | The timeline, the march of 1851, the borders for five dates, Hetch Hetchy, letters and votes, the picture albums |
+| `app/src/night/` | The night sky for any hour and date, with the real skyline of four places |
+| `app/src/village/` | The Old Village: a map with a year slider, the 1920 map, Main Street, and the hours of sun |
+| `app/src/firefall/` | The evening show, visits by year, and the light on Horsetail Fall |
+| `app/src/counts/` | Falcon pairs, spotted owls after the Rim Fire, a falcon's spring, and songbirds in nets |
+| `app/src/craft/` | How to run a program: its shape, where to stand, asking and waiting |
+
+After a change, run `node scripts/facts_list.mjs facts_and_sources.md` in this folder. It writes all facts with their links to one list.
+
+If facts are added in the middle of a page, their numbers move. The list "Facts I kept" also saves the words of each
+fact and finds it again by them (`app/src/kept.js`), so nothing has to be done.
+
+## Data
+
+`data/d_*.json` is everything the page needs. It is finished, so you only need `scripts/` to make new data. New in this version:
+
+| File | What it holds | Source | Script |
+|---|---|---|---|
+| `d_form` | Three earlier shapes of the Valley: low hills, a river canyon, and the rock floor under today's sand. Drawings, not measurements | worked backward from today's heights; ages from published studies | `scripts/valley` |
+| `d_hist`, `d_thumb` | 83 historic pictures with credits | books and journals printed before 1931 in the Biodiversity Heritage Library (public domain), Smithsonian Open Access (CC0) | `scripts/museum` |
+| `d_border` | Relief map with the borders of 1864, 1890, 1905, 1906 and today | laws of those years, NPS boundary, USGS | `scripts/borders` |
+| `d_us` | Outline of the United States, and the towns that letters about Hetch Hetchy came from | US Census Bureau through the package us-atlas; places typed in by hand | `scripts/letters` |
+| `d_sky` | Stars, constellation lines, the Milky Way and four skylines | Hipparcos catalog, USGS | `scripts/sky` |
+| `d_village` | Old Village and today's village on one map, skylines, the 1920 map | Hall's Guide 1920, OpenStreetMap through Overture, USGS | `scripts/village` |
+| `d_walls`, `d_west` | Two cliffs from the laser scan, and the western horizon of Horsetail Fall | USGS laser scan 2019 | `scripts/firefall` |
+
+The other files came with version 2, which is not in this repository.
+
+`scripts/` is a record of how the data was made. Each file starts with what it reads and what it writes. The paths in the
+older ones (`/root/w/...`) belong to the machine that made the guide and have to be changed before a rerun.
+
+`facts_v3.md` holds the notes from the research: what each source says, our own calculations, and what we left out and why.
+
+## Rules built into the data. Please keep them.
+
+- Owls, hawks, falcons, eagles, Willow Flycatcher and Black Swift are left out of every finder and list.
+- Nothing shows or stores where peregrines nest, or where bighorn, red fox, fisher, frogs, turtles or rare plants live. Pictures of protected animals carry no date and no place.
+- No village or archaeological site is mapped or named by location. The Valley floor from the laser scan stays at 5 m. Only bare cliffs are drawn finer, for the Firefall page.
+- Native history uses published history, park pages and tribal members' own public words. The seven associated tribes are named as they are today. No sacred story is retold. Slurs in old books are never shown or quoted. No tribe has reviewed the guide, and the About page says so.
+- iNaturalist and GBIF show where people looked. They are never used as a trend.
+- Our own calculations say so, and unpublished findings say "preliminary" or "not published".
+- Anything drawn, simulated or invented says so on the picture.
+- Only pictures under CC0, CC BY or in the public domain are used, with credit.
+- Nobody who died in an accident is named, and closed routes are not described as places to go.
+
+## Tests
+
+`tests/` drives the finished page in Chrome with Playwright. Set `G` to the path of the page and `OUT` to a folder for pictures.
+`tests/four.sh TEST …` runs one test in four parts at the same time.
+
+| Test | What it looks for |
+|---|---|
+| `content.py` | Every fact has a source, no link leads nowhere, no text is repeated or left over |
+| `pages.py 390x780 dark shots` | Opens every page and picture: errors, things wider than the screen, letters below 15 pixels, empty tables |
+| `monkey.py` | Presses every control |
+| `tools.py` | Quizzes, lists, search, program builder, saved facts, keyboard |
+| `prints.py` | Everything that prints, and how many pages it takes |
+| `no_3d.py` | A computer without 3D graphics still gets the page and a message |
+| `firefox.py` | Opens every page and picture in Firefox |
+
+Last results, December 22, 2026: 194 pages and pictures at five window sizes, light and dark, 4,676 presses, no errors, no requests to the internet.
+Firefox 162 opens all 194 without errors, but it had no 3D graphics on the test machine, so the relief maps have only been seen in Chrome.
+Safari has not been tried.
+
+## Open points
+
+- Tribal partners have not reviewed the pages on first people. They should, before these are used in training.
+- Findings marked preliminary should be read by a subject specialist before anyone puts them on a sign.
+- "Yosemite Science 2026" is cited by title. A few of its numbers differ from the park's own pages: see `facts_v3.md`.
+- Numbers for 2026 and 2027 (road rules, reservations, falcon counts) have to be checked again each spring.

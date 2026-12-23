@@ -1,0 +1,122 @@
+--- a/app/src/learn.js
++++ b/app/src/learn.js
+@@ -6,6 +6,7 @@
+ import { LIST } from './facts/index.js';
+ import { LS2, TOOLS2 } from './learn2.js';
+ import { LS3, TOOLS3 } from './build.js';
++import { TRIVIA_SCENES, TRIVIA_TOOL } from './trivia.js';
+ import { dayScene, daySide } from './day.js';
+ import { askPage, askPractice, checkPage, checkPractice, factsPage, newsPage, newsPractice } from './lookup.js';
+ import { keptPage } from './kept.js';
+@@ -104,7 +105,7 @@
+   run();
+ }
+ 
+-export const LS = { ...LS2, ...LS3, ...NUMBERS, day: dayScene, papers: papersScene };
++export const LS = { ...LS2, ...LS3, ...TRIVIA_SCENES, ...NUMBERS, day: dayScene, papers: papersScene };
+ 
+ // kind: 'page' has a picture with facts or tables below it, 'wide' uses the whole width,
+ // 'tool' grows as long as it needs beside its panel, 'fixed' keeps the picture in view
+@@ -254,6 +255,7 @@
+   ...TOOLS3.map(t => ({ ...t, kind: 'tool' })),
+   from2('props', { short: 'Twenty-three small demonstrations that fit in a daypack.' }),
+   from2('eye', { short: 'A picture quiz on 260 plants and animals.' }),
++  TRIVIA_TOOL,
+   from2('paths', { short: 'Eight routes through this handbook, for different jobs and seasons.' }),
+ ];
+ export const TOOLS = [...LOOK, ...PROGRAMS].map(t => ({ ...t, what: TOOL[t.id].what, tips: TOOL[t.id].tips }));
+--- a/app/src/quiz.js
++++ b/app/src/quiz.js
+@@ -10,8 +10,9 @@
+   return o;
+ };
+ export function quiz(host, Q, o = {}) {
+-  let i = 0,
+-    got = [];
++  // o.got: how each question went. Pass the same array again to carry on a round that was left half done.
++  let got = o.got || [],
++    i = got.length;
+   const box = H('div', { class: 'qz' }, host);
+   const dots = () => {
+     const d = H(
+--- a/app/src/about.js
++++ b/app/src/about.js
+@@ -188,7 +188,7 @@
+     'Your theme, the facts that you kept, your notes, the pictures you have opened, your scores, your program and your pack are kept in this browser only. Nothing is sent anywhere. On a shared computer, clear them before you leave.',
+   );
+   btn(mem, 'Forget everything', b => {
+-    ['yg-seen', 'yg-ask', 'yg-news', 'yg-prog', 'yg-told', 'yg-know', 'yg-miss', 'yg-pack', 'yg-kept'].forEach(k =>
++    ['yg-seen', 'yg-ask', 'yg-news', 'yg-prog', 'yg-told', 'yg-know', 'yg-miss', 'yg-pack', 'yg-kept', 'yg-trivia'].forEach(k =>
+       A.keep(k, null),
+     );
+     A.seen.clear();
+--- a/app/src/facts/tools.js
++++ b/app/src/facts/tools.js
+@@ -286,7 +286,7 @@
+     },
+   },
+   prog: {
+-    what: 'How to turn facts into a program: what works, the facts you kept, things to carry, a picture quiz, and a builder that gives you a clock and a sheet to print.',
++    what: 'How to turn facts into a program: what works, the facts you kept, things to carry, two quizzes, and a builder that gives you a clock and a sheet to print.',
+     top: [
+       'craft|Researchers sat in',
+       'craft|The best programs came',
+@@ -428,6 +428,16 @@
+       ],
+     },
+   },
++  trivia: {
++    what: 'How well do you know Yosemite? Ten questions at a time, each answered with the fact and its source. The ones you miss come back.',
++    tips: {
++      tricks: [
++        'Open a talk with one question and ask for a show of hands before you give the answer.',
++        'A wrong guess is a good start. Ask what made them think so, then tell the fact.',
++        'Tap Keep on an answer that surprised you. It goes to Kept facts for your next program.',
++      ],
++    },
++  },
+   eye: {
+     what: 'A picture quiz with 260 plants and animals of Yosemite. The ones you miss come back.',
+     tips: {
+--- a/app/style.css
++++ b/app/style.css
+@@ -2158,6 +2158,28 @@
+   font-style: italic;
+   color: var(--mut);
+ }
++.qz-r .fact {
++  margin: 4px 0 12px;
++}
++.qz-r .fact h3 {
++  font-size: 18.5px;
++  margin: 0 0 2px;
++}
++.qz-r .fact p {
++  font-size: 17px;
++  margin: 0 0 4px;
++}
++.qz-r .fact .fsrc {
++  font-size: 15px;
++}
++.tv-miss {
++  border-top: 1px solid var(--line);
++  padding-top: 10px;
++  font-size: 18.5px;
++}
++.tv-miss p {
++  margin: 0;
++}
+ .duo .t .sci {
+   margin-bottom: 8px;
+ }
+--- a/tests/tools.py
++++ b/tests/tools.py
+@@ -82,7 +82,7 @@
+       await nap(60);
+       return [n, end.slice(0, 90), !!document.querySelector('.qz-o')];
+     }}"""
+-    for address, before in [("names.2", ""), ("muir.4", ""), ("minds.1", ""), ("check", "button.main")]:
++    for address, before in [("names.2", ""), ("muir.4", ""), ("minds.1", ""), ("check", "button.main"), ("trivia", "")]:
+         await go(page, address)
+         if before:
+             await page.evaluate("[...document.querySelectorAll('.quizp button')][0].click()")

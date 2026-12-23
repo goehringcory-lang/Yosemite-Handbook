@@ -1,0 +1,11 @@
+{
+  "name": "yosemite-handbook",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The code of The Yosemite Handbook. Build it with assemble.py.",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.160.0"
+  }
+}
