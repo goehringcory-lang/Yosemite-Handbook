@@ -1,8 +1,18 @@
 # Trees page (Living park, before: Forest)
 
 Turns the Forest page into the Trees page: the trees of Yosemite and the elevation zones they stand in. Nothing about
-fire is left on it. Built and tested on the working files as saved on 2026-12-23 at 10:14 UTC (88 pages).
-`preview.jpg` shows the five pictures.
+fire is left on it. `preview.jpg` shows the pictures.
+
+It has been in the handbook since 2026-12-23, 10:40 UTC. **Second delivery, 11:10 UTC:** built and tested on the
+working files of 10:40 UTC. Run apply.py once more to get it. New in it:
+
+- Behind the climb now stands the real view from nine places on the way up (El Portal, Yosemite Valley, Tunnel View,
+  Wawona Point, Glacier Point, Tenaya Lake, Tuolumne Meadows, Tioga Pass, Donohue Peak), with the names of the
+  mountains. It is computed from USGS elevation data. Before, the hills were invented.
+- The strip with the heights names 22 places instead of seven.
+- The handle of the colored ribbon rides on its edges and no longer covers the name of a zone (climb and leaf key).
+- Files: `trees/backdrop.js`, `climb.js`, `zones.js`, the forest entry in chapters.js, the block in page.css,
+  `data/d_trees.json` (743 KB, before 548 KB), `scripts/trees/`, one line each in about.js and README.md.
 
 ## To add it
 
@@ -23,8 +33,9 @@ species.js, about.js, history/albums.js, page_names.mjs and README.md.
 
 ## What it holds
 
-- Five pictures: a climb past the trees drawn to scale beside a ranger, every tree's range side by side, two sides of
-  one mountain, a 3D map of which tree leads where, and a key (leaf and elevation give the likely tree).
+- Five pictures: a climb past the trees drawn to scale beside a ranger with the real mountains behind, every tree's
+  range side by side, two sides of one mountain, a 3D map of which tree leads where, and a key (leaf and elevation give
+  the likely tree).
 - 46 facts, a four paragraph introduction, 2 visitor questions, 2 corrections, and tips.
 - 27 tree cards, each with a drawing of the tree, its leaf and its cone or fruit, and its elevation as a strip through
   the five zones.
@@ -34,9 +45,7 @@ species.js, about.js, history/albums.js, page_names.mjs and README.md.
 - The page keeps its address, `forest`, so old links, saved facts and saved notes still work. Only its name changes.
 - `moved.js` sends saved facts to their new numbers. Three old ones are about fire. They drop out here, and the Fire
   page has them.
-- The old scenes `stand` and `trees` in stages.js and `data/d_forest.json` (186 KB) are not used any more. They can go.
-- The counts in README.md and on the About page need new numbers. After adding it to the version above: 2,267 facts,
-  271 trivia questions that use a fact, still 88 pages.
+- The second delivery changes no fact, so the counts stay: 2,267 facts, 88 pages.
 
 ## Where pages did not agree
 
@@ -56,15 +65,20 @@ species.js, about.js, history/albums.js, page_names.mjs and README.md.
 - The park's vegetation map of 1997 (NPS DataStore 1047770). Its makers found it right in 75 to 80 of 100 places.
 - The ranges, the acres and the difference between sunny and shady slopes (about 500 feet) are our own counts. They are
   not published, and the page says so.
-- The three steps in `data_scripts/` make `d_trees.json` again, exactly. Step 3 explains every key in it, and the codes
-  of the map. The few places of single-leaf pinyon are left out of the map on purpose.
+- The mountains behind the climb: the elevation grid of the USGS 3D Elevation Program (1/3 arc-second, tile n38w120, public
+  domain). The heights that came out agree with the known ones to about 25 feet (Half Dome 8,834, El Capitan 7,570).
+  Forest is laid over the bare ground wherever the 1997 map shows it. Snow and buildings are not drawn.
+- The four steps in `data_scripts/` make `d_trees.json` again. Step 3 explains every key in it and the codes of the map,
+  step 4 explains the views. The few places of single-leaf pinyon are left out of the map on purpose.
 - Every tree, leaf and cone is drawn by code in `app/src/trees/`. No photo was added.
 
-## Checks run on the finished file
+## Checks run on the finished file (second delivery)
 
 - `content.py`: no bad links, no fact without a source. `trivia_snapshots.mjs`: 0 problems.
-- `pages.py` at 390 x 780 (dark) and 1366 x 768 (light): 237 pages and pictures each, 0 errors.
-- `monkey.py`: 6,492 button presses, 0 errors. `no_3d.py`: 0 errors. `tools.py`: 0 troubles.
-- `prints.py`: 0 errors. It says only that the printed facts of the Fire page take 6 pages, which is not from here.
-- The five pictures looked at by eye from 390 x 780 to 1920 x 1080, light and dark, and in the full picture view.
+- `pages.py` at 390 x 780 (dark) and 1366 x 768 (light): 238 pages and pictures each, 0 errors.
+- `no_3d.py`: 0 errors. `tools.py`: 0 troubles. `prints.py`: 0 errors; it says only that the printed facts of the Fire
+  page take 6 pages, which is not from here.
+- Every button, slider and list on this page, at two sizes: 0 errors. `monkey.py` over the whole handbook was run on the
+  first delivery only (6,492 presses, 0 errors).
+- The climb looked at by eye at ten heights, from 390 x 780 to 1920 x 1080, light and dark, and in the full picture view.
 - Not run: Firefox, Safari.

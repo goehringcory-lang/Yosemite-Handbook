@@ -297,6 +297,14 @@ edit(
     "'Trees and their elevations:",
     optional=True,
 )
+edit(
+    SRC / "about.js",
+    "The ranges are our own count.',\n",
+    "The ranges are our own count.',\n"
+    "      'The mountains behind the climb on the Trees page: worked out from the elevation grid of the USGS 3D Elevation Program and colored by the vegetation map of 1997.',\n",
+    "'The mountains behind the climb",
+    optional=True,
+)
 readme = ROOT / "README.md"
 edit(
     readme,
@@ -309,8 +317,15 @@ edit(
 edit(
     readme,
     "| Fish and frogs map | ",
-    "| Trees page | `app/src/trees/`, `app/src/facts/trees.js`, `data/d_trees.json`, made by `scripts/trees/` in three steps |\n| Fish and frogs map | ",
+    "| Trees page | `app/src/trees/`, `app/src/facts/trees.js`, `data/d_trees.json`, made by `scripts/trees/` in four steps |\n| Fish and frogs map | ",
     "| Trees page | ",
+    optional=True,
+)
+edit(
+    readme,
+    "made by `scripts/trees/` in three steps",
+    "made by `scripts/trees/` in four steps",
+    "made by `scripts/trees/` in four steps",
     optional=True,
 )
 

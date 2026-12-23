@@ -506,7 +506,7 @@ export const CH = [
         k: 'trees_climb',
         t: 'Climb from the oaks to the last trees',
         b: ['29 kinds', 'of trees between 1,500 and 12,500 feet'],
-        p: 'Pull the mountain past the ranger and watch the trees change. The trees are drawn to scale, and which ones stand where follows what field crews counted. Tap a tree to meet it.',
+        p: 'Pull the mountain past the ranger and watch the trees change. The trees are drawn to scale, and which ones stand where follows what field crews counted. Behind them stand the mountains you would see from each place, worked out from elevation data. Tap a tree to meet it.',
       },
       {
         k: 'trees_range',
@@ -539,7 +539,7 @@ export const CH = [
       ask: 'Look at the tree beside you, then look uphill. What would stop this kind of tree from growing up there? And what would stop it further down?',
       door: 'Cold, snow and water drew these bands, and all three are changing. Which of these trees would you expect to meet here in a hundred years?',
     },
-    know: 'From 1988 to 1993, and again in 1998 and 1999, field crews wrote down the trees on hundreds of plots in and around the park. A vegetation map drawn from air photographs of 1997 shows which tree leads in each patch of forest. We worked out the elevations from both, and compared them with published studies of Yosemite’s forests and with the park’s own books on trees.',
+    know: 'From 1988 to 1993, and again in 1998 and 1999, field crews wrote down the trees on hundreds of plots in and around the park. A vegetation map drawn from air photographs of 1997 shows which tree leads in each patch of forest. We worked out the elevations from both, and compared them with published studies of Yosemite’s forests and with the park’s own books on trees. The views behind the climb are worked out from the elevation grid of the U.S. Geological Survey, with a height for every 33 feet of ground.',
     sure: [
       ['Strong', 'The order of the trees from the bottom to the top. Field plots, the park’s map and studies from 1989, 2010 and 2020 agree on it.'],
       ['Strong', 'A forest of the same kind stands higher on sunny slopes. The figure of 500 feet is our own average for 13 trees, and it is not published.'],
@@ -571,6 +571,7 @@ export const CH = [
         'https://www.sciencebase.gov/catalog/item/6941c550d4be0266e9e22fa7',
       ],
       ['Data: SIEN sugar pine inventory 2023', 'https://irma.nps.gov/'],
+      ['Data: USGS 3D Elevation Program', 'https://www.usgs.gov/3d-elevation-program'],
     ],
   },
 

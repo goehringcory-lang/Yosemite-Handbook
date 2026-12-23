@@ -259,7 +259,7 @@ function thing(x, t, a, b, z) {
 export function climb() {
   const { A } = env,
     W0 = build(),
-    behind = new Backdrop(),
+    behind = new Backdrop(() => closing || parts.g.redraw()),
     parts = {};
   let e = OPENING, // the height of the ranger
     goal = null, // where a tap on the ribbon sends them
@@ -327,7 +327,7 @@ export function climb() {
     while (waiting.length && performance.now() < end) sprite(...waiting.shift());
     if (waiting.length) setTimeout(warm, playing ? 60 : 24);
     else {
-      parts.over = null;
+      parts.over = parts.size = null;
       parts.g.redraw();
     }
   };
@@ -370,6 +370,10 @@ export function climb() {
   }
   function draw(x, W, Hh) {
     if (!W || !Hh) return;
+    if (parts.size !== W + 'x' + Hh) {
+      parts.size = W + 'x' + Hh;
+      measure();
+    }
     move(performance.now());
     const q = clamp(Hh / 545, 0.55, 1.7),
       slope = Math.min(SLOPE, 96 / W),
@@ -383,7 +387,8 @@ export function climb() {
       air = between(HAZE, e),
       dpr = x.getTransform().a,
       kindAt = (t, v = t.v) => (drawn(t.kind, v) ? v : 0);
-    behind.draw(x, W, Hh, e, base, air);
+    const chart = panel(W);
+    behind.draw(x, W, Hh, e, base, air, W < 760 ? Math.max(parts.under, chart.top + chart.high) : 0);
 
     // the far hillside moves at half the speed
     const half = 0.5,
@@ -459,9 +464,10 @@ export function climb() {
     x.ellipse(cx + tall * 0.1, foot, tall * 0.3 + 2, 2 + tall * 0.04, 0, 0, 7);
     x.fill();
     ranger(x, cx, foot, tall, steps, way);
-    labels(x, W, Hh, foot, tall);
+    labels(x, W, Hh, foot, tall, chart);
+    mountains(x, W, chart);
     scale(x, W, Hh, ruler);
-    acres(x, W, Hh);
+    acres(x, chart);
   }
 
   // names over the trees
@@ -492,13 +498,13 @@ export function climb() {
     }
     return parts.over.boxes;
   }
-  function labels(x, W, Hh, foot, tall) {
+  function labels(x, W, Hh, foot, tall, chart) {
     const top = W < 700 ? parts.under + 90 : 104,
-      taken = [...covered(W, Hh)],
+      taken = [...covered(W, Hh), seenFrom(x, chart)],
       free = b => taken.every(t => b[2] < t[0] || b[0] > t[2] || b[3] < t[1] || b[1] > t[3]),
       named = new Set();
     x.font = "600 16px 'Source Sans 3',sans-serif";
-    if (tall < 34) taken.push([W / 2 - 62, foot - tall - 34, W / 2 + 62, foot]);
+    taken.push(tall < 34 ? [W / 2 - 62, foot - tall - 34, W / 2 + 62, foot] : [W / 2 - tall * 0.3, foot - tall, W / 2 + tall * 0.3, foot]);
     // the ten-acre panel stays clear
     if (W >= 700) taken.push([W - 352, 0, W, 124]);
     // the picked tree first, then the trees in front, and those near the ranger before the others
@@ -514,9 +520,9 @@ export function climb() {
         a = clamp(h[5], w + 4, W - w - 4);
       if (Math.abs(a - h[5]) > 46) continue;
       const b = Math.max(h[6] - 15, top);
-      for (const y of [b, b + 27, b + 54, b + 81]) {
+      for (const y of [b, b + 27, b + 54, b + 81, b - 27, b - 54]) {
         const box = [a - w, y - 14, a + w, y + 14];
-        if (!free(box) || y > h[3] - 20) continue;
+        if (!free(box) || y > h[3] - 20 || y < top) continue;
         if (y < h[6] - 4) {
           x.strokeStyle = 'rgba(14,24,24,.6)';
           x.lineWidth = 1.4;
@@ -531,6 +537,7 @@ export function climb() {
         break;
       }
     }
+    parts.taken = taken;
     if (tall < 34) {
       x.strokeStyle = '#fff';
       x.lineWidth = 1.6;
@@ -539,6 +546,55 @@ export function climb() {
       x.lineTo(W / 2, foot - tall - 12);
       x.stroke();
       pill(x, '6-foot ranger', W / 2, foot - tall - 22);
+    }
+  }
+  // white words on the view itself
+  function onView(x, words, a, b, clear, align) {
+    x.globalAlpha = clear;
+    x.font = "600 15px 'Source Sans 3',sans-serif";
+    x.textAlign = align;
+    x.textBaseline = 'middle';
+    x.shadowColor = '#12303f';
+    x.shadowBlur = 5 * x.getTransform().a;
+    x.fillStyle = '#fff';
+    for (let i = 0; i < 3; i++) x.fillText(words, a, b);
+    x.shadowBlur = 0;
+    x.globalAlpha = 1;
+  }
+  // which place this view is seen from. Gives back the room that the words take.
+  function seenFrom(x, chart) {
+    const a = chart.small ? 14 : 22,
+      b = (chart.small ? chart.top + chart.high : parts.under) + 12;
+    behind.from.forEach(([name, clear]) => onView(x, 'View from ' + name, a, b, clear, 'left'));
+    return [0, b - 12, 210, b + 12];
+  }
+  // the names of the mountains. They fade where a tree or another name comes near.
+  function mountains(x, W, chart) {
+    const texts = [
+        [0, 0, parts.beside, parts.under],
+        [chart.left - 4, 0, chart.left + chart.wide + 4, chart.top + chart.high + 4],
+      ],
+      // a crown may touch a name, but not stand in the middle of it
+      others = [...hits.map(q => [q[5] - (q[2] - q[0]) / 4, q[1], q[5] + (q[2] - q[0]) / 4, q[3]]), ...parts.taken],
+      apart = (p, q) => Math.max(q[0] - p[2], p[0] - q[2], q[1] - p[3], p[1] - q[3]);
+    x.font = "600 15px 'Source Sans 3',sans-serif";
+    for (const [name, a, b, clear] of behind.peaks) {
+      const w = x.measureText(name).width + 6;
+      let box = [a - w / 2, b - 27, a + w / 2, b + 2];
+      // beside the top where the headline is in the way
+      const beside = texts.some(t => apart(box, t) < 0),
+        c = Math.max(b - 5, parts.under + 8);
+      if (beside) box = [a + 6, c - 10, a + 12 + w, c + 10];
+      const room = Math.min(box[0], W - box[2], box[1], ...others.map(q => apart(box, q)));
+      if (room <= 0 || c > b + 12 || (beside && texts.some(t => apart(box, t) < -4))) continue;
+      const near = clear * clamp(room / 8, 0, 1);
+      if (beside) onView(x, name, a + 12, c, near, 'left');
+      else {
+        onView(x, name, a, b - 17, near, 'center');
+        x.globalAlpha = near;
+        x.fillRect(a - 0.75, b - 8, 1.5, 7);
+        x.globalAlpha = 1;
+      }
     }
   }
   // the band with the heights, like a measuring tape under the ranger's boots
@@ -573,22 +629,17 @@ export function climb() {
     }
     x.stroke();
     x.font = "650 15.5px 'National Park','Source Sans 3',sans-serif";
-    let edge = -1e9;
+    x.textAlign = 'left';
+    x.fillStyle = '#ffd27a';
     for (const [name, v] of PLACES) {
-      const a = W / 2 + v - e,
-        w = x.measureText(name).width / 2 + 12;
-      if (a < -w || a > W + w) continue;
-      const c = Math.max(a, edge + w + 6);
-      edge = c + w;
-      x.fillStyle = '#ffd27a';
+      const a = W / 2 + v - e;
+      if (a < -180 || a > W + 6) continue;
       x.beginPath();
       x.moveTo(a, y + 32);
       x.lineTo(a - 5, y + 39);
       x.lineTo(a + 5, y + 39);
       x.fill();
-      x.textAlign = 'left';
       x.fillText(name, a + 9, y + 44);
-      x.textAlign = 'center';
     }
     x.fillStyle = '#fff';
     x.beginPath();
@@ -598,17 +649,18 @@ export function climb() {
     x.fill();
   }
   // what leads on ten average acres at this height
-  function acres(x, W, Hh) {
+  function panel(W) {
+    const small = W < 620,
+      wide = small ? W - 16 : 340;
+    return { small, wide, left: small ? 8 : W - wide - 10, top: small ? parts.under : 10, high: small ? 70 : 104 };
+  }
+  function acres(x, { small, wide: w, left, top, high }) {
     const rows = tenAcres(e),
-      small = W < 620,
-      w = small ? W - 16 : 340,
-      left = small ? 8 : W - w - 10,
-      top = small ? parts.under : 10,
       tall = 38,
       step = (w - 22) / 10;
     x.fillStyle = 'rgba(14,24,24,.76)';
     x.beginPath();
-    x.roundRect(left, top, w, small ? 70 : 104, 10);
+    x.roundRect(left, top, w, high, 10);
     x.fill();
     x.textAlign = 'left';
     x.textBaseline = 'alphabetic';
@@ -707,7 +759,7 @@ export function climb() {
         return [feet(d.b[0] + i * d.b[1]), ...v, Math.max(0, Math.round((100 - v.reduce((a, b) => a + b, 0)) * 10) / 10)];
       }),
     );
-    A.note('Drawn. Which trees stand where follows 711 field plots (1988 to 1999) and the park’s 1997 map.');
+    A.note('Drawn from 711 field plots (1988 to 1999), the park’s 1997 map and, for the mountains, USGS elevations.');
   }
   function text() {
     const z = zoneAt(e),
@@ -718,11 +770,16 @@ export function climb() {
       `${feet(high)} feet`,
       z.name + (cooler > 1 ? `, about ${cooler}°F cooler than El Portal` : ', about as warm as El Portal'),
     );
-    const head = document.querySelector('#read');
-    parts.under = head.offsetTop + head.offsetHeight + 6;
+    measure();
     if (shown !== z.id)
       [...parts.words.children].forEach(q => q.classList.toggle('on', q.dataset.c === z.id));
     shown = z.id;
+  }
+  // how far down and across the headline reaches
+  function measure() {
+    const head = document.querySelector('#read');
+    parts.under = head.offsetTop + head.offsetHeight + 6;
+    parts.beside = head.offsetLeft + head.offsetWidth + 6;
   }
 }
 // the color of the air, in steps, because every step keeps its own copies of the trees

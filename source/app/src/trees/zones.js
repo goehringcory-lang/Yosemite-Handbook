@@ -55,15 +55,30 @@ export const ZONES = [
 ];
 export const zoneAt = e => ZONES.find(z => e < z.to) || ZONES.at(-1);
 
-// places to pass on the way up
+// places to pass on the way up (heights: USGS)
 export const PLACES = [
-  ['El Portal', 2000],
+  ['El Portal', 1920],
+  ['Hetch Hetchy', 3800],
   ['Yosemite Valley', 4000],
+  ['Tunnel View', 4400],
+  ['Hodgdon Meadow', 4760],
+  ['Merced Grove', 5500],
   ['Mariposa Grove', 5900],
+  ['Crane Flat', 6140],
+  ['Wawona Point', 6810],
   ['Glacier Point', 7214],
+  ['White Wolf', 7880],
   ['Tenaya Lake', 8150],
-  ['Tuolumne Meadows', 8575],
+  ['Tuolumne Meadows', 8600],
+  ['Top of Half Dome', 8840],
+  ['May Lake', 9320],
+  ['Cathedral Pass', 9710],
   ['Tioga Pass', 9945],
+  ['Gaylor Lakes', 10340],
+  ['Mono Pass', 10610],
+  ['Donohue Pass', 11070],
+  ['Vogelsang Peak', 11500],
+  ['Donohue Peak', 12010],
 ];
 
 // ---------- the numbers

@@ -23,6 +23,7 @@ What d_trees.json holds
           1 to 29 leading tree, its place in order (from 1); 40 water, 41 rock and snow, 42 meadow and grass,
           43 brush and willows, 44 young conifers, 45 buildings and roads, 0 outside the park.
           The few places of the single-leaf pinyon are left out on purpose.
+Step 4 then adds views, the scenery behind the climb. Run it again whenever this step has been run.
 """
 
 import base64

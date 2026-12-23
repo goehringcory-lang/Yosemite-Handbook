@@ -49,6 +49,7 @@ const DATA = [
       'Fire: National Park Service fire history for Yosemite and CAL FIRE maps.',
       'Forest plots: USGS Sierra Nevada Forest Dynamics Plot Network.',
       'Trees and their elevations: National Park Service vegetation plots of 1988 to 1993 and of 1998 and 1999, and the vegetation map drawn from air photographs of 1997. The ranges are our own count.',
+      'The mountains behind the climb on the Trees page: worked out from the elevation grid of the USGS 3D Elevation Program and colored by the vegetation map of 1997.',
       'Meadows: National Park Service vegetation map, 1997.',
     ],
   ],
