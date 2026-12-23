@@ -1,6 +1,6 @@
 # Every fact in The Yosemite Handbook, with its sources
 
-1,981 facts on 62 pages. This list is made by `scripts/facts_list.mjs`.
+1,982 facts on 62 pages. This list is made by `scripts/facts_list.mjs`.
 A source that says “our count” or “our calculation” is this project’s own arithmetic on public data. It has not been published.
 
 ## How Yosemite formed
@@ -346,12 +346,12 @@ About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pine
 ### The trees
 
 - **The largest known pine in the world grows in Yosemite.** It is a sugar pine 236 feet tall and 8.7 feet thick, measured in August 2024. No other pine is known to hold as much wood. ([Sugar Pine Foundation: largest sugar pine](https://sugarpinefoundation.org/blog/worlds-largest-sugar-pine-discovered-in-yosemite))
-- **You can sort the pines by counting needles.** Five in a bundle: sugar pine, western white pine or whitebark. Three: ponderosa, Jeffrey or gray pine. Two: lodgepole. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **You can sort most pines by counting needles.** Five in a bundle: sugar pine, western white pine or whitebark. Three: ponderosa, Jeffrey, gray or knobcone pine. Two: lodgepole. The single-leaf pinyon has one. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **Jeffrey pine smells sweet.** Put your nose in a crack of the bark. Some people say vanilla and some say pineapple. Its cones do not prick your hand the way ponderosa cones do. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **Some trees here live more than 1,000 years.** Giant sequoia, western juniper, whitebark pine and Douglas-fir all can. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
 - **A big tree is not always an old one.** Large sequoias are often large because they grew fast. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
 - **The sugar pine has the longest cones of any conifer.** Most are about a foot long. The longest on record was almost two feet. ([USGS: Incense-cedar and sugar pine](https://www.usgs.gov/news/12-days-conifers-tale-two-conifers-incense-cedar-and-sugar-pine))
-- **Pine needles grow in bundles. Fir needles grow one by one.** Ask that first about any tree with needles. ([USGS: Red firs](https://usgs.gov/news/12-days-conifers-red-firs-forest))
+- **Most pine needles grow in bundles. Fir needles grow one by one.** Ask that first about any tree with needles. The one pine with single needles is the single-leaf pinyon. ([USGS: Red firs](https://usgs.gov/news/12-days-conifers-red-firs-forest))
 - **The best wood of the incense-cedar goes into pencils.** It is soft, straight and easy to sharpen. The tree belongs to the cypress family and is no true cedar. ([US Forest Service: Incense-cedar](https://research.fs.usda.gov/silvics/incense-cedar); [USGS: Incense-cedar and sugar pine](https://www.usgs.gov/news/12-days-conifers-tale-two-conifers-incense-cedar-and-sugar-pine))
 - **Most lodgepole pines here open their cones without a fire.** In the Rocky Mountains many of them stay shut until one comes. ([USGS: Lodgepole pines and mountain meadows](https://www.usgs.gov/news/12-days-conifers-lodgepole-pines-and-mountain-meadows))
 - **Jeffrey pine helped to set the zero on the gasoline scale.** Its resin gives heptane, a liquid that makes an engine knock. In 1930 pure heptane became 0 on the octane scale, and early batches were made from this tree. ([National Bureau of Standards 1952: Heptane and the octane scale](https://nvlpubs.nist.gov/nistpubs/jres/048/1/V48.N01.A09.pdf); [Adams and Wright 2012: Oils of Jeffrey pine](https://www.fs.usda.gov/psw/publications/wright/psw_2012_wright001_adams.pdf))
@@ -557,7 +557,7 @@ If you climb from the foothills to the summits, you walk through five belts of p
 
 - **Spring climbs the mountain.** Poppies and redbud open in the Merced canyon in March. Dogwood and western azalea open in the Valley in May. Shooting stars reach Tuolumne Meadows in late June. ([NPS: Wildflower viewing](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm))
 - **The highest flowers wait until July, and blue gentians close the year in late August.** ([NPS: Wildflower viewing](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm))
-- **An orchid new to science was found here in 2003.** The Yosemite bog-orchid grows in wet meadows. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **The Yosemite bog-orchid was named a new species in 2007.** It was first collected in 1923 and found again in 1993. It grows in wet meadows. ([NPS news release: new orchid species, 2007](https://www.nps.gov/yose/learn/news/yborchid.htm); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
 - **More than 160 kinds of plants here are rare.** We leave their places out of this handbook. ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
 
 ### Meadows
@@ -578,7 +578,7 @@ If you climb from the foothills to the summits, you walk through five belts of p
 ### Small and easy to miss
 
 - **The black stripes on the cliffs are alive.** They are lichens. They grow where water runs down the rock for part of the year. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
-- **The park probably has more than 500 kinds of lichen.** Fewer than 100 were known until experts, and climbers on the high walls, began to collect them in 2008. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
+- **The park probably has more than 500 kinds of lichen.** Fewer than 100 were known until experts, and climbers on the high walls, began to collect them in 2007. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
 - **Lichens show what is in the air.** Kinds that like extra nitrogen are becoming more common along the Merced River. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
 - **Some of the worst weeds are pretty.** Himalayan blackberry, oxeye daisy, bull thistle and velvet grass all push out plants that belong here. ([NPS: Invasive species](https://www.nps.gov/yose/learn/nature/invasive-species.htm); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
 
@@ -1111,7 +1111,7 @@ People have recorded 262 kinds of birds in Yosemite. About 165 of them live here
 
 - **262 kinds have been recorded, and about 165 are regular.** 53 of them have been seen fewer than four times. A white-faced ibis turned up in the Valley in April 2011, and a Scott’s oriole in May. ([NPS: Birds](https://www.nps.gov/yose/learn/nature/birds.htm))
 - **The blue bird with the pointed head is a Steller’s jay.** The Blue Jay is a different bird, from the East. This one can copy other birds, squirrels, cats, dogs and machines. ([Cornell Lab: Steller’s Jay](https://www.allaboutbirds.org/guide/Stellers_Jay/overview))
-- **A century ago the raven was almost unknown here.** Scientists worked in this country from 1914 to 1920 and saw one. In recent counts ravens were at 44 of 75 places. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [Sierra Nevada Network bird counts, our count](https://irma.nps.gov/))
+- **A century ago the raven was almost unknown here.** Scientists worked in this country from 1914 to 1920 and saw one. In recent counts ravens were at 44 of 75 places. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm); [Sierra Nevada Network bird counts, our count](https://irma.nps.gov/))
 - **Willow flycatchers no longer nest in the park.** California lists the bird as endangered. ([NPS: Birds](https://www.nps.gov/yose/learn/nature/birds.htm); [NPS: Natural resource statistics](https://www.nps.gov/yose/learn/nature/natural-resource-statistics.htm))
 - **More peregrine falcons nest here, for the space, than anywhere else in the Sierra Nevada.** ([NPS: Special status birds](https://www.nps.gov/yose/learn/nature/ss-bird-species.htm))
 
@@ -1566,7 +1566,7 @@ About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Sci
 
 ### A century of change
 
-- **From 1914 to 1920 Joseph Grinnell’s team recorded the animals from the foothills to the crest.** They kept careful notes so that somebody could come back and compare. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **From 1914 to 1920 Joseph Grinnell’s team recorded the animals from the foothills to the crest.** They kept careful notes so that somebody could come back and compare. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Scientists went back about 90 years later.** Of 30 small mammals, ten had lost ground, six had gained and fourteen had hardly moved. ([Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428))
 - **The alpine chipmunk had moved up the most from below.** It used to live as low as about 7,800 feet. Now it starts at about 9,800. ([Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428); [NPS: Climate change and ecosystems](https://www.nps.gov/yose/learn/nature/ccecosystems.htm))
 - **The montane shrew went the other way.** It has moved down, into Yosemite Valley. ([Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428))
@@ -1576,30 +1576,30 @@ About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Sci
 
 - **Yosemite’s black bears used developed areas more, and were more active by day, when the park closed for three months in 2020.** Researchers followed 30 bears with GPS collars from 2014 to 2022. ([Green and others 2026, Journal of Wildlife Management](https://doi.org/10.1002/jwmg.70229))
 - **In ordinary years, black bears near developed areas range more widely and are more active at night.** The same GPS study found this. ([Green and others 2026, Journal of Wildlife Management](https://doi.org/10.1002/jwmg.70229))
-- **In 1915 to 1920, black bears here seldom went above 9,000 feet or below 2,000.** That is what Joseph Grinnell’s team recorded on the west side of the Sierra Nevada. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **In 1915 to 1920, black bears here seldom went above 9,000 feet or below 2,000.** That is what Joseph Grinnell’s team recorded on the west side of the Sierra Nevada. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Mule deer
 
-- **Yosemite’s mule deer move down the mountain when snow comes.** In 1915 to 1920 they summered mostly from 3,500 to 8,500 feet and wintered mostly below 5,500. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **A mule deer cannot feed where the brush stands in snow more than about a foot and a half deep.** Grinnell’s team found that brush and snow depth decided where deer could live. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Yosemite’s mule deer move down the mountain when snow comes.** In 1915 to 1920 they summered mostly from 3,500 to 8,500 feet and wintered mostly below 5,500. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **A mule deer cannot feed where the brush stands in snow more than about a foot and a half deep.** Grinnell’s team found that brush and snow depth decided where deer could live. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Mountain lion
 
-- **Mountain lions follow Yosemite’s deer up and down the mountain with the seasons.** Grinnell’s team wrote that the lion’s range surely shifts with the deer. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Mountain lions follow Yosemite’s deer up and down the mountain with the seasons.** Grinnell’s team wrote that the lion’s range surely shifts with the deer. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Young black oaks have been scarce near the Yosemite Valley visitor center, perhaps because mountain lions stay away from crowds.** A 2008 study found about 2 oaks per hectare grown since 1920 within 2.5 miles, and 20 farther out. The lion explanation is a hypothesis. ([Ripple & Beschta 2008, Biological Conservation](https://trophiccascades.forestry.oregonstate.edu/sites/default/files/Ripple%20and%20Beschta%20Yosemite%202008.pdf))
 
 ### Bobcat
 
-- **A bobcat has a very short tail with a black tip, and black tufts on its ears.** Its belly and the insides of its legs are spotted or barred. ([NPS: Bobcat (park blog, 2012)](https://www.nps.gov/yose/blogs/bobcat.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **A bobcat’s coat is reddish brown in summer and gray in winter.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **Bobcats are often out in daylight.** Grinnell’s team wrote that visitors were likely to catch sight of one. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A bobcat has a very short tail with a black tip, and black tufts on its ears.** Its belly and the insides of its legs are spotted or barred. ([NPS: Bobcat (park blog, 2012)](https://www.nps.gov/yose/blogs/bobcat.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **A bobcat’s coat is reddish brown in summer and gray in winter.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Bobcats are often out in daylight.** Grinnell’s team wrote that visitors were likely to catch sight of one. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Bobcats eat mostly rabbits and rodents, such as ground squirrels, woodrats and pocket gophers.** ([NPS: Bobcat (park blog, 2012)](https://www.nps.gov/yose/blogs/bobcat.htm))
 
 ### Coyote
 
 - **A running coyote holds its tail down.** A wolf holds its tail straight out, and a dog holds it up. ([NPS: Coyote](https://www.nps.gov/articles/000/coyote-info.htm))
 - **A coyote weighs about 25 to 35 pounds and eats mostly rabbits and rodents.** It also takes fish, frogs, insects, snakes, deer and fruit. ([NPS: Coyote](https://www.nps.gov/articles/000/coyote-info.htm))
-- **Yosemite’s rangers and trappers once called the big gray mountain coyote a “gray wolf”.** Grinnell’s team wrote that it was certainly a coyote. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Yosemite’s rangers and trappers once called the big gray mountain coyote a “gray wolf”.** Grinnell’s team wrote that it was certainly a coyote. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Gray wolf
 
@@ -1611,7 +1611,7 @@ About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Sci
 
 ### Grizzly bear
 
-- **Grizzly bears were called “silver-tips” because some had pale ends on the long hairs of their backs.** Grinnell’s team recorded the name. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Grizzly bears were called “silver-tips” because some had pale ends on the long hairs of their backs.** Grinnell’s team recorded the name. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **A 2026 bill to study bringing grizzly bears back to California did not pass.** Senate Bill 1305 was stopped in an Assembly committee in August 2026. ([CalMatters, August 2026: grizzly bill](https://calmatters.org/politics/2026/08/lawmakers-kill-grizzly-bill/))
 
 ### Sierra Nevada red fox
@@ -1625,7 +1625,7 @@ About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Sci
 ### Gray fox
 
 - **The gray fox can climb trees.** It is the only member of the dog family in North America that does, to raid nests or escape danger. ([NPS, Zion: Gray fox](https://www.nps.gov/zion/learn/nature/gray-fox.htm))
-- **A gray fox has a black stripe down its back and along its tail to the tip.** A red fox’s tail ends in white. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [NPS: Sierra Nevada red fox biology](https://www.nps.gov/yose/learn/nature/redfox-biology.htm))
+- **A gray fox has a black stripe down its back and along its tail to the tip.** A red fox’s tail ends in white. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm); [NPS: Sierra Nevada red fox biology](https://www.nps.gov/yose/learn/nature/redfox-biology.htm))
 - **Gray foxes spread to many more places in the southern Sierra during the drought of 2012 to 2015.** Camera surveys south of the Merced River estimated them at 37% of sites in 2012 and 62% in 2015. ([Tucker and others 2026: hunters and drought](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375444/))
 
 ### Pacific fisher
@@ -1634,45 +1634,45 @@ About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Sci
 
 ### Pacific marten
 
-- **A marten is about the size of a small house cat but slimmer, with a bushy tail half as long as its head and body.** It is brown, with a buff or orange patch on its throat. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **A marten stays brown all winter.** Yosemite’s weasels, its smaller cousins, can turn white. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **In summer Yosemite’s martens live mostly in the high rock slides.** In 1915 to 1920 Grinnell’s team found them only between 8,000 and 10,350 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A marten is about the size of a small house cat but slimmer, with a bushy tail half as long as its head and body.** It is brown, with a buff or orange patch on its throat. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **A marten stays brown all winter.** Yosemite’s weasels, its smaller cousins, can turn white. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **In summer Yosemite’s martens live mostly in the high rock slides.** In 1915 to 1920 Grinnell’s team found them only between 8,000 and 10,350 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **A marten eats mostly meat.** In a study of southern Sierra martens, animals with backbones made up about 71% of the diet. ([Smith and others 2024, Food Webs: what fishers and martens eat](https://www.fs.usda.gov/rm/pubs_journals/2024/rmrs_2024_smith_b001.pdf))
 
 ### California wolverine
 
-- **A wolverine is built like a heavy dog, with short legs, big feet and a short tail.** Grinnell’s team gave its weight as 17 to 25 pounds. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **In July 1915, Grinnell’s team trapped two wolverines high in Yosemite.** A female and a male were caught on two days running, at about 10,000 to 11,000 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A wolverine is built like a heavy dog, with short legs, big feet and a short tail.** Grinnell’s team gave its weight as 17 to 25 pounds. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **In July 1915, Grinnell’s team trapped two wolverines high in Yosemite.** A female and a male were caught on two days running, at about 10,000 to 11,000 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **The wolverine has been federally listed as threatened since 2023.** The US Fish and Wildlife Service published the decision that November. ([US Fish and Wildlife Service 2023: wolverine listed](https://www.fws.gov/press-release/2023-11/north-american-wolverine-receives-federal-protection-threatened-species-under))
 
 ### American badger
 
-- **A badger has a white stripe from its nose over its head, and a black patch on each white cheek.** It is low and flat, with long, strong claws for digging. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **Badgers live from the low country to high in the mountains.** In 1915 to 1920 Grinnell’s team recorded them up to 10,350 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A badger has a white stripe from its nose over its head, and a black patch on each white cheek.** It is low and flat, with long, strong claws for digging. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Badgers live from the low country to high in the mountains.** In 1915 to 1920 Grinnell’s team recorded them up to 10,350 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Ringtail
 
-- **Miners called the ringtail the “miner’s cat”.** Many gold-seekers in the Sierra kept one loose in the cabin to catch mice. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **A ringtail has a long tail banded in black and white, and white around its eyes.** Its tail is about as long as its body, and it weighs about 2 pounds. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Miners called the ringtail the “miner’s cat”.** Many gold-seekers in the Sierra kept one loose in the cabin to catch mice. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **A ringtail has a long tail banded in black and white, and white around its eyes.** Its tail is about as long as its body, and it weighs about 2 pounds. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **A ringtail can climb most walls.** Its claws can be partly pulled in, and it comes out only at night. ([NPS, Zion: Ringtail](https://www.nps.gov/zion/learn/nature/ringtail.htm))
 - **Ringtails became more common in the southern Sierra between 2002 and 2015.** Camera surveys south of the Merced River found them at about 14% of sites, then 26%. ([Tucker and others 2026: hunters and drought](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375444/))
 - **The ringtail is a fully protected animal in California.** ([NPS: Special status animals](https://www.nps.gov/yose/learn/nature/ss-animal-species.htm))
 
 ### Raccoon
 
-- **Raccoons are listed in Yosemite Valley today, but Grinnell’s team did not record them there a century ago.** Their records stopped at El Portal and Hazel Green. This comparison is ours. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [NPS: Merced River Plan, draft environmental study](https://parkplanning.nps.gov/showFile.cfm?sfid=147571&projectID=18982))
+- **Raccoons are listed in Yosemite Valley today, but Grinnell’s team did not record them there a century ago.** Their records stopped at El Portal and Hazel Green. This comparison is ours. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm); [NPS: Merced River Plan, draft environmental study](https://parkplanning.nps.gov/showFile.cfm?sfid=147571&projectID=18982))
 
 ### Spotted skunk and striped skunk
 
 - **A spotted skunk does a handstand before it sprays.** It can also climb trees. ([NPS, Saguaro: Badgers and skunks](https://www.nps.gov/sagu/learn/nature/badgers-and-skunks.htm))
-- **A spotted skunk is smaller than a ground squirrel, and black with white spots and short, broken stripes.** In 1915 to 1920 a few reached the floor of Yosemite Valley, on the warm north side. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A spotted skunk is smaller than a ground squirrel, and black with white spots and short, broken stripes.** In 1915 to 1920 a few reached the floor of Yosemite Valley, on the warm north side. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **A striped skunk can spray more than 10 feet.** ([NPS, Saguaro: Badgers and skunks](https://www.nps.gov/sagu/learn/nature/badgers-and-skunks.htm))
 
 ### Long-tailed weasel and ermine
 
-- **In winter Yosemite’s long-tailed weasel turns solid white, but the end of its tail stays black.** In summer it is brown above and creamy yellow below. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **Long-tailed weasels are active all year and are often seen in Yosemite Valley.** Grinnell’s team called the weasel a fearless animal. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **The American ermine, a tiny white-bellied weasel, weighs only about 2 ounces.** Grinnell’s team called it “our smallest carnivore” and recorded it at 9,200 and 10,350 feet in 1915. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [Mammal Diversity Database: American ermine](https://mammaldiversity.org/taxon/1006533))
+- **In winter Yosemite’s long-tailed weasel turns solid white, but the end of its tail stays black.** In summer it is brown above and creamy yellow below. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Long-tailed weasels are active all year and are often seen in Yosemite Valley.** Grinnell’s team called the weasel a fearless animal. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **The American ermine, a tiny white-bellied weasel, weighs only about 2 ounces.** Grinnell’s team called it “our smallest carnivore” and recorded it at 9,200 and 10,350 feet in 1915. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm); [Mammal Diversity Database: American ermine](https://mammaldiversity.org/taxon/1006533))
 
 ### North American river otter
 
@@ -1682,54 +1682,54 @@ About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Sci
 
 ### California ground squirrel
 
-- **A California ground squirrel wears grizzled white patches on its shoulders, with a dark wedge between them.** Its sharp alarm note sounds like “clink”. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **California ground squirrels that live where snow lies sleep through much of the winter.** In 1920 those in Yosemite Valley first came out about the middle of March. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A California ground squirrel wears grizzled white patches on its shoulders, with a dark wedge between them.** Its sharp alarm note sounds like “clink”. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **California ground squirrels that live where snow lies sleep through much of the winter.** In 1920 those in Yosemite Valley first came out about the middle of March. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Rodents here can carry plague, so never feed or touch a squirrel or chipmunk.** The park says wild rodents are the main source of plague in California. In 2015 two campgrounds were closed and treated. ([NPS: Health and safety](https://www.nps.gov/yose/planyourvisit/health.htm); [NPS 2015: plague in two campgrounds](https://www.nps.gov/yose/learn/news/california-department-of-public-health-investigates-second-case-of-human-plague.htm))
 
 ### Belding’s ground squirrel
 
-- **Belding’s ground squirrel is nicknamed the “picket pin” for the way it stands bolt upright to watch for danger.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Belding’s ground squirrel is nicknamed the “picket pin” for the way it stands bolt upright to watch for danger.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **A well-known study near Tioga Pass concluded that Belding’s ground squirrels give alarm calls mainly to help relatives.** Paul Sherman watched marked squirrels there from 1974 to 1976. ([Sherman 1977, Science: ground squirrel alarm calls](https://science.umd.edu/faculty/wilkinson/BIOL608W/Sherman77.pdf))
 - **Belding’s ground squirrels have vanished from 42% of the California places where they were once recorded.** Researchers checked 74 old sites. The squirrel did better where people add food or water, as at campgrounds and fields. ([Morelli and others 2012: Belding’s ground squirrel](https://pmc.ncbi.nlm.nih.gov/articles/PMC3441072))
 
 ### Golden-mantled ground squirrel
 
-- **A golden-mantled ground squirrel has no stripes on its face, but a chipmunk does.** Both have striped backs, so check the face. ([NPS, Yellowstone: Golden-mantled ground squirrel](https://www.nps.gov/yell/learn/nature/golden-mantled-ground-squirrel.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **The golden-mantled ground squirrel has a coppery-gold head and neck.** Each side of its back carries a broad white stripe edged in black. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A golden-mantled ground squirrel has no stripes on its face, but a chipmunk does.** Both have striped backs, so check the face. ([NPS, Yellowstone: Golden-mantled ground squirrel](https://www.nps.gov/yell/learn/nature/golden-mantled-ground-squirrel.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **The golden-mantled ground squirrel has a coppery-gold head and neck.** Each side of its back carries a broad white stripe edged in black. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **The lowest home of the golden-mantled ground squirrel moved up about 800 feet in a century.** The resurvey of Grinnell’s sites measured it. ([Moritz and others 2011, Yosemite vertebrate resurvey report](https://irma.nps.gov/DataStore/Reference/Profile/2169758))
 
 ### Western gray squirrel
 
-- **The western gray squirrel is gray above and pure white below, with a long, broad tail edged in white.** Its call is a hoarse, slow cough. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **In October 1914, Grinnell’s team worked out that more than 4,000 gray squirrels lived on the floor and lower slopes of Yosemite Valley.** By spring 1916 there were far fewer on the floor. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **The western gray squirrel is gray above and pure white below, with a long, broad tail edged in white.** Its call is a hoarse, slow cough. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **In October 1914, Grinnell’s team worked out that more than 4,000 gray squirrels lived on the floor and lower slopes of Yosemite Valley.** By spring 1916 there were far fewer on the floor. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Douglas squirrel (chickaree)
 
-- **The Douglas squirrel does not hibernate.** It cuts cones while they are still green and stores them for winter. ([NPS: Muir’s wildest creature (park blog)](https://home.nps.gov/yose/blogs/the-wildest-creature-that-john-muir-ever-saw.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **A Douglas squirrel is dark brown above, with a black line along each side and a pale belly.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **The Douglas squirrel does not hibernate.** It cuts cones while they are still green and stores them for winter. ([NPS: Muir’s wildest creature (park blog)](https://home.nps.gov/yose/blogs/the-wildest-creature-that-john-muir-ever-saw.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **A Douglas squirrel is dark brown above, with a black line along each side and a pale belly.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **John Muir called the Douglas squirrel “the wildest animal I ever saw”.** He also called it “a fiery, sputtering little bolt of life”. ([J. Muir 1894, The Mountains of California, chapter 9](https://www.yosemite.ca.us/john_muir_writings/the_mountains_of_california/chapter_9.html))
 - **John Muir reckoned that Douglas squirrels handle more than half of all the cones ripened in the Sierra.** His words were “probably over fifty per cent”. ([J. Muir 1894, The Mountains of California, chapter 9](https://www.yosemite.ca.us/john_muir_writings/the_mountains_of_california/chapter_9.html))
 
 ### Flying squirrel
 
-- **Yosemite has a squirrel that glides through the night: the flying squirrel.** It spends the day in tree holes and comes out after dark. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **Grinnell’s team wrote that “a considerable population” of flying squirrels lived right in Yosemite Valley.** They used mostly black oaks and red firs. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **A flying squirrel weighs only about 4 to 6 ounces.** It glides on a furry fold of skin that stretches between its front and back legs. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Yosemite has a squirrel that glides through the night: the flying squirrel.** It spends the day in tree holes and comes out after dark. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Grinnell’s team wrote that “a considerable population” of flying squirrels lived right in Yosemite Valley.** They used mostly black oaks and red firs. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **A flying squirrel weighs only about 4 to 6 ounces.** It glides on a furry fold of skin that stretches between its front and back legs. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Mammal scientists now count this flying squirrel as Humboldt’s flying squirrel, named in 2017.** Some park lists may still say northern flying squirrel. ([Mammal Diversity Database: Humboldt’s flying squirrel](https://www.mammaldiversity.org/taxon/1001620/); [Cal Poly Humboldt thesis: Humboldt’s flying squirrel](https://digitalcommons.humboldt.edu/cgi/viewcontent.cgi?article=1408&context=etd); [Cal Poly Humboldt 2017: a new flying squirrel](https://now.humboldt.edu/news/new-flying-squirrel-species-discovered-along-north-americas-pacific-coast))
 
 ### Yellow-bellied marmot
 
-- **A marmot’s loud, sharp whistle is a warning, and other marmots may pass it on.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **Marmots sleep through the whole winter in their dens.** Unlike the pika, they are not known to store food for it. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **The yellow-bellied marmot is the largest member of the squirrel family in Yosemite, at about 5 pounds.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [NPS: Mammals](https://www.nps.gov/yose/learn/nature/mammals.htm))
-- **A marmot often sprawls in the sun on a flat rock beside its burrow, watching for danger.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A marmot’s loud, sharp whistle is a warning, and other marmots may pass it on.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Marmots sleep through the whole winter in their dens.** Unlike the pika, they are not known to store food for it. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **The yellow-bellied marmot is the largest member of the squirrel family in Yosemite, at about 5 pounds.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm); [NPS: Mammals](https://www.nps.gov/yose/learn/nature/mammals.htm))
+- **A marmot often sprawls in the sun on a flat rock beside its burrow, watching for danger.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Six chipmunks
 
-- **Yosemite has six kinds of chipmunk.** They are Merriam’s, long-eared, shadow, lodgepole, yellow-pine and alpine. The resurvey added the yellow-pine to the park’s list. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [Moritz and others 2011, Yosemite vertebrate resurvey report](https://irma.nps.gov/DataStore/Reference/Profile/2169758))
+- **Yosemite has six kinds of chipmunk.** They are Merriam’s, long-eared, shadow, lodgepole, yellow-pine and alpine. The resurvey added the yellow-pine to the park’s list. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm); [Moritz and others 2011, Yosemite vertebrate resurvey report](https://irma.nps.gov/DataStore/Reference/Profile/2169758))
 - **The alpine chipmunk lives nowhere but the high Sierra Nevada.** ([Rubidge and others 2012, Nature Climate Change](https://nature.berkeley.edu/BrasharesGroup/wp-content/uploads/2015/06/Rubidge-et-al.-2012-Climate-Induced-Range-Contraction.pdf); [Bi and others 2019, PLoS Genetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC6519841))
-- **The alpine chipmunk is the smallest and palest chipmunk in Yosemite and lives mostly among rocks.** In 1915 to 1920 it was seldom found below 8,500 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **The long-eared chipmunk has a large, clear white spot behind each ear.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **The alpine chipmunk is the smallest and palest chipmunk in Yosemite and lives mostly among rocks.** In 1915 to 1920 it was seldom found below 8,500 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **The long-eared chipmunk has a large, clear white spot behind each ear.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **As Yosemite warmed, the alpine chipmunk retreated upslope and lost genetic variety.** Its lower-living relative, the lodgepole chipmunk, held its range. ([Rubidge and others 2012, Nature Climate Change](https://nature.berkeley.edu/BrasharesGroup/wp-content/uploads/2015/06/Rubidge-et-al.-2012-Climate-Induced-Range-Contraction.pdf))
 - **Alpine chipmunks have split into more separate groups than they had a century ago.** Genetic tests found two clusters in old museum specimens and six in modern animals. ([Bi and others 2019, PLoS Genetics](https://pmc.ncbi.nlm.nih.gov/articles/PMC6519841))
 - **The shadow chipmunk was common a century ago, but the resurvey found it at only one place.** ([Moritz and others 2011, Yosemite vertebrate resurvey report](https://irma.nps.gov/DataStore/Reference/Profile/2169758))
@@ -1737,12 +1737,12 @@ About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Sci
 ### American pika
 
 - **A pika is about 7 to 8 inches long, with round ears and no tail that you can see.** It weighs about 5 to 6 ounces. ([NPS, Yellowstone: Pika](https://www.nps.gov/yell/learn/nature/pika.htm))
-- **Yosemite’s pikas live in piles of broken rock in the high country.** In 1915 to 1920 Grinnell’s team found them from about 7,700 to 12,000 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Yosemite’s pikas live in piles of broken rock in the high country.** In 1915 to 1920 Grinnell’s team found them from about 7,700 to 12,000 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### White-tailed jackrabbit
 
-- **The white-tailed jackrabbit turns pure white in winter.** Its tail and feet are white all year. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **Yosemite’s white-tailed jackrabbit has been found up to about 12,000 feet.** Its furry feet earned it the nickname “snowshoe rabbit”, though the snowshoe hare is a different animal. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **The white-tailed jackrabbit turns pure white in winter.** Its tail and feet are white all year. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Yosemite’s white-tailed jackrabbit has been found up to about 12,000 feet.** Its furry feet earned it the nickname “snowshoe rabbit”, though the snowshoe hare is a different animal. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Sierra Nevada snowshoe hare
 
@@ -1750,37 +1750,37 @@ About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Sci
 
 ### Pocket gophers
 
-- **Pocket gophers move thousands of tons of soil in Yosemite every year.** Grinnell’s team made a rough estimate of it. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **The ropes of earth lying on a meadow after the snow melts are the work of pocket gophers.** Gophers pack soil into their tunnels through the snow, and the cores settle to the ground when it melts. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Pocket gophers move thousands of tons of soil in Yosemite every year.** Grinnell’s team made a rough estimate of it. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **The ropes of earth lying on a meadow after the snow melts are the work of pocket gophers.** Gophers pack soil into their tunnels through the snow, and the cores settle to the ground when it melts. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Voles
 
-- **Voles cut narrow runways, about an inch wide, through the meadow grass.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Voles cut narrow runways, about an inch wide, through the meadow grass.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Voles and pocket gophers make up about 90% of what great gray owls eat in the Sierra.** A 2026 park report cites an earlier Yosemite study for this. ([Blois 2026, NPS report on great gray owl prey](https://doi.org/10.36967/2317846))
 - **In meadows around Yosemite, pocket gophers are scarcer where it is wet, and voles go with tall plants and corn lilies.** A 2026 park report cites an earlier study for this. ([Blois 2026, NPS report on great gray owl prey](https://doi.org/10.36967/2317846))
 
 ### Deer mouse
 
-- **Deer mice live almost everywhere in Yosemite, from the lowest country to at least 10,800 feet.** Grinnell’s team found them in every kind of cover. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **A deer mouse is brown above and pure white below, with white feet and a two-colored tail.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Deer mice live almost everywhere in Yosemite, from the lowest country to at least 10,800 feet.** Grinnell’s team found them in every kind of cover. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **A deer mouse is brown above and pure white below, with white feet and a two-colored tail.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **In 2012, a hantavirus carried by deer mice infected ten people who had stayed in Yosemite, and three died.** Nine of them had slept in tent cabins where mice were nesting inside the walls. ([Núñez and others 2014: hantavirus in Yosemite](https://pmc.ncbi.nlm.nih.gov/articles/PMC3944872))
 - **From 2013 to 2018, signs of hantavirus were rarer in deer mice in Yosemite Valley than in Tuolumne Meadows.** About 5% of mice tested near Valley buildings had antibodies, against about 15% in the Meadows. ([Danforth and others 2020: deer mice and hantavirus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7045852))
 
 ### Woodrats
 
-- **A big-eared woodrat builds a cone-shaped house of sticks about 2 to 3 feet high.** Some are built in oak trees, as high as 15 feet off the ground. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **The bushy-tailed woodrat has a flat brush of long hair along its tail and lives in rock slides and logs.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A big-eared woodrat builds a cone-shaped house of sticks about 2 to 3 feet high.** Some are built in oak trees, as high as 15 feet off the ground. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **The bushy-tailed woodrat has a flat brush of long hair along its tail and lives in rock slides and logs.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **The bushy-tailed woodrat was common a century ago, but the resurvey found it at only five places.** ([Moritz and others 2011, Yosemite vertebrate resurvey report](https://irma.nps.gov/DataStore/Reference/Profile/2169758))
 
 ### Mountain beaver
 
-- **The mountain beaver is not a beaver.** It is a stout rodent with almost no tail, and Grinnell’s team wrote that it had “no close living relatives anywhere so far as known”. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **The mountain beaver digs burrows 6 to 7 inches wide along brushy banks of fast streams.** In 1915 to 1920 it lived among willow and creek dogwood, from 5,800 to 10,000 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **The mountain beaver comes out only at night.** It spends the day underground. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **The mountain beaver is not a beaver.** It is a stout rodent with almost no tail, and Grinnell’s team wrote that it had “no close living relatives anywhere so far as known”. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **The mountain beaver digs burrows 6 to 7 inches wide along brushy banks of fast streams.** In 1915 to 1920 it lived among willow and creek dogwood, from 5,800 to 10,000 feet. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **The mountain beaver comes out only at night.** It spends the day underground. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### North American porcupine
 
-- **A porcupine’s back and tail bristle with sharp, barbed, hollow quills.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A porcupine’s back and tail bristle with sharp, barbed, hollow quills.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Porcupines have become very hard to find in the Sierra Nevada.** State trail cameras at 750 stations recorded only seven sightings. ([California Fish and Wildlife: porcupine sightings](https://wildlife.ca.gov/Science-Institute/News/ArticlePage/9/aid/547))
 - **California asks people to report the porcupines they see, alive or dead.** ([California Fish and Wildlife: porcupine sightings](https://wildlife.ca.gov/Science-Institute/News/ArticlePage/9/aid/547))
 
@@ -1793,13 +1793,13 @@ About 90 kinds of mammals live in Yosemite, from tiny shrews to black bears. Sci
 
 ### Water shrew and montane shrew
 
-- **A water shrew looks silver when it swims underwater.** Its fur holds a coat of air and does not soak. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **Grinnell’s team never found a water shrew more than four feet from water.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A water shrew looks silver when it swims underwater.** Its fur holds a coat of air and does not soak. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Grinnell’s team never found a water shrew more than four feet from water.** ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **The water shrew’s lowest home moved up about 1,700 feet in a century.** The resurvey of Grinnell’s sites measured it. ([Moritz and others 2011, Yosemite vertebrate resurvey report](https://irma.nps.gov/DataStore/Reference/Profile/2169758))
 
 ### Broad-footed mole
 
-- **A broad-footed mole has huge shovel-like front feet and no eyes or ears that you can see.** Its low raised ridges were common in the meadows of Yosemite Valley. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A broad-footed mole has huge shovel-like front feet and no eyes or ears that you can see.** Its low raised ridges were common in the meadows of Yosemite Valley. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Western jumping mouse
 
@@ -1866,7 +1866,7 @@ Most of the animals in Yosemite are small enough to miss. There are 22 kinds of 
 
 ### Snakes, lizards and a turtle
 
-- **Only one of Yosemite’s 13 snakes is venomous.** It is the Northern Pacific rattlesnake, and it lives as high as about 9,000 feet. The park has no confirmed death from a bite. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm); [NPS: Rattlesnakes](https://www.nps.gov/yose/learn/nature/rattlesnake.htm))
+- **Only one of Yosemite’s 13 snakes is dangerous to people.** It is the Northern Pacific rattlesnake, and it lives as high as about 9,000 feet. The park has no confirmed death from a bite. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm); [NPS: Rattlesnakes](https://www.nps.gov/yose/learn/nature/rattlesnake.htm))
 - **Kingsnakes eat rattlesnakes.** The venom does not hurt them. The Sierra mountain kingsnake has red, black and cream bands, so people take it for a coral snake. There are no coral snakes here. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm))
 - **The reptile you will see most is the fence lizard.** It runs over warm granite and does push-ups to show off. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm))
 - **The rubber boa looks like a giant earthworm.** It is gray, with a tail as blunt as its head. ([NPS: Reptiles](https://www.nps.gov/yose/learn/nature/reptiles.htm))
@@ -2235,7 +2235,7 @@ Nearly all of Yosemite’s high lakes had no fish until people put them there. T
 - **The Yosemite toad lives only in the Sierra Nevada.** It breeds in shallow pools of snowmelt, and males and females are different colors. It has disappeared from at least half of the places where it used to live. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
 - **The Mount Lyell salamander lives only in the Sierra Nevada too.** It was discovered in 1915. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
 - **Sierra newts walk to their breeding ponds between November and May.** ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
-- **In 1924 the shore of a high pool was noisy with frogs.** Two naturalists wrote that a person’s steps were “announced by a series of splashes ten to twenty-five feet ahead.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **In 1924 the shore of a high pool was noisy with frogs.** Two naturalists wrote that a person’s steps were “announced by a series of splashes ten to twenty-five feet ahead.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **In 2024 a zoo sent 118 Yosemite toads back to the park.** They grew up at the San Francisco Zoo. It was the first time that anybody had raised this toad and set it free. ([The Wildlife Society 2024: Yosemite toads](https://wildlife.org/yosemite-toads-reintroduced-to-national-park/))
 - **More toads came back in 2025, and some carried a radio.** That is how biologists learned that garter snakes eat many of them. So they moved the grown snakes out of the meadow. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
 
@@ -2260,7 +2260,7 @@ Nearly all of Yosemite’s high lakes had no fish until people put them there. T
 
 ### Sierra Nevada yellow-legged frog
 
-- **In 1924 Grinnell and Storer called the yellow-legged frog the most common amphibian in most of the Yosemite region.** They wrote that at high altitudes its numbers “far exceed” those of the treefrog. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **In 1924 Grinnell and Storer called the yellow-legged frog the most common amphibian in most of the Yosemite region.** They wrote that at high altitudes its numbers “far exceed” those of the treefrog. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **The Sierra Nevada yellow-legged frog calls mostly under water.** The call is short and rasping, and the frog has no vocal sacs. ([CaliforniaHerps: Sierra Nevada yellow-legged frog](https://www.californiaherps.com/frogs/pages/r.sierrae.html))
 - **A handled Sierra Nevada yellow-legged frog smells like garlic.** It is a protected animal, so leave the handling to researchers. ([CaliforniaHerps: Sierra Nevada yellow-legged frog](https://www.californiaherps.com/frogs/pages/r.sierrae.html); [Federal Register 2014: frog and toad listing](https://www.federalregister.gov/documents/2014/04/29/2014-09488/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-sierra-nevada))
 - **About 1,400 yellow-legged frogs raised by people have been released at six places in Yosemite.** The federal status review of 2026 counts them. ([US Fish and Wildlife Service 2026: yellow-legged frog review](https://ecosphere-documents-production-public.s3.amazonaws.com/sams/public_docs/species_nonpublish/38952.pdf))
@@ -2273,12 +2273,12 @@ Nearly all of Yosemite’s high lakes had no fish until people put them there. T
 ### Yosemite toad
 
 - **The Yosemite toad’s scientific name, canorus, means “tuneful.”** The males call with a clear, high-pitched trill. ([Encyclopedia of Life: Yosemite toad](https://media.eol.org/pages/1019251/articles); [NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
-- **A male Yosemite toad is olive green, and a female is covered in black patches edged in white.** Grinnell and Storer wrote in 1924 that the two “might be taken as belonging to distinct species.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **A Yosemite toad’s trill is hard to trace to the toad that makes it.** Grinnell and Storer wrote that the call has a “ventriloquial quality.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **Yosemite toads breed as the snow melts, between late April and late June.** The males reach the pools before the females. ([US Forest Service: Yosemite Toad Conservation Assessment](https://www.fs.usda.gov/sites/nfs/files/legacy-media/r05/Yosemite%20Toad%20Conservation%20Assessment.pdf); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A male Yosemite toad is olive green, and a female is covered in black patches edged in white.** Grinnell and Storer wrote in 1924 that the two “might be taken as belonging to distinct species.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **A Yosemite toad’s trill is hard to trace to the toad that makes it.** Grinnell and Storer wrote that the call has a “ventriloquial quality.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Yosemite toads breed as the snow melts, between late April and late June.** The males reach the pools before the females. ([US Forest Service: Yosemite Toad Conservation Assessment](https://www.fs.usda.gov/sites/nfs/files/legacy-media/r05/Yosemite%20Toad%20Conservation%20Assessment.pdf); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Yosemite toad eggs take about seven to nine weeks to become tiny toads.** The whole change takes 48 to 63 days. ([US Forest Service: Yosemite Toad Conservation Assessment](https://www.fs.usda.gov/sites/nfs/files/legacy-media/r05/Yosemite%20Toad%20Conservation%20Assessment.pdf))
 - **A female Yosemite toad can live about 15 years.** Males live about 12. Females first breed at 4 to 6 years old. ([US Forest Service: Yosemite Toad Conservation Assessment](https://www.fs.usda.gov/sites/nfs/files/legacy-media/r05/Yosemite%20Toad%20Conservation%20Assessment.pdf))
-- **Yosemite toads spend the winter underground, in rodent burrows, among willow roots or in cracks in rock.** Grinnell and Storer also saw them using gopher tunnels in meadows. ([US Forest Service: Yosemite Toad Conservation Assessment](https://www.fs.usda.gov/sites/nfs/files/legacy-media/r05/Yosemite%20Toad%20Conservation%20Assessment.pdf); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Yosemite toads spend the winter underground, in rodent burrows, among willow roots or in cracks in rock.** Grinnell and Storer also saw them using gopher tunnels in meadows. ([US Forest Service: Yosemite Toad Conservation Assessment](https://www.fs.usda.gov/sites/nfs/files/legacy-media/r05/Yosemite%20Toad%20Conservation%20Assessment.pdf); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **In one study, bees, wasps and their relatives were nearly 80% of the food items eaten by adult Yosemite toads.** Other work found that brand-new toadlets ate mostly spider mites and one-year-olds mostly ants. ([US Forest Service: Yosemite Toad Conservation Assessment](https://www.fs.usda.gov/sites/nfs/files/legacy-media/r05/Yosemite%20Toad%20Conservation%20Assessment.pdf))
 - **Clark’s nutcrackers hunt Yosemite toads.** At one study site they caused about a quarter of the known adult deaths over four years. ([US Forest Service: Yosemite Toad Conservation Assessment](https://www.fs.usda.gov/sites/nfs/files/legacy-media/r05/Yosemite%20Toad%20Conservation%20Assessment.pdf))
 - **Frost, water mold and flatworms can kill many Yosemite toad eggs.** Research found that freezing killed embryos from 1996 to 2001, and that embryo deaths were often high. ([USGS 2020: Yosemite toad eggs and climate](https://www.usgs.gov/publications/climates-cascading-effects-disease-predation-and-hatching-success-anaxyrus-canorus))
@@ -2294,7 +2294,7 @@ Nearly all of Yosemite’s high lakes had no fish until people put them there. T
 ### Foothill yellow-legged frog
 
 - **The foothill yellow-legged frog of the southern Sierra became a federally endangered species in 2023.** California had listed it as endangered in 2019. ([US Fish and Wildlife Service 2023: foothill yellow-legged frog](https://www.fws.gov/press-release/2023-08/foothill-yellow-legged-frog-receives-esa-protections); [Center for Biological Diversity 2019: state listing of the foothill frog](https://biologicaldiversity.org/w/news/press-releases/imperiled-yellow-legged-frogs-protected-under-californias-endangered-species-act-2019-12-11/))
-- **A foothill yellow-legged frog has tiny bumps on its eardrum and longer hind legs than the mountain kind.** Grinnell and Storer used this to tell it from the mountain frog, whose eardrum is fairly smooth. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A foothill yellow-legged frog has tiny bumps on its eardrum and longer hind legs than the mountain kind.** Grinnell and Storer used this to tell it from the mountain frog, whose eardrum is fairly smooth. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Foothill yellow-legged frogs are known for sitting on the bottom of clear, shallow streams.** They live lower down than the mountain yellow-legged frogs. ([CaliforniaHerps: red-legged and yellow-legged frogs](https://californiaherps.com/identification/frogsid/redandyellowleggedfrogs.html))
 
 ### Sierran treefrog
@@ -2307,7 +2307,7 @@ Nearly all of Yosemite’s high lakes had no fish until people put them there. T
 ### California toad
 
 - **A California toad has a light stripe down the middle of its back, and a Yosemite toad has a faint one or none.** The California toad lives lower down. ([CaliforniaHerps: telling toads apart](https://californiaherps.com/identification/frogsid/toads.id.html))
-- **California toads walk more than they hop.** Grinnell and Storer read their tracks in dusty roads: rows of little toe pits joined by drag marks. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **California toads walk more than they hop.** Grinnell and Storer read their tracks in dusty roads: rows of little toe pits joined by drag marks. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Museum records show the California toad and the treefrog as the most common amphibians of Yosemite Valley.** Adams and others went through the records in 2023. ([Adams and others 2023, Northwestern Naturalist](https://escholarship.org/content/qt10t6s4s0/qt10t6s4s0.pdf))
 
 ### American bullfrog (introduced)
@@ -2326,8 +2326,8 @@ Nearly all of Yosemite’s high lakes had no fish until people put them there. T
 
 ### Mount Lyell salamander
 
-- **The Mount Lyell salamander was discovered when two of them walked into one mousetrap.** On July 18, 1915, Grinnell’s team had set the trap for a rare mouse. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
-- **Grinnell and Storer called finding the Mount Lyell salamander the greatest scientific event of their whole Yosemite survey.** It was an animal new to science. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **The Mount Lyell salamander was discovered when two of them walked into one mousetrap.** On July 18, 1915, Grinnell’s team had set the trap for a rare mouse. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Grinnell and Storer called finding the Mount Lyell salamander the greatest scientific event of their whole Yosemite survey.** It was an animal new to science. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **The Mount Lyell salamander uses its short tail like a walking stick on wet rock.** The tail has been called its “fifth leg.” ([California Wild 2002: salamander habitats](https://research.calacademy.org/calwild/2002fall/stories/habitats.html))
 - **The Mount Lyell salamander has no lungs.** It breathes through its skin, so it needs damp places. ([California Wild 2002: salamander habitats](https://research.calacademy.org/calwild/2002fall/stories/habitats.html))
 - **A Mount Lyell salamander can curl into a ball and roll downhill to escape.** It may roll up to about a foot and a half. ([UC Berkeley 1997: how salamanders catch prey](https://newsarchive.berkeley.edu/news/media/releases/97legacy/salamander.html))
@@ -2497,7 +2497,7 @@ The American black bear is the only kind of bear in Yosemite, and most of them a
 - **A bear stands up to see and smell better.** It is trying to work out what you are. ([US Forest Service: questions about bears](https://www.fs.usda.gov/visit/know-before-you-go/bears/faqs))
 - **Nobody has measured how far a bear can smell.** The park’s own estimate is more than a mile, and a few miles would be no surprise. The skin that smells inside its nose has 100 times the area of ours. ([NPS: A bear’s sense of smell](https://www.nps.gov/yose/blogs/bear-series-part-one-a-bears-sense-of-smell.htm))
 - **No black bear has ever killed or badly hurt a person in Yosemite.** ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm))
-- **Grizzlies are gone.** The last one known to be killed in the park was shot in about 1895. By the early 1920s there were none left in this region. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Grizzlies are gone.** The last one known to be killed in the park was shot in about 1895. By the early 1920s there were none left in this region. ([NPS: Black bears](https://www.nps.gov/yose/learn/nature/bears.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **A bear’s teeth show about how old it is.** Biologists look at how far they are worn down. A bear of 16 is already old. ([NPS: How old is that bear?](https://www.nps.gov/yose/blogs/how-old-is-that-bear.htm))
 - **The oldest bear that is known to be alive here is a female of 24.** She was one of the first to wear a GPS collar, in 2014. Six bears wore one in 2025. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
 - **California has about 60,000 black bears, and about 40% of them live in the Sierra Nevada.** The state estimates 19 to 38 bears on every 100 square kilometers of Sierra bear country. ([California Department of Fish and Wildlife 2025, Black Bear Conservation and Management Plan](https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=231227))
@@ -2590,7 +2590,7 @@ The Sierra Nevada yellow-legged frog was once the most common backboned animal i
 
 - **Trout eat the tadpoles.** In one test, trout in cages struck at tadpoles 65 times, and 63 tadpoles died. ([Vredenburg 2004, PNAS](https://pmc.ncbi.nlm.nih.gov/articles/PMC419660))
 - **Lakes without fish are three times as likely to have this frog, and they have six times as many.** Scientists checked more than 1,700 lakes and ponds in the Sierra. ([Knapp & Matthews 2000, Conservation Biology](https://research.fs.usda.gov/treesearch/9753))
-- **The warning came in 1924.** Grinnell and Storer wrote that “the advent of fish in a lake sooner or later nearly or quite eliminates the frogs.” Fish were stocked here until 1990. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [NPS: Fish](https://www.nps.gov/yose/learn/nature/fish.htm))
+- **The warning came in 1924.** Grinnell and Storer wrote that “the advent of fish in a lake sooner or later nearly or quite eliminates the frogs.” Fish were stocked here until 1990. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm); [NPS: Fish](https://www.nps.gov/yose/learn/nature/fish.htm))
 - **Then came a disease.** Chytrid is a fungus that attacks the skin, and this frog breathes through its skin. ([NPS: Aquatic restoration](https://www.nps.gov/yose/learn/nature/aquaticrestoration.htm); [Knapp and others 2024, Nature Communications](https://doi.org/10.1038/s41467-024-53608-4))
 
 ### How it comes back
@@ -2604,6 +2604,7 @@ The Sierra Nevada yellow-legged frog was once the most common backboned animal i
 
 - **The red-legged frog is the largest native frog in the western United States.** It grows two to five inches long. The jumping frog in Mark Twain’s story was one of these. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm))
 - **The red-legged frog was gone from the park for about 50 years.** Bullfrogs from the East had taken its place. They were first seen in 1955, in the pond at the Ahwahnee hotel. ([NPS: Amphibians](https://www.nps.gov/yose/learn/nature/amphibians.htm); [US Fish and Wildlife Service: bullfrog removal](https://www.fws.gov/project/successful-bullfrog-eradication-yosemite))
+- **Nobody is certain that the red-legged frog was ever native here.** Reliable old records are few, and some biologists think that it was brought in as food in the early 1900s. ([Barry & Fellers 2013, Herpetological Conservation and Biology](https://www.herpconbio.org/Volume_8/Issue_2/Barry_Fellers_2013.pdf); [Adams and others 2023, Northwestern Naturalist](https://escholarship.org/content/qt10t6s4s0/qt10t6s4s0.pdf))
 - **Crews took more than 8,000 bullfrogs out of the Valley.** It took from 2005 to 2019 to find the last one. ([US Fish and Wildlife Service: bullfrog removal](https://www.fws.gov/project/successful-bullfrog-eradication-yosemite))
 - **The 10,000th red-legged frog was released on May 7, 2026.** Its name is Twain. ([California Fish and Wildlife: red-legged frogs, 2026](https://wildlife.ca.gov/News/Archive/california-red-legged-frog-recovery-reaches-10-year-milestone-in-yosemite))
 - **The red-legged frogs in the Valley can almost keep going without help.** Several generations have grown up there. In 2025 biologists found many clumps of eggs. ([California Fish and Wildlife: red-legged frogs, 2026](https://wildlife.ca.gov/News/Archive/california-red-legged-frog-recovery-reaches-10-year-milestone-in-yosemite); “Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
@@ -2623,7 +2624,7 @@ The peregrine falcon is the fastest animal on Earth, and it nests on Yosemite’
 - **The dark stripe under the eye may cut the glare.** In more than 2,000 photographs from around the world, the stripe was larger and darker where the sun is stronger. ([Vrettos and others 2021 (summary)](https://sciencedaily.com/releases/2021/06/210601194155.htm))
 - **It lives on every continent except Antarctica.** The oldest known wild one was almost 20 years old. ([Cornell Lab: Peregrine Falcon](https://www.allaboutbirds.org/guide/Peregrine_Falcon/overview))
 - **Reaching top speed takes about 16 seconds.** A falcon of two pounds would have to fall for more than half a mile. That comes from a model. Wild birds usually level out sooner. ([Tucker 1998, Journal of Experimental Biology](https://scilit.net/publications/92269e2167f93eca0d5de8e50066447a))
-- **Its old name was the duck hawk.** In 1924 Grinnell and Storer had found it only on an island in Mono Lake. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Its old name was the duck hawk.** In 1924 Grinnell and Storer had found it only on an island in Mono Lake. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Gone, and back
 
@@ -2654,7 +2655,7 @@ The Great Gray Owl is one of the largest owls in North America. California has o
 - **It looks huge and weighs little.** It stands about two feet tall and weighs about 2½ pounds. A Great Horned Owl looks smaller and weighs more. ([Cornell Lab: Great Gray Owl](https://www.allaboutbirds.org/guide/Great_Gray_Owl/overview))
 - **Yosemite’s birds are a group of their own.** Genetic work in 2010 showed that they have been cut off from the others for a very long time. ([NPS: Great gray owl](https://www.nps.gov/yose/learn/nature/great-gray-owl.htm))
 - **It may hunt at any hour of the day or night.** In winter it moves downhill to places with less snow. ([NPS: Great gray owl](https://www.nps.gov/yose/learn/nature/great-gray-owl.htm))
-- **A tiny kinglet gave it away.** In June 1915 scientists followed a scolding kinglet to a fir tree. Out flew a pair of owls, far south of where anyone thought they nested. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A tiny kinglet gave it away.** In June 1915 scientists followed a scolding kinglet to a fir tree. Out flew a pair of owls, far south of where anyone thought they nested. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **The oldest one on record lived almost 19 years.** ([Cornell Lab: Great Gray Owl](https://www.allaboutbirds.org/guide/Great_Gray_Owl/overview))
 
 ### How it hunts
@@ -2685,7 +2686,7 @@ The fisher is a forest hunter in the weasel family, about as big as a house cat.
 - **One male uses about 7,400 acres of forest.** A female uses about 1,300. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
 - **A pregnancy takes almost a year, and most of that is waiting.** The young stop growing for about ten months. Then they grow for about 40 days and are born in March or April. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
 - **A mother usually has two kits.** She hides them in a hollow high in an old tree, and moves them from one tree to another. ([NPS: Pacific fishers](https://www.nps.gov/yose/learn/nature/fishers.htm))
-- **In 1915 scientists surprised one at 11,000 feet on Mount Lyell.** They wrote: “It bounded lightly away over the rocks and snow with the agility of a cat.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **In 1915 scientists surprised one at 11,000 feet on Mount Lyell.** They wrote: “It bounded lightly away over the rocks and snow with the agility of a cat.” ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### Why it is rare
 
@@ -2764,7 +2765,7 @@ Clark’s Nutcracker is a gray, black and white bird of the high country. It bur
 
 ### The bird
 
-- **It carries seeds in a pouch under its tongue.** In 1915 scientists found one that held 65 whitebark seeds, about 7% of the bird’s own weight. ([Cornell Lab: nutcracker and whitebark](https://www.allaboutbirds.org/news/?p=20971); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **It carries seeds in a pouch under its tongue.** In 1915 scientists found one that held 65 whitebark seeds, about 7% of the bird’s own weight. ([Cornell Lab: nutcracker and whitebark](https://www.allaboutbirds.org/news/?p=20971); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **It remembers places by their landmarks.** When scientists moved the landmarks eight inches, the birds dug about eight inches off. ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
 - **It nests in late winter, while the snow is deep.** It feeds its young on seeds that it buried in fall. ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
 - **Both parents sit on the eggs.** That way each of them can go and dig up its own seeds. ([Cornell Lab: Clark’s Nutcracker](https://www.allaboutbirds.org/guide/Clarks_Nutcracker/overview))
@@ -2788,7 +2789,7 @@ The pika is a small cousin of the rabbit. It lives in piles of broken rock in th
 
 - **It does not hibernate.** All winter it lives under the snow, in the spaces between the rocks. ([NPS, Yellowstone: Pika](https://www.nps.gov/yell/learn/nature/pika.htm))
 - **It makes hay.** It bites off flowers and grass, carries them home crosswise in its mouth and stacks them in the shade. It uses the same place year after year. ([NPS, Yellowstone: Pika](https://www.nps.gov/yell/learn/nature/pika.htm); [National Wildlife: the art of making hay](https://www.nwf.org/Magazines/National-Wildlife/1997/The-Art-of-Making-Hay))
-- **In 1915 a scientist found a pile of about a bushel, still green.** Some pieces of sedge in it were almost four feet long. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **In 1915 a scientist found a pile of about a bushel, still green.** Some pieces of sedge in it were almost four feet long. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **It is picky.** It walks past plants that are close by to get the ones it wants. ([National Wildlife: the art of making hay](https://www.nwf.org/Magazines/National-Wildlife/1997/The-Art-of-Making-Hay))
 - **Pikas steal hay from each other, but not often.** In one study it was fewer than 4 trips in every 100. ([National Wildlife: the art of making hay](https://www.nwf.org/Magazines/National-Wildlife/1997/The-Art-of-Making-Hay))
 - **It eats some of its own droppings.** The food goes through twice, so nothing is wasted. ([NPS, Yellowstone: Pika](https://www.nps.gov/yell/learn/nature/pika.htm))
@@ -2819,7 +2820,7 @@ Mule deer look tame, and they hurt more people in Yosemite than any other animal
 
 - **A male weighs 130 to 150 pounds and a female 65 to 90.** ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
 - **A mountain lion cannot roar.** It can scream. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
-- **A mountain lion hunts at dusk, at night and at dawn.** In 1924 two naturalists guessed that one lion eats a deer a week. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **A mountain lion hunts at dusk, at night and at dawn.** In 1924 two naturalists guessed that one lion eats a deer a week. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **A study in 2003 knew of 18 lions here.** That is about one for every 25 square miles. None of them threatened a visitor. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
 - **California paid a reward for dead lions from 1907 to 1963.** Voters protected them in 1990. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
 - **If you meet one, do not run.** Stand tall, wave your arms, shout in a low voice and pick up small children. If it attacks, fight back. ([NPS: Mountain lion](https://www.nps.gov/yose/learn/nature/mountainlion.htm))
@@ -2856,7 +2857,7 @@ Seventeen kinds of bats live in Yosemite, more than half of all the kinds in Cal
 
 ### The animals
 
-- **The largest bat in North America lives here.** It is the western mastiff bat. The smallest one in the park is the canyon bat, also called the western pipistrelle. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
+- **The largest bat in the United States lives here.** It is the western mastiff bat. The smallest one in the park is the canyon bat, also called the western pipistrelle. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
 - **A bat flies with its hands.** The struts in each wing are long finger bones. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
 - **A mother has one pup, and it is born at a quarter of her weight.** For a person of 130 pounds that would be a baby of more than 30. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
 - **The little brown bat is the only one here that raises its young as high as 8,000 feet.** It eats small water insects such as midges. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
@@ -2867,7 +2868,7 @@ Seventeen kinds of bats live in Yosemite, more than half of all the kinds in Cal
 
 - **Most people can hear only three of the 17.** They are the spotted bat, the western mastiff bat and the Mexican free-tailed bat. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
 - **Each kind has its own pitch.** The spotted bat calls at about 10,000 hertz. The Yuma myotis calls at about 49,000. Good human ears stop near 20,000. ([Blakey and others 2019, Ecology and Evolution](https://pmc.ncbi.nlm.nih.gov/articles/PMC6509396))
-- **In 1915 scientists watched bats pour out of a wall of the church in the Valley.** About four came out every minute at dusk. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **In 1915 scientists watched bats pour out of a wall of the church in the Valley.** About four came out every minute at dusk. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **A bat that flies close to you is after the insects around you.** It knows exactly where your head is. ([NPS: Bats](https://www.nps.gov/yose/learn/nature/bats.htm))
 
 ### Looking for bats
@@ -3220,7 +3221,7 @@ Many things that people did in Yosemite seemed right at the time and look wrong 
 ### What changed their minds
 
 - **Often somebody changed a rule by counting.** Counts of frogs, bears, seedlings and falcons showed what the old rules were doing. ([Knapp & Matthews 2000, Conservation Biology](https://research.fs.usda.gov/treesearch/9753); [NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
-- **Some people saw the mistakes early.** In 1924 Grinnell and Storer warned that trout wipe out frogs, and argued for keeping mountain lions. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/))
+- **Some people saw the mistakes early.** In 1924 Grinnell and Storer warned that trout wipe out frogs, and argued for keeping mountain lions. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 
 ### The other “firefall”
 
@@ -3323,7 +3324,7 @@ Eighty-six dates, each with a picture and a source. Move along the line to skim 
 - **May 15, 1907: A train runs to the edge of the park.** The Yosemite Valley Railroad climbs the Merced canyon from Merced to El Portal. A stage takes people the last miles, in any season. The shaking and the dust of the wagon roads are over. ([NPS: Transportation](https://home.nps.gov/yose/learn/historyculture/encroaching-civilization-transportation.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
 - **May 11, 1908: The fight over Hetch Hetchy reaches the whole country.** A new Secretary of the Interior gives San Francisco a permit. Muir and the Sierra Club answer with articles, pictures and letters, and women’s clubs across the country join them. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm); [National Archives: Hetch Hetchy petitions](https://www.archives.gov/legislative/features/hetch-hetchy))
 - **December 19, 1913: Congress lets San Francisco dam Hetch Hetchy.** The House votes 183 to 43 and the Senate 43 to 25, and President Wilson signs. It is the first great battle over a national park, and the park loses. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Library of Congress: How a dam paved the way](https://blogs.loc.gov/law/2022/12/how-a-dam-paved-the-way-for-the-national-park-service/))
-- **Fall 1914: Scientists begin to count the animals.** Joseph Grinnell’s team walks and traps from the foothills to Mono Lake until 1920 and writes everything down. A century later others repeat the work and see what has moved. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://www.yosemite.ca.us/library/animal_life/); [Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428))
+- **Fall 1914: Scientists begin to count the animals.** Joseph Grinnell’s team walks and traps from the foothills to Mono Lake until 1920 and writes everything down. A century later others repeat the work and see what has moved. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm); [Moritz and others 2008, Science](https://doi.org/10.1126/science.1163428))
 - **December 24, 1914: John Muir dies, a year after the vote.** Muir was 76. That same year civilian rangers had taken over from the Army. ([NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
 - **April 1915: Stephen Mather buys a road for the park.** Mather made his money selling borax and now works in Washington for Secretary Lane. He and his friends pay $15,500 for the old Tioga Road and sell it to the government for $10. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Transportation](https://home.nps.gov/yose/learn/historyculture/encroaching-civilization-transportation.htm))
 
@@ -3725,7 +3726,7 @@ For 70 years the center of Yosemite Valley was one short street on the south sid
 - **A house on Main Street was painted to look like stone.** Best’s first wooden studio was covered with roofing paper. Snow crushed it in 1921. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
 - **An Army officer said that the village looked like Coney Island.** Major Harry Benson took charge in August 1906. He wrote about the shops: “In my opinion most of these concessions are totally unnecessary and should not be renewed.” ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
 - **The village store was in business for 88 years.** The Park Service estimates that it served about 23 million people. Today’s Village Store took over in 1959. ([NPS: The Village Store of 1959](https://www.nps.gov/yose/learn/historyculture/village-store-m66.htm))
-- **A famous composer played the organ in the chapel.** Arthur Sullivan wrote operas such as “The Pirates of Penzance.” He was in the Valley in 1885 when people met to remember President Grant, who had died. ([Yosemite Chapel, Yosemite Nature Notes 24-12 (1945)](https://www.yosemite.ca.us/library/yosemite_nature_notes/24-12.pdf))
+- **A famous composer played the organ in the chapel.** Arthur Sullivan wrote operas such as “The Pirates of Penzance.” He was in the Valley in 1885 when people met to remember President Grant, who had died. ([Yosemite Chapel, Yosemite Nature Notes 24-12 (1945)](https://www.yosemite.ca.us/library/yosemite_nature_notes/24/24-12.pdf))
 
 ### Why the village moved
 
@@ -3749,7 +3750,7 @@ For 70 years the center of Yosemite Valley was one short street on the south sid
 - **The Valley has apple trees from 1859.** James Lamon, the first settler, planted them. The Park Service calls it the largest orchard from the years after the Gold Rush that is left in California. ([NPS: Historic orchards in Yosemite](https://www.nps.gov/articles/000/historic-orchards-in-yosemite-national-park.htm))
 - **The parking lot at Curry Village is an orchard.** Lamon planted it in 1860. In 1927 every third row of trees was taken out for cars. A laboratory tested 88 of the trees in 2016 and 2017. Eleven kinds are rare ones from the 1800s. ([NPS: The Curry orchard](https://www.nps.gov/articles/000/curry-orchard.htm))
 - **James Hutchings had about 200 fruit trees, and 27 are left.** He told Congress about them in 1867. The first ones came into the Valley on mules. In 2016 and 2017 people counted 26 apple trees and one pear tree. ([NPS: The Hutchings orchard](https://www.nps.gov/articles/000/hutchings-orchard.htm))
-- **Elms from Massachusetts and maples from Vermont grew here.** Hutchings raised the elms from seed and planted them along the road north of the river. The maples stood beside Julius Boysen’s studio. In 1946 one of those elms and two maples were left. ([C. F. Brockman 1946, Introduced trees, Yosemite Nature Notes 25-7](https://www.yosemite.ca.us/library/yosemite_nature_notes/25-7.pdf))
+- **Elms from Massachusetts and maples from Vermont grew here.** Hutchings raised the elms from seed and planted them along the road north of the river. The maples stood beside Julius Boysen’s studio. In 1946 one of those elms and two maples were left. ([C. F. Brockman 1946, Introduced trees, Yosemite Nature Notes 25-7](https://www.yosemite.ca.us/library/yosemite_nature_notes/25/25-7.pdf))
 - **In 1908 a club planted a giant sequoia on Main Street.** The Native Sons of the Golden West did it, a club for people born in California. The map of 1920 shows the tree as number 13. ([Yosemite Sentinel, 1942](https://www.yosemite.ca.us/library/yosemite_sentinel/1942.pdf); [A. F. Hall, Guide to Yosemite (1920)](https://www.yosemite.ca.us/library/guide_to_yosemite/))
 
 ## The Firefall
@@ -3758,17 +3759,17 @@ For almost a hundred years people pushed a bonfire off Glacier Point on summer n
 
 ### The fire
 
-- **It was made of red fir bark, burned down to coals.** A worker gathered the bark from fallen trees near Glacier Point. One fire took a quarter to a half of a cord. By nine o’clock the coals were about as big as walnuts. ([Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13-6.pdf); [Self-guiding Auto Tour of Yosemite National Park (1956)](https://www.yosemite.ca.us/library/auto_tour/); [Yosemite Sentinel, 1942](https://www.yosemite.ca.us/library/yosemite_sentinel/1942.pdf))
-- **A person pushed the coals over the edge slowly, with a long rake.** Done well, it gave one unbroken stream of light. It was a job, and the paper of the park’s employees called the person who did it the “Firefallman.” ([Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13-6.pdf); [Self-guiding Auto Tour of Yosemite National Park (1956)](https://www.yosemite.ca.us/library/auto_tour/); [Yosemite Sentinel, 1946](https://www.yosemite.ca.us/library/yosemite_sentinel/1946.pdf))
-- **The coals did not fall into the Valley. They fell 890 feet to a ledge.** On August 27, 1949, rangers let down a string with a weight on it and measured 890 feet and 4 inches. The postcards of that time said 2,000 feet. The way to the Valley floor is about 3,200 feet. ([Yosemite Nature Notes, December 1949: rangers measure the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/28-12.pdf))
+- **It was made of red fir bark, burned down to coals.** A worker gathered the bark from fallen trees near Glacier Point. One fire took a quarter to a half of a cord. By nine o’clock the coals were about as big as walnuts. ([Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13/13-6.pdf); [Self-guiding Auto Tour of Yosemite National Park (1956)](https://www.yosemite.ca.us/library/auto_tour/); [Yosemite Sentinel, 1942](https://www.yosemite.ca.us/library/yosemite_sentinel/1942.pdf))
+- **A person pushed the coals over the edge slowly, with a long rake.** Done well, it gave one unbroken stream of light. It was a job, and the paper of the park’s employees called the person who did it the “Firefallman.” ([Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13/13-6.pdf); [Self-guiding Auto Tour of Yosemite National Park (1956)](https://www.yosemite.ca.us/library/auto_tour/); [Yosemite Sentinel, 1946](https://www.yosemite.ca.us/library/yosemite_sentinel/1946.pdf))
+- **The coals did not fall into the Valley. They fell 890 feet to a ledge.** On August 27, 1949, rangers let down a string with a weight on it and measured 890 feet and 4 inches. The postcards of that time said 2,000 feet. The way to the Valley floor is about 3,200 feet. ([Yosemite Nature Notes, December 1949: rangers measure the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/28/28-12.pdf))
 - **A laser has found the rangers’ ledge again.** In 2019 an airplane measured the shape of the Valley with light. Straight under the edge of Glacier Point its map shows a sloping ledge 880 to 895 feet down. It is about 100 feet wide. ([USGS laser scan of October 2019, our measurements](https://www.usgs.gov/3d-elevation-program))
 - **It began with a shout from Camp Curry, 3,200 feet below.** “Hello Glacier Point, is the fire ready?” “The fire is ready.” “Let the fire fall!” David Curry had such a loud voice that he called himself the Stentor of Yosemite, after a Greek with a famous voice. ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park); [Yosemite Sentinel, 1943](https://www.yosemite.ca.us/library/yosemite_sentinel/1943.pdf))
 - **The crowd sang.** “Indian Love Call” and “America the Beautiful” belonged to the show for many years. ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))
 
 ### How it began, stopped and started again
 
-- **Nobody knows for certain who had the idea.** Most people name James McCauley, who ran the hotel at Glacier Point, and the year 1871 or 1872. In one story he kicks his campfire over the edge because he is angry with his guests. Fred Zimmerman said that he was the first, in 1883. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13-6.pdf); [L. Degnan and D. Hubbard, Yosemite Yarns (1962)](https://www.yosemite.ca.us/library/yosemite_yarns/firefall.html))
-- **In the 1870s one Firefall cost $1.50.** McCauley’s twin sons used to collect the money in the camps of the Valley and climb back up to light the fire. Sometimes there were burning sacks and dynamite, too. ([Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13-6.pdf); [Yosemite Nature Notes 45-3: Yosemite in 1876](https://www.yosemite.ca.us/library/yosemite_nature_notes/45-3.pdf); [L. Degnan and D. Hubbard, Yosemite Yarns (1962)](https://www.yosemite.ca.us/library/yosemite_yarns/firefall.html))
+- **Nobody knows for certain who had the idea.** Most people name James McCauley, who ran the hotel at Glacier Point, and the year 1871 or 1872. In one story he kicks his campfire over the edge because he is angry with his guests. Fred Zimmerman said that he was the first, in 1883. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13/13-6.pdf); [L. Degnan and D. Hubbard, Yosemite Yarns (1962)](https://www.yosemite.ca.us/library/yosemite_yarns/firefall.html))
+- **In the 1870s one Firefall cost $1.50.** McCauley’s twin sons used to collect the money in the camps of the Valley and climb back up to light the fire. Sometimes there were burning sacks and dynamite, too. ([Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall](https://www.yosemite.ca.us/library/yosemite_nature_notes/13/13-6.pdf); [Yosemite Nature Notes 45-3: Yosemite in 1876](https://www.yosemite.ca.us/library/yosemite_nature_notes/45/45-3.pdf); [L. Degnan and D. Hubbard, Yosemite Yarns (1962)](https://www.yosemite.ca.us/library/yosemite_yarns/firefall.html))
 - **In 1913 the government took it away to punish one man.** David Curry had quarreled with the Department of the Interior about his camp. An Assistant Secretary stopped the Firefall. It came back in 1917. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
 - **It did not stop during the Second World War.** Some accounts say that it did. But the employees’ newspaper wrote about it in every summer from 1942 to 1945. In May 1943 there was no regular fire tender, and somebody else had to do it. ([Yosemite Sentinel, 1942](https://www.yosemite.ca.us/library/yosemite_sentinel/1942.pdf); [Yosemite Sentinel, 1943](https://www.yosemite.ca.us/library/yosemite_sentinel/1943.pdf); [Yosemite Sentinel, 1944](https://www.yosemite.ca.us/library/yosemite_sentinel/1944.pdf); [Yosemite Sentinel, 1945](https://www.yosemite.ca.us/library/yosemite_sentinel/1945.pdf))
 - **It was almost never late.** It may have waited only once, for President John F. Kennedy. ([History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))

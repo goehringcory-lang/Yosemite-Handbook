@@ -57,7 +57,7 @@ const life = [
   ['When did the park start lighting fires on purpose?', '1970', ['1890', '1905', '2013'], 'fire|The park has lit fires on purpose'],
   ['Why did the big trees of the Mariposa Grove come through the Washburn Fire of 2022?', 'Crews had burned there for 50 years, so the fire found little to climb', ['Sequoia wood cannot burn', 'It snowed as the fire reached the grove', 'The fire stayed on the far side of a river'], 'fire|The Mariposa Grove came through'],
   ['The largest known pine in the world grows in Yosemite. What kind is it?', 'Sugar pine', ['Ponderosa pine', 'Jeffrey pine', 'Lodgepole pine'], 'forest|The largest known pine'],
-  ['How many needles does a lodgepole pine have in each bundle?', 'Two', ['One', 'Three', 'Five'], 'forest|You can sort the pines'],
+  ['How many needles does a lodgepole pine have in each bundle?', 'Two', ['One', 'Three', 'Five'], 'forest|You can sort most pines'],
   ['Which pine’s bark smells like vanilla or pineapple to many people?', 'Jeffrey pine', ['Sugar pine', 'Gray pine', 'Lodgepole pine'], 'forest|Jeffrey pine smells sweet'],
   ['Which conifer has the longest cones of all?', 'Sugar pine', ['Giant sequoia', 'Douglas-fir', 'Gray pine'], 'forest|The sugar pine has the longest cones'],
   ['The best wood of which tree goes into pencils?', 'Incense-cedar', ['Giant sequoia', 'White fir', 'Black oak'], 'forest|The best wood of the incense-cedar'],

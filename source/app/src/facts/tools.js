@@ -30,7 +30,7 @@ export const HOME = {
     'forest|The largest known pine',
     'forest|Jeffrey pine smells sweet',
     'plants|The black stripes on the cliffs',
-    'plants|An orchid new to science',
+    'plants|The Yosemite bog-orchid was named',
     'birds|A century ago the raven',
     'mammals|Deer hurt more people',
     'mammals|A ranger saw a wolverine',

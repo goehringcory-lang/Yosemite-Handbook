@@ -196,7 +196,7 @@ export const SOURCES = {
   jay: ['Cornell Lab: Steller’s Jay', BIRD + 'Stellers_Jay/overview'],
   saracco: ['Saracco and others 2019, Global Change Biology', DOI + '10.1111/gcb.14538'],
   moritz: ['Moritz and others 2008, Science', DOI + '10.1126/science.1163428'],
-  grinnell: ['Grinnell & Storer 1924, Animal Life in the Yosemite', LIB + 'animal_life/'],
+  grinnell: ['Grinnell & Storer 1924, Animal Life in the Yosemite', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
   threatened: ['NPS: Threatened mammals', NAT + 'threatened-mammals.htm'],
   cceco: ['NPS: Climate change and ecosystems', NAT + 'ccecosystems.htm'],
   amphib: ['NPS: Amphibians', NAT + 'amphibians.htm'],
@@ -776,11 +776,11 @@ export const SOURCES = {
   sentinel42: ['Yosemite Sentinel, 1942', 'https://www.yosemite.ca.us/library/yosemite_sentinel/1942.pdf'],
   treesin: [
     'C. F. Brockman 1946, Introduced trees, Yosemite Nature Notes 25-7',
-    'https://www.yosemite.ca.us/library/yosemite_nature_notes/25-7.pdf',
+    'https://www.yosemite.ca.us/library/yosemite_nature_notes/25/25-7.pdf',
   ],
   chapel45: [
     'Yosemite Chapel, Yosemite Nature Notes 24-12 (1945)',
-    'https://www.yosemite.ca.us/library/yosemite_nature_notes/24-12.pdf',
+    'https://www.yosemite.ca.us/library/yosemite_nature_notes/24/24-12.pdf',
   ],
   overture: ['OpenStreetMap contributors, through Overture Maps (ODbL)', 'https://www.openstreetmap.org/copyright'],
   villagesun: [
@@ -795,15 +795,15 @@ export const SOURCES = {
   hutchtrees: ['NPS: The Hutchings orchard', 'https://www.nps.gov/articles/000/hutchings-orchard.htm'],
   nn1934: [
     'Yosemite Nature Notes, June 1934: M. E. Beatty, History of the Firefall',
-    'https://www.yosemite.ca.us/library/yosemite_nature_notes/13-6.pdf',
+    'https://www.yosemite.ca.us/library/yosemite_nature_notes/13/13-6.pdf',
   ],
   nn1949: [
     'Yosemite Nature Notes, December 1949: rangers measure the Firefall',
-    'https://www.yosemite.ca.us/library/yosemite_nature_notes/28-12.pdf',
+    'https://www.yosemite.ca.us/library/yosemite_nature_notes/28/28-12.pdf',
   ],
   nn1976: [
     'Yosemite Nature Notes 45-3: Yosemite in 1876',
-    'https://www.yosemite.ca.us/library/yosemite_nature_notes/45-3.pdf',
+    'https://www.yosemite.ca.us/library/yosemite_nature_notes/45/45-3.pdf',
   ],
   autotour: [
     'Self-guiding Auto Tour of Yosemite National Park (1956)',

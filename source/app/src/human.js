@@ -655,7 +655,7 @@ export const HUM = [
       ['NPS: Horsetail Fall', N + 'planyourvisit/horsetailfall.htm'],
       ['NPS: Fire history', N + 'learn/nature/firehistory.htm'],
       ['F. L. Olmsted’s report of 1865', LIB + 'olmsted/'],
-      ['J. Grinnell and T. I. Storer, Animal Life in the Yosemite (1924)', LIB + 'animal_life/'],
+      ['J. Grinnell and T. I. Storer, Animal Life in the Yosemite (1924)', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
       ['NPS blog: Yosemite’s ghost forests', N + 'blogs/yosemites-ghost-forests.htm'],
       ['M. E. Beatty 1943, Bears of Yosemite', ''],
       ['C. P. Russell, One Hundred Years in Yosemite (1947)', LIB + 'one_hundred_years_in_yosemite/'],

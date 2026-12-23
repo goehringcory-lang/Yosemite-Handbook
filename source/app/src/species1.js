@@ -1042,14 +1042,14 @@ export const S1 = {
         [
           2016,
           '2016',
-          'The native frog comes home',
+          'The red-legged frog comes home',
           'The first California red-legged frogs are released in Yosemite Valley. They were raised from eggs at the San Francisco Zoo, safe from the things that eat small frogs.',
         ],
         [
           2019,
           '2019',
           'The last bullfrog',
-          'The last grown bullfrog in the Valley is recorded. The same year, crews find eggs laid by the native frogs they had released.',
+          'The last grown bullfrog in the Valley is recorded. The same year, crews find eggs laid by the red-legged frogs they had released.',
         ],
         [
           2026,

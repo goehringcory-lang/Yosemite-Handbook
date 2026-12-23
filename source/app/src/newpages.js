@@ -79,7 +79,7 @@ export const SMALL = {
     ['Not known', 'How many kinds of insects live in the park.'],
   ],
   deep: [
-    'Only one of the 13 snakes is venomous, the Northern Pacific rattlesnake.',
+    'Only one of the 13 snakes is dangerous to people, the Northern Pacific rattlesnake.',
     'About 35 kinds of butterflies live only in the high country.',
     'A pseudoscorpion that was new to science was found in caves in the park in 2010.',
   ],

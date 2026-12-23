@@ -78,7 +78,7 @@ def chapters(text):
     if a < 0 or s < 0:
         stop("chapters.js", "the sources of the mammals chapter")
     s += len("src: [\n")
-    e = text.index("    ],\n", s)
+    e = text.index("\n    ],\n", s)  # the end of the whole list, not of one entry
     own = text[s:e].replace(
         "'https://www.yosemite.ca.us/library/animal_life/'",  # this old link answers "not found"
         "'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'",

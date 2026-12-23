@@ -91,6 +91,11 @@ export const KEY = {
             'amphib bullfrog',
           ],
           [
+            'Nobody is certain that the red-legged frog was ever native here.',
+            'Reliable old records are few, and some biologists think that it was brought in as food in the early 1900s.',
+            'barry13 adams23',
+          ],
+          [
             'Crews took more than 8,000 bullfrogs out of the Valley.',
             'It took from 2005 to 2019 to find the last one.',
             'bullfrog',
@@ -1069,7 +1074,7 @@ export const KEY = {
         'The animals',
         [
           [
-            'The largest bat in North America lives here.',
+            'The largest bat in the United States lives here.',
             'It is the western mastiff bat. The smallest one in the park is the canyon bat, also called the western pipistrelle.',
             'bats',
           ],

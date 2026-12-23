@@ -160,7 +160,7 @@ export const LIFE = {
     glance: [
       ['35', 'kinds of trees'],
       ['236 feet', 'tall: the largest known pine on Earth, a sugar pine in this park'],
-      ['5, 3 or 2', 'needles in a bundle: count them to name the pine'],
+      ['5, 3 or 2', 'needles in a bundle: count them to sort most pines'],
       ['One quarter', 'of the big trees were lost from the 1930s to the 1990s'],
       ['1,545 to 59', 'living trees in one plot, before and after a fire'],
       ['142 million', 'trees died across California from 2012 to 2018'],
@@ -176,8 +176,8 @@ export const LIFE = {
             'mossy',
           ],
           [
-            'You can sort the pines by counting needles.',
-            'Five in a bundle: sugar pine, western white pine or whitebark. Three: ponderosa, Jeffrey or gray pine. Two: lodgepole.',
+            'You can sort most pines by counting needles.',
+            'Five in a bundle: sugar pine, western white pine or whitebark. Three: ponderosa, Jeffrey, gray or knobcone pine. Two: lodgepole. The single-leaf pinyon has one.',
             'cones',
           ],
           [
@@ -197,8 +197,8 @@ export const LIFE = {
             'twocon',
           ],
           [
-            'Pine needles grow in bundles. Fir needles grow one by one.',
-            'Ask that first about any tree with needles.',
+            'Most pine needles grow in bundles. Fir needles grow one by one.',
+            'Ask that first about any tree with needles. The one pine with single needles is the single-leaf pinyon.',
             'redfir',
           ],
           [
@@ -399,9 +399,9 @@ export const LIFE = {
           ],
           ['The highest flowers wait until July, and blue gentians close the year in late August.', '', 'bloom'],
           [
-            'An orchid new to science was found here in 2003.',
-            'The Yosemite bog-orchid grows in wet meadows.',
-            'meadows',
+            'The Yosemite bog-orchid was named a new species in 2007.',
+            'It was first collected in 1923 and found again in 1993. It grows in wet meadows.',
+            'yborchid meadows',
           ],
           ['More than 160 kinds of plants here are rare.', 'We leave their places out of this handbook.', 'founding'],
         ],
@@ -481,7 +481,7 @@ export const LIFE = {
           ],
           [
             'The park probably has more than 500 kinds of lichen.',
-            'Fewer than 100 were known until experts, and climbers on the high walls, began to collect them in 2008.',
+            'Fewer than 100 were known until experts, and climbers on the high walls, began to collect them in 2007.',
             'lichen',
           ],
           [
@@ -884,7 +884,7 @@ export const LIFE = {
     what: 'Most of the animals in Yosemite are small enough to miss. There are 22 kinds of reptiles, 12 kinds of amphibians, and so many insects that nobody has a full list.',
     glance: [
       ['22', 'kinds of reptiles: 13 snakes, 8 lizards and 1 turtle'],
-      ['1', 'venomous snake, the rattlesnake'],
+      ['1', 'snake that is dangerous to people: the rattlesnake'],
       ['12', 'kinds of frogs, toads, newts and salamanders'],
       ['100', 'kinds of butterflies seen on the yearly count since 2011'],
       ['35', 'kinds of butterflies live only in the highest country'],
@@ -895,7 +895,7 @@ export const LIFE = {
         'Snakes, lizards and a turtle',
         [
           [
-            'Only one of Yosemite’s 13 snakes is venomous.',
+            'Only one of Yosemite’s 13 snakes is dangerous to people.',
             'It is the Northern Pacific rattlesnake, and it lives as high as about 9,000 feet. The park has no confirmed death from a bite.',
             'reptiles snakes',
           ],

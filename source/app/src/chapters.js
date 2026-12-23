@@ -634,7 +634,7 @@ export const CH = [
     src: [
       ['Saracco and others 2019, Global Change Biology', DOI + '10.1111/gcb.14538'],
       ['Ray and others 2025, Fire Ecology 21:56', DOI + '10.1186/s42408-025-00402-2'],
-      ['Grinnell & Storer 1924, Animal Life in the Yosemite', 'https://www.yosemite.ca.us/library/animal_life/'],
+      ['Grinnell & Storer 1924, Animal Life in the Yosemite', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
       ['Data: SIEN landbird monitoring 2011–2024', 'https://irma.nps.gov/'],
     ],
   },
@@ -693,7 +693,7 @@ export const CH = [
         'https://news.ucsc.edu/2014/03/yosemite-bears.html',
       ],
       ['NPS: Bear facts', 'https://www.nps.gov/yose/learn/nature/bearfacts.htm'],
-      ['Grinnell & Storer 1924', 'https://www.yosemite.ca.us/library/animal_life/'],
+      ['Grinnell & Storer 1924', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
     ],
   },
 

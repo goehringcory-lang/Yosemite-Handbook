@@ -5,7 +5,7 @@ Until that evening it was called "Yosemite Fact Guide". The code and its comment
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 77 pages in 9 groups of tabs. 1,981 facts, each with a link to its source, 817 of them on 364 species cards.
+What it holds: 77 pages in 9 groups of tabs. 1,982 facts, each with a link to its source, 817 of them on 364 species cards.
 104 visitor questions, 47 lines that need care and 16 that only sound wrong, 31 "what has changed" lines, a timeline of
 86 dates, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
