@@ -307,6 +307,8 @@ function stage(host, first) {
   function tint(e, card) {
     const x = glow.getContext('2d'),
       i = card.querySelector('img,canvas');
+    // the Firefall card holds a word, not a picture, and its photograph may not be blurred
+    if (e.show[0] === 'firefall') return x.clearRect(0, 0, glow.width, glow.height);
     if (i.decode && !i.complete)
       return i.decode().then(
         () => EVENTS[at] === e && tint(e, card),

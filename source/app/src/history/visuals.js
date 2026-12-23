@@ -7,7 +7,6 @@ import { env, words, rng, calm } from '../kit.js';
 import { firePaths } from '../stages.js';
 import { credit } from '../meet.js';
 import { border, relief, view, ground, protectedLand, outline, path, place, COLOR } from './borders.js';
-import { drawFirefall } from './firefall.js';
 
 const INK = '#eef4f1',
   SOFT = '#a9bbb6',
@@ -108,6 +107,27 @@ export function photo(kind, key, caption) {
     el,
     ready: i.decode(),
     fit: (W, Hh) => el.classList.toggle('beside', Math.min(W - 170, Hh * (w / h)) > Math.min(W, (Hh - 52) * (w / h))),
+  };
+}
+
+// The Firefall as Cliff Stone photographed it. The licence (CC BY-ND) allows no change at all, so the whole picture
+// is shown, never cropped, rounded, filtered or written on, and its credit and licence stand beside it.
+export function firefallPhoto() {
+  const p = LZ('ffphoto'),
+    el = H('figure', { class: 'v-pic v-nd', style: `--ar:${(p.w / p.h).toFixed(4)}` }),
+    i = H('img', { alt: p.alt }, el);
+  i.src = p.u;
+  const c = H('figcaption', {}, el);
+  H('span', {}, c, p.cap);
+  const s = H('small', {}, c);
+  s.append(`${p.a}, “${p.t},” ${p.d}. `);
+  H('a', { href: p.page, target: '_blank', rel: 'noopener' }, s, 'Flickr');
+  s.append(' · ');
+  H('a', { href: p.licUrl, target: '_blank', rel: 'noopener' }, s, p.lic);
+  return {
+    el,
+    ready: i.decode(),
+    fit: (W, Hh) => el.classList.toggle('beside', W - 170 > (Hh - 52) * (p.w / p.h)),
   };
 }
 
@@ -370,12 +390,6 @@ const MAPS = {
 
 // ---------- drawings
 const DRAWINGS = {
-  firefall: strength =>
-    board(
-      (x, W, Hh, t) => drawFirefall(x, W, Hh, { strength, t }),
-      'Drawing: embers fall from Glacier Point at night',
-      true,
-    ),
   tents(n) {
     const b = board((x, W, Hh) => drawTents(x, W, Hh, n), `Drawing: ${n} tents, and the outlines of 18 more`);
     return captioned(
@@ -471,6 +485,7 @@ const KINDS = {
   ...CHARTS,
   ...MAPS,
   ...DRAWINGS,
+  firefall: firefallPhoto,
 };
 export const visual = async ([kind, ...rest]) => {
   const v = await KINDS[kind](...rest);
@@ -517,7 +532,16 @@ export async function miniature(e, cv) {
   const x = cv.getContext('2d'),
     [W, Hh] = [cv.width, cv.height],
     [kind, ...rest] = e.show;
-  if (kind === 'firefall') return drawFirefall(x, W, Hh, { strength: rest[0], t: 3 });
+  // the Firefall photograph may not be cut or written on, so its small tile is the word and not the picture
+  if (kind === 'firefall') {
+    x.fillStyle = '#101a1b';
+    x.fillRect(0, 0, W, Hh);
+    x.font = "700 34px 'Source Sans 3',sans-serif";
+    x.fillStyle = '#ffb15c';
+    x.textAlign = 'center';
+    x.textBaseline = 'middle';
+    return x.fillText('Firefall', W / 2, Hh * 0.3);
+  }
   if (kind === 'tents') return drawTents(x, W, Hh, rest[0]);
   if (MINI[kind]) {
     const im = await relief(),

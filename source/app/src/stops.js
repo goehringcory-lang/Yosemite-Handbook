@@ -44,8 +44,8 @@ export const STOPS = {
     leave: 'Fire opened this forest. Who moved in afterward?',
   },
   forest: {
-    act: 'Pace out a square, ten steps on a side. Count the living trees, the dead ones and the seedlings. You have just done what forest crews do here, on a smaller piece.',
-    arrive: 'Put your back against a tree. A scientist may know it by number.',
+    act: 'Stand in a line up a slope or a stairway. Each person is 1,000 feet, from 2,000 to 12,000. Call out a tree, and everyone who stands where it grows raises a hand. Watch the wave of hands climb the line.',
+    arrive: 'Look at the ground first. Which tree dropped that cone?',
     leave: 'These trees take centuries. Who depends on them this afternoon?',
   },
   plants: {

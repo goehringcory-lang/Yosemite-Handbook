@@ -1,6 +1,6 @@
 # Every fact in The Yosemite Handbook, with its sources
 
-2,250 facts on 73 pages. This list is made by `scripts/facts_list.mjs`.
+2,267 facts on 73 pages. This list is made by `scripts/facts_list.mjs`.
 A source that says “our count” or “our calculation” is this project’s own arithmetic on public data. It has not been published.
 
 ## The seasons of the stars
@@ -817,38 +817,74 @@ Fire belongs in these forests. Before 1905 most of the lower forest burned every
 - **A campfire is out only when it is cold to the touch.** Smokey Bear’s way is to drown it, stir it, drown it again, and feel with the back of your hand. ([Smokey Bear: Campfire safety](https://smokeybear.com/campfire-safety))
 - **Buy firewood near where you burn it.** The park asks that none come from more than 50 miles away, because wood can carry forest pests. ([NPS: Campground regulations](https://www.nps.gov/yose/planyourvisit/campregs.htm))
 
-## Forest and trees
+## The trees of Yosemite
 
-About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pines bent low near the summits. Drought, beetles, crowding and fire are deciding which ones live.
+About 35 kinds of trees grow wild in Yosemite, and each keeps to its own range of elevation. Oaks and gray pine stand lowest, then ponderosa pine, then red fir and Jeffrey pine, then lodgepole. The last trees are whitebark pines.
 
-### The trees
+### The zones, from the bottom up
+
+- **Foothill woodland, up to about 3,000 feet: oaks and gray pine.** Blue oak, interior live oak, buckeye and gray pine grow around El Portal, where summers are hot and dry and it hardly ever snows. Less than 1% of the park is in this zone. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm); [van Wagtendonk and others 2020, Fire Ecology](https://doi.org/10.1186/s42408-020-00079-9))
+- **Lower montane forest, from about 3,000 feet: ponderosa pine and black oak.** Incense-cedar, sugar pine, white fir, Douglas-fir and canyon live oak grow with them. Yosemite Valley and the giant sequoias are in this zone. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
+- **Upper montane forest, from about 6,000 feet: red fir and Jeffrey pine.** Snow can lie six feet deep until June. Firs lead where the soil is deep and moist, and pines where it is thin and dry. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm); [North and others 2016, Montane forests](https://northlab.faculty.ucdavis.edu/wp-content/uploads/sites/195/2016/02/Montane-Forests-North-2016.pdf))
+- **Subalpine forest, from about 8,000 feet: lodgepole pine, western white pine and mountain hemlock.** Snow lies three to nine feet deep. Hemlock takes the moist places and lodgepole the drier ones. Close to tree line whitebark pine joins the lodgepole. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm); [Parker 1989, Vegetatio](https://link.springer.com/article/10.1007/BF00217981))
+- **The park and the scientists do not agree on where the trees end.** Park pages start the treeless alpine zone at about 9,500 feet. Scientists who sorted the park’s forests put it near 10,800. In our count crews met whitebark pine in 40 of 100 plots near 10,500 feet. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm); [van Wagtendonk and others 2020, Fire Ecology](https://doi.org/10.1186/s42408-020-00079-9); [Park vegetation plots, 1988 to 1999, our count](https://irma.nps.gov/DataStore/Reference/Profile/2288594))
+- **The highest trees that crews found were three whitebark pines at 12,000 feet.** They stood on the Kuna Crest in 1991, and none was as tall as a person. ([Park vegetation plots, 1988 to 1999, our count](https://irma.nps.gov/DataStore/Reference/Profile/2288594))
+- **The zones have no hard edges.** One tree thins out as the next comes in. At 6,500 feet crews met white fir in 54 of 100 plots and red fir in 21. At 7,500 feet it was 34 and 40. An old park book on trees calls the heights “only an approximation.” ([Park vegetation plots, 1988 to 1999, our count](https://irma.nps.gov/DataStore/Reference/Profile/2288594); [Trees of Yosemite: life zones](https://www.yosemite.ca.us/library/trees_of_yosemite/life_zones.html))
+- **Red fir leads on more of the park than any other tree.** It is the main tree on about 111,000 acres. Lodgepole pine comes next with 80,000 and western white pine third with 68,000. This is our count from the park’s 1997 map. ([Park vegetation map, 1997, our count](https://irma.nps.gov/DataStore/Reference/Profile/1047770))
+- **The lower forest mixes the most kinds of trees.** Crews noted 26 kinds between 3,000 and 6,000 feet, and 10 between 8,000 and 10,800. The richest plot had eight kinds side by side, near Pohono Bridge in Yosemite Valley. ([Park vegetation plots, 1988 to 1999, our count](https://irma.nps.gov/DataStore/Reference/Profile/2288594))
+- **Old books use other names for the zones.** Upper Sonoran is the foothills, Transition the lower montane forest, Canadian the upper montane and Hudsonian the subalpine. Grinnell and Storer sorted the life of Yosemite by them in 1924. ([Trees of Yosemite: life zones](https://www.yosemite.ca.us/library/trees_of_yosemite/life_zones.html); [Grinnell & Storer 1924: life zones](https://npshistory.com/publications/yose/grinnell-storer/distribution.htm))
+
+### What puts a tree where it is
+
+- **Climb 1,000 feet and the air is about 3.5°F cooler.** By that rule Tioga Pass is about 20 degrees cooler than Yosemite Valley. In 1924 Grinnell and Storer called temperature the main reason for the zones, ahead of height, moisture and soil. ([NPS: Weather](https://www.nps.gov/yose/planyourvisit/weather.htm); [Grinnell & Storer 1924: life zones](https://npshistory.com/publications/yose/grinnell-storer/distribution.htm))
+- **Low on the mountain, trees run short of water. High up, they run short of summer.** Scientists compared 17 kinds of trees here with the climate where they stand. Gray pine lives with the greatest shortage of water, and whitebark pine with the smallest. ([Lutz and others 2010, Journal of Biogeography](https://pubs.usgs.gov/publication/70176785); [NPS: Subalpine forests, Sequoia and Kings Canyon](https://www.nps.gov/seki/learn/nature/subalpine-forests.htm))
+- **Forests all over the world stop where the growing season is shorter than about three months.** Trees need at least 94 days of it, averaging 43.5°F or more. In Yosemite the forest stops near 10,800 feet. ([Paulsen & Körner 2014, Alpine Botany](https://doi.org/10.1007/s00035-014-0124-0); [van Wagtendonk and others 2020, Fire Ecology](https://doi.org/10.1186/s42408-020-00079-9))
+- **Red fir takes over where most of the winter’s water falls as snow.** Deep snow melts late and shortens the dry season. In one river basin north of here the snow on April 1 is about 15 inches deep among the pines at 5,200 feet and 85 inches among the red firs at 7,400. ([North and others 2016, Montane forests](https://northlab.faculty.ucdavis.edu/wp-content/uploads/sites/195/2016/02/Montane-Forests-North-2016.pdf))
+- **The same tree grows about 500 feet higher on a sunny slope.** Slopes that face south are warmer and drier. We compared the two sides for 13 kinds of trees on the park’s map, and all 13 stood higher in the sun. This is our own count and it is not published. ([Park vegetation map, 1997, our count](https://irma.nps.gov/DataStore/Reference/Profile/1047770); [North and others 2016, Montane forests](https://northlab.faculty.ucdavis.edu/wp-content/uploads/sites/195/2016/02/Montane-Forests-North-2016.pdf))
+- **Some trees pick a side of the mountain.** Of the steep north and south slopes that Douglas-fir leads, 88 acres in 100 face north. For mountain hemlock it is 82, and for Sierra juniper only 11. This is our own count and it is not published. ([Park vegetation map, 1997, our count](https://irma.nps.gov/DataStore/Reference/Profile/1047770))
+- **The two walls of Yosemite Valley carry different trees.** The south wall is shaded and cool. The north wall takes in the sun and throws the heat back, so trees of hotter, drier country can live there. ([Trees of Yosemite: life zones](https://www.yosemite.ca.us/library/trees_of_yosemite/life_zones.html))
+- **The soil under the giant sequoias can hold more water than any other forest soil here.** It has room for about six and a half inches of water. Under sugar pine it is a little over five, and under white fir four and a half. ([Lutz and others 2010, Journal of Biogeography](https://pubs.usgs.gov/publication/70176785))
+- **Sierra juniper and Jeffrey pine hold the granite domes.** They root in cracks where there is hardly any soil. A study in 1989 counted them as a type of forest of their own. ([Parker 1989, Vegetatio](https://link.springer.com/article/10.1007/BF00217981))
+
+### How they get by
+
+- **Near tree line the whitebark pine lies down.** Wind, ice and long snow cover keep it as low as a shrub. Such trees are called krummholz, German for “crooked wood.” The thickest one that crews measured near 10,500 feet was 37 inches through. At 11,200 feet it was two and a half. ([NPS: Subalpine forests, Sequoia and Kings Canyon](https://www.nps.gov/seki/learn/nature/subalpine-forests.htm); [Park vegetation plots, 1988 to 1999, our count](https://irma.nps.gov/DataStore/Reference/Profile/2288594))
+- **Blue oaks can drop their leaves in a bad drought.** It saves water. Most of them leaf out again the next spring. ([UC Davis: Sierra oaks lose leaves early](https://www.ucdavis.edu/index%2Ephp/news/sierra-oaks-lose-leaves-early-year))
+- **California buckeye drops its leaves at the start of summer.** They come out from March on, while the ground is wet, and in the Sierra foothills they are gone by late spring or early summer. What is left is bare branches with big brown seeds. The seeds are poisonous, and the flowers can kill honey bees. ([US Forest Service: California buckeye](https://www.fs.usda.gov/database/feis/plants/tree/aescal/all.html))
+- **Some trees here live more than 1,000 years.** Giant sequoia, Sierra juniper, whitebark pine and Douglas-fir all can. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+
+### Tell them apart
+
+- **You can sort most pines by counting needles.** Five in a bundle: sugar pine, western white pine or whitebark. Three: ponderosa, Jeffrey, gray or knobcone pine. Two: lodgepole. The single-leaf pinyon has one. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **Your elevation is the second clue.** A pine with three needles is most likely a ponderosa at 4,000 feet and a Jeffrey at 7,000. One with five needles is most likely a sugar pine at 6,000 feet, a western white pine at 8,000 and a whitebark at 10,500. ([Park vegetation plots, 1988 to 1999, our count](https://irma.nps.gov/DataStore/Reference/Profile/2288594))
+- **Most pine needles grow in bundles. Fir needles grow one by one.** Ask that first about any tree with needles. The one pine with single needles is the single-leaf pinyon. ([USGS: Red firs](https://usgs.gov/news/12-days-conifers-red-firs-forest))
+- **Three big trees here have scales, not needles.** Flat, lacy sprays are incense-cedar. Sharp scales all around the twig are giant sequoia. A stout trunk on bare granite with blue berries is Sierra juniper. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **Jeffrey pine smells sweet.** Put your nose in a crack of the bark. Some people say vanilla and some say pineapple. Its cones do not prick your hand the way ponderosa cones do. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **The sugar pine has the longest cones of any conifer.** Most are about a foot long. The longest on record was almost two feet. ([USGS: Incense-cedar and sugar pine](https://www.usgs.gov/news/12-days-conifers-tale-two-conifers-incense-cedar-and-sugar-pine))
+- **A bristle at the tip of every lobe means black oak.** Blue oak and valley oak have no bristles. Canyon live oak and interior live oak keep their leaves all winter. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/))
+
+### Big, old and useful
 
 - **The largest known pine in the world grows in Yosemite.** It is a sugar pine 236 feet tall and 8.7 feet thick, measured in August 2024. No other pine is known to hold as much wood. ([Sugar Pine Foundation: largest sugar pine](https://sugarpinefoundation.org/blog/worlds-largest-sugar-pine-discovered-in-yosemite))
-- **You can sort most pines by counting needles.** Five in a bundle: sugar pine, western white pine or whitebark. Three: ponderosa, Jeffrey, gray or knobcone pine. Two: lodgepole. The single-leaf pinyon has one. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **Jeffrey pine smells sweet.** Put your nose in a crack of the bark. Some people say vanilla and some say pineapple. Its cones do not prick your hand the way ponderosa cones do. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **Some trees here live more than 1,000 years.** Giant sequoia, western juniper, whitebark pine and Douglas-fir all can. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
+- **The tallest trees stand in the middle of the mountain.** Field crews measured 430 trees between 1988 and 1993. The tallest was a 240-foot sugar pine below 5,000 feet. Above 9,000 feet none was taller than 82 feet. ([Park vegetation plots, 1988 to 1999, our count](https://irma.nps.gov/DataStore/Reference/Profile/2288594))
 - **A big tree is not always an old one.** Large sequoias are often large because they grew fast. ([NPS: Sequoia research](https://www.nps.gov/yose/learn/nature/sequoia-research.htm))
-- **The sugar pine has the longest cones of any conifer.** Most are about a foot long. The longest on record was almost two feet. ([USGS: Incense-cedar and sugar pine](https://www.usgs.gov/news/12-days-conifers-tale-two-conifers-incense-cedar-and-sugar-pine))
-- **Most pine needles grow in bundles. Fir needles grow one by one.** Ask that first about any tree with needles. The one pine with single needles is the single-leaf pinyon. ([USGS: Red firs](https://usgs.gov/news/12-days-conifers-red-firs-forest))
 - **The best wood of the incense-cedar goes into pencils.** It is soft, straight and easy to sharpen. The tree belongs to the cypress family and is no true cedar. ([US Forest Service: Incense-cedar](https://research.fs.usda.gov/silvics/incense-cedar); [USGS: Incense-cedar and sugar pine](https://www.usgs.gov/news/12-days-conifers-tale-two-conifers-incense-cedar-and-sugar-pine))
-- **Most lodgepole pines here open their cones without a fire.** In the Rocky Mountains many of them stay shut until one comes. ([USGS: Lodgepole pines and mountain meadows](https://www.usgs.gov/news/12-days-conifers-lodgepole-pines-and-mountain-meadows))
 - **Jeffrey pine helped to set the zero on the gasoline scale.** Its resin gives heptane, a liquid that makes an engine knock. In 1930 pure heptane became 0 on the octane scale, and early batches were made from this tree. ([National Bureau of Standards 1952: Heptane and the octane scale](https://nvlpubs.nist.gov/nistpubs/jres/048/1/V48.N01.A09.pdf); [Adams and Wright 2012: Oils of Jeffrey pine](https://www.fs.usda.gov/psw/publications/wright/psw_2012_wright001_adams.pdf))
 
 ### What is changing
 
 - **Yosemite lost about a quarter of its large trees between the 1930s and the 1990s.** Two surveys of the whole park show it. That was before the long droughts of this century. ([Lutz, van Wagtendonk & Franklin 2009](https://doi.org/10.1016/j.foreco.2009.03.009); [NPS: Tree mortality](https://www.nps.gov/yose/learn/nature/cctreemortality.htm))
-- **Big ponderosa pines are far more common where fire has come back.** Scientists found about 8 for every hectare where fire had returned and one for every two hectares where it had not. A hectare is about two football fields. ([Lutz, van Wagtendonk & Franklin 2009](https://doi.org/10.1016/j.foreco.2009.03.009))
 - **California lost about 142 million trees from 2012 to 2018.** Drought weakened them and bark beetles finished the job. ([NPS: Tree mortality](https://www.nps.gov/yose/learn/nature/cctreemortality.htm))
 - **A thirsty tree cannot fight a beetle.** It pushes beetles out with sap, and sap takes water. Incense-cedar alone is home to at least six kinds of bark beetle. ([NPS: Tree mortality](https://www.nps.gov/yose/learn/nature/cctreemortality.htm))
-- **In one plot near Crane Flat the count went from 1,545 living trees to 59.** Scientists counted in 2008 and again in 2013. A fire burned there in 2009. Most of the trees that died were small. ([USGS forest plots, our count](https://www.sciencebase.gov/catalog/item/6941c550d4be0266e9e22fa7))
-- **About one in seven sugar pines was dead in 2023.** Crews measured 1,730 sugar pines in 59 plots. ([Sierra Nevada Network sugar pine survey 2023](https://irma.nps.gov/))
-- **Drought did not kill every dead tree you see.** Much of the dead wood in the park’s 2022 forest survey was left by fire. That is our own reading of the data and it is not published. ([Park forest health survey 2022, our count](https://irma.nps.gov/))
-- **The young of a tiny moth once killed whole forests.** Needleminers eat lodgepole needles from the inside. In the 1950s about 46,000 acres of gray, dead trees were called ghost forests. ([NPS: Yosemite’s ghost forests](https://www.nps.gov/yose/blogs/yosemites-ghost-forests.htm))
-- **Without fire, incense-cedar and fir fill in the shade.** Their young can wait in the dark under big pines. Their share of the forest has grown since fires were stopped, around 1900. ([US Forest Service: Incense-cedar](https://research.fs.usda.gov/silvics/incense-cedar); [USGS: Red firs](https://usgs.gov/news/12-days-conifers-red-firs-forest))
 - **In the drought of 2012 to 2016 beetles chose the biggest sugar pines.** They died whether they were short of water or not. Among incense-cedars it was the small, thirsty trees. Scientists followed both in Sequoia National Park. ([USGS: Incense-cedar and sugar pine](https://www.usgs.gov/news/12-days-conifers-tale-two-conifers-incense-cedar-and-sugar-pine))
+- **About one in seven sugar pines was dead in 2023.** Crews measured 1,730 sugar pines in 59 plots. ([Sierra Nevada Network sugar pine survey 2023](https://irma.nps.gov/))
+- **The young of a tiny moth once killed whole forests.** Needleminers eat lodgepole needles from the inside. In the 1950s about 46,000 acres of gray, dead trees were called ghost forests. ([NPS: Yosemite’s ghost forests](https://www.nps.gov/yose/blogs/yosemites-ghost-forests.htm))
+- **Scientists expect trees here to run shorter of water.** A study in 2010 figured that the yearly shortage would be 23% greater in 2020 to 2049 than in 1971 to 2000. Western white pine and mountain hemlock may feel it most, because they already stand near the dry edge of what they can take. ([Lutz and others 2010, Journal of Biogeography](https://pubs.usgs.gov/publication/70176785))
 
 ### How we know
 
+- **The elevation ranges on this page come from 711 field plots in and around the park.** Crews wrote down the trees on them from 1988 to 1993 and again in 1998 and 1999. We counted how often each tree turned up at each height. ([Park vegetation plots, 1988 to 1999, our count](https://irma.nps.gov/DataStore/Reference/Profile/2288594))
+- **A map from 1997 shows which tree leads in each patch of forest.** It was drawn from air photographs and checked on the ground. Its types were right at least three times in four. ([Park vegetation map, 1997, our count](https://irma.nps.gov/DataStore/Reference/Profile/1047770))
 - **Scientists visit the same trees every five years.** Each one has a tag, down to saplings as thin as a finger. The first plots were set up in the early 1990s. ([USGS forest plots, our count](https://www.sciencebase.gov/catalog/item/6941c550d4be0266e9e22fa7))
 - **Crews measured trees all over the park in the 1930s.** Their notes are good enough to compare with today. ([Lutz, van Wagtendonk & Franklin 2009](https://doi.org/10.1016/j.foreco.2009.03.009))
 
@@ -858,57 +894,30 @@ About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pine
 - **Gray pine cones are among the heaviest of any American pine.** They are 6 to 13 inches long, with hooked scales, and can stay on the tree for years. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **Native people gathered gray pine nuts for food.** The seeds are large and have hard shells. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 
-### Knobcone pine
+### Interior live oak and blue oak
 
-- **A knobcone pine holds its cones shut until a fire comes.** The cones stay on the tree for years. Heat opens them, and the seeds start new trees. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **A knobcone pine can make cones when it is only 2 or 3 feet tall.** It may be just 3 to 8 years old. Some old cones end up buried inside the growing trunk. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **Blue oak grows slowly and can live for centuries.** One in Sequoia National Park was about 390 years old. ([US Forest Service: Blue oak](https://research.fs.usda.gov/silvics/blue-oak))
 
 ### California buckeye
 
 - **In hard years Miwok people ate buckeye nuts after washing out the poison.** The nuts were roasted or boiled, mashed and leached. They are poisonous, so do not try it. ([NPS: Native American plant use](https://home.nps.gov/yose/learn/historyculture/plant-use.htm))
 - **A buckeye leaf is shaped like a hand.** It usually has five leaflets, but it can have four to seven. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/))
 
-### Giant sequoia
-
-- **The giant sequoia grows wild only in the Sierra Nevada, and it is listed as endangered.** It grows in about 67 groves. Together they cover about 35,000 acres. ([Threatened Conifers of the World: giant sequoia](https://threatenedconifers.rbge.org.uk/conifers/sequoiadendron-giganteum))
-
 ### Ponderosa pine
 
 - **Old ponderosa pine bark flakes into jigsaw puzzle pieces.** Old trees wear big yellow plates. Young ones have dark bark, so many people do not recognize them. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **Yosemite Valley used to be mostly open ground.** A 1939 park book says Native people lit spring fires to hold back young pines. After the burning stopped, the Valley went from about three-quarters open to nearly three-quarters forest. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **North of the park, the lower edge of the ponderosa pine forest has moved more than 1,700 feet uphill.** The Park Service gives the years 1850 to 1996. ([NPS: Climate change and ecosystems](https://www.nps.gov/yose/learn/nature/ccecosystems.htm))
 
-### Sugar pine
+### California black oak
 
-- **Sugar pine is named for a real sugar.** Sweet white sap can ooze from fire scars. A 1939 park book says local Native people used it as medicine. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **Most sugar pine seeds land close to the parent tree.** About 80 of every 100 fall within 100 feet. One cone can hold up to 150 seeds. ([US Forest Service: Sugar pine](https://www.fs.usda.gov/database/feis/plants/tree/pinlam/all.html))
-- **Sugar pines in Yosemite, Sequoia and Kings Canyon have been declining for about 30 years.** Long-term plots show it. A 2026 study names fire, blister rust and crowding as key drivers. ([Battles & Foster 2026, Sugar pine in the Sierra Nevada (NPS)](https://doi.org/10.36967/2317028))
-- **The rust that kills sugar pines cannot spread from pine to pine.** White pine blister rust has to pass through currants, gooseberries or a few other plants first. It came from overseas and reached the southern Sierra by the 1960s. ([UC IPM: White pine blister rust](https://ipm.ucanr.edu/natural-area-pests/white-pine-blister-rust/))
-- **In 2023 blister rust turned up in fewer burned plots than unburned ones.** It was in 21 of 33 unburned sugar pine plots and 6 of 23 plots burned by the 2013 Rim Fire. ([NPS: Curbing the decline of sugar pine](https://www.nps.gov/articles/decline-of-sugar-pine-at-yosemite-national-park.htm))
-- **Scientists are looking for sugar pines that can fight off blister rust.** Cones go to genetic centers, where the seedlings are given the disease on purpose. The survivors can be planted back. ([NPS: Curbing the decline of sugar pine](https://www.nps.gov/articles/decline-of-sugar-pine-at-yosemite-national-park.htm))
+- **New black oak leaves are pink and velvety.** They turn glossy green as they grow. In fall they turn tawny yellow to golden brown. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/))
 
 ### Incense-cedar
 
 - **Many visitors take a big incense-cedar for a giant sequoia.** Both have reddish, furrowed bark and a wide base. The cedar’s flat sprays of leaves hang up and down. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **Incense-cedar lets go of its pollen in February.** Look for small yellow-green pollen cones on the branch tips along Valley trails. ([NPS: Winter wind valentine](https://www.nps.gov/yose/blogs/winter-wind-valentine.htm))
 - **Native people built shelters from slabs of incense-cedar bark.** The Park Service calls the summer shelter an umacha. ([NPS: Native American plant use](https://home.nps.gov/yose/learn/historyculture/plant-use.htm); [Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **Thick bark helps old incense-cedars survive fire.** It can be 6 to 8 inches thick and holds little pitch. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-
-### White fir
-
-- **A white fir needle has a half twist at its base.** A red fir needle does not twist, and it has four sides. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **Bears have used hollow firs as dens in Yosemite.** A fungus rots the heart of old firs. A 1939 park book says almost all the bear dens found in trees here were in firs. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **In one forest plot near Crane Flat, about 7 of every 10 tree stems are white fir.** Scientists tagged 34,458 stems in 63 acres. Of those, 24,481 were white fir. ([Lutz and others 2012, PLoS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC3342248/))
-
-### Douglas-fir
-
-- **Douglas-fir cones have little three-pointed tongues sticking out.** No other conifer in the park has them. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **A Douglas-fir is not a true fir.** Its cones hang down and fall whole. A true fir’s cones stand up and come apart. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **In Yosemite, look for Douglas-firs beside the waterfalls.** They keep to shady canyons between about 3,500 and 5,500 feet. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-
-### California black oak
-
-- **New black oak leaves are pink and velvety.** They turn glossy green as they grow. In fall they turn tawny yellow to golden brown. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/))
+- **The bark of an old incense-cedar can be 6 to 8 inches thick.** It holds little pitch. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 
 ### Canyon live oak
 
@@ -917,11 +926,29 @@ About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pine
 - **Canyon live oaks grow slowly and can live 200 to 300 years.** Many grow on the rockslides around Yosemite Valley. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/))
 - **Large canyon live oaks and black oaks became more common from the 1930s to the 1990s.** Several pines and white fir lost large trees in the same years. ([Lutz, van Wagtendonk & Franklin 2009](https://doi.org/10.1016/j.foreco.2009.03.009))
 
-### Bigleaf maple
+### Douglas-fir
 
-- **Bigleaf maple has the largest leaves of any maple in North America.** They measure 4 to 10 inches across. ([US Forest Service: Bigleaf maple](https://www.fs.usda.gov/database/feis/plants/tree/acemac/all.html))
-- **Bigleaf maple usually sprouts again from its base after a fire.** Buds at the root crown survive when the top is killed. ([US Forest Service: Bigleaf maple](https://www.fs.usda.gov/database/feis/plants/tree/acemac/all.html))
-- **Look along the south wall of Yosemite Valley for yellow maples in fall.** The park’s fall color page points there. ([NPS: Fall color](https://home.nps.gov/yose/learn/nature/fall-color.htm))
+- **Douglas-fir cones have little three-pointed tongues sticking out.** No other conifer in the park has them. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **A Douglas-fir is not a true fir.** Its cones hang down and fall whole. A true fir’s cones stand up and come apart. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **In Yosemite, look for Douglas-firs beside the waterfalls.** They keep to shady canyons between about 3,500 and 5,500 feet. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+
+### Sugar pine
+
+- **Sugar pine is named for a real sugar.** Sweet white sap can ooze from a wound in the wood. A 1939 park book says local Native people used it as medicine. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **Most sugar pine seeds land close to the parent tree.** About 80 of every 100 fall within 100 feet. One cone can hold up to 150 seeds. ([US Forest Service: Sugar pine](https://www.fs.usda.gov/database/feis/plants/tree/pinlam/all.html))
+- **Sugar pines in Yosemite, Sequoia and Kings Canyon have been declining for about 30 years.** Long-term plots show it. A 2026 study names blister rust and crowding among the main causes. ([Battles & Foster 2026, Sugar pine in the Sierra Nevada (NPS)](https://doi.org/10.36967/2317028))
+- **The rust that kills sugar pines cannot spread from pine to pine.** White pine blister rust has to pass through currants, gooseberries or a few other plants first. It came from overseas and reached the southern Sierra by the 1960s. ([UC IPM: White pine blister rust](https://ipm.ucanr.edu/natural-area-pests/white-pine-blister-rust/))
+- **Scientists are looking for sugar pines that can fight off blister rust.** Cones go to genetic centers, where the seedlings are given the disease on purpose. The survivors can be planted back. ([NPS: Curbing the decline of sugar pine](https://www.nps.gov/articles/decline-of-sugar-pine-at-yosemite-national-park.htm))
+
+### White fir
+
+- **A white fir needle has a half twist at its base.** A red fir needle does not twist, and it has four sides. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **Bears have used hollow firs as dens in Yosemite.** A fungus rots the heart of old firs. A 1939 park book says almost all the bear dens found in trees here were in firs. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **In one forest plot near Crane Flat, about 7 of every 10 tree stems are white fir.** Scientists tagged 34,458 stems in 63 acres. Of those, 24,481 were white fir. ([Lutz and others 2012, PLoS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC3342248/))
+
+### Giant sequoia
+
+- **The giant sequoia grows wild only in the Sierra Nevada, and it is listed as endangered.** It grows in about 67 groves. Together they cover about 35,000 acres. ([Threatened Conifers of the World: giant sequoia](https://threatenedconifers.rbge.org.uk/conifers/sequoiadendron-giganteum))
 
 ### Pacific dogwood
 
@@ -930,6 +957,11 @@ About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pine
 - **Band-tailed pigeons and Pileated Woodpeckers eat dogwood fruit.** Many other birds do too. ([US Forest Service: Pacific dogwood](https://www.fs.usda.gov/database/feis/plants/tree/cornut/all.html))
 - **The park watches for a disease of dogwoods called anthracnose.** The fungus came from elsewhere. The park’s forest pest page does not list it as present in Yosemite. ([NPS: Forest pests](https://www.nps.gov/yose/learn/nature/forest-pests.htm); [US Forest Service: Pacific dogwood](https://www.fs.usda.gov/database/feis/plants/tree/cornut/all.html))
 - **In one forest plot near Crane Flat, dogwood was the third most numerous tree.** Scientists counted 2,368 dogwood stems, after white fir and sugar pine. ([Lutz and others 2012, PLoS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC3342248/))
+
+### Bigleaf maple
+
+- **Bigleaf maple has the largest leaves of any maple in North America.** They measure 4 to 10 inches across. ([US Forest Service: Bigleaf maple](https://www.fs.usda.gov/database/feis/plants/tree/acemac/all.html))
+- **Look along the south wall of Yosemite Valley for yellow maples in fall.** The park’s fall color page points there. ([NPS: Fall color](https://home.nps.gov/yose/learn/nature/fall-color.htm))
 
 ### California bay
 
@@ -945,13 +977,6 @@ About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pine
 - **In midsummer the cottonwoods fill the air with “cotton.”** Their seed capsules split and release tiny seeds on soft white threads. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/))
 - **A black cottonwood is either male or female.** Pollen and seeds grow on separate trees, so only some trees shed cotton. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/))
 
-### California nutmeg
-
-- **California nutmeg is not the nutmeg in your kitchen.** Its seed only looks like one. Kitchen nutmeg comes from an unrelated tropical tree. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **California nutmeg has been nicknamed the stinking yew.** Its crushed leaves give off a sharp smell. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **A burned California nutmeg can sprout new branches from its trunk.** Few conifers can do that. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **Native people made bows from nutmeg and incense-cedar wood.** A 1939 park book records it. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-
 ### Red fir
 
 - **Fir cones stand up on the branch and come apart there.** The scales and seeds drop one by one and leave a bare stalk, like a candle. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
@@ -963,9 +988,22 @@ About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pine
 - **A Jeffrey pine keeps each needle for five to nine years.** A ponderosa keeps them about three, so a Jeffrey often looks fuller. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **The lone pine on top of Sentinel Dome was a Jeffrey pine.** Carleton Watkins photographed it in 1867. It died in the drought of 1976 and 1977 and fell in 2003. ([Mountain Field Guide: Sentinel Dome](https://mountainfieldguide.com/sentinel-dome/); [myMotherLode: Famous Yosemite Jeffrey pine falls](https://mymotherlode.com/news/local/118167/famous-yosemite-jeffrey-pine-falls.html))
 
+### Sierra juniper
+
+- **A juniper berry is really a cone.** Its scales have turned soft. Animals eat them, and Native people once did too. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **One Sierra juniper has been dated at 2,675 years old.** It is known as the Scofield Juniper. Its age comes from matching its growth rings. ([The Gymnosperm Database: Sierra juniper](https://www.conifers.org/cu/Juniperus_grandis.php))
+- **The largest known juniper grows next door, in the Stanislaus National Forest.** The Bennett Juniper is about 12.7 feet thick and 85 feet tall. ([The Gymnosperm Database: Sierra juniper](https://www.conifers.org/cu/Juniperus_grandis.php))
+- **John Muir counted 1,140 rings in a juniper stump less than 3 feet thick.** He thought some of the biggest junipers were 2,000 years old or more. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+
+### Quaking aspen
+
+- **Aspen leaves tremble because their stalks are flat.** The long stalk is flattened from the sides, so the leaf twists in a light breeze. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/); [NPS: Quaking aspen](https://www.nps.gov/yose/blogs/mather-musings-quaking-aspen.htm))
+- **A whole aspen grove can be one living thing.** Stands are often clones of a single tree, joined by their roots. ([NPS: Quaking aspen](https://www.nps.gov/yose/blogs/mather-musings-quaking-aspen.htm))
+- **Bears sometimes mark aspen trunks by scratching them.** Aspen bark scars easily. ([NPS: Quaking aspen](https://www.nps.gov/yose/blogs/mather-musings-quaking-aspen.htm))
+- **Aspen is a small part of Sierra forests, but many kinds of life depend on it.** A scientific review says so. How much aspen has declined is still debated. ([Rogers, Shepperd & Bartos 2007, Natural Areas Journal](https://research.fs.usda.gov/treesearch/27688))
+
 ### Lodgepole pine
 
-- **Even a ground fire can kill a lodgepole pine.** Its bark is very thin and often carries resin, which helps flames run up the trunk. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **Lodgepole pines grow in Yosemite Valley too.** It is a high mountain tree, but some stand along the Merced River at about 4,000 feet. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **Old photographs show young trees moving into Tuolumne Meadows.** The Park Service says sheep grazing and the building of Tioga Road are likely causes of some of it. ([NPS: Climate change and ecosystems](https://www.nps.gov/yose/learn/nature/ccecosystems.htm))
 
@@ -974,21 +1012,6 @@ About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pine
 - **Western white pine bark looks like a checkerboard.** It breaks into small, nearly square plates. No other Yosemite conifer has that pattern. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **Use elevation to tell a young western white pine from a young sugar pine.** Their needles look alike. Sugar pine seldom grows above 7,500 feet, and western white pine rarely grows below 8,000. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **Blister rust is spreading in western white pines next door to Yosemite.** In Sequoia and Kings Canyon the share of infected trees rose from 3% to more than 8% in about 20 years. ([NPS: White pines in decline, Sequoia and Kings Canyon](https://home.nps.gov/articles/000/white-pines-in-decline.htm))
-
-### Quaking aspen
-
-- **Aspen leaves tremble because their stalks are flat.** The long stalk is flattened from the sides, so the leaf twists in a light breeze. ([Broadleaved Trees of Yosemite](https://www.yosemite.ca.us/library/broadleaved_trees/); [NPS: Quaking aspen](https://www.nps.gov/yose/blogs/mather-musings-quaking-aspen.htm))
-- **A whole aspen grove can be one living thing.** Stands are often clones of a single tree, joined by their roots. ([NPS: Quaking aspen](https://www.nps.gov/yose/blogs/mather-musings-quaking-aspen.htm))
-- **Bears sometimes mark aspen trunks by scratching them.** Aspen bark scars easily. ([NPS: Quaking aspen](https://www.nps.gov/yose/blogs/mather-musings-quaking-aspen.htm))
-- **In northern California, aspen stands grew back after wildfire.** Unburned stands shrank by about three-quarters from 1941 to 1993. Burned stands grew by 60 to 75%. The study was not in Yosemite. ([Brewen and others 2021, PLOS ONE](https://pmc.ncbi.nlm.nih.gov/articles/PMC7861421/))
-- **Aspen is a small part of Sierra forests, but many kinds of life depend on it.** A scientific review says so. How much aspen has declined is still debated. ([Rogers, Shepperd & Bartos 2007, Natural Areas Journal](https://research.fs.usda.gov/treesearch/27688))
-
-### Sierra juniper
-
-- **A juniper berry is really a cone.** Its scales have turned soft. Animals eat them, and Native people once did too. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
-- **One Sierra juniper has been dated at 2,675 years old.** It is known as the Scofield Juniper. Its age comes from matching its growth rings. ([The Gymnosperm Database: Sierra juniper](https://www.conifers.org/cu/Juniperus_grandis.php))
-- **The largest known juniper grows next door, in the Stanislaus National Forest.** The Bennett Juniper is about 12.7 feet thick and 85 feet tall. ([The Gymnosperm Database: Sierra juniper](https://www.conifers.org/cu/Juniperus_grandis.php))
-- **John Muir counted 1,140 rings in a juniper stump less than 3 feet thick.** He thought some of the biggest junipers were 2,000 years old or more. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 
 ### Mountain hemlock
 
@@ -1003,6 +1026,17 @@ About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pine
 - **Only about 1 whitebark pine in 1,000 in Yosemite had blister rust when scientists checked.** They measured 35 plots, using data from 2012 to 2017, and found sick trees in only one plot. ([Nesmith and others 2019, Forests](https://www.mdpi.com/1999-4907/10/1/35))
 - **Large whitebark pines became more common in Yosemite from the 1930s to the 1990s.** Ponderosa, Jeffrey, sugar and lodgepole pines lost large trees in the same years. ([Lutz, van Wagtendonk & Franklin 2009](https://doi.org/10.1016/j.foreco.2009.03.009))
 - **It is against the law to damage a whitebark pine on federal land.** It is a threatened species. By 2016 about half of all standing whitebark pines, across its whole range, were dead. ([US Fish and Wildlife Service 2022: Whitebark pine](https://www.fws.gov/press-release/2022-12/whitebark-pine-receives-esa-protection-threatened-species))
+
+### Knobcone pine
+
+- **A knobcone pine wears its cones in rings around the trunk.** They stay shut and cling to the tree for years. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **A knobcone pine can make cones when it is only 2 or 3 feet tall.** It may be just 3 to 8 years old. Some old cones end up buried inside the growing trunk. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+
+### California nutmeg
+
+- **California nutmeg is not the nutmeg in your kitchen.** Its seed only looks like one. Kitchen nutmeg comes from an unrelated tropical tree. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **California nutmeg has been nicknamed the stinking yew.** Its crushed leaves give off a sharp smell. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
+- **Native people made bows from nutmeg and incense-cedar wood.** A 1939 park book records it. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 
 ### Single-leaf pinyon
 
@@ -1019,12 +1053,10 @@ If you climb from the foothills to the summits, you walk through five belts of p
 - **Lower mountain forest, from about 3,000 feet.** Black oak, ponderosa pine, incense-cedar and white fir. Yosemite Valley is in this belt, and so are the giant sequoias. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
 - **Upper mountain forest, from about 6,000 feet.** Red fir, lodgepole pine, Jeffrey pine and western juniper. Snow can lie six feet deep until June. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
 - **High forest, from about 8,000 feet.** Mountain hemlock, lodgepole and western white pine, in snow three to nine feet deep. This is the largest belt, with 297,000 acres. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
-- **Above about 9,500 feet, no trees.** The alpine belt covers about 54,000 acres. Plants there stay small and close to the ground. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm))
+- **Alpine, above the last trees.** Park pages start this belt at about 9,500 feet, and whitebark pines hold out higher. It covers about 54,000 acres. Plants there stay small and close to the ground. ([NPS: Plants](https://www.nps.gov/yose/learn/nature/plants.htm); [Park vegetation plots, 1988 to 1999, our count](https://irma.nps.gov/DataStore/Reference/Profile/2288594))
 
 ### How they get by
 
-- **California buckeye drops its leaves at the start of summer.** They come out from March on, while the ground is wet, and in the Sierra foothills they are gone by late spring or early summer. What is left is bare branches with big brown seeds. The seeds are poisonous, and the flowers can kill honey bees. ([US Forest Service: California buckeye](https://www.fs.usda.gov/database/feis/plants/tree/aescal/all.html))
-- **Blue oaks can drop their leaves in a bad drought.** It saves water. Most of them leaf out again the next spring. ([UC Davis: Sierra oaks lose leaves early](https://www.ucdavis.edu/index%2Ephp/news/sierra-oaks-lose-leaves-early-year))
 - **Chamise sprouts again within six weeks of a fire.** Its buds are safe, an inch or less under the ground. One plant may live 100 to 200 years. ([US Forest Service: Chamise](https://www.fs.usda.gov/database/feis/plants/shrub/adefas/all.html))
 - **Deer brush seeds wait in the ground for a fire.** Some may wait more than a hundred years. Heat opens them. After one fire there were about 300,000 seedlings on an acre the next spring. ([US Forest Service: Deer brush](https://www.fs.usda.gov/database/feis/plants/shrub/ceaint/all.html))
 - **Deer brush feeds the ground it grows on.** Bacteria in its roots take nitrogen from the air. Deer eat its leaves all summer. ([US Forest Service: Deer brush](https://www.fs.usda.gov/database/feis/plants/shrub/ceaint/all.html))

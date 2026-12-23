@@ -14,7 +14,9 @@ export const SUBJ = {
 import { BEAR_QA } from './facts/bear.js';
 import { ASTRO_QA } from './astro/talk.js';
 import { FIRE_QA } from './facts/fire.js';
+import { TREE_QA } from './facts/trees.js';
 export const QA = [
+  ...TREE_QA,
   ...ASTRO_QA,
   ...FIRE_QA,
   ...BEAR_QA,
@@ -285,7 +287,7 @@ export const QA = [
     'What will you do with the evening if the glow does not come?',
     'The bank of the river between Cathedral Beach and Sentinel Beach is closed then, and so is the river. The fall needs water and a clear sky. Even a little haze can spoil it.',
     'water',
-    'firefall.2',
+    'firefall.3',
     'NPS, Horsetail Fall',
     N + 'planyourvisit/horsetailfall.htm',
   ],
@@ -295,7 +297,7 @@ export const QA = [
     'Would you have stopped it? Who would have been angry with you?',
     'The park had 5,414 visits in 1906 and more than two million in 1967. The last Firefall was on a Thursday in January 1968, and about 50 people saw it.',
     'people',
-    'firefall.1',
+    'firefall.2',
     'NPS, Greene 1987, and the Yosemite Sentinel, 1968',
     '',
   ],
@@ -392,9 +394,9 @@ export const QA = [
   ],
   [
     'Why are so many trees dead?',
-    'Drought first, then beetles. From 2012 to 2016 California had its worst drought in centuries. A thirsty tree cannot make enough sap to push a beetle out. Crowding made it worse, because we kept fire out for a century and too many trees were sharing the water.',
+    'Drought first, then beetles. From 2012 to 2016 California had its worst drought in centuries. A thirsty tree cannot make enough sap to push a beetle out. Crowding made it worse, because too many trees were sharing the water.',
     'Are the dead ones mostly one kind of tree? Look at the bark and the cones.',
-    'California lost an estimated 142 million trees from 2012 to 2018. In other places what you see was killed by fire, so it is worth asking which one you are looking at.',
+    'California lost an estimated 142 million trees from 2012 to 2018. A black trunk is another story: see the page on fire.',
     'trees',
     'forest',
     'NPS, Tree mortality',
@@ -436,7 +438,7 @@ export const QA = [
     'What do you smell? Let’s take a vote.',
     'To tell it from a ponderosa pine, hold a cone. Ponderosa cones prick your hand, and Jeffrey cones mostly do not.',
     'trees',
-    'plants',
+    'forest',
     'Cone-bearing Trees of Yosemite',
     'https://www.yosemite.ca.us/library/cone-bearing_trees/',
   ],
@@ -466,9 +468,9 @@ export const QA = [
     'Find a bundle and count it. What have we got?',
     'Then use your height as a second clue. Gray pine is a foothill tree, and whitebark grows just below the summits.',
     'trees',
-    'plants.2',
-    'Field-guide knowledge',
-    '',
+    'forest.5',
+    'Cone-bearing Trees of Yosemite',
+    'https://www.yosemite.ca.us/library/cone-bearing_trees/',
   ],
   [
     'When do the wildflowers bloom?',

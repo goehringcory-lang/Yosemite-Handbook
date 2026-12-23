@@ -6,7 +6,7 @@ A reference on Yosemite National Park for rangers, naturalists and educators: ge
 
 ## Open it
 
-1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is over 40 MB.
+1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is about 50 MB.
 2. Open the downloaded file in a browser.
 
 GitHub cannot show a file this large on its own page.
@@ -44,4 +44,4 @@ The handbook is built not to show where sensitive species live or nest, or where
 
 ## Credits and reuse
 
-Sources are linked beside each fact, and photo credits stand beside each picture. Data, photos and typefaces keep their own licenses, which the About page inside the handbook lists. They include OpenStreetMap data (Open Database License), the HYG star catalog (CC BY-SA 4.0) and records shared through GBIF, many of them licensed for noncommercial use. The two typefaces are under the SIL Open Font License (`source/fonts/`). No license has been chosen for the text and code.
+Sources are linked beside each fact, and photo credits stand beside each picture. Data, photos and typefaces keep their own licenses, which the About page inside the handbook lists. They include OpenStreetMap data (Open Database License), the HYG star catalog (CC BY-SA 4.0) and records shared through GBIF, many of them licensed for noncommercial use. Cliff Stone's photograph of the Firefall is under CC BY-ND 2.0: share it only unchanged, with its credit (`source/scripts/firefall/photo/`). The two typefaces are under the SIL Open Font License (`source/fonts/`). No license has been chosen for the text and code.

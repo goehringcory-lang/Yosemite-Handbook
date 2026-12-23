@@ -778,7 +778,7 @@ export const MORE = [
     p: 'To punish David Curry for the way Curry dealt with the park’s managers, an Assistant Secretary of the Interior stops the show.',
     src: 'greene',
     page: 'firefall',
-    show: ['firefall', 0.2],
+    show: ['firefall'],
   },
   {
     id: 'daniels',
@@ -875,7 +875,7 @@ export const MORE = [
     p: 'The show is allowed again, the year David Curry dies. The Glacier Point Hotel is finished.',
     src: 'greene',
     page: 'firefall',
-    show: ['firefall', 1],
+    show: ['firefall'],
   },
   {
     id: 'fielddays',

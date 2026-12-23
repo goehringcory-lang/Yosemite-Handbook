@@ -384,7 +384,7 @@ export const EVENTS = [
     src: 'firefall greene',
     page: 'firefall',
     at: 'glacier',
-    show: ['firefall', 1],
+    show: ['firefall'],
   },
   {
     id: 'roads',
@@ -876,7 +876,7 @@ export const EVENTS = [
     src: 'firefall greene',
     page: 'firefall',
     at: 'glacier',
-    show: ['firefall', 0.35],
+    show: ['firefall'],
   },
   {
     id: 'village',

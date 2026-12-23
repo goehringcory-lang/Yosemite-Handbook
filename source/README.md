@@ -1,12 +1,12 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 50 MB that needs no internet. Last updated December 23, 2026.
+Result: `../The_Yosemite_Handbook.html`, one file of about 51 MB that needs no internet. Last updated December 23, 2026.
 Until that evening it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 88 pages in 9 groups of tabs. 2,250 facts, each with a link to its source, 817 of them on 364 species cards.
-120 visitor questions, 56 lines that need care and 20 that only sound wrong, 33 "what has changed" lines, a timeline of
+What it holds: 88 pages in 9 groups of tabs. 2,267 facts, each with a link to its source, 812 of them on 364 species cards.
+122 visitor questions, 58 lines that need care and 20 that only sound wrong, 33 "what has changed" lines, a timeline of
 86 dates, a drag-across timeline of 257 dates, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
 ## What the handbook is meant to be
@@ -56,7 +56,8 @@ The moving pictures have their own folders:
 | `app/src/history/` | The timeline, the march of 1851, the borders for five dates, Hetch Hetchy, letters and votes, the picture albums |
 | `app/src/night/` | The night sky for any hour and date, with the real skyline of four places |
 | `app/src/village/` | The Old Village: a map with a year slider, the 1920 map, Main Street, and the hours of sun |
-| `app/src/firefall/` | The evening show, visits by year, and the light on Horsetail Fall |
+| `app/src/firefall/` | The photograph of the Firefall, visits by year, and the light on Horsetail Fall |
+| `app/src/trees/` | The Trees page: the climb, the ranges, the two sides of a mountain, the map, the leaf key, and the drawings on the tree cards |
 | `app/src/counts/` | Falcon pairs, spotted owls after the Rim Fire, a falcon's spring, and songbirds in nets |
 | `app/src/craft/` | How to run a program: its shape, where to stand, asking and waiting |
 
@@ -77,6 +78,7 @@ fact and finds it again by them (`app/src/kept.js`), so nothing has to be done.
 | `d_us` | Outline of the United States, and the towns that letters about Hetch Hetchy came from | US Census Bureau through the package us-atlas; places typed in by hand | `scripts/letters` |
 | `d_sky` | Stars, constellation lines, the Milky Way and four skylines | Hipparcos catalog, USGS | `scripts/sky` |
 | `d_village` | Old Village and today's village on one map, skylines, the 1920 map | Hall's Guide 1920, OpenStreetMap through Overture, USGS | `scripts/village` |
+| `d_ffphoto` | The photograph of the Firefall, byte for byte, with its credit. Do not resize or re-save it (CC BY-ND) | Cliff Stone, 1962, from Flickr | `scripts/firefall/make_photo.py` |
 | `d_walls`, `d_west` | Two cliffs from the laser scan, and the western horizon of Horsetail Fall | USGS laser scan 2019 | `scripts/firefall` |
 
 The other files came with version 2, which is not in this repository.
@@ -100,6 +102,7 @@ The other files came with version 2, which is not in this repository.
 | Mammal map | `app/src/mammals/`, `app/src/picker.js`, `data/d_mamm.json` |
 | Grinnell's slice (Mammals) and the bear food map (Bear) | `app/src/mammals/slice.js`, `app/src/bear/habitat.js`, `data/d_bearfood.json`, `scripts/grinnell_bear/` |
 | Climbing page | `app/src/climbing/`, `data/d_climb.json`, made by `scripts/climbing/make_data.py` from `scripts/climbing/photos/` |
+| Trees page | `app/src/trees/`, `app/src/facts/trees.js`, `data/d_trees.json`, made by `scripts/trees/` in three steps |
 | Fish and frogs map | `app/src/fishfrog.js`, `data/d_fishfrog.json`, made by `scripts/fishfrog/make_data.py` |
 | Astronomy pages beside Night sky | `app/src/astro/`, and the block between two marker comments in `app/page.css` |
 | Drag-across timeline on Time machine | `app/src/history/dragline.js`, `dragline_dates.js` |
@@ -132,7 +135,9 @@ The other files came with version 2, which is not in this repository.
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `firefox.py` | Opens every page and picture in Firefox |
 
-Last results, December 22, 2026: 194 pages and pictures at five window sizes, light and dark, 4,676 presses, no errors, no requests to the internet.
+Last results, December 23, 2026: 238 pages and pictures at 1366 x 768 (light) and 390 x 780 (dark), no errors. `tools.py` no troubles.
+`prints.py`: the printed facts of the Fire page take 6 pages, over the limit of 4. It is a long page, and that is left as it is.
+Older results, December 22: 194 pages and pictures at five window sizes, light and dark, 4,676 presses, no errors, no requests to the internet.
 Firefox 162 opens all 194 without errors, but it had no 3D graphics on the test machine, so the relief maps have only been seen in Chrome.
 Safari has not been tried.
 

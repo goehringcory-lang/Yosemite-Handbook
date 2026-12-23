@@ -434,7 +434,7 @@ export const SKETCHES = [
     'Sugar pine',
     '“Found one to-day nearly twenty-four inches long and six in diameter …”',
     'He means a cone. Sugar pines have the longest cones of any pine.',
-    ['Read on: the forest', 'forest'],
+    ['Read on: the trees', 'forest'],
   ),
   SK(
     'squirrel',

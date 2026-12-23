@@ -11,6 +11,7 @@ export const FIREFALL = {
       ['2,433', 'people came to see it on February 19, 2022'],
     ],
     scenes: [
+      'The Firefall, summer 1962',
       '96 years, and who came to see it',
       'Why Horsetail Fall glows in February',
     ],

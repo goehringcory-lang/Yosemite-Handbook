@@ -44,10 +44,11 @@ const DATA = [
     ],
   ],
   [
-    'Fire and forest',
+    'Fire and trees',
     [
       'Fire: National Park Service fire history for Yosemite and CAL FIRE maps.',
       'Forest plots: USGS Sierra Nevada Forest Dynamics Plot Network.',
+      'Trees and their elevations: National Park Service vegetation plots of 1988 to 1993 and of 1998 and 1999, and the vegetation map drawn from air photographs of 1997. The ranges are our own count.',
       'Meadows: National Park Service vegetation map, 1997.',
     ],
   ],
@@ -71,6 +72,7 @@ const DATA = [
       'Climbing times: lists kept by climbers.',
       'Maps of the 1890s: USGS Historical Topographic Map Collection.',
       'Paintings, photographs and stereo cards: Smithsonian museums, released free of rights.',
+      'The photograph of the Firefall: “Firefall - The real one!” by Cliff Stone, 1962, from Flickr, under a Creative Commons license that allows no changes (CC BY-ND 2.0). It is shown as it was published.',
       'Photographs from old books, John Muir’s drawings of 1869 and pictures from the Sierra Club Bulletin (1904 to 1920): Biodiversity Heritage Library, free of rights.',
       'Laws, letters and reports: Congress, the National Archives, the National Park Service, and Linda Greene’s history of the park (1987).',
       'Borders of the park: drawn for this handbook from the words of each law and from the public land survey. Outline of the United States: US Census Bureau, prepared by the us-atlas project (ISC license).',

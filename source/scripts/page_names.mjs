@@ -21,7 +21,7 @@ export const PAGE_NAMES = {
   skydeep: 'Light, distance and the lives of stars',
   skyprogram: 'Running a night sky program',
   fire: 'Fire',
-  forest: 'Forest and trees',
+  forest: 'The trees of Yosemite',
   plants: 'Plants and meadows',
   birds: 'Birds',
   mammals: 'Mammals',

@@ -6,6 +6,7 @@ import { H, fmt } from '../chart.js';
 import { LZ } from '../data.js';
 import { get } from '../guide.js';
 import { credit } from '../meet.js';
+import { plate, drawings, strip } from '../trees/plate.js';
 import { A, para, btn } from '../tool.js';
 import { factsOf } from '../facts/index.js';
 import { factCard, section } from '../page.js';
@@ -52,10 +53,13 @@ function photoOf(k) {
 function detail(k, facts, close) {
   const d = H('div', { class: 'sp-d' }),
     pic = photoOf(k);
-  if (pic) {
+  if (pic || k.el) {
     const f = H('figure', {}, d);
-    H('img', { src: pic.src, alt: k.n, width: 360, height: 360 }, f);
-    H('figcaption', {}, f, pic.credit);
+    if (pic) {
+      H('img', { src: pic.src, alt: k.n, width: 360, height: 360 }, f);
+      H('figcaption', {}, f, pic.credit);
+    }
+    if (k.el) drawings(f, k.el);
   }
   const t = H('div', {}, d);
   H('h3', {}, t, k.n);
@@ -75,6 +79,10 @@ function detail(k, facts, close) {
     if (!text) return;
     H('dt', {}, dl, label);
     H('dd', {}, dl, text);
+    if (label === 'Where' && k.el) {
+      H('dt', {}, dl, 'Elevation');
+      strip(H('dd', {}, dl), k.el);
+    }
   });
   if (k.general) para(t, 'The field mark is general knowledge. We did not check it against a source.', 'dim');
   if (facts.length) {
@@ -82,7 +90,10 @@ function detail(k, facts, close) {
     facts.forEach(f => factCard(w, f));
   }
   const bar = H('div', { class: 'bar' }, t);
-  if (k.page) btn(bar, `More on the ${get(k.page).nav} page`, () => A.go(k.page), true);
+  if (k.page) {
+    const { nav, title } = get(k.page);
+    btn(bar, `More on the ${/^The /.test(nav) ? title : nav} page`, () => A.go(k.page), true);
+  }
   btn(bar, 'Close', close);
   return d;
 }
@@ -133,6 +144,7 @@ function deck(s, sets, here) {
     if (k.s) {
       const pic = photoOf(k);
       if (pic) H('img', { src: pic.src, alt: '', loading: 'lazy', width: 360, height: 360 }, b);
+      else if (k.el) plate(b, k.el[0], true);
       else H('span', { class: 'sp-no' }, b, k.s.split(',')[0]);
     }
     H('strong', {}, b, k.n);

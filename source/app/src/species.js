@@ -905,7 +905,7 @@ export const SPC = [
     deep: [
       'A nutcracker may carry seeds more than seven miles and hide them in places where the wind keeps snow thin.',
       'Whitebark in the Sierra is healthier than in the Rockies, where beetles and a rust fungus brought from overseas have killed much of it. Dieback was seen in Kings Canyon in 2021.',
-      'At the Mount Gibbs plot, the number of living whitebark stems has held near 1,040 since 2003 (see the page on forests).',
+      'At the Mount Gibbs plot, the number of living whitebark stems has held near 1,040 since 2003 (see the page on trees).',
       'The birds nest in late winter, in the snow, and feed their young on stored seeds.',
     ],
     src: [

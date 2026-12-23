@@ -11,7 +11,9 @@ const Y = 'https://www.nps.gov/yose/',
 import { BEAR_SOURCES } from './bear.js';
 import { ASTRO_SOURCES } from '../astro/sources.js';
 import { FIRE_SOURCES } from './fire.js';
+import { TREE_SOURCES } from './trees.js';
 export const SOURCES = {
+  ...TREE_SOURCES,
   ...ASTRO_SOURCES,
   ...FIRE_SOURCES,
   ...BEAR_SOURCES,

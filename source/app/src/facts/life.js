@@ -1,160 +1,11 @@
 // Facts, quick numbers and program tips for "Living park". The format is described in land.js.
 import { FIRE } from './fire.js';
+import { TREES_PAGE } from './trees.js';
 
 export const LIFE = {
   fire: FIRE,
 
-  forest: {
-    what: 'About 35 kinds of trees grow in Yosemite, from oaks in the hot foothills to pines bent low near the summits. Drought, beetles, crowding and fire are deciding which ones live.',
-    glance: [
-      ['35', 'kinds of trees'],
-      ['236 feet', 'tall: the largest known pine on Earth, a sugar pine in this park'],
-      ['5, 3 or 2', 'needles in a bundle: count them to sort most pines'],
-      ['One quarter', 'of the big trees were lost from the 1930s to the 1990s'],
-      ['1,545 to 59', 'living trees in one plot, before and after a fire'],
-      ['142 million', 'trees died across California from 2012 to 2018'],
-    ],
-    scenes: ['Real plots, tree by tree', 'Big trees in every plot since the 1990s'],
-    facts: [
-      [
-        'The trees',
-        [
-          [
-            'The largest known pine in the world grows in Yosemite.',
-            'It is a sugar pine 236 feet tall and 8.7 feet thick, measured in August 2024. No other pine is known to hold as much wood.',
-            'mossy',
-          ],
-          [
-            'You can sort most pines by counting needles.',
-            'Five in a bundle: sugar pine, western white pine or whitebark. Three: ponderosa, Jeffrey, gray or knobcone pine. Two: lodgepole. The single-leaf pinyon has one.',
-            'cones',
-          ],
-          [
-            'Jeffrey pine smells sweet.',
-            'Put your nose in a crack of the bark. Some people say vanilla and some say pineapple. Its cones do not prick your hand the way ponderosa cones do.',
-            'cones',
-          ],
-          [
-            'Some trees here live more than 1,000 years.',
-            'Giant sequoia, western juniper, whitebark pine and Douglas-fir all can.',
-            'seqres',
-          ],
-          ['A big tree is not always an old one.', 'Large sequoias are often large because they grew fast.', 'seqres'],
-          [
-            'The sugar pine has the longest cones of any conifer.',
-            'Most are about a foot long. The longest on record was almost two feet.',
-            'twocon',
-          ],
-          [
-            'Most pine needles grow in bundles. Fir needles grow one by one.',
-            'Ask that first about any tree with needles. The one pine with single needles is the single-leaf pinyon.',
-            'redfir',
-          ],
-          [
-            'The best wood of the incense-cedar goes into pencils.',
-            'It is soft, straight and easy to sharpen. The tree belongs to the cypress family and is no true cedar.',
-            'silvcedar twocon',
-          ],
-          [
-            'Most lodgepole pines here open their cones without a fire.',
-            'In the Rocky Mountains many of them stay shut until one comes.',
-            'lodgepole',
-          ],
-          [
-            'Jeffrey pine helped to set the zero on the gasoline scale.',
-            'Its resin gives heptane, a liquid that makes an engine knock. In 1930 pure heptane became 0 on the octane scale, and early batches were made from this tree.',
-            'octane heptane',
-          ],
-        ],
-      ],
-      [
-        'What is changing',
-        [
-          [
-            'Yosemite lost about a quarter of its large trees between the 1930s and the 1990s.',
-            'Two surveys of the whole park show it. That was before the long droughts of this century.',
-            'lutz mortality',
-          ],
-          [
-            'Big ponderosa pines are far more common where fire has come back.',
-            'Scientists found about 8 for every hectare where fire had returned and one for every two hectares where it had not. A hectare is about two football fields.',
-            'lutz',
-          ],
-          [
-            'California lost about 142 million trees from 2012 to 2018.',
-            'Drought weakened them and bark beetles finished the job.',
-            'mortality',
-          ],
-          [
-            'A thirsty tree cannot fight a beetle.',
-            'It pushes beetles out with sap, and sap takes water. Incense-cedar alone is home to at least six kinds of bark beetle.',
-            'mortality',
-          ],
-          [
-            'In one plot near Crane Flat the count went from 1,545 living trees to 59.',
-            'Scientists counted in 2008 and again in 2013. A fire burned there in 2009. Most of the trees that died were small.',
-            'plots',
-          ],
-          [
-            'About one in seven sugar pines was dead in 2023.',
-            'Crews measured 1,730 sugar pines in 59 plots.',
-            'sugar',
-          ],
-          [
-            'Drought did not kill every dead tree you see.',
-            'Much of the dead wood in the park’s 2022 forest survey was left by fire. That is our own reading of the data and it is not published.',
-            'health',
-          ],
-          [
-            'The young of a tiny moth once killed whole forests.',
-            'Needleminers eat lodgepole needles from the inside. In the 1950s about 46,000 acres of gray, dead trees were called ghost forests.',
-            'ghost',
-          ],
-          [
-            'Without fire, incense-cedar and fir fill in the shade.',
-            'Their young can wait in the dark under big pines. Their share of the forest has grown since fires were stopped, around 1900.',
-            'silvcedar redfir',
-          ],
-          [
-            'In the drought of 2012 to 2016 beetles chose the biggest sugar pines.',
-            'They died whether they were short of water or not. Among incense-cedars it was the small, thirsty trees. Scientists followed both in Sequoia National Park.',
-            'twocon',
-          ],
-        ],
-      ],
-      [
-        'How we know',
-        [
-          [
-            'Scientists visit the same trees every five years.',
-            'Each one has a tag, down to saplings as thin as a finger. The first plots were set up in the early 1990s.',
-            'plots',
-          ],
-          [
-            'Crews measured trees all over the park in the 1930s.',
-            'Their notes are good enough to compare with today.',
-            'lutz',
-          ],
-        ],
-      ],
-    ],
-    tips: {
-      fact: 'The largest known pine on Earth grows in this park, and nobody had measured it until 2024.',
-      where:
-        'Anywhere with three kinds of trees in reach. The drive from the Valley to Tioga Pass goes through every forest belt in under two hours.',
-      care: 'Do not stop under dead trees, above all in wind. Before you say “drought”, look for burned bark and for beetle holes.',
-      tricks: [
-        'Hand out one pine needle bundle each and ask people to find others who hold the same kind.',
-        'Give every small group one height on the mountain: 2,000, 4,000, 7,000, 9,000 or 12,000 feet. They guess which trees and animals live there. Then check it together.',
-      ],
-      school: [
-        ['Grade 2', '2-LS4-1', 'Count the kinds of trees in a shady place and a sunny place. Which has more?'],
-        ['Grade 3', '3-LS4-3', 'Match four trees to four places: hot and dry, deep snow, wet meadow, windy ridge.'],
-        ['Middle school', 'MS-LS2-1', 'Use the plot counts to argue what happens when too many trees share the water.'],
-      ],
-      epc: 'II',
-    },
-  },
+  forest: TREES_PAGE,
 
   plants: {
     what: 'If you climb from the foothills to the summits, you walk through five belts of plants. The park has about 1,500 kinds of flowering plants, about a fifth of all the kinds in California.',
@@ -192,25 +43,15 @@ export const LIFE = {
             'plants',
           ],
           [
-            'Above about 9,500 feet, no trees.',
-            'The alpine belt covers about 54,000 acres. Plants there stay small and close to the ground.',
-            'plants',
+            'Alpine, above the last trees.',
+            'Park pages start this belt at about 9,500 feet, and whitebark pines hold out higher. It covers about 54,000 acres. Plants there stay small and close to the ground.',
+            'plants treeplots',
           ],
         ],
       ],
       [
         'How they get by',
         [
-          [
-            'California buckeye drops its leaves at the start of summer.',
-            'They come out from March on, while the ground is wet, and in the Sierra foothills they are gone by late spring or early summer. What is left is bare branches with big brown seeds. The seeds are poisonous, and the flowers can kill honey bees.',
-            'buckeye',
-          ],
-          [
-            'Blue oaks can drop their leaves in a bad drought.',
-            'It saves water. Most of them leaf out again the next spring.',
-            'oakdrought',
-          ],
           [
             'Chamise sprouts again within six weeks of a fire.',
             'Its buds are safe, an inch or less under the ground. One plant may live 100 to 200 years.',

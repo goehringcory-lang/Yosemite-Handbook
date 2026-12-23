@@ -1,12 +1,12 @@
 // The species cards of the “Trees” page. Each card: name n, scientific name s, tags t (K key, P at risk, S Sierra,
 // H history, V visitors ask), status st, where, why it matters, how to know it, our own counts, a full page, and facts
-// in the same form as the files in ../facts.
+// in the same form as the files in ../facts. el: the names of the tree in trees/zones.js, for its elevation and its drawing.
 export const TREES = {
- "title": "Trees of Yosemite",
- "lede": "About 35 kinds of trees grow in the park. These are the ones to know, from the low foothills to tree line. Press a card for how to know it, where it grows and facts to use.",
+ "title": "Meet the trees",
+ "lede": "These are the trees to know, sorted by the zone where most of them stand, from the foothills to tree line. Press a card for its range of elevation, how to know it and facts to use.",
  "groups": [
   {
-   "g": "Foothills and canyons",
+   "g": "Foothill woodland, up to about 3,000 feet",
    "cards": [
     {
      "n": "Gray pine (foothill pine)",
@@ -32,27 +32,9 @@ export const TREES = {
        "The seeds are large and have hard shells.",
        "cones"
       ]
-     ]
-    },
-    {
-     "n": "Knobcone pine",
-     "s": "Pinus attenuata",
-     "t": "",
-     "st": "Uncommon.",
-     "where": "A few separate spots on low, warm slopes.",
-     "why": "A fire pine. Very few in the park.",
-     "know": "Rings of small closed cones stuck around the trunk and branches. Three short needles, 3 to 5 inches.",
-     "facts": [
-      [
-       "A knobcone pine holds its cones shut until a fire comes.",
-       "The cones stay on the tree for years. Heat opens them, and the seeds start new trees.",
-       "cones"
-      ],
-      [
-       "A knobcone pine can make cones when it is only 2 or 3 feet tall.",
-       "It may be just 3 to 8 years old. Some old cones end up buried inside the growing trunk.",
-       "cones"
-      ]
+     ],
+     "el": [
+      "gra"
      ]
     },
     {
@@ -60,10 +42,20 @@ export const TREES = {
      "s": "Quercus wislizeni, Quercus douglasii",
      "t": "K",
      "st": "Interior live oak is common on the park list and blue oak uncommon.",
-     "where": "Foothills along the western edge of the park, to about 2,000 feet.",
+     "where": "Foothills along the western edge of the park.",
      "why": "The oaks of the foothill woodland.",
      "know": "Blue oak has blue-green leaves and drops them in winter. Interior live oak stays green.",
-     "facts": []
+     "facts": [
+      [
+       "Blue oak grows slowly and can live for centuries.",
+       "One in Sequoia National Park was about 390 years old.",
+       "silvblue"
+      ]
+     ],
+     "el": [
+      "blu",
+      "ilo"
+     ]
     },
     {
      "n": "California buckeye",
@@ -83,37 +75,23 @@ export const TREES = {
        "It usually has five leaflets, but it can have four to seven.",
        "broadleaf"
       ]
+     ],
+     "el": [
+      "buc"
      ]
     }
    ]
   },
   {
-   "g": "Middle forests and the Valley",
+   "g": "Lower montane forest, about 3,000 to 6,000 feet",
    "cards": [
-    {
-     "n": "Giant sequoia",
-     "s": "Sequoiadendron giganteum",
-     "t": "KPSHV",
-     "st": "Rare in the park. IUCN Endangered.",
-     "where": "Three groves (Mariposa, Tuolumne, Merced) in the lower mountain forest. The species mostly grows from about 4,600 to 7,000 feet.",
-     "why": "The park’s best-known tree. Endangered worldwide, native only to the Sierra Nevada, and central to park history.",
-     "know": "Huge trunk, thick soft cinnamon bark, scale-like leaves, cones the size of a chicken’s egg.",
-     "facts": [
-      [
-       "The giant sequoia grows wild only in the Sierra Nevada, and it is listed as endangered.",
-       "It grows in about 67 groves. Together they cover about 35,000 acres.",
-       "iucnseq"
-      ]
-     ],
-     "page": "sequoia"
-    },
     {
      "n": "Ponderosa pine",
      "s": "Pinus ponderosa",
      "t": "KV",
      "st": "Abundant.",
-     "where": "Lower mountain forest from about 3,000 feet, including the Valley floor.",
-     "why": "The pine of Yosemite Valley and the lower forest. Its story is the story of fire here.",
+     "where": "Lower montane forest, including the Valley floor.",
+     "why": "The pine of Yosemite Valley. By our count from the park’s map it leads the forest from about 4,000 to 5,500 feet.",
      "know": "Three long yellow-green needles. Old bark in big yellow to orange plates. Cones about 5 inches that prick.",
      "facts": [
       [
@@ -122,56 +100,33 @@ export const TREES = {
        "cones"
       ],
       [
-       "Yosemite Valley used to be mostly open ground.",
-       "A 1939 park book says Native people lit spring fires to hold back young pines. After the burning stopped, the Valley went from about three-quarters open to nearly three-quarters forest.",
-       "cones"
-      ],
-      [
        "North of the park, the lower edge of the ponderosa pine forest has moved more than 1,700 feet uphill.",
        "The Park Service gives the years 1850 to 1996.",
        "cceco"
       ]
+     ],
+     "el": [
+      "pon"
      ]
     },
     {
-     "n": "Sugar pine",
-     "s": "Pinus lambertiana",
-     "t": "KPV",
-     "st": "Abundant here but declining. Not federally listed (IUCN Least Concern).",
-     "where": "Mixed conifer forest, about 2,000 to 7,500 feet in the Sierra.",
-     "why": "The largest pine. The largest one known grows here. It is losing ground to disease, drought, beetles and fire.",
-     "know": "Five needles in a bundle. Long level branches with very long cones hanging from the tips.",
+     "n": "California black oak",
+     "s": "Quercus kelloggii",
+     "t": "KHV",
+     "st": "Common.",
+     "where": "Foothills and lower montane forest, including the Valley floor.",
+     "why": "A food tree for people and wildlife, and central to the Valley’s history.",
+     "know": "Deep lobes ending in bristles.",
      "facts": [
       [
-       "Sugar pine is named for a real sugar.",
-       "Sweet white sap can ooze from fire scars. A 1939 park book says local Native people used it as medicine.",
-       "cones"
-      ],
-      [
-       "Most sugar pine seeds land close to the parent tree.",
-       "About 80 of every 100 fall within 100 feet. One cone can hold up to 150 seeds.",
-       "feispinlam"
-      ],
-      [
-       "Sugar pines in Yosemite, Sequoia and Kings Canyon have been declining for about 30 years.",
-       "Long-term plots show it. A 2026 study names fire, blister rust and crowding as key drivers.",
-       "battles26"
-      ],
-      [
-       "The rust that kills sugar pines cannot spread from pine to pine.",
-       "White pine blister rust has to pass through currants, gooseberries or a few other plants first. It came from overseas and reached the southern Sierra by the 1960s.",
-       "ucrust"
-      ],
-      [
-       "In 2023 blister rust turned up in fewer burned plots than unburned ones.",
-       "It was in 21 of 33 unburned sugar pine plots and 6 of 23 plots burned by the 2013 Rim Fire.",
-       "sugarstudy"
-      ],
-      [
-       "Scientists are looking for sugar pines that can fight off blister rust.",
-       "Cones go to genetic centers, where the seedlings are given the disease on purpose. The survivors can be planted back.",
-       "sugarstudy"
+       "New black oak leaves are pink and velvety.",
+       "They turn glossy green as they grow. In fall they turn tawny yellow to golden brown.",
+       "broadleaf"
       ]
+     ],
+     "page": "oak",
+     "el": [
+      "blo"
      ]
     },
     {
@@ -179,7 +134,7 @@ export const TREES = {
      "s": "Calocedrus decurrens",
      "t": "KV",
      "st": "Abundant.",
-     "where": "Lower mountain forest from about 3,000 feet, including the Valley.",
+     "where": "Lower montane forest, including the Valley.",
      "why": "One of the commonest trees in the Valley, and often mistaken for a sequoia.",
      "know": "Flat, upright sprays of tiny scale leaves. Cinnamon bark with deep furrows. A wide base.",
      "facts": [
@@ -199,87 +154,21 @@ export const TREES = {
        "plantuse cones"
       ],
       [
-       "Thick bark helps old incense-cedars survive fire.",
-       "It can be 6 to 8 inches thick and holds little pitch.",
+       "The bark of an old incense-cedar can be 6 to 8 inches thick.",
+       "It holds little pitch.",
        "cones"
-      ]
-     ]
-    },
-    {
-     "n": "White fir",
-     "s": "Abies concolor",
-     "t": "K",
-     "st": "Abundant.",
-     "where": "Lower mountain forest from about 3,000 feet, including the Valley.",
-     "why": "One of the most common trees. Old ones make bear dens. It gains ground without fire.",
-     "know": "Flat needles with a half twist at the base. Gray bark. Upright cones 3 to 5 inches long.",
-     "facts": [
-      [
-       "A white fir needle has a half twist at its base.",
-       "A red fir needle does not twist, and it has four sides.",
-       "cones"
-      ],
-      [
-       "Bears have used hollow firs as dens in Yosemite.",
-       "A fungus rots the heart of old firs. A 1939 park book says almost all the bear dens found in trees here were in firs.",
-       "cones"
-      ],
-      [
-       "In one forest plot near Crane Flat, about 7 of every 10 tree stems are white fir.",
-       "Scientists tagged 34,458 stems in 63 acres. Of those, 24,481 were white fir.",
-       "lutz12"
-      ]
-     ]
-    },
-    {
-     "n": "Douglas-fir",
-     "s": "Pseudotsuga menziesii",
-     "t": "V",
-     "st": "Abundant.",
-     "where": "Shady canyons and near waterfalls, about 3,500 to 5,500 feet.",
-     "why": "The tree beside the waterfalls, with a cone anyone can learn.",
-     "know": "Hanging cones with three-pointed tongues (bracts) sticking out between the scales.",
-     "facts": [
-      [
-       "Douglas-fir cones have little three-pointed tongues sticking out.",
-       "No other conifer in the park has them.",
-       "cones"
-      ],
-      [
-       "A Douglas-fir is not a true fir.",
-       "Its cones hang down and fall whole. A true fir’s cones stand up and come apart.",
-       "cones"
-      ],
-      [
-       "In Yosemite, look for Douglas-firs beside the waterfalls.",
-       "They keep to shady canyons between about 3,500 and 5,500 feet.",
-       "cones"
-      ]
-     ]
-    },
-    {
-     "n": "California black oak",
-     "s": "Quercus kelloggii",
-     "t": "KHV",
-     "st": "Common.",
-     "where": "About 3,000 to 5,000 feet, including the Valley floor.",
-     "why": "A food tree for people and wildlife, and central to the Valley’s history.",
-     "know": "Deep lobes ending in bristles.",
-     "facts": [
-      [
-       "New black oak leaves are pink and velvety.",
-       "They turn glossy green as they grow. In fall they turn tawny yellow to golden brown.",
-       "broadleaf"
       ]
      ],
-     "page": "oak"
+     "el": [
+      "ced"
+     ]
     },
     {
      "n": "Canyon live oak",
      "s": "Quercus chrysolepis",
      "t": "K",
      "st": "Abundant.",
-     "where": "Talus and rocky slopes, about 3,000 to 6,000 feet.",
+     "where": "Rockslides, ledges and canyon walls.",
      "why": "The most abundant oak. It clothes the rockslides and slopes below the cliffs.",
      "know": "Thick evergreen leaves. Young leaves spiny like holly. Acorn cups covered in gold fuzz.",
      "facts": [
@@ -303,31 +192,126 @@ export const TREES = {
        "Several pines and white fir lost large trees in the same years.",
        "lutz"
       ]
+     ],
+     "el": [
+      "clo"
      ]
     },
     {
-     "n": "Bigleaf maple",
-     "s": "Acer macrophyllum",
+     "n": "Douglas-fir",
+     "s": "Pseudotsuga menziesii",
      "t": "V",
-     "where": "Lower forest and shady cliff bases, such as along the south wall of the Valley.",
-     "why": "The big maple of the Valley walls, bright yellow in fall.",
-     "know": "Very large leaves with deep lobes. Winged seeds.",
+     "st": "Abundant.",
+     "where": "Shady canyons and near waterfalls.",
+     "why": "The tree beside the waterfalls, with a cone anyone can learn.",
+     "know": "Hanging cones with three-pointed tongues (bracts) sticking out between the scales.",
      "facts": [
       [
-       "Bigleaf maple has the largest leaves of any maple in North America.",
-       "They measure 4 to 10 inches across.",
-       "feisacemac"
+       "Douglas-fir cones have little three-pointed tongues sticking out.",
+       "No other conifer in the park has them.",
+       "cones"
       ],
       [
-       "Bigleaf maple usually sprouts again from its base after a fire.",
-       "Buds at the root crown survive when the top is killed.",
-       "feisacemac"
+       "A Douglas-fir is not a true fir.",
+       "Its cones hang down and fall whole. A true fir’s cones stand up and come apart.",
+       "cones"
       ],
       [
-       "Look along the south wall of Yosemite Valley for yellow maples in fall.",
-       "The park’s fall color page points there.",
-       "fallcolor"
+       "In Yosemite, look for Douglas-firs beside the waterfalls.",
+       "They keep to shady canyons between about 3,500 and 5,500 feet.",
+       "cones"
       ]
+     ],
+     "el": [
+      "dfi"
+     ]
+    },
+    {
+     "n": "Sugar pine",
+     "s": "Pinus lambertiana",
+     "t": "KPV",
+     "st": "Abundant here but declining. Not federally listed (IUCN Least Concern).",
+     "where": "Lower montane forest, mixed with other conifers.",
+     "why": "The largest pine. The largest one known grows here. It is losing ground to disease, drought and beetles.",
+     "know": "Five needles in a bundle. Long level branches with very long cones hanging from the tips.",
+     "facts": [
+      [
+       "Sugar pine is named for a real sugar.",
+       "Sweet white sap can ooze from a wound in the wood. A 1939 park book says local Native people used it as medicine.",
+       "cones"
+      ],
+      [
+       "Most sugar pine seeds land close to the parent tree.",
+       "About 80 of every 100 fall within 100 feet. One cone can hold up to 150 seeds.",
+       "feispinlam"
+      ],
+      [
+       "Sugar pines in Yosemite, Sequoia and Kings Canyon have been declining for about 30 years.",
+       "Long-term plots show it. A 2026 study names blister rust and crowding among the main causes.",
+       "battles26"
+      ],
+      [
+       "The rust that kills sugar pines cannot spread from pine to pine.",
+       "White pine blister rust has to pass through currants, gooseberries or a few other plants first. It came from overseas and reached the southern Sierra by the 1960s.",
+       "ucrust"
+      ],
+      [
+       "Scientists are looking for sugar pines that can fight off blister rust.",
+       "Cones go to genetic centers, where the seedlings are given the disease on purpose. The survivors can be planted back.",
+       "sugarstudy"
+      ]
+     ],
+     "el": [
+      "sug"
+     ]
+    },
+    {
+     "n": "White fir",
+     "s": "Abies concolor",
+     "t": "K",
+     "st": "Abundant.",
+     "where": "Lower and upper montane forest, with some in the Valley.",
+     "why": "One of the most common trees of the middle heights. Old ones make bear dens.",
+     "know": "Flat needles with a half twist at the base. Gray bark. Upright cones 3 to 5 inches long.",
+     "facts": [
+      [
+       "A white fir needle has a half twist at its base.",
+       "A red fir needle does not twist, and it has four sides.",
+       "cones"
+      ],
+      [
+       "Bears have used hollow firs as dens in Yosemite.",
+       "A fungus rots the heart of old firs. A 1939 park book says almost all the bear dens found in trees here were in firs.",
+       "cones"
+      ],
+      [
+       "In one forest plot near Crane Flat, about 7 of every 10 tree stems are white fir.",
+       "Scientists tagged 34,458 stems in 63 acres. Of those, 24,481 were white fir.",
+       "lutz12"
+      ]
+     ],
+     "el": [
+      "wfi"
+     ]
+    },
+    {
+     "n": "Giant sequoia",
+     "s": "Sequoiadendron giganteum",
+     "t": "KPSHV",
+     "st": "Rare in the park. IUCN Endangered.",
+     "where": "Three groves in the lower montane forest: Mariposa, Tuolumne and Merced.",
+     "why": "The park’s best-known tree. Endangered worldwide, native only to the Sierra Nevada, and central to park history.",
+     "know": "Huge trunk, thick soft cinnamon bark, scale-like leaves, cones the size of a chicken’s egg.",
+     "facts": [
+      [
+       "The giant sequoia grows wild only in the Sierra Nevada, and it is listed as endangered.",
+       "It grows in about 67 groves. Together they cover about 35,000 acres.",
+       "iucnseq"
+      ]
+     ],
+     "page": "sequoia",
+     "el": [
+      "seq"
      ]
     },
     {
@@ -364,6 +348,32 @@ export const TREES = {
        "Scientists counted 2,368 dogwood stems, after white fir and sugar pine.",
        "lutz12"
       ]
+     ],
+     "el": [
+      "dog"
+     ]
+    },
+    {
+     "n": "Bigleaf maple",
+     "s": "Acer macrophyllum",
+     "t": "V",
+     "where": "Lower forest and shady cliff bases, such as along the south wall of the Valley.",
+     "why": "The big maple of the Valley walls, bright yellow in fall.",
+     "know": "Very large leaves with deep lobes. Winged seeds.",
+     "facts": [
+      [
+       "Bigleaf maple has the largest leaves of any maple in North America.",
+       "They measure 4 to 10 inches across.",
+       "feisacemac"
+      ],
+      [
+       "Look along the south wall of Yosemite Valley for yellow maples in fall.",
+       "The park’s fall color page points there.",
+       "fallcolor"
+      ]
+     ],
+     "el": [
+      "map"
      ]
     },
     {
@@ -371,7 +381,7 @@ export const TREES = {
      "s": "Umbellularia californica",
      "t": "V",
      "st": "Uncommon.",
-     "where": "Moist rocky soil at cliff bases, about 3,000 to 5,000 feet, for example above Arch Rock.",
+     "where": "Moist, rocky soil at cliff bases, for example above Arch Rock.",
      "why": "The leaf visitors remember by smell.",
      "know": "Glossy evergreen leaves 3 to 6 inches long with a camphor smell when crushed.",
      "facts": [
@@ -380,6 +390,9 @@ export const TREES = {
        "The tree is also called pepperwood and Oregon myrtle.",
        "broadleaf"
       ]
+     ],
+     "el": [
+      "bay"
      ]
     },
     {
@@ -401,6 +414,9 @@ export const TREES = {
        "They grow thickly along parts of it.",
        "broadleaf"
       ]
+     ],
+     "el": [
+      "ald"
      ]
     },
     {
@@ -422,50 +438,22 @@ export const TREES = {
        "Pollen and seeds grow on separate trees, so only some trees shed cotton.",
        "broadleaf"
       ]
-     ]
-    },
-    {
-     "n": "California nutmeg",
-     "s": "Torreya californica",
-     "t": "",
-     "st": "Uncommon.",
-     "where": "Shady canyons at low and middle elevations, such as the Merced canyon.",
-     "why": "An ancient kind of conifer that grows only in California, and is uncommon here.",
-     "know": "Flat sprays of stiff, very sharp needles. Green plum-like seeds in fall. A strong smell when crushed.",
-     "facts": [
-      [
-       "California nutmeg is not the nutmeg in your kitchen.",
-       "Its seed only looks like one. Kitchen nutmeg comes from an unrelated tropical tree.",
-       "cones"
-      ],
-      [
-       "California nutmeg has been nicknamed the stinking yew.",
-       "Its crushed leaves give off a sharp smell.",
-       "cones"
-      ],
-      [
-       "A burned California nutmeg can sprout new branches from its trunk.",
-       "Few conifers can do that.",
-       "cones"
-      ],
-      [
-       "Native people made bows from nutmeg and incense-cedar wood.",
-       "A 1939 park book records it.",
-       "cones"
-      ]
+     ],
+     "el": [
+      "cot"
      ]
     }
    ]
   },
   {
-   "g": "Upper forests",
+   "g": "Upper montane forest, about 6,000 to 8,000 feet",
    "cards": [
     {
      "n": "Red fir",
      "s": "Abies magnifica",
      "t": "KH",
      "st": "Abundant (the list has two varieties).",
-     "where": "Upper mountain forest from about 6,000 feet.",
+     "where": "Upper montane forest, where the snow lies deep.",
      "why": "The main tree of the deep-snow forest. Its bark fed the old Firefall.",
      "know": "Four-sided needles with no twist. Thick bark with zigzag furrows, bright red inside. Level tiers of branches. Upright cones 5 to 8 inches.",
      "facts": [
@@ -484,6 +472,9 @@ export const TREES = {
        "Branches grow in rings around the trunk, and counting the rings gives a close answer.",
        "cones"
       ]
+     ],
+     "el": [
+      "rfi"
      ]
     },
     {
@@ -491,7 +482,7 @@ export const TREES = {
      "s": "Pinus jeffreyi",
      "t": "KV",
      "st": "Abundant.",
-     "where": "Upper mountain forest from about 6,000 feet, around Tuolumne Meadows, and on some high summits.",
+     "where": "Dry, rocky, sunny ground, around Tuolumne Meadows, and on some high summits.",
      "why": "The pine of hard, rocky, high ground, and the tree of a famous Yosemite photograph.",
      "know": "Like ponderosa, but bark crevices smell of vanilla or pineapple. Big cones whose prickles point in. Bluish-green needles.",
      "facts": [
@@ -505,58 +496,43 @@ export const TREES = {
        "Carleton Watkins photographed it in 1867. It died in the drought of 1976 and 1977 and fell in 2003.",
        "sentinelpine motherlode"
       ]
+     ],
+     "el": [
+      "jef"
      ]
     },
     {
-     "n": "Lodgepole pine",
-     "s": "Pinus contorta",
-     "t": "K",
-     "st": "Abundant.",
-     "where": "Mostly 7,000 to 10,000 feet, with some along the Merced River in the Valley.",
-     "why": "The tree of meadow edges and much of the high forest. Needleminer outbreaks happen in it.",
-     "know": "Two needles in a bundle (the only pine here with two). Thin, scaly, grayish bark. Small cones.",
+     "n": "Sierra juniper",
+     "s": "Juniperus grandis",
+     "t": "V",
+     "st": "Common.",
+     "where": "Bare granite, such as along Tioga Road past Tenaya Lake.",
+     "why": "Ancient, twisted trees on bare granite.",
+     "know": "Thick twisted trunk, cinnamon bark that tears in ribbons, tiny scale leaves, blue-black berries.",
      "facts": [
       [
-       "Even a ground fire can kill a lodgepole pine.",
-       "Its bark is very thin and often carries resin, which helps flames run up the trunk.",
+       "A juniper berry is really a cone.",
+       "Its scales have turned soft. Animals eat them, and Native people once did too.",
        "cones"
       ],
       [
-       "Lodgepole pines grow in Yosemite Valley too.",
-       "It is a high mountain tree, but some stand along the Merced River at about 4,000 feet.",
-       "cones"
+       "One Sierra juniper has been dated at 2,675 years old.",
+       "It is known as the Scofield Juniper. Its age comes from matching its growth rings.",
+       "gymnojun"
       ],
       [
-       "Old photographs show young trees moving into Tuolumne Meadows.",
-       "The Park Service says sheep grazing and the building of Tioga Road are likely causes of some of it.",
-       "cceco"
+       "The largest known juniper grows next door, in the Stanislaus National Forest.",
+       "The Bennett Juniper is about 12.7 feet thick and 85 feet tall.",
+       "gymnojun"
+      ],
+      [
+       "John Muir counted 1,140 rings in a juniper stump less than 3 feet thick.",
+       "He thought some of the biggest junipers were 2,000 years old or more.",
+       "cones"
       ]
-     ]
-    },
-    {
-     "n": "Western white pine",
-     "s": "Pinus monticola",
-     "t": "K",
-     "st": "Abundant.",
-     "where": "About 8,000 feet to just below tree line.",
-     "why": "A main tree of the high forest, and another victim of blister rust.",
-     "know": "Five needles. Bark in small square plates. Narrow curved cones 6 to 8 inches long.",
-     "facts": [
-      [
-       "Western white pine bark looks like a checkerboard.",
-       "It breaks into small, nearly square plates. No other Yosemite conifer has that pattern.",
-       "cones"
-      ],
-      [
-       "Use elevation to tell a young western white pine from a young sugar pine.",
-       "Their needles look alike. Sugar pine seldom grows above 7,500 feet, and western white pine rarely grows below 8,000.",
-       "cones"
-      ],
-      [
-       "Blister rust is spreading in western white pines next door to Yosemite.",
-       "In Sequoia and Kings Canyon the share of infected trees rose from 3% to more than 8% in about 20 years.",
-       "whitepines"
-      ]
+     ],
+     "el": [
+      "jun"
      ]
     },
     {
@@ -584,59 +560,79 @@ export const TREES = {
        "aspenblog"
       ],
       [
-       "In northern California, aspen stands grew back after wildfire.",
-       "Unburned stands shrank by about three-quarters from 1941 to 1993. Burned stands grew by 60 to 75%. The study was not in Yosemite.",
-       "brewen21"
-      ],
-      [
        "Aspen is a small part of Sierra forests, but many kinds of life depend on it.",
        "A scientific review says so. How much aspen has declined is still debated.",
        "rogers07"
       ]
-     ]
-    },
-    {
-     "n": "Sierra juniper",
-     "s": "Juniperus grandis",
-     "t": "V",
-     "st": "Common.",
-     "where": "Bare high granite, such as along Tioga Road past Tenaya Lake.",
-     "why": "Ancient, twisted trees on bare granite.",
-     "know": "Thick twisted trunk, cinnamon bark that tears in ribbons, tiny scale leaves, blue-black berries.",
-     "facts": [
-      [
-       "A juniper berry is really a cone.",
-       "Its scales have turned soft. Animals eat them, and Native people once did too.",
-       "cones"
-      ],
-      [
-       "One Sierra juniper has been dated at 2,675 years old.",
-       "It is known as the Scofield Juniper. Its age comes from matching its growth rings.",
-       "gymnojun"
-      ],
-      [
-       "The largest known juniper grows next door, in the Stanislaus National Forest.",
-       "The Bennett Juniper is about 12.7 feet thick and 85 feet tall.",
-       "gymnojun"
-      ],
-      [
-       "John Muir counted 1,140 rings in a juniper stump less than 3 feet thick.",
-       "He thought some of the biggest junipers were 2,000 years old or more.",
-       "cones"
-      ]
+     ],
+     "el": [
+      "asp"
      ]
     }
    ]
   },
   {
-   "g": "Near tree line and east of the crest",
+   "g": "Subalpine forest, about 8,000 feet to tree line",
    "cards": [
+    {
+     "n": "Lodgepole pine",
+     "s": "Pinus contorta",
+     "t": "K",
+     "st": "Abundant.",
+     "where": "Subalpine forest, with some along the Merced River in the Valley.",
+     "why": "The tree of meadow edges and much of the high forest. Needleminer outbreaks happen in it.",
+     "know": "Two needles in a bundle (the only pine here with two). Thin, scaly, grayish bark. Small cones.",
+     "facts": [
+      [
+       "Lodgepole pines grow in Yosemite Valley too.",
+       "It is a high mountain tree, but some stand along the Merced River at about 4,000 feet.",
+       "cones"
+      ],
+      [
+       "Old photographs show young trees moving into Tuolumne Meadows.",
+       "The Park Service says sheep grazing and the building of Tioga Road are likely causes of some of it.",
+       "cceco"
+      ]
+     ],
+     "el": [
+      "lod"
+     ]
+    },
+    {
+     "n": "Western white pine",
+     "s": "Pinus monticola",
+     "t": "K",
+     "st": "Abundant.",
+     "where": "Subalpine forest, up to just below tree line.",
+     "why": "A main tree of the high forest, and another victim of blister rust.",
+     "know": "Five needles. Bark in small square plates. Narrow curved cones 6 to 8 inches long.",
+     "facts": [
+      [
+       "Western white pine bark looks like a checkerboard.",
+       "It breaks into small, nearly square plates. No other Yosemite conifer has that pattern.",
+       "cones"
+      ],
+      [
+       "Use elevation to tell a young western white pine from a young sugar pine.",
+       "Their needles look alike. Sugar pine seldom grows above 7,500 feet, and western white pine rarely grows below 8,000.",
+       "cones"
+      ],
+      [
+       "Blister rust is spreading in western white pines next door to Yosemite.",
+       "In Sequoia and Kings Canyon the share of infected trees rose from 3% to more than 8% in about 20 years.",
+       "whitepines"
+      ]
+     ],
+     "el": [
+      "wwp"
+     ]
+    },
     {
      "n": "Mountain hemlock",
      "s": "Tsuga mertensiana",
      "t": "K",
      "st": "Abundant.",
-     "where": "Around 9,000 feet on north slopes; along Tioga Road between Tenaya Lake and Tuolumne Meadows.",
+     "where": "Shaded, snowy slopes, such as along Tioga Road between Tenaya Lake and Tuolumne Meadows.",
      "why": "The signature tree of high, snowy north slopes.",
      "know": "Drooping tip. Short needles all around the twig. Cones about 2 inches, bluish-purple when young.",
      "facts": [
@@ -655,6 +651,9 @@ export const TREES = {
        "He called it “the most singularly beautiful of all the California coniferae.”",
        "cones"
       ]
+     ],
+     "el": [
+      "hem"
      ]
     },
     {
@@ -662,7 +661,7 @@ export const TREES = {
      "s": "Pinus albicaulis",
      "t": "KPV",
      "st": "Abundant in the park. Threatened under the Endangered Species Act since December 2022.",
-     "where": "Tree line and the high passes, for example around Tioga Pass.",
+     "where": "The highest forest and tree line, for example around Tioga Pass.",
      "why": "The tree at tree line. Clark’s Nutcracker plants it. Federally threatened.",
      "know": "Five needles clustered at branch tips. Pale smooth young bark. Low mats at the highest elevations. Purple cones that break apart on the tree.",
      "facts": [
@@ -692,7 +691,68 @@ export const TREES = {
        "fwswbp"
       ]
      ],
-     "page": "nutcracker"
+     "page": "nutcracker",
+     "el": [
+      "wbp"
+     ]
+    }
+   ]
+  },
+  {
+   "g": "Seldom seen in the park",
+   "cards": [
+    {
+     "n": "Knobcone pine",
+     "s": "Pinus attenuata",
+     "t": "",
+     "st": "Uncommon.",
+     "where": "A few separate spots on low, warm slopes.",
+     "why": "One of the least common pines in the park, and easy to know by its cones.",
+     "know": "Rings of small closed cones stuck around the trunk and branches. Three short needles, 3 to 5 inches.",
+     "facts": [
+      [
+       "A knobcone pine wears its cones in rings around the trunk.",
+       "They stay shut and cling to the tree for years.",
+       "cones"
+      ],
+      [
+       "A knobcone pine can make cones when it is only 2 or 3 feet tall.",
+       "It may be just 3 to 8 years old. Some old cones end up buried inside the growing trunk.",
+       "cones"
+      ]
+     ],
+     "el": [
+      "kno"
+     ]
+    },
+    {
+     "n": "California nutmeg",
+     "s": "Torreya californica",
+     "t": "",
+     "st": "Uncommon.",
+     "where": "Shady canyons at low and middle elevations, such as the Merced canyon.",
+     "why": "An ancient kind of conifer that grows only in California, and is uncommon here.",
+     "know": "Flat sprays of stiff, very sharp needles. Green plum-like seeds in fall. A strong smell when crushed.",
+     "facts": [
+      [
+       "California nutmeg is not the nutmeg in your kitchen.",
+       "Its seed only looks like one. Kitchen nutmeg comes from an unrelated tropical tree.",
+       "cones"
+      ],
+      [
+       "California nutmeg has been nicknamed the stinking yew.",
+       "Its crushed leaves give off a sharp smell.",
+       "cones"
+      ],
+      [
+       "Native people made bows from nutmeg and incense-cedar wood.",
+       "A 1939 park book records it.",
+       "cones"
+      ]
+     ],
+     "el": [
+      "nut"
+     ]
     },
     {
      "n": "Single-leaf pinyon",
@@ -713,6 +773,9 @@ export const TREES = {
        "The seeds are plentiful and good to eat.",
        "cones"
       ]
+     ],
+     "el": [
+      "pin"
      ]
     }
    ]

@@ -32,6 +32,7 @@ import { COUNT_SCENES } from './counts/scenes.js';
 import { ECOLOGY_SCENES } from './ecology/scenes.js';
 import { SEQ_SCENES } from './sequoia/scenes.js';
 import { FIRE_SCENES } from './fire/scenes.js';
+import { TREE_SCENES } from './trees/scenes.js';
 import { sheet, factSheet } from './print.js';
 import { CLIMB_SCENES } from './climbing/scenes.js';
 import { name } from './name.json';
@@ -60,6 +61,7 @@ Object.assign(
   BEARMAP_SCENES,
   FIRE_SCENES,
   WATER_SCENES,
+  TREE_SCENES,
 );
 
 const $ = q => document.querySelector(q),

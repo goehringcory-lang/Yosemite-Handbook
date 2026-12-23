@@ -25,7 +25,7 @@ const NAMES = {
   climate: ['Weather', 'Weather and climate'],
   rivers: ['Rivers', 'Rivers and waterfalls'],
   air: ['Air and sound', 'Air and sound'],
-  forest: ['Forest', 'Forest and trees'],
+  forest: ['Trees', 'The trees of Yosemite'],
   plants: ['Plants', 'Plants and meadows'],
   small: ['Reptiles and insects', 'Reptiles, butterflies and other small animals'],
   water: ['Fish and frogs', 'Lakes, fish and frogs'],

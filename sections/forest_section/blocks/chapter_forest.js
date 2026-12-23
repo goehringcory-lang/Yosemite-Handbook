@@ -1,0 +1,76 @@
+  {
+    id: 'forest',
+    nav: 'Trees',
+    theme: 'Learn a dozen trees, and they will tell you how high you are, how deep the snow gets and how hard the summer is.',
+    s: [
+      {
+        k: 'trees_climb',
+        t: 'Climb from the oaks to the last trees',
+        b: ['29 kinds', 'of trees between 1,500 and 12,500 feet'],
+        p: 'Pull the mountain past the ranger and watch the trees change. The trees are drawn to scale, and which ones stand where follows what field crews counted. Tap a tree to meet it.',
+      },
+      {
+        k: 'trees_range',
+        t: 'Every tree’s range, side by side',
+        b: ['74 of 100', 'plots near 5,500 feet had incense-cedar'],
+        p: 'Each row is one tree, from the lowest to the highest. The shape is thick where field crews met the tree often and thin where they rarely did. Slide the line to see who lives at one height, or tap a tree to see it alone.',
+      },
+      {
+        k: 'trees_sides',
+        t: 'Two sides of one mountain',
+        b: ['500 feet', 'higher: where the same tree stands on the sunny side'],
+        p: 'Slopes that face north stay cool and keep their snow. Slopes that face south bake. So one mountain wears its zones at a slant, and every tree climbs higher where the sun hits. Follow one tree at a time and see how far.',
+      },
+      {
+        k: 'trees_map',
+        t: 'Which tree leads where',
+        b: ['111,000 acres', 'led by red fir, more than by any other tree'],
+        p: 'The whole park, colored by the tree that covers the most ground in each patch of forest. Turn it and zoom in. Pick a color to see one tree alone, or tap any spot to ask what stands there.',
+      },
+      {
+        k: 'trees_key',
+        t: 'What tree is this?',
+        b: ['3 needles', 'at 7,000 feet: nine times in ten, Jeffrey pine'],
+        p: 'Say what the leaf looks like and how high you are, and the picture shows which trees it can be. Leaves, needles and cones are drawn at one scale. Tap a tree for its marks and its photo.',
+      },
+    ],
+    tell: {
+      hook: 'Find a bundle of pine needles on the ground and count them. Three? Then I can make a good guess about how high we are.',
+      say: 'Down in the Merced canyon it is oaks and gray pine, standing apart in the grass. Climb to the Valley and ponderosa pine takes over. Climb again, into the deep snow, and it is red fir. Around Tuolumne Meadows lodgepole pine fills the flats, and up at the pass a whitebark pine leans away from the wind. Every thousand feet is about three and a half degrees cooler. Low down a tree has to get through a summer without rain. High up it has to carry the snow and do its growing in a short summer. No tree is good at everything, so each one has its own band of the mountain.',
+      ask: 'Look at the tree beside you, then look uphill. What would stop this kind of tree from growing up there? And what would stop it further down?',
+      door: 'Cold, snow and water drew these bands, and all three are changing. Which of these trees would you expect to meet here in a hundred years?',
+    },
+    know: 'From 1988 to 1993, and again in 1998 and 1999, field crews wrote down the trees on hundreds of plots in and around the park. A vegetation map drawn from air photographs of 1997 shows which tree leads in each patch of forest. We worked out the elevations from both, and compared them with published studies of Yosemite’s forests and with the park’s own books on trees.',
+    sure: [
+      ['Strong', 'The order of the trees from the bottom to the top. Field plots, the park’s map and studies from 1989, 2010 and 2020 agree on it.'],
+      ['Strong', 'A forest of the same kind stands higher on sunny slopes. The figure of 500 feet is our own average for 13 trees, and it is not published.'],
+      ['Limits', 'Most plots were visited once, and a few trees turned up in fewer than ten of them. Their ranges are shown as dots.'],
+      ['Debated', 'Where the alpine zone begins. Park pages say about 9,500 feet and forest scientists about 10,800. Tree line climbs and drops with slope and wind.'],
+      [
+        'Published',
+        'The 24% decline in large trees comes from comparing two parkwide surveys with different methods (Lutz and others 2009).',
+      ],
+    ],
+    deep: [
+      'Eight types of forest, sorted first by elevation and then by the lie of the land: lower montane 1,200 to 1,900 meters, upper montane 1,900 to 2,500, subalpine 2,500 to 3,300 (Parker 1989).',
+      'The trees sort themselves by how much water they can get and how much they go short of. Gray pine lives with the greatest shortage and whitebark pine with the smallest (Lutz and others 2010).',
+      'Where each tree turned up most often on the plots: ponderosa pine near 5,250 feet (47 of 100), incense-cedar 5,500 (74), white fir 6,500 (54), Jeffrey pine 7,000 (44), red fir 7,250 (40), lodgepole 9,500 (68), whitebark 10,500 (40). Our own count.',
+      'Whitebark pine at the Mount Gibbs plot has stayed near 1,040 living stems since 2003.',
+      'The 2023 sugar pine survey measured 1,730 trees in 59 plots. 15% were dead.',
+    ],
+    voice: {
+      q: 'The prime physical factor accounting for zonation is not altitude, or moisture, or soil, per se, but temperature.',
+      by: 'Joseph Grinnell and Tracy Storer, Animal Life in the Yosemite, 1924',
+      now: 'Scientists now put water beside temperature. What counts for a tree is how much water it needs in summer and how much of it the ground can give.',
+    },
+    src: [
+      ['Lutz, van Wagtendonk & Franklin 2009, Forest Ecology and Management', DOI + '10.1016/j.foreco.2009.03.009'],
+      ['Lutz, van Wagtendonk & Franklin 2010, Journal of Biogeography', DOI + '10.1111/j.1365-2699.2009.02268.x'],
+      ['Data: Park vegetation plots, 1998 and 1999', DOI + '10.57830/2312926'],
+      [
+        'Data: USGS Sierra Nevada Forest Dynamics Plot Network',
+        'https://www.sciencebase.gov/catalog/item/6941c550d4be0266e9e22fa7',
+      ],
+      ['Data: SIEN sugar pine inventory 2023', 'https://irma.nps.gov/'],
+    ],
+  },

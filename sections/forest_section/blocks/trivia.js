@@ -1,0 +1,5 @@
+  ['Which pine wears its cones in rings around the trunk, shut tight for years?', 'Knobcone pine', ['Sugar pine', 'Jeffrey pine', 'Western white pine'], 'forest|A knobcone pine wears'],
+  ['Which two trees lead the forest from about 6,000 to 8,000 feet?', 'Red fir and Jeffrey pine', ['Ponderosa pine and black oak', 'Gray pine and blue oak', 'Whitebark pine and mountain hemlock'], 'forest|Upper montane forest'],
+  ['On which side of Yosemite Valley do trees of hotter, drier country grow?', 'The north side, which faces the sun', ['The south side, in the shade', 'Only along the river', 'On neither side'], 'forest|The two walls of Yosemite Valley'],
+  ['What stops a forest from climbing any higher up a mountain?', 'The growing season gets shorter than about three months', ['The air gets too thin', 'Lightning strikes too often', 'Animals eat all the seeds'], 'forest|Forests all over the world stop'],
+  ['Trees that crouch near tree line are called krummholz. What does the word mean?', 'Crooked wood', ['Snow forest', 'Last tree', 'Cold wind'], 'forest|Near tree line the whitebark pine'],

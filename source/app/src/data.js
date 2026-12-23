@@ -45,7 +45,6 @@ export async function load() {
     'air',
     'rockfall',
     'geo',
-    'forest',
     'birds',
     'plants',
     'life',

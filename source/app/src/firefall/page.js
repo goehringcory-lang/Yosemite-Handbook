@@ -8,6 +8,12 @@ export const FIREFALL_PAGE = {
   short: 'A bonfire pushed off Glacier Point for almost a hundred years, and the waterfall that glows in February.',
   s: [
     {
+      k: 'firefall_photo',
+      t: 'The Firefall, summer 1962',
+      b: ['890 feet', 'how far the coals fell, from the edge to a ledge'],
+      p: 'A real photograph. A person pushed glowing coals of red fir bark over the edge of Glacier Point, slowly, with a long rake.',
+    },
+    {
       k: 'firefall_years',
       t: '96 years, and who came to see it',
       b: ['413 times', 'as many visits in 1967 as in 1906'],

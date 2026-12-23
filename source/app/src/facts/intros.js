@@ -8,6 +8,7 @@ import { ECOLOGY_INTRO } from '../ecology/intro.js';
 import { SEQ_INTRO } from '../sequoia/intro.js';
 import { FIRE } from './fire.js';
 import { BEAR } from './bear.js';
+import { TREES_PAGE } from './trees.js';
 
 const GROUPS = ['land', 'life', 'key', 'human', 'time'];
 
@@ -19,4 +20,5 @@ export const INTRO = {
   ...SEQ_INTRO,
   fire: FIRE.intro,
   climbing: CLIMBING_OVERVIEW,
+  forest: TREES_PAGE.intro,
 };
