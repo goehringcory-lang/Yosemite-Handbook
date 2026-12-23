@@ -164,7 +164,7 @@ const LOOK = [
     kind: 'wide',
     wide: askPage,
     practice: askPractice,
-    short: 'The questions that visitors ask, with short answers.',
+    short: 'Short answers to the questions that visitors ask.',
     words: 'faq answers practice',
     tile: b => H('span', { class: 't-bub' }, b, '“Where is the tree you can drive through?”'),
   },

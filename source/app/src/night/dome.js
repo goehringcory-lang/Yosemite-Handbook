@@ -2,7 +2,7 @@
 // Three frames are used: the sky itself (right ascension and declination), the ground (x east, y north, z up),
 // and the picture (x right, y up, z into the picture). Matrices turn one into the next.
 import { LZ, img, once } from '../data.js';
-import { clamp } from '../kit.js';
+import { clamp, covered } from '../kit.js';
 import { moment, sidereal, above, sun, moon, planet, PLANETS } from './ephemeris.js';
 
 const RAD = Math.PI / 180,
@@ -546,7 +546,7 @@ export class Dome {
 
   // ---------- words
   drawWords(x, n) {
-    const taken = [],
+    const taken = covered(),
       { W, H } = this;
     // writes a word if nothing else stands there
     const put = (text, a, b, { size = 15, color = '#dce8f2', weight = 600, align = 'left', always } = {}) => {
@@ -643,7 +643,7 @@ export class Dome {
     if (this.marks)
       this.spot.marks.forEach(([name, az, alt]) => {
         const q = this.onGround(az, alt);
-        if (!q) return;
+        if (!q || (this.marks !== true && !this.marks.includes(name))) return;
         x.strokeStyle = 'rgba(214,228,226,.6)';
         x.lineWidth = 1.2;
         x.beginPath();

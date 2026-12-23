@@ -18,7 +18,7 @@ async def main():
         todo = [a for a in await addresses(page) if not only or a.split(".")[0] in only][part::parts]
         for address in todo:
             await go(page, address)
-            await page.evaluate("document.querySelector('#stage').scrollIntoView(); 0")
+            await page.evaluate('scrollTo(0,0)')
             await page.wait_for_timeout(320)
             if await page.evaluate("document.querySelector('#stage').offsetHeight"):
                 name = f"stage_{size}_{theme}_{address}.jpg"

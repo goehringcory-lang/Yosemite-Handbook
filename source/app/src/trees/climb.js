@@ -162,7 +162,7 @@ const bump = u => 4.5 * Math.sin(u / 91) + 2.6 * Math.sin(u / 37 + 1) + 1.4 * Ma
 const FLOWERS = [
   [2900, ['#e8892b', '#7a5fb0', '#e7c93c']],
   [8000, ['#d8452f', '#f2f0e6', '#8b6fc0']],
-  [13000, ['#d65f9a', '#e9d25a', '#8d86d8', '#f4f2ec']],
+  [Infinity, ['#d65f9a', '#e9d25a', '#8d86d8', '#f4f2ec']], // a wide window shows ground beyond the highest climb
 ];
 function thing(x, t, a, b, z) {
   const s = 0.6 + 0.8 * t.s;

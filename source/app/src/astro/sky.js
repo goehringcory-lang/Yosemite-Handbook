@@ -315,10 +315,12 @@ async function orbit() {
   function draw(x, W, Hh) {
     x.fillStyle = '#0b1424';
     x.fillRect(0, 0, W, Hh);
-    const top = V.headRoom(),
-      cx = W / 2,
+    // in a wide window the wheel stands beside the words, in a narrow one below them
+    const wide = W > 900,
+      top = wide ? 0 : V.headRoom(),
+      cx = wide ? W * 0.6 : W / 2,
       cy = top + (Hh - top) / 2,
-      R = Math.max(90, Math.min(W / 2 - (W < 520 ? 34 : 70), (Hh - top) / 2 - 34)),
+      R = Math.max(90, Math.min(W - cx - (W < 520 ? 34 : 70), (Hh - top) / 2 - (W < 520 ? 34 : 50))),
       Re = R * 0.45,
       E = earthLon(),
       at2 = (r, a) => [cx + r * cos(a), cy - r * sin(a)];
@@ -359,7 +361,9 @@ async function orbit() {
       });
       f.stars.forEach(([u, v]) => dot(x, a + u * size, b + v * size, 1.5));
       x.globalAlpha = Math.max(0.45, show);
-      say(x, f.name, a, b + size / 2 + (W < 520 ? 11 : 15), { s: W < 520 ? 12.5 : 14.5, a: 'center', c: d < 60 ? GOLD : INK });
+      // the name stands on the outer side, so that the middle stays free
+      const below = sin(f.lon) < 0.35;
+      say(x, f.name, a, below ? b + size / 2 + 15 : b - size / 2 - 6, { s: 15, a: 'center', c: d < 60 ? GOLD : INK });
       x.globalAlpha = 1;
     });
     // Earth, lit on the side of the Sun
@@ -371,7 +375,7 @@ async function orbit() {
     x.beginPath();
     x.arc(ex, ey, 11, -(E + 90) * RAD, -(E + 270) * RAD, true);
     x.fill();
-    say(x, 'Earth', ex, ey - 17, { s: 14, a: 'center' });
+    say(x, 'Earth', ex - sin(E) * 36, ey - cos(E) * 22 + 5, { s: 15, a: 'center' }); // across from the word midnight
     // the arrow of the night, from Earth away from the Sun
     const [ax, ay] = at2(Re + 46, E);
     x.strokeStyle = 'rgba(220,235,255,.75)';
@@ -381,8 +385,8 @@ async function orbit() {
     x.lineTo(ax, ay);
     x.stroke();
     // beside the arrow, clear of the constellation names at its tip
-    const [mx, my] = at2(Re + 40, E);
-    say(x, 'midnight', mx + sin(E) * 40, my + cos(E) * 24 + 4, { s: 13, a: 'center', c: MUT });
+    const [mx, my] = at2(Re + 30, E);
+    say(x, 'midnight', mx + sin(E) * 42, my + cos(E) * 22 + 5, { s: 15, a: 'center', c: MUT });
   }
   g = canvas(box, draw, { 'aria-label': 'Earth going round the Sun. The night side faces away from the Sun, and the constellations there can be seen.' });
   A.slider({
@@ -405,7 +409,8 @@ async function orbit() {
     const E = earthLon(),
       S = (E + 180) % 360,
       by = lon => figs.slice(0, 12).filter(f => apart(f.lon, lon) < 45).map(f => f.name);
-    A.read(dayName(day), `At midnight: ${by(E).join(' and ')}. Hidden in daylight: ${by(S).join(' and ')}.`);
+    const list = names => new Intl.ListFormat('en-GB').format(names); // a, b and c
+    A.read(dayName(day), `At midnight: ${list(by(E))}. Hidden in daylight: ${list(by(S))}.`);
     A.table(
       ['Constellation', 'When you can see it on this date'],
       figs.map(f => {
@@ -434,6 +439,7 @@ async function clockFace() {
   dome.lit = ['dipper'];
   const base = dome.draw.bind(dome);
   dome.draw = (x, W, Hh, beat) => {
+    dome.marks = W < 520 ? ['Yosemite Falls'] : true; // the North Star stands over Yosemite Point
     base(x, W, Hh, beat);
     paint(x, W, Hh);
   };
@@ -486,7 +492,7 @@ async function clockFace() {
     x.font = "600 16px 'Source Sans 3', sans-serif";
     const half = x.measureText(words).width / 2,
       beside = q[0] + 15 + half * 2 < W - 8;
-    say(x, words, beside ? q[0] + 15 : clamp(q[0], half + 8, W - half - 8), q[1] + (beside ? 5 : 58), {
+    say(x, words, beside ? q[0] + 15 : clamp(q[0], half + 8, W - half - 8), q[1] + (beside ? 5 : 74), {
       s: 16,
       c: GOLD,
       a: beside ? 'left' : 'center',
@@ -828,10 +834,11 @@ async function bright() {
     const top = V.headRoom(),
       R2 = rng(7);
     for (let i = 0; i < 90; i++) dot(x, R2() * W, R2() * Hh, 0.3 + R2() * 0.7, [140, 155, 180]);
-    const col = W / 3,
+    const left = W < 520 ? 44 : 0, // room for the numbers of the scale
+      col = (W - left) / 3,
       cy = top + (Hh - top) * 0.33;
     THREE.forEach((s, i) => {
-      const cx = col * (i + 0.5),
+      const cx = left + col * (i + 0.5),
         [[lo, dlo], [hi, dhi]] = range(s),
         v = Math.sqrt(lo * hi),
         r = Math.min(col * 0.42, 6 + 11 * Math.log10(1 + v * 4));
@@ -866,7 +873,7 @@ async function bright() {
       say(x, v < 1 ? '1/10' : fmt(v), 16, y - 3, { s: 13, c: MUT, w: 500 });
     });
     THREE.forEach((s, i) => {
-      const cx = col * (i + 0.5),
+      const cx = left + col * (i + 0.5),
         [[lo], [hi]] = range(s),
         w = Math.min(64, col * 0.45);
       x.fillStyle = rgb(s.color, 0.9);

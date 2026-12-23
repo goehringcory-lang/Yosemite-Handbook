@@ -5,6 +5,7 @@ import { get } from './guide.js';
 import { credit } from './meet.js';
 import { heading } from './tool.js';
 import { pictureOf, creditOf, miniature } from './history/visuals.js';
+import { DRAWN } from './look/tiles.js';
 import { Dome, sky } from './night/dome.js';
 import { at } from './night/ephemeris.js';
 // where each tile finds its picture: a file and a key, or a piece of a map in kilometers [x0,z0,x1,z1]
@@ -13,7 +14,8 @@ const PIC = {
   rock: ['pics', 'elcap'],
   ice: ['im', 'lyell'],
   rockfall: ['pics', 'brothers'],
-  snow: ['im', 'wet', [34, 24, 56, 40]],
+  birds: ['sp', 'Cyanocitta stelleri'],
+  forest: ['sp', 'Juniperus grandis'],
   rivers: ['pics', 'vernal'],
   night: ['sky', 'glacier'],
   fire: ['im', 'summer', [2, 24, 24, 40]],
@@ -86,6 +88,7 @@ const late = (b, src, f) => {
   i.src = src;
 };
 export function art(b, id, c, D) {
+  if (DRAWN[id]) return DRAWN[id](b, D);
   if (c.tile) {
     if (!c.pict) b.classList.add('num');
     c.tile(b, D);
@@ -212,8 +215,8 @@ export function photo(c) {
     : null;
 }
 export function wall(h, g, A, D) {
-  heading(h, g);
-  const w = H('div', { class: 'wall n' + g.ch.length }, h);
+  if (!g.hero) heading(h, g);
+  const w = H('div', { class: `wall n${g.ch.length} of-${g.id}` }, h);
   g.ch.forEach(id => {
     const c = get(id),
       b = H('button', { type: 'button', class: 'tile' }, w);

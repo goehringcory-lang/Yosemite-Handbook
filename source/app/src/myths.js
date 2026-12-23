@@ -409,7 +409,7 @@ export const SAFE = [
   [
     '“This forest used to burn about every ten years.”',
     'Fire scars in one old Yosemite forest show a typical gap of ten years between fires at one spot, before 1900.',
-    'fire.2',
+    'fire.5',
   ],
   [
     '“The summer air here has less smog than it did twenty years ago.”',

@@ -16,6 +16,7 @@ const DATA = [
       'Heights: AWS Terrain Tiles, built from USGS 3DEP and other sources. The 3D park is stretched upward by about a third, so slopes read clearly.',
       'Laser scan of Yosemite Valley: USGS 3D Elevation Program, flown in October 2019. Shown at about 16 feet to a square, in the Valley only.',
       'Heights of trees: Meta and World Resources Institute canopy height map, made from satellite pictures and checked against laser scans.',
+      'The 3D renderings on the Ice and Rock pages were made for this handbook with the program Blender, from the data above. The colors of the ground under the ice come from a Copernicus Sentinel-2 picture of July 6, 2025.',
     ],
   ],
   [
@@ -41,6 +42,19 @@ const DATA = [
       'Snow: California Data Exchange Center snow pillows.',
       'River: USGS gauge on the Merced River at Happy Isles. The numbers for 2026 are provisional.',
       'Air: US Environmental Protection Agency monitors at Turtleback Dome.',
+    ],
+  ],
+  [
+    'Pictures made from government data',
+    [
+      'Lightning: NOAA and NASA, GOES-17 and GOES-18 satellites. A satellite sees most flashes, not all of them, and places each one to within several miles. Fires found afterward: National Interagency Fire Center.',
+      'Smoke: NOAA weather model HRRR. The smoke is calculated, not measured.',
+      'Dome Fire: how hard it burned is our own calculation from Copernicus Sentinel-2 pictures of October 2025 and October 2026. It is not the official map. The view is a 3D rendering.',
+      'Earthquakes: NCEDC (2014), Northern California Earthquake Data Center, UC Berkeley Seismological Laboratory, doi:10.7932/NCEDC.',
+      'The Merced River from tree rings, 900 to 2012: University of Arizona for the California Department of Water Resources.',
+      'Heat of the ground: our own calculation from Landsat 8 (NASA and USGS), August 30, 2021. It is not corrected for the air in between.',
+      'Temperature since 1895: NOAA nClimGrid. Futures: the average of the LOCA2 climate models for California, through Cal-Adapt. The Valley below that sky is a 3D rendering from the USGS laser scan of 2019, Sentinel-2 pictures and the canopy height map.',
+      'City lights: NOAA VIIRS satellite pictures of October 2024, through the World Bank’s Light Every Night.',
     ],
   ],
   [
@@ -71,6 +85,7 @@ const DATA = [
     'People and history',
     [
       'Climbing times: lists kept by climbers.',
+      'Climbing photographs: Tom Frost and others, from Wikimedia Commons and Flickr, under Creative Commons licenses, and the National Park Service, free of rights. They were made smaller for this handbook. The Climbing page names the maker, the license and the original of each one.',
       'Maps of the 1890s: USGS Historical Topographic Map Collection.',
       'Paintings, photographs and stereo cards: Smithsonian museums, released free of rights.',
       'The photograph of the Firefall: “Firefall - The real one!” by Cliff Stone, 1962, from Flickr, under a Creative Commons license that allows no changes (CC BY-ND 2.0). It is shown as it was published.',

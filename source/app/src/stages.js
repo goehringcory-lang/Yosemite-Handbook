@@ -5,7 +5,7 @@ import { PLANTS } from './field/plants.js';
 import { get } from './guide.js';
 const FT = 3.28084,
   MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+import { css } from './kit.js'; // colors of the picture area
 const C = () => ({
   a: css('--c1'),
   b: css('--c2'),
@@ -245,10 +245,6 @@ const wd = i => {
 };
 
 export const ST = {
-  home() {
-    mapStage({ view: 'park', labels: LB.park });
-    A.note('Drag to turn the park. Scroll to fly closer. Click anywhere to ask what happened there.');
-  },
   rockmap() {
     mapStage({ view: 'park', relief: 1, labels: LB.park });
     paintGeo(() => true);
@@ -393,6 +389,12 @@ export const ST = {
     A.note(
       'Click the ice to read its depth. Extent is mapped. Depth is our estimate, and the order of melting is an illustration.',
     );
+  },
+  // the map that answers a click with a report (reports in side.js)
+  spot() {
+    mapStage({ view: 'park', labels: LB.park });
+    A.legend([]);
+    A.note('Click any place on the map. Drag to turn it, scroll to come closer.');
   },
   valleyage() {
     mapStage({ view: 'valleyW', labels: LB.valley });
@@ -1045,20 +1047,20 @@ export const ST = {
       cv.style.cssText = `left:${f.m.l}px;top:${f.m.t}px;width:${w}px;height:${hh}px`;
       const x = cv.getContext('2d');
       x.scale(dp, dp);
-      const dark = document.documentElement.dataset.theme === 'dark';
+      const dark = document.querySelector('#stage').dataset.theme === 'dark';
       const st = oz
         ? [
             [55, dark ? '#22302f' : '#e3e9e7'],
             [63, dark ? '#3a4c48' : '#cddad5'],
             [70.5, dark ? '#6a5a34' : '#ecd7a4'],
             [85, '#d9822b'],
-            [999, '#93290f'],
+            [999, dark ? '#ffe39a' : '#93290f'],
           ]
         : [
             [12, dark ? '#22302f' : '#e3e9e7'],
             [35.4, dark ? '#6a5a34' : '#ecd7a4'],
             [55, '#d9822b'],
-            [9999, '#93290f'],
+            [9999, dark ? '#ffe39a' : '#93290f'],
           ];
       const dw = w / 366;
       ys.forEach((y, j) => {
@@ -2043,6 +2045,7 @@ export const ST = {
     let a = 'Snow at Tuolumne Meadows, April 1 (inches)',
       b = 'River halfway day (day of year)';
     const op = Object.keys(SR).map(k => [k, k]);
+    A.tall(640); // on a phone the three charts stand one under the other
     A.select('First', op, a, v => {
       a = v;
       A.redraw();

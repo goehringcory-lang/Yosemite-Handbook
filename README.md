@@ -10,7 +10,7 @@ Online: **https://goehringcory-lang.github.io/Yosemite-Handbook/**
 
 To use it without the internet:
 
-1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is about 50 MB. GitHub cannot show a file this large on its own page.
+1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is about 54 MB. GitHub cannot show a file this large on its own page.
 2. Open the downloaded file in a browser.
 
 ## This is a draft
@@ -29,7 +29,7 @@ To use it without the internet:
 | `sections/` | Work on single sections, with notes on how each part goes in |
 | `research/` | Research notes behind the species pages and the section introductions |
 
-Notes in `sections/` and `research/` use the folder names of the working project: `working_files_v3` there is `source/` here.
+Notes in `sections/` and `research/` use the folder names of the working project: `working_files_v3` and `next_version/source` there are `source/` here.
 
 ## Build it
 

@@ -375,7 +375,7 @@ export function numbersBelow(p) {
 }
 
 // ---------- pictures
-const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+import { css } from './kit.js';
 const INK = {
   cliff: ['--c3', 'Cliff or dome'],
   fall: ['--c1', 'Waterfall'],
@@ -526,6 +526,7 @@ function tall() {
 }
 export function year() {
   const P = Object.values(NORMAL);
+  A.room(430);
   A.chart(h => {
     h.className = 'two';
     const a = H('div', { class: 'pane' }, h),
@@ -542,7 +543,9 @@ export function year() {
         ...P.map(p => [`${p.hi[i]} to ${p.lo[i]} °F`, `${p.wet[i].toFixed(1)} in. ${p.name.split(',')[0]}`, p.color]),
       ],
       xt = MO.map((m, i) => i + 0.5),
-      xf = v => MO[Math.floor(v)];
+      xf = v => MO[Math.floor(v)],
+      wide = h.clientWidth > 760, // room for the word "freezing" beside the bars
+      m = { l: 40, r: wide ? 70 : 8, b: 26 };
     const t = frame(a, {
         x: [0, 12],
         y: [0, 100],
@@ -550,9 +553,9 @@ export function year() {
         xt,
         xf,
         yl: 'Average high and low, °F',
-        m: { l: 40, r: 8, b: 26 },
+        m,
       }),
-      w = frame(b, { x: [0, 12], y: [0, 8], xt, xf, yl: 'Rain and melted snow, inches', m: { l: 40, r: 8, b: 26 } }),
+      w = frame(b, { x: [0, 12], y: [0, 8], xt, xf, yl: 'Rain and melted snow, inches', m }),
       cw = t.X(1) - t.X(0),
       bw = Math.min(26, cw * 0.36);
     S('line', { x1: t.m.l, x2: t.W - t.m.r, y1: t.Y(32), y2: t.Y(32), class: 'ref' }, t.g);
@@ -571,7 +574,8 @@ export function year() {
     }
     // over the bars, with a rim in the color of the ground
     const rim = 'paint-order: stroke; stroke: var(--panel); stroke-width: 5px; pointer-events: none';
-    S('text', { x: t.W - t.m.r, y: t.Y(32) - 5, 'text-anchor': 'end', style: rim }, t.s, 'freezing');
+    const at = wide ? { x: t.W - t.m.r + 8, y: t.Y(32) + 5 } : { x: t.W - t.m.r, y: t.Y(32) - 5, 'text-anchor': 'end' };
+    S('text', { ...at, style: rim }, t.s, 'freezing');
   });
   A.legend(P.map(p => ({ c: p.color, l: p.name })));
   A.read('A normal year', 'Summer is almost dry. Winter brings nearly all of the rain and snow.');

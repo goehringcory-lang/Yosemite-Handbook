@@ -31,6 +31,8 @@ DATA_KEYS = (
 
 DATA_KEYS.append("bearfood")
 DATA_KEYS.append("ffphoto")
+DATA_KEYS.append("render")
+DATA_KEYS.extend("domefire heat nightlights quakes rings smoke storms valley warm".split())  # government data, app/src/gov/
 
 TYPEFACES = [
     ("National Park", "national-park-latin-wght-normal.woff2", "200 800"),

@@ -172,6 +172,7 @@ export const LAND = {
       ['3,593 feet', 'from the foot of El Capitan to its top'],
     ],
     scenes: [
+      'The park, cut out as a block',
       'What the park is made of',
       'The granite, in the order it formed',
       'Half Dome’s rock took 4 million years to build',
@@ -318,7 +319,12 @@ export const LAND = {
       ['2', 'glaciers left: Lyell and Maclure'],
       ['¾ inch a day', 'the Maclure’s speed in 2022'],
     ],
-    scenes: ['The ice 20,000 years ago', 'A young valley cut in old rock', 'The last two glaciers'],
+    scenes: [
+      'The Valley under ice',
+      'The ice 20,000 years ago',
+      'A young valley cut in old rock',
+      'The last two glaciers',
+    ],
     facts: [
       [
         'The last ice age here',
@@ -440,7 +446,7 @@ export const LAND = {
       ['Nearly ½ inch', 'how far one slab swings open on a hot day'],
       ['95%', 'less risk since buildings were moved'],
     ],
-    scenes: ['Every fall on record', 'When rock falls', 'What sets a fall off'],
+    scenes: ['Every fall on record', 'When rock falls', 'What sets a fall off', 'Earthquakes below the park'],
     facts: [
       [
         'How often, and how big',
@@ -554,11 +560,18 @@ export const LAND = {
       ['106 °F', 'the hottest reading we trust in the Valley, 1933'],
       ['−6 °F', 'the coldest, in 1924 and again in 1937'],
       ['35.6 inches', 'of rain and melted snow in an average year'],
-      ['164 to 99', 'freezing nights a year, a century ago and now'],
+      ['164 to 108', 'freezing nights a year, a century ago and now'],
       ['3.5 °F', 'cooler for every 1,000 feet you climb'],
       ['146 days', 'without rain in the Valley in 2026'],
     ],
-    scenes: ['A normal year, month by month', 'Nights warmed first', 'If the park gets warmer, zone by zone'],
+    scenes: [
+      'Every night since 1907',
+      'Since 1895, and three futures',
+      'A normal year, month by month',
+      'How hot the ground gets',
+      'Nights warmed first',
+      'If the park gets warmer, zone by zone',
+    ],
     facts: [
       [
         'A normal year',
@@ -635,8 +648,8 @@ export const LAND = {
         'What has changed',
         [
           [
-            'The Valley has about 65 fewer freezing nights a year than it did a century ago.',
-            'The average was 164 a year from 1907 to 1936, and 99 a year from 1996 to 2025.',
+            'The Valley has about 55 fewer freezing nights a year than it did a century ago.',
+            'The average was about 164 a year from 1907 to 1936, and about 108 a year from 1996 to 2025, by our own count of the daily readings. The count allows for days without a reading.',
             'noaa',
           ],
           [
@@ -663,7 +676,7 @@ export const LAND = {
       ],
     ],
     tips: {
-      fact: 'A century ago the Valley froze on about 164 nights a year. Now it freezes on about 99.',
+      fact: 'A century ago the Valley froze on about 164 nights a year. Now it freezes on about 108.',
       where:
         'Anywhere, on a cold morning or a warm evening, when people can feel the subject. Olmsted Point and Tioga Pass let them feel the height as well.',
       care: 'One hot day is weather. Use the long record. The Valley’s station also has gaps, and buildings around it can warm the nights a little.',
@@ -687,7 +700,12 @@ export const LAND = {
       ['87% or 33%', 'of the park gets snow from a cold storm or a warm one'],
       ['60%', 'of California’s fresh water comes from Sierra snow'],
     ],
-    scenes: ['The same week in two different years', 'Every winter since 1980', 'The trend at each station'],
+    scenes: [
+      'One winter over the whole park',
+      'The same week in two different years',
+      'Every winter since 1980',
+      'The trend at each station',
+    ],
     facts: [
       [
         'How much falls',
@@ -818,7 +836,13 @@ export const LAND = {
       ['January 2, 1997', 'the largest flood on record in the Valley'],
       ['11 days', 'earlier: the middle of the river’s year, since 1915'],
     ],
-    scenes: ['A hundred years of the Merced River', 'The melt comes earlier', 'The summer river is warmer'],
+    scenes: [
+      'A century of the river, ridge by ridge',
+      'Eleven centuries in one piece of wood',
+      'A hundred years of the Merced River',
+      'The melt comes earlier',
+      'The summer river is warmer',
+    ],
     facts: [
       [
         'The waterfalls',

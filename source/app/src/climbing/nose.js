@@ -5,6 +5,7 @@ import { H } from '../chart.js';
 import { LZ, img } from '../data.js';
 import { calm, clamp, canvas, words as label } from '../kit.js';
 import { A } from '../tool.js';
+import { photoBeside } from './common.js';
 import { CLIMB_SOURCES } from './sources.js';
 
 const FOOT = 826, // rows of the drawing where the route starts and ends
@@ -62,12 +63,14 @@ export const PLACES = [
     tab: 'Towers',
     when: 'May 1958',
     p: 'The goal of the first push. The team reached these pinnacles ten months after they started.',
+    real: ['cl_tf_pratt', 'El Cap Tower, 1960'],
   },
   {
     ft: 1650,
     t: 'Boot Flake',
     when: 'Spring 1958',
     p: 'A flake of rock shaped like a boot. It was the high point when the spring of 1958 ended.',
+    real: ['cl_bootflake', 'The real one'],
   },
   {
     ft: 1700,
@@ -82,12 +85,14 @@ export const PLACES = [
     tab: 'Great Roof',
     when: '1958 and 1993',
     p: 'A huge overhang that the first team dreaded. They went around its right side and found it easier than they had feared. In 1993 Lynn Hill climbed it free on the first try of that climb.',
+    real: ['cl_greatroof', 'The real one'],
   },
   {
     ft: 2400,
     t: 'Camp VI',
     when: 'November 1958',
     p: 'A ledge below the last hard pitches. The first team sat out a storm here on their final push.',
+    real: ['cl_tf_diamond', 'Camp VI, 1960'],
   },
   {
     ft: 2500,
@@ -126,6 +131,7 @@ export function nose() {
     strip,
     back,
     on,
+    real, // the photograph in the corner
     map = null, // drawing pixels to screen pixels, from the last frame
     cliff = null; // the drawing, once it is there
 
@@ -142,6 +148,7 @@ export function nose() {
     });
   }, 'duo story');
   g = canvas(area, draw, { 'aria-label': 'El Capitan from the south, with the route of the Nose marked on it' });
+  real = photoBeside(area, 'high');
   img(wall.u).then(i => {
     cliff = i;
     g.redraw();
@@ -175,6 +182,7 @@ export function nose() {
     const b = H('button', { type: 'button', class: 'btn' }, box, zoomed ? 'See the whole wall' : 'Look closer');
     b.addEventListener('click', () => {
       zoomed = !zoomed;
+      real.close();
       write();
       glide();
     });
@@ -186,6 +194,7 @@ export function nose() {
     if (i < 0 || i >= PLACES.length || i === at) return;
     const first = at < 0;
     at = i;
+    real.show(...(PLACES[i].real || []));
     write();
     box.scrollTop = 0;
     say.textContent = `${i + 1} of ${PLACES.length}`;

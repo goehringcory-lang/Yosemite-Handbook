@@ -8,8 +8,10 @@ export const kit = (a, d, t) => {
   env.D = d;
   env.TR = t;
 };
-export const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
-export const dark = () => document.documentElement.dataset.theme === 'dark';
+// colors for a drawing come from the picture area, which is dark on most pages while the page around it is light
+const stage = document.querySelector('#stage');
+export const css = v => getComputedStyle(stage).getPropertyValue(v).trim();
+export const dark = () => stage.dataset.theme === 'dark';
 export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 export const rng = s => () => ((s = (s * 16807) % 2147483647) - 1) / 2147483646;
@@ -35,6 +37,19 @@ export const alive = () => {
   A.on(() => (here = false));
   return () => here;
 };
+// how far down the headline over the picture reaches
+export const headRoom = () => {
+  const r = document.getElementById('read');
+  return r && !r.hidden ? r.offsetTop + r.offsetHeight + 8 : 10;
+};
+// Where the name of a section and the headline beside it lie on its opening picture: boxes of left, top, right, bottom.
+// Words in the picture keep away from them
+export const covered = () =>
+  document.querySelector('#bar .over')
+    ? ['bar', 'read']
+        .map(id => document.getElementById(id))
+        .map(e => [e.offsetLeft, e.offsetTop, e.offsetLeft + e.offsetWidth, e.offsetTop + e.offsetHeight])
+    : [];
 // a canvas that fills its host, redraws on resize and theme change, and stops when the scene closes
 export function canvas(host, draw, a = {}) {
   const cv = H('canvas', { class: 'full', role: 'img', ...a }, host),
@@ -707,6 +722,13 @@ export function steps(o) {
     });
     H('b', { class: 'st-a' }, line, o.fl || String(a));
     H('b', { class: 'st-b' }, line, o.tl || String(b));
+    // on a phone the picture grows with its longest step, so that nobody has to scroll inside it
+    let high = 0;
+    const grow = () => {
+      const need = card.scrollHeight + line.offsetHeight + 42; // 42: the space around them
+      if (innerWidth > 900 || need <= high) return;
+      A.tall((high = need));
+    };
     let sync = () => {};
     const set = k => {
       i = k;
@@ -727,7 +749,9 @@ export function steps(o) {
       if (o.side) {
         const s = H('div', { class: 'st-side' }, card);
         o.side(s, k, e);
+        s.querySelectorAll('img').forEach(p => p.addEventListener('load', grow));
       }
+      grow();
     };
     A.slider({
       min: 0,
@@ -754,6 +778,7 @@ export function steps(o) {
 // ---------- a year wheel. seg: [startMonth(0-12), endMonth, title, text, colour]
 export function wheel(o) {
   let k = o.at ?? 0;
+  A.tall(640); // on a phone the words stand under the wheel
   A.chart(h => {
     h.textContent = '';
     h.classList.add('wh');

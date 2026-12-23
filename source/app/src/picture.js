@@ -5,6 +5,7 @@ import { net } from './data.js';
 const $ = q => document.querySelector(q);
 export const el = {
   stage: $('#stage'),
+  bar: $('#bar'),
   view: $('#view'),
   map: $('#map'),
   chart: $('#chart'),
@@ -31,9 +32,17 @@ let TR = null, // the 3D map
   stopPlay = () => {};
 
 const sizeNow = () => el.chart.clientWidth + ' ' + el.chart.clientHeight;
-// a long headline pushes the top of the chart down
+// A long headline pushes the top of the chart down, and on a phone the top of the map.
+// A map does not move up again while its scene is open: it would jump with every new headline.
+let top = 0,
+  width = 0;
 const makeRoom = () => {
-  if (!el.read.hidden) el.chart.style.setProperty('--rt', el.read.offsetTop + el.read.offsetHeight + 2 + 'px');
+  const under = el.read.hidden ? 0 : el.read.offsetTop + el.read.offsetHeight + 2;
+  el.chart.style.setProperty('--rt', under + 'px');
+  if (width !== el.view.clientWidth) top = 0;
+  width = el.view.clientWidth;
+  top = Math.max(top, under);
+  el.view.style.setProperty('--top', top + 'px');
 };
 
 // the pane of the scene before must not lend its styles to this one
@@ -103,9 +112,13 @@ export const A = {
     fill(el.pane);
     return el.pane;
   },
-  // a picture with many labels asks for more height on a phone, in pixels
+  // a picture with many labels asks for more height, in pixels: on a phone,
   tall(height) {
     el.stage.style.setProperty('--pic', height + 'px');
+  },
+  // and on a laptop with a low window
+  room(height) {
+    el.stage.style.setProperty('--least', height + 'px');
   },
   // run f when this scene closes
   on(f) {
@@ -310,7 +323,9 @@ export function clear() {
   coming = 0;
   missing = false;
   wait('');
-  el.stage.style.removeProperty('--pic');
+  ['--pic', '--least'].forEach(p => el.stage.style.removeProperty(p));
+  el.view.style.removeProperty('--top');
+  top = 0;
   tip(null);
   TR.onclick = null;
 }

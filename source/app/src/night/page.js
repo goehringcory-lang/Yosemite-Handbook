@@ -8,6 +8,12 @@ export const NIGHT_PAGE = {
   short: 'The sky for any night and hour, over the real skyline of five places.',
   s: [
     {
+      k: 'lights',
+      t: 'An island of darkness',
+      b: ['Over 99%', 'of the park’s ground without a lamp that a satellite can see'],
+      p: 'This is what a satellite sees on a clear night without a Moon. The gold is lamps: the San Francisco Bay, the towns of the Central Valley, Fresno, Reno. The dark in the middle is the Sierra Nevada, and Yosemite is part of it. Fly down from orbit and look west over the park. This darkness is the reason that you can see the Milky Way from the Valley. It is also what owls, bats and moths need.',
+    },
+    {
       k: 'sky_live',
       t: 'The sky over Yosemite, on any night',
       b: ['5 places', 'and every hour of the year'],
@@ -61,5 +67,10 @@ export const NIGHT_PAGE = {
     ],
     ['Limits', 'Smoke, haze, trees and city light are not in the pictures.'],
   ],
-  src: 'stargaze night adapt skycalc falchi kyba'.split(' ').map(sourceOf),
+  src: 'stargaze night adapt skycalc falchi kyba'
+    .split(' ')
+    .map(sourceOf)
+    .concat([
+      ['Data: Light Every Night, NOAA and the World Bank', 'https://registry.opendata.aws/wb-light-every-night/'],
+    ]),
 };
