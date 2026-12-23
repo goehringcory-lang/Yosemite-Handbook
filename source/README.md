@@ -61,6 +61,9 @@ The moving pictures have their own folders:
 | `app/src/counts/` | Falcon pairs, spotted owls after the Rim Fire, a falcon's spring, and songbirds in nets |
 | `app/src/craft/` | How to run a program: its shape, where to stand, asking and waiting |
 
+On the website the pictures arrive one by one. Load them with `img()` or `shown()` from `app/src/data.js`, and ask `alive()` from
+`app/src/kit.js` before drawing anything that had to wait. Otherwise it lands on the page the reader opened next. `tests/late.py` checks this.
+
 After a change, run `node scripts/facts_list.mjs facts_and_sources.md` in this folder. It writes all facts with their links to one list.
 
 If facts are added in the middle of a page, their numbers move. The list "Facts I kept" also saves the words of each
@@ -118,7 +121,8 @@ The other files came with version 2, which is not in this repository.
 - iNaturalist and GBIF show where people looked. They are never used as a trend.
 - Our own calculations say so, and unpublished findings say "preliminary" or "not published".
 - Anything drawn, simulated or invented says so on the picture.
-- Only pictures under CC0, CC BY or in the public domain are used, with credit.
+- Only pictures under CC0, CC BY, CC BY-SA or in the public domain are used, with credit and a link to the license.
+- The photograph of the Firefall is CC BY-ND, the one exception. Show it whole and unchanged: no cropping, no filter, and no words or shading over it.
 - Nobody who died in an accident is named, and closed routes are not described as places to go.
 
 ## Tests

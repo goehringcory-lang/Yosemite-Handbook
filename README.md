@@ -44,6 +44,10 @@ python3 ../../tools/make_website.py
 
 The last line makes the website in `docs/` from the new file.
 
+## How changes get here
+
+Every change comes as a pull request. The website is published from `main`, so it changes when a pull request is merged.
+
 ## What is deliberately left out
 
 The handbook is built not to show where sensitive species live or nest, or where village and archaeological sites are. Please keep it that way. The rules are in [source/README.md](source/README.md).
