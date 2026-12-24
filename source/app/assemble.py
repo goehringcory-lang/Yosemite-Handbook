@@ -39,6 +39,7 @@ DATA_KEYS.extend("campers deer quiet sounds stands wall winters".split())  # gov
 DATA_KEYS.append("inat")  # sightings on the species cards, app/src/field/sightings.js
 DATA_KEYS.append("lives")  # portraits on the cards of people, app/src/lives/
 DATA_KEYS.extend(["nps", "npsthumb"])  # photographs from the park archives, app/src/archive/
+DATA_KEYS.append("styles")  # the climbers in “Styles of climbing”, app/src/climbing/styles.js
 
 TYPEFACES = [
     ("National Park", "national-park-latin-wght-normal.woff2", "200 800"),

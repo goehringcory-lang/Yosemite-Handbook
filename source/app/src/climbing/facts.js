@@ -32,6 +32,46 @@ export const CLIMBING_FACTS = {
       ],
     ],
     [
+      'The styles of climbing',
+      [
+        [
+          'Bouldering, sport climbing, and traditional climbing are all free climbing.',
+          'Only hands and feet move the climber up. In aid climbing, the fourth style, gear carries the climber where the rock offers nothing to hold.',
+          'cb_freew cb_aidw',
+        ],
+        [
+          'Most climbing in Yosemite is done without fixed bolts.',
+          'Leaders set cams and nuts in natural cracks and clip in the rope. The second climber takes the gear out again.',
+          'cb_lp cb_tradw',
+        ],
+        [
+          'Yosemite Valley holds about 700 established boulder problems.',
+          'Boulderers climb them without a rope, above foam pads. A partner, called a spotter, steers a falling climber onto the pads.',
+          'cb_lp cb_boulderw',
+        ],
+        [
+          'Bouldering pads protect ankles but can crush fragile plants.',
+          'The National Park Service asks boulderers to follow established trails, to consider an extra spotter in place of a pad where the ground looks fragile, and to clean chalk marks off the rock.',
+          'walls',
+        ],
+        [
+          'Climbers may drill bolts in Yosemite only by hand.',
+          'Power drills are prohibited, and the National Park Service does not inspect, maintain, or repair the bolts on climbs.',
+          'walls',
+        ],
+        [
+          'The Yosemite Decimal System was worked out in Southern California.',
+          'Royal Robbins, Don Wilson, and Chuck Wilts developed the scale at Tahquitz Peak in the early 1950s. They meant 5.9 to be the hardest free climb possible. The scale now reaches 5.15.',
+          'cb_yds',
+        ],
+        [
+          'On the hardest aid climbs, many pieces in a row hold nothing more than body weight.',
+          'At the top of the scale, A5, a single failure means a fall of at least 66 feet (20 meters).',
+          'cb_aidw',
+        ],
+      ],
+    ],
+    [
       'Half Dome',
       [
         [

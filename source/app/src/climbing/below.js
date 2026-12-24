@@ -1,9 +1,13 @@
-// Below the picture: stories to tell aloud, and the photographs with their credits.
+// Below the picture: the styles of climbing, stories to tell aloud, and the photographs with their credits.
 import { H } from '../chart.js';
 import { LZ } from '../data.js';
 import { lend } from './common.js';
 import { CLIMB_SOURCES, OLD } from './sources.js';
+import { sourceOf } from '../facts/sources.js';
+import { btn } from '../tool.js';
 import { injectStyle } from './style.js';
+import { openStyle } from './styles.js';
+import { DESCRIPTIONS, GRADES, GRADE_SRC } from './styles_text.js';
 
 const SRC = { ...OLD, ...CLIMB_SOURCES };
 
@@ -85,6 +89,50 @@ const section = (p, title, id) => {
   H('h2', {}, s, title);
   return s;
 };
+
+// The styles of climbing in words, and how to read a grade. This section stands above the climbers, because their stories
+// use these words.
+export function stylesOfClimbing(p) {
+  injectStyle();
+  const s = section(p, 'The styles of climbing', 'styles');
+  H(
+    'p',
+    { class: 'cs-lede' },
+    s,
+    'Two questions tell the styles apart: What moves the climber up? What catches a fall? Find the answers from the ground, and the action on the walls begins to make sense.',
+  );
+  const w = H('div', { class: 'cols' }, s);
+  DESCRIPTIONS.forEach(q => {
+    const a = H('article', { class: 'fact cl-story' }, w);
+    H('p', { class: 'cl-when' }, a, q.when);
+    H('h4', {}, a, q.t);
+    q.p.forEach(t => H('p', {}, a, t));
+    if (q.look) {
+      const l = H('p', { class: 'cl-ask' }, a);
+      l.append('From the ground: ' + q.look);
+    }
+    if (q.id) btn(a, 'See it in the picture', () => openStyle(q.id));
+    sourcesOf(a, q.src);
+  });
+  H('h3', {}, s, 'How to read a grade');
+  H('p', {}, s, 'Climbers put the difficulty of a route into a short code. The classic route up the Nose of El Capitan reads VI 5.9 C2.');
+  const g = H('dl', { class: 'cs-gr' }, s);
+  GRADES.forEach(([grade, question, answer]) => {
+    const d = H('div', {}, g);
+    H('dt', {}, d, grade);
+    const t = H('dd', {}, d);
+    H('strong', {}, t, question);
+    t.append(answer);
+  });
+  sourcesOf(s, GRADE_SRC);
+}
+function sourcesOf(parent, keys) {
+  const f = H('p', { class: 'fsrc' }, parent);
+  keys.map(sourceOf).forEach(([label, url], i) => {
+    if (i) f.append('; ');
+    H('a', { href: url, target: '_blank', rel: 'noopener' }, f, label);
+  });
+}
 
 // photographs that are not copied into the handbook: links only
 export const ELSEWHERE = [

@@ -185,6 +185,23 @@ Object.assign(CLIMB_SOURCES, {
   ],
 });
 
+// ---------- the sources of the styles of climbing (styles_text.js)
+Object.assign(CLIMB_SOURCES, {
+  cb_types: ['NPS: Types of climbing', 'https://www.nps.gov/subjects/climbing/types-of-climbing.htm'],
+  cb_rei: ['REI: Types of rock climbing', 'https://www.rei.com/learn/expert-advice/types-of-rock-climbing.html'],
+  cb_lp: [
+    'Lonely Planet: rock climbing in Yosemite',
+    'https://www.lonelyplanet.com/articles/gearheads-guide-to-rock-climbing-in-yosemite',
+  ],
+  cb_boulderw: ['Wikipedia: Bouldering', W + 'Bouldering'],
+  cb_sportw: ['Wikipedia: Sport climbing', W + 'Sport_climbing'],
+  cb_tradw: ['Wikipedia: Traditional climbing', W + 'Traditional_climbing'],
+  cb_aidw: ['Wikipedia: Aid climbing', W + 'Aid_climbing'],
+  cb_freew: ['Wikipedia: Free climbing', W + 'Free_climbing'],
+  cb_bigw: ['Wikipedia: Big wall climbing', W + 'Big_wall_climbing'],
+  cb_yds: ['Wikipedia: Yosemite Decimal System', W + 'Yosemite_Decimal_System'],
+});
+
 // the sources that the story cards link to and that are already in facts/sources.js
 export const OLD = {
   climbing: ['NPS: A granite playground', 'https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm'],

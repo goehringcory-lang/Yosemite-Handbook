@@ -56,6 +56,47 @@ const CSS = `
   .duo .v .cl-real figcaption { padding: 7px 12px 60px; }
   #view:has(.cl-real) > #tblbtn { display: none; }
 }
+/* the four styles of climbing (styles.js) */
+.duo > .cs-four { display: none; }
+.duo.cs-all, .duo.cs-ask { --gap: 3px; }
+.duo.cs-all { grid-template-columns: 1fr; }
+.duo.cs-all > .t, .duo.cs-all > .v, .duo.cs-ask > .v { display: none; }
+.duo.cs-all > .cs-four, .duo.cs-ask > .cs-four { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: auto minmax(0, 1fr); gap: 0 var(--gap); min-height: 0; background: #0b1513; color: #fff; }
+.cs-four > p { display: grid; place-content: center; max-width: none; margin: 0; padding: 8px 14px 9px; font: 650 17px/1.25 var(--disp); text-align: center; }
+.cs-four > .cs-free { grid-column: 1 / 4; background: #0e4a45; }
+.cs-four > .cs-aid { background: #7a3a12; }
+.cs-p { position: relative; min-width: 0; min-height: 0; padding: 0; border: 0; overflow: hidden; background: #26312f; color: #fff; text-align: left; cursor: pointer; }
+.cs-p > canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cs-w { position: absolute; inset: auto 0 0; padding: 54px 16px 13px; font-size: 17px; line-height: 1.3; background: linear-gradient(transparent, rgba(6, 14, 14, .62) 42%, rgba(6, 14, 14, .88)); }
+.cs-w strong { display: block; font: 700 27px/1.1 var(--disp); margin-bottom: 3px; }
+.cs-w span { display: block; }
+.cs-w small { display: none; }
+.cs-p:hover .cs-w strong, .cs-p:focus-visible .cs-w strong { color: #ffd34d; }
+.cs-p:focus-visible { outline: 3px solid #ffd34d; outline-offset: -3px; }
+.cs-p.out .cs-w { opacity: .38; }
+.duo.cs-ask .cs-w { padding: 40px 11px 10px; font-size: 15px; }
+.duo.cs-ask .cs-w strong { font-size: 21px; }
+.duo .t .cs-a { display: grid; gap: 10px; margin: 14px 0 18px; }
+.duo .t .cs-a .btn { text-align: left; font-size: 18px; padding: 13px 16px; }
+.cs-lede { max-width: 62ch; font-size: 19px; }
+.cs-gr { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px 34px; margin: 18px 0 14px; }
+.cs-gr dt { font: 700 44px/1 var(--disp); color: var(--hi); }
+.cs-gr dd { margin: 8px 0 0; }
+.cs-gr dd strong { display: block; margin-bottom: 3px; }
+@media (max-width: 900px) {
+  .duo.cs-fell .cl-chip { display: none; } /* the climber lands where the photograph is */
+  .cs-four > p { display: none; }
+  .duo.cs-all > .cs-four { grid-template: 250px 250px / 1fr 1fr; gap: 3px; }
+  .duo.cs-ask > .cs-four { height: 230px; grid-template-rows: 1fr; }
+  .cs-w { padding: 44px 11px 9px; font-size: 15px; line-height: 1.25; }
+  .cs-w strong, .duo.cs-ask .cs-w strong { font-size: 20px; }
+  .cs-w small { display: inline-block; margin-bottom: 5px; padding: 1px 8px 2px; border-radius: 99px; background: #0e4a45; font: 650 15px/1.3 var(--disp); }
+  .cs-p:last-child .cs-w small { background: #7a3a12; }
+  .duo.cs-ask .cs-w { padding: 40px 7px 8px; }
+  .duo.cs-ask .cs-w > :not(strong) { display: none; }
+  .duo.cs-ask .cs-w strong { font-size: 15px; }
+  .cs-gr dt { font-size: 34px; }
+}
 /* the drawing of the Nose has its title in the sky when it is narrow */
 @container (max-width: 519px) { .duo .v .cl-chip.high { inset: auto 9px 9px auto; } }
 @media (max-width: 600px) { .cl-gal { grid-template-columns: 1fr 1fr; gap: 16px 12px; } .cl-gal img { height: 120px; } }

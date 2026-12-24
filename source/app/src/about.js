@@ -105,6 +105,7 @@ const DATA = [
     [
       'Climbing times: Records maintained by the climbing community.',
       'Climbing photographs: Tom Frost and other photographers via Wikimedia Commons and Flickr under Creative Commons licenses, and public-domain images from the National Park Service. Images were resized for this handbook. The Climbing page lists the photographer, license, and source for each image.',
+      'Styles of climbing: 3D renderings created for this handbook in Blender. The climbers are made-up figures shaped from the MakeHuman body (CC0). The Valley behind them is built from the 2019 USGS lidar scan, Sentinel-2 imagery (contains modified Copernicus Sentinel data), and the canopy height map.',
       'Photo archive: NPGallery, the digital archive of the National Park Service, and nps.gov, public domain. Images were cropped, turned upright, and resized for this handbook. Each one names its photographer, where known, and links to its original.',
       '1890s maps: USGS Historical Topographic Map Collection.',
       'Paintings, photographs, and stereo cards: Smithsonian Institution museums, released into the public domain.',

@@ -836,5 +836,65 @@
    0.35
   ],
   "card": true
+ },
+ {
+  "id": "cl_trad",
+  "g": "Styles of climbing",
+  "file": "cl_trad.jpg",
+  "t": "Climbing in Yosemite Valley - 01",
+  "a": "tpuyol",
+  "d": "April 2007",
+  "holder": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Climbing_in_Yosemite_Valley_-_01.jpg",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "cap": "Traditional: a leader sets a cam in a crack, Yosemite Valley",
+  "alt": "Seen from above, a climber with metal gear on the harness pushes a red cam into a crack. Far below, two people sit among boulders and one looks up.",
+  "kb": 44,
+  "px": 1000,
+  "at": [
+   0.4,
+   0.72
+  ]
+ },
+ {
+  "id": "cl_ml",
+  "g": "Styles of climbing",
+  "file": "cl_ml.jpg",
+  "t": "Midnight Lightning, Yosemite",
+  "a": "Mark Donoher",
+  "d": "August 2010",
+  "holder": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Midnight_Lightning_yosemite.jpg",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "cap": "Bouldering: a climber on Midnight Lightning, Camp 4",
+  "alt": "A climber without a rope hangs by one hand from a lip high on a boulder marked with a chalk lightning bolt. Below lies a foam pad, and a person sits and watches.",
+  "kb": 88,
+  "px": 900,
+  "at": [
+   0.42,
+   0.36
+  ]
+ },
+ {
+  "id": "cl_bolt",
+  "g": "Styles of climbing",
+  "file": "cl_bolt.jpg",
+  "t": "Climbing Bolt Quickdraw",
+  "a": "Cristian Bortes",
+  "d": "May 2010",
+  "holder": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Climbing_Bolt_Quickdraw.jpg",
+  "lic": "CC BY 2.0",
+  "licUrl": "https://creativecommons.org/licenses/by/2.0/",
+  "cap": "Sport: a quickdraw on a bolt. This one is in the Turda Gorges, Romania",
+  "alt": "A metal hanger bolted to gray rock with two carabiners hanging from it, joined by a short sling.",
+  "kb": 60,
+  "px": 720,
+  "at": [
+   0.54,
+   0.5
+  ]
  }
 ]

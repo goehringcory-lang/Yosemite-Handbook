@@ -1,11 +1,11 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 81 MB that needs no internet. Last updated December 24, 2026.
+Result: `../The_Yosemite_Handbook.html`, one file of about 85 MB that needs no internet. Last updated December 24, 2026.
 Until December 22 it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 91 pages in 6 sections. 2,464 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
+What it holds: 91 pages in 6 sections. 2,471 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
 cards of climbers.
 122 visitor questions, 58 lines that need care and 20 that only sound wrong, 33 "what has changed" lines, a timeline of
 257 dates to drag across, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
@@ -141,6 +141,7 @@ The other files came with version 2, which is not in this repository.
 | Mammal map | `app/src/mammals/`, `app/src/picker.js`, `data/d_mamm.json` |
 | Grinnell's slice (Mammals) and the bear food map (Bear) | `app/src/mammals/slice.js`, `app/src/bear/habitat.js`, `data/d_bearfood.json`, `scripts/grinnell_bear/` |
 | Climbing page | `app/src/climbing/`, `data/d_climb.json`, made by `scripts/climbing/make_data.py` from `scripts/climbing/photos/` |
+| “Styles of climbing” on that page | `app/src/climbing/styles.js` draws the picture, `styles_text.js` holds every word and every place on it, `data/d_styles.json` is rendered in Blender by `scripts/climbing/styles/` |
 | Pictures rendered in Blender | `app/src/look/render.js`, `data/d_render.json`, made by `scripts/render/all.sh` |
 | Trees page | `app/src/trees/`, `app/src/facts/trees.js`, `data/d_trees.json`, made by `scripts/trees/` in four steps |
 | Fish and frogs map | `app/src/fishfrog.js`, `data/d_fishfrog.json`, made by `scripts/fishfrog/make_data.py` |
@@ -192,11 +193,18 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `words.py 0 4 390x780 dark` | Uses every slider, list and button, and looks each time for words that lie on other words, are cut off, or stand below the edge, also those drawn on a canvas. Long sentences do this first on a phone |
 | `leftovers.py 0 4 1366x768 light` | Uses the controls and compares each drawing with a clean one: old words or marks that were never wiped show up |
 | `tools.py` | Quizzes, lists, search, program builder, saved facts, keyboard |
+| `styles.py 390x780 dark` | “Styles of climbing”: each view, each slip, and the whole hunt “Which is it?” |
 | `prints.py` | Everything that prints, and how many pages it takes |
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Newest version, December 24, 2026: 354 photographs from the park archives (`app/src/archive/`, `data/d_nps.json`,
+Newest version, December 24, 2026: the styles of climbing (`app/src/climbing/styles.js`, `styles_text.js`, `data/d_styles.json`,
+`scripts/climbing/styles/`), a picture with four climbers rendered in Blender and a section of descriptions. 280 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `styles.py`, `climbers.py`, `content.py`, `tools.py`,
+  `no_3d.py`, and `late.py` on the Climbing page: no troubles. The Climbing page in WebKit and Firefox with its controls: no troubles.
+
+The version before it: 354 photographs from the park archives (`app/src/archive/`, `data/d_nps.json`,
 `data/d_npsthumb.json`), with a page of their own and an album at the end of ten pages of Cultural history. Ten classroom tasks and three
 tips that were lost when the sections were joined are back. 279 pages and pictures.
 

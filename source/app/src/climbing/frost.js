@@ -92,7 +92,7 @@ export const FROST = [
       [62, 49, 'The rack', 'Pitons and carabiners slung across his shoulder for quick reach.', 2.8],
       [67, 74, 'The rope', 'The climbing rope runs down to the belayer below.', 2.4],
     ],
-    more: ['The three ways to climb', 'climbing.5'],
+    more: ['Compare the styles of climbing', 'climbing.2'],
     link: note('cool_aid'),
   },
   {
@@ -209,10 +209,19 @@ export const FROST = [
   },
 ];
 
+// opens the photographs at one of them
+let first = 0;
+export function openPhoto(id) {
+  first = Math.max(0, FROST.findIndex(q => q.show[1] === id));
+  A.go('climbing.3');
+}
 export function frost() {
+  const start = first;
+  first = 0;
   lend();
   A.room(450); // most of these pictures are upright
   return album(FROST, {
+    start,
     next: 'Next',
     note: 'Photographs by Tom Frost under Creative Commons licenses. Select “Original” to view the full-resolution file.',
   });

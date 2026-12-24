@@ -1,4 +1,4 @@
-# Photo credits (40)
+# Photo credits (43)
 
 Written by `make_data.py` from `photos/credits.json`. All the pictures were made smaller for the handbook.
 
@@ -66,3 +66,11 @@ Written by `make_data.py` from `photos/credits.json`. All the pictures were made
 | George Anderson on the brow of Half Dome, in a book of 1886 (part of the original) | George Anderson standing on a precipice | S. C. Walker | about 1881 | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [Rijksmuseum, on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Man_op_een_top_van_de_Half_Dome_in_Yosemite_Valley,_Californi%C3%AB,_RP-F-2001-7-902-40.jpg) |
 | Lynn Hill at the climbing World Cup in Stavanger, Norway | Lynn Hill in Stavanger | Jarle Vines | August 2015 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lynn_Hill_in_Stavanger_during_world_cup_in_climbing_2015_crop.JPG) |
 | Alex Honnold | Alex Honnold in 2022 | Christopher Michel | December 2022 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alex_Honnold_in_2022.jpg) |
+
+## Styles of climbing (3)
+
+| Picture | Original title | By | Date | License | From |
+|---|---|---|---|---|---|
+| Traditional: a leader sets a cam in a crack, Yosemite Valley | Climbing in Yosemite Valley - 01 | tpuyol | April 2007 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Climbing_in_Yosemite_Valley_-_01.jpg) |
+| Bouldering: a climber on Midnight Lightning, Camp 4 | Midnight Lightning, Yosemite | Mark Donoher | August 2010 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Midnight_Lightning_yosemite.jpg) |
+| Sport: a quickdraw on a bolt. This one is in the Turda Gorges, Romania | Climbing Bolt Quickdraw | Cristian Bortes | May 2010 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Climbing_Bolt_Quickdraw.jpg) |
