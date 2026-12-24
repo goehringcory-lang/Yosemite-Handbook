@@ -1,9 +1,8 @@
 // The living mountain: a photograph for each plant and animal, as high as people find it and in the month they find it most
 import { H } from '../chart.js';
 import { LZ, img } from '../data.js';
-import { canvas, words, alive, MO, MONTH, rng } from '../kit.js';
+import { canvas, words, alive, headRoom, MO, MONTH, rng } from '../kit.js';
 import { A } from '../tool.js';
-import { el } from '../picture.js';
 
 const KINDS = [
   ['', 'Everything'],
@@ -35,11 +34,14 @@ export function living() {
     card = null,
     lit = null,
     settled = '';
-  // the opening page of the section has its name over the top of the picture
-  const titled = !!el.bar.querySelector('.over') || !A.panel.childElementCount;
   A.tall(520);
   const faces = new Map(); // species: its round photo
-  const box = (W, H) => ({ x0: W < 760 ? 12 : 70, x1: W - 14, y0: W < 760 ? (titled ? 150 : 100) : 78, y1: H - 34 });
+  const box = (W, H) => ({
+    x0: W < 760 ? 12 : 70,
+    x1: W - 14,
+    y0: Math.max(W < 760 ? 100 : 78, headRoom() + 6),
+    y1: H - 34,
+  });
   // put every photo at its month and height, then push apart those that lie on each other
   const settle = (W, H) => {
     const L = all.filter(s => !kind || kind.includes(s.g)),
@@ -132,7 +134,7 @@ export function living() {
     x.globalAlpha = 1;
     // a height that would stand under the name of the section is left to the legend
     if (W > 760)
-      BELTS.filter(([, from]) => !titled || Y(from) > el.bar.offsetHeight).forEach(([, from]) =>
+      BELTS.forEach(([, from]) =>
         words(x, from.toLocaleString('en-US'), p.x0 - 8, Y(from) + 5, {
           s: 15,
           a: 'right',
@@ -161,7 +163,9 @@ export function living() {
     });
   };
   A.pane(h => {
-    g = canvas(h, draw, { 'aria-label': 'Photographs of Yosemite plants and animals arranged by elevation and peak observation month' });
+    g = canvas(h, draw, {
+      'aria-label': 'Photographs of Yosemite plants and animals arranged by elevation and peak observation month',
+    });
     card = H('div', { class: 'living-card', hidden: '' }, h);
   }, 'opener');
   const headline = () => {
@@ -186,7 +190,13 @@ export function living() {
     'Each photo sits at the median elevation and peak season of observations shared on iNaturalist, nudged slightly so all remain visible. The chart reflects when and where visitors look, not actual population size. Select a photo to open its profile.',
   );
   A.table(
-    ['Species', 'Typical low elevation (feet)', 'Typical high elevation (feet)', 'Median elevation (feet)', 'Peak observation month'],
+    [
+      'Species',
+      'Typical low elevation (feet)',
+      'Typical high elevation (feet)',
+      'Median elevation (feet)',
+      'Peak observation month',
+    ],
     all.map(s => [s.n, s.e[0], s.e[2], s.e[1], MONTH[s.m.indexOf(Math.max(...s.m))]]),
     'the list',
   );

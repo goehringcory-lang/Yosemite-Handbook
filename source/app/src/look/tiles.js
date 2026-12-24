@@ -1,5 +1,6 @@
 // Tiles for the opening pages of the sections that are drawn from the records themselves
 import { H } from '../chart.js';
+import { LZ, img } from '../data.js';
 import { daily } from './records.js';
 import { blocks } from './days.js';
 import { LINKS, NODES } from '../ecology/links.js';
@@ -24,26 +25,13 @@ export const DRAWN = {
       x.drawImage(blocks(R, 'low'), 0, 0, W, HIGH);
     });
   },
-  // water in the snow at Tuolumne Meadows, one line for each winter
-  snow(b, D) {
-    const x = sheet(b),
-      cur = D.snow.TUM.cur;
-    const sky = x.createLinearGradient(0, 0, 0, HIGH);
-    sky.addColorStop(0, '#123049');
-    sky.addColorStop(1, '#3f7299');
-    x.fillStyle = sky;
-    x.fillRect(0, 0, W, HIGH);
-    Object.values(cur).forEach(list => {
-      x.beginPath();
-      x.moveTo(0, HIGH);
-      list.forEach((v, i) => x.lineTo((i / 60) * W, HIGH - 60 - ((v ?? 0) / 62) * 330));
-      x.lineTo(W * 1.3, HIGH);
-      x.fillStyle = 'rgba(255,255,255,.055)';
-      x.fill();
-      x.strokeStyle = 'rgba(255,255,255,.7)';
-      x.lineWidth = 1.6;
-      x.stroke();
-    });
+  // the park under snow, from the model of the front page
+  snow(b) {
+    const x = sheet(b);
+    img(LZ('parkmap').snow).then(
+      i => x.drawImage(i, 0, 0, W, HIGH),
+      () => {}, // on a broken connection the tile stays dark
+    );
   },
   // ozone on every day since 1995, one row for each year
   air(b, D) {

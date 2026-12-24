@@ -2,6 +2,9 @@
 // Some facts keep their first words, because facts/tools.js and trivia_questions.js find them by those words:
 // “A report from 1865”, “The first climb took 45 days”, “In 1993 Lynn Hill”, “On June 6, 2018” and
 // “One person has climbed El Capitan”.
+import { factsOnCards } from '../lives/facts_on_cards.js';
+import { CLIMBERS } from './climbers.js';
+
 export const CLIMBING_FACTS = {
   what: 'Yosemite’s towering granite walls have shaped world rock climbing for more than 150 years. Across generations, climbers have moved from drilled iron bolts and hammered pitons to removable nuts, spring-loaded cams, and free ascents powered by hands and feet alone.',
   glance: [
@@ -25,6 +28,46 @@ export const CLIMBING_FACTS = {
           'El Capitan has unusually few joints, which helped it resist glacial quarrying.',
           'That massive, unfractured granite solidified about 105 million years ago and still rises roughly 3,000 feet above the valley floor.',
           'elcapw',
+        ],
+      ],
+    ],
+    [
+      'The styles of climbing',
+      [
+        [
+          'Bouldering, sport climbing, and traditional climbing are all free climbing.',
+          'Only hands and feet move the climber up. In aid climbing, the fourth style, gear carries the climber where the rock offers nothing to hold.',
+          'cb_freew cb_aidw',
+        ],
+        [
+          'Most climbing in Yosemite is done without fixed bolts.',
+          'Leaders set cams and nuts in natural cracks and clip in the rope. The second climber takes the gear out again.',
+          'cb_lp cb_tradw',
+        ],
+        [
+          'Yosemite Valley holds about 700 established boulder problems.',
+          'Boulderers climb them without a rope, above foam pads. A partner, called a spotter, steers a falling climber onto the pads.',
+          'cb_lp cb_boulderw',
+        ],
+        [
+          'Bouldering pads protect ankles but can crush fragile plants.',
+          'The National Park Service asks boulderers to follow established trails, to consider an extra spotter in place of a pad where the ground looks fragile, and to clean chalk marks off the rock.',
+          'walls',
+        ],
+        [
+          'Climbers may drill bolts in Yosemite only by hand.',
+          'Power drills are prohibited, and the National Park Service does not inspect, maintain, or repair the bolts on climbs.',
+          'walls',
+        ],
+        [
+          'The Yosemite Decimal System was worked out in Southern California.',
+          'Royal Robbins, Don Wilson, and Chuck Wilts developed the scale at Tahquitz Peak in the early 1950s. They meant 5.9 to be the hardest free climb possible. The scale now reaches 5.15.',
+          'cb_yds',
+        ],
+        [
+          'On the hardest aid climbs, many pieces in a row hold nothing more than body weight.',
+          'At the top of the scale, A5, a single failure means a fall of at least 66 feet (20 meters).',
+          'cb_aidw',
         ],
       ],
     ],
@@ -78,8 +121,8 @@ export const CLIMBING_FACTS = {
         ],
         [
           'In 1973, two women completed the first all-female ascent of El Capitan.',
-          'Sibylle Hechtel was one of the two climbers on that landmark rope team.',
-          'adventurers',
+          'Beverly Johnson and Sibylle Hechtel climbed the Triple Direct route from September 25 to October 2.',
+          'adventurers cb_hechtel',
         ],
         [
           'In 1993 Lynn Hill climbed the Nose free, using only hands and feet on the rock to ascend.',
@@ -168,6 +211,7 @@ export const CLIMBING_FACTS = {
         ],
       ],
     ],
+    ...factsOnCards(CLIMBERS),
   ],
   tips: {
     fact: 'El Capitan’s first ascent took 45 days of climbing. In 2018, two climbers scaled the same route in under two hours.',

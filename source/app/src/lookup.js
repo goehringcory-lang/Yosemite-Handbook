@@ -28,7 +28,7 @@ function filters(host, { label, options, run }) {
 
 // ---------- all the facts
 export function factsPage(host, arg) {
-  const subjects = GR.filter(g => g.ch.some(id => LIST.some(f => f.page === id)));
+  const subjects = GR.filter(g => g.pages.some(id => LIST.some(f => f.page === id)));
   let list;
   const text = new Map(
     LIST.map(f => [
@@ -44,12 +44,12 @@ export function factsPage(host, arg) {
       ['', 'All subjects'],
       ...subjects.flatMap(g => [
         [g.id, g.nav],
-        ...g.ch.filter(id => LIST.some(f => f.page === id)).map(id => [id, '– ' + get(id).nav]),
+        ...g.pages.filter(id => LIST.some(f => f.page === id)).map(id => [id, '– ' + get(id).nav]),
       ]),
     ],
     run(W, v) {
       const g = GR.find(q => q.id === v),
-        R = LIST.filter(f => (!v || f.page === v || (g && g.ch.includes(f.page))) && has(text.get(f), W));
+        R = LIST.filter(f => (!v || f.page === v || (g && g.pages.includes(f.page))) && has(text.get(f), W));
       list.textContent = '';
       let page = '',
         w = null;

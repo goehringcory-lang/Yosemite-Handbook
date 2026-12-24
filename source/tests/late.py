@@ -98,12 +98,12 @@ async def main():
         async def settled():
             """Wait until nothing is on its way, and nothing new was asked for."""
             quiet = 0
-            for _ in range(200):
+            for _ in range(400):  # the tree of life brings its 390 photos 16 at a time
                 await page.wait_for_timeout(40)
                 quiet = 0 if now["coming"] or await page.evaluate("window.busy") else quiet + 1
                 if quiet == 3:
                     return
-            errors.append("still loading after 8 seconds")
+            errors.append("still loading after 16 seconds")
 
         async def open_handbook():
             now["ready"] = False

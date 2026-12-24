@@ -26,5 +26,18 @@ const SHORT = {
   },
 };
 
-// the five main sections have long introductions
-export const OVERVIEW = { ...SHORT, land: LONG.land, life: LONG.life, key: LONG.key, human: LONG.human, time: LONG.time, seq: SEQ_SECTION };
+// Two sections were made of several, and keep the words of each: a list, in which every entry but the first has its own title
+export const OVERVIEW = {
+  ...SHORT,
+  land: LONG.land,
+  key: [
+    LONG.life,
+    { title: 'Species that tell Yosemite’s story', ...LONG.key },
+    { title: 'The giant sequoias', ...SEQ_SECTION },
+  ],
+  human: [
+    LONG.human,
+    { title: 'What the timeline shows', ...LONG.timeline },
+    { title: 'How to read Yosemite’s clocks', ...LONG.time },
+  ],
+};

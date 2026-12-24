@@ -81,7 +81,8 @@ export function home({ panel, below, band, find }) {
         q => 'key.' + q.id,
       );
     links(
-      g.ch,
+      // below the groups of species: the pages that are not about one of these groups
+      g.id === 'key' ? ['fire', 'links', ...g.parts[1][1]] : g.ch,
       id => get(id).nav,
       id => id,
     );
@@ -101,17 +102,32 @@ export function home({ panel, below, band, find }) {
   tips(band, { nav: 'Yosemite', tips: HOME.tips });
 }
 
-// The opening page of a group: a picture for every page in it, an overview, then a few facts. rest: what an address
-// such as time.battalion (a date) or key.birds (a group of species) asks for
+// the facts of a section: the chosen ones first, and then all the others of its pages
+const sectionFacts = (p, g) =>
+  someFacts(p, 'Facts to start with', [
+    ...g.top.map(factNamed),
+    ...LIST.filter(f => g.pages.includes(f.page) && !f.card && !g.top.some(t => factNamed(t) === f)),
+  ]);
+
+// The opening page of a section: a picture for every page in it, an overview, then a few facts. rest: what an address
+// such as key.birds (a group of species) asks for
 export function group(g, { below, band, rest }) {
-  const words = p => overview(p, OVERVIEW[g.id]);
   if (g.id === 'key') {
     jump(heading(below, g), [
+      ['All the pages', '#pages'],
       ['Overview', '#overview'],
+      ['Species cards', '#species'],
       ['Facts to start with', '#facts'],
       ['Program tips', '#tips'],
     ]);
-    allSpecies(below, words, rest);
+    allSpecies(
+      below,
+      p => {
+        wall(H('section', { id: 'pages' }, p), g);
+        OVERVIEW.key.forEach(o => overview(p, o));
+      },
+      rest,
+    );
   } else {
     const w = H('div', { class: 'wallp' }, below);
     // a section that opens with a large picture has its name over that picture
@@ -119,15 +135,19 @@ export function group(g, { below, band, rest }) {
       const o = H('div', { class: 'over' }, el.bar);
       H('h1', { class: 'hero' }, o, g.title || g.nav);
       para(o, g.what, 'under');
-    }
-    wall(w, g, A, env.D);
-    if (g.id === 'time') dragline(w, rest); // the Time machine page opens with its line of dates
-    words(below);
+    } else heading(w, g);
+    wall(w, g);
+    overview(below, OVERVIEW[g.id]);
   }
-  if (g.top)
-    someFacts(below, 'Facts to start with', [
-      ...g.top.map(factNamed),
-      ...LIST.filter(f => g.ch.includes(f.page) && !f.card && !g.top.some(t => factNamed(t) === f)),
-    ]);
+  if (g.top) sectionFacts(below, g);
   tips(band, { nav: g.nav, tips: g.tips });
+}
+
+// Cultural history opens with its timeline. The other pages stand as tiles below it, and then the words. first: a date
+export function history(g, { below, rest: first }) {
+  const w = H('div', { class: 'wallp show' }, below);
+  dragline(w, heading(w, g), first);
+  wall(w, g);
+  OVERVIEW.human.forEach(o => overview(below, o));
+  sectionFacts(below, g);
 }

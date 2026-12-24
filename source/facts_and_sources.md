@@ -1,6 +1,6 @@
 # Every fact in The Yosemite Handbook, with its sources
 
-2,308 facts on 73 pages. This list is made by `scripts/facts_list.mjs`.
+2,471 facts on 74 pages. This list is made by `scripts/facts_list.mjs`.
 A source that says “our count” or “our calculation” is this project’s own arithmetic on public data. It has not been published.
 
 ## The seasons of the stars
@@ -3731,7 +3731,7 @@ Paid stewards have cared for Yosemite since 1866. The park hired its first two c
 
 - **Galen Clark became Yosemite’s guardian in 1866, decades before park rangers existed anywhere.** He served for 24 years across two terms, beginning his second term at age 75. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
 - **Archie Leonard and Charles Leidig became Yosemite’s first civilian rangers in 1898.** ([J. W. Bingaman, Guardians of the Yosemite (1961)](https://www.yosemite.ca.us/library/guardians_of_the_yosemite/))
-- **Clare Marie Hodges patrolled Yosemite as a ranger during the summer of 1918.** Hired while many men had gone to war, Hodges is widely recognized as the first woman ranger in the National Park Service. ([NPS: Clare Marie Hodges](https://www.nps.gov/articles/000/clare-marie-hodges.htm))
+- **Clare Marie Hodges patrolled Yosemite as a ranger during the summer of 1918.** Hired while many men had gone to war, Hodges was the first woman ranger at Yosemite. She was long believed to be the first in any national park; the National Park Service now counts her as the third. ([NPS: Clare Marie Hodges](https://www.nps.gov/articles/000/clare-marie-hodges.htm))
 - **Enid Michael served as a Yosemite ranger-naturalist for about 20 summers starting in 1921.** She authored 537 articles and collected roughly 1,000 plant specimens. ([NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
 - **George Meléndez Wright funded the first scientific wildlife survey of US national parks himself.** A former Yosemite naturalist, Wright recommended bear-resistant food lockers about 40 years before parks put them into use. ([NPS: George Meléndez Wright](https://www.nps.gov/yose/learn/historyculture/wright.htm))
 - **National Park Service Director Stephen Mather paid for Yosemite’s Rangers’ Club out of his own pocket.** After two years of service, a ranger could nail a horseshoe from a favorite horse onto the lounge wall. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
@@ -3829,6 +3829,16 @@ Yosemite’s towering granite walls have shaped world rock climbing for more tha
 - **Yosemite climbers trace natural cracks up sheer granite walls.** Fractures along rock joints and curved exfoliation sheets hold fingers, feet, and removable climbing protection. ([Physics Today, on work by S. Martel](https://physicstoday.aip.org/news/explaining-sheeting-joints-on-yosemites-half-dome); [NPS: Geology hut exhibits](https://www.nps.gov/yose/learn/nature/geology-exhibits.htm); [Wikipedia: Clean climbing](https://en.wikipedia.org/wiki/Clean_climbing))
 - **El Capitan has unusually few joints, which helped it resist glacial quarrying.** That massive, unfractured granite solidified about 105 million years ago and still rises roughly 3,000 feet above the valley floor. ([Wikipedia: El Capitan](https://en.wikipedia.org/wiki/El_Capitan))
 
+### The styles of climbing
+
+- **Bouldering, sport climbing, and traditional climbing are all free climbing.** Only hands and feet move the climber up. In aid climbing, the fourth style, gear carries the climber where the rock offers nothing to hold. ([Wikipedia: Free climbing](https://en.wikipedia.org/wiki/Free_climbing); [Wikipedia: Aid climbing](https://en.wikipedia.org/wiki/Aid_climbing))
+- **Most climbing in Yosemite is done without fixed bolts.** Leaders set cams and nuts in natural cracks and clip in the rope. The second climber takes the gear out again. ([Lonely Planet: rock climbing in Yosemite](https://www.lonelyplanet.com/articles/gearheads-guide-to-rock-climbing-in-yosemite); [Wikipedia: Traditional climbing](https://en.wikipedia.org/wiki/Traditional_climbing))
+- **Yosemite Valley holds about 700 established boulder problems.** Boulderers climb them without a rope, above foam pads. A partner, called a spotter, steers a falling climber onto the pads. ([Lonely Planet: rock climbing in Yosemite](https://www.lonelyplanet.com/articles/gearheads-guide-to-rock-climbing-in-yosemite); [Wikipedia: Bouldering](https://en.wikipedia.org/wiki/Bouldering))
+- **Bouldering pads protect ankles but can crush fragile plants.** The National Park Service asks boulderers to follow established trails, to consider an extra spotter in place of a pad where the ground looks fragile, and to clean chalk marks off the rock. ([NPS: Climbing rules](https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm))
+- **Climbers may drill bolts in Yosemite only by hand.** Power drills are prohibited, and the National Park Service does not inspect, maintain, or repair the bolts on climbs. ([NPS: Climbing rules](https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm))
+- **The Yosemite Decimal System was worked out in Southern California.** Royal Robbins, Don Wilson, and Chuck Wilts developed the scale at Tahquitz Peak in the early 1950s. They meant 5.9 to be the hardest free climb possible. The scale now reaches 5.15. ([Wikipedia: Yosemite Decimal System](https://en.wikipedia.org/wiki/Yosemite_Decimal_System))
+- **On the hardest aid climbs, many pieces in a row hold nothing more than body weight.** At the top of the scale, A5, a single failure means a fall of at least 66 feet (20 meters). ([Wikipedia: Aid climbing](https://en.wikipedia.org/wiki/Aid_climbing))
+
 ### Half Dome
 
 - **A report from 1865 called Half Dome “perfectly inaccessible.”** On October 12, 1875, Scottish blacksmith and trail builder George Anderson reached the summit after spending about a week drilling holes and setting iron eyebolts up the smooth east flank, standing on each bolt to drill the next. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: George Anderson’s cabin](https://www.nps.gov/places/000/anderson-cabin.htm); [NPS: A granite playground](https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm))
@@ -3842,7 +3852,7 @@ Yosemite’s towering granite walls have shaped world rock climbing for more tha
 - **The first climb took 45 days on the wall, spread over about 18 months.** Warren Harding, Wayne Merry, and George Whitmore topped out on the Nose of El Capitan at 6 am on November 12, 1958. ([W. Harding, “El Capitan,” American Alpine Journal, 1959](https://americanalpineclub.org/publications/aaj/el-capitan/); [Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)); [NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours))
 - **El Capitan’s first ascent team placed about 675 pitons and 125 bolts, relying primarily on direct aid.** Crew members even forged wide pitons from old stove legs to fit cracks two to three inches across. ([W. Harding, “El Capitan,” American Alpine Journal, 1959](https://americanalpineclub.org/publications/aaj/el-capitan/))
 - **The second ascent of El Capitan took about a week in 1960, completed in a single continuous push.** Royal Robbins, Joe Fitschen, Chuck Pratt, and Tom Frost made that ascent; by 1975, three climbers completed the Nose in a single day. ([Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)))
-- **In 1973, two women completed the first all-female ascent of El Capitan.** Sibylle Hechtel was one of the two climbers on that landmark rope team. ([NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm))
+- **In 1973, two women completed the first all-female ascent of El Capitan.** Beverly Johnson and Sibylle Hechtel climbed the Triple Direct route from September 25 to October 2. ([NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm); [S. Hechtel, “Walls Without Balls,” American Alpine Journal, 1974](https://americanalpineclub.org/publications/aaj/walls-without-balls/))
 - **In 1993 Lynn Hill climbed the Nose free, using only hands and feet on the rock to ascend.** The rope served strictly to catch falls, a feat no climber of any gender had achieved before. A year later, Hill free-climbed the entire route in about 23 hours. ([Wikipedia: The Nose](https://en.wikipedia.org/wiki/The_Nose_(El_Capitan)); [Lynn Hill, American Alpine Journal: the Nose free in a day](https://americanalpineclub.org/publications/aaj/1994-el-capitan-nose-route-free-in-a-day/))
 - **On June 6, 2018, Alex Honnold and Tommy Caldwell climbed the Nose in 1 hour, 58 minutes, and 7 seconds.** The ascent marked their third speed record on the route in just eight days. ([NPR 2018: El Capitan in under two hours](https://www.npr.org/2018/06/07/617871451/landmark-climb-alex-honnold-tommy-caldwell-scale-el-capitan-in-under-2-hours); [Wikipedia: Alex Honnold](https://en.wikipedia.org/wiki/Alex_Honnold))
 - **One person has climbed El Capitan alone without a rope.** On June 3, 2017, Alex Honnold free-soloed the Freerider route in 3 hours and 56 minutes after more than a year of meticulous rehearsal. ([Wikipedia: Alex Honnold](https://en.wikipedia.org/wiki/Alex_Honnold); [National Geographic: Honnold’s free solo](https://www.nationalgeographic.com/adventure/article/most-dangerous-free-solo-climb-yosemite-national-park-el-capitan))
@@ -3865,9 +3875,181 @@ Yosemite’s towering granite walls have shaped world rock climbing for more tha
 - **A 2025 federal law affirms that rock climbing with fixed anchors can be an appropriate activity in designated wilderness.** The EXPLORE Act directs land-management agencies to issue guidance consistent with the Wilderness Act while allowing existing routes to remain. ([U.S. law, 16 U.S.C. 8422 (EXPLORE Act)](https://www.law.cornell.edu/uscode/text/16/8422))
 - **Volunteers have removed more than one million pounds of trash from Yosemite since 2004.** The Yosemite Climbing Association organizes the annual Yosemite Facelift cleanup each September alongside the park and operates a climbing museum in Mariposa. ([Yosemite Climbing Association: Facelift](https://www.yosemiteclimbing.org/facelift); [Yosemite Climbing Museum](https://www.yosemiteclimbing.org/museum))
 
+### George Anderson
+
+- **George Anderson’s trail from Happy Isles remains the start of the walk to Vernal Fall.** He built it for the state in 1882. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### Sally Dutcher
+
+- **Sally Dutcher sold photographs of Yosemite before she climbed its best-known rock.** She worked at Carleton Watkins’s gallery in San Francisco. ([NPS: Women of Yosemite, the adventurers](https://www.nps.gov/articles/000/women-of-yosemite-the-adventurers.htm))
+
+### The Sweet sisters
+
+- **Four women stood on the highest summit in Yosemite National Park in 1896.** The three Sweet sisters and Maybel Davis climbed Mount Lyell, 13,114 feet above sea level. ([NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
+
+### Jules Eichorn
+
+- **Jules Eichorn worked as a climbing ranger in Yosemite in the summers of 1940 and 1941.** For most of his life he was a music teacher. He taught for 35 years. ([American Alpine Journal: Jules Eichorn, a life](https://publications.americanalpineclub.org/articles/12200145100))
+
+### Richard Leonard
+
+- **Richard Leonard worked on mountain equipment for the US Army during World War II.** His partner in the work was Bestor Robinson, who had climbed Higher Cathedral Spire with him in 1934. ([Wikipedia: Richard Leonard](https://en.wikipedia.org/wiki/Richard_M._Leonard); [American Alpine Journal: Richard Leonard, a life](https://americanalpineclub.org/publications/aaj/richard-manning-leonard-1908-1993/))
+
+### Marjory Bridge Farquhar
+
+- **Marjory Bridge made the first recorded climb of the cliff beside Illilouette Fall on September 3, 1933.** Lewis Clark and William Horsfall climbed with her. The old guidebook adds that Charles Michael had probably climbed it in the 1920s. ([Sierra Club, A Climber’s Guide to the High Sierra (1954), in the Yosemite Online Library](https://www.yosemite.ca.us/library/climbers_guide/yosemite_valley.html))
+
+### John Salathé
+
+- **On Sentinel Rock in 1950, John Salathé used his last half cup of water to moisten his false teeth.** He was 51, and Allen Steck was 24. They climbed from June 30 to July 4 with two gallons of water and lived on dates. ([American Alpine Club: the Steck-Salathé on Sentinel Rock](https://americanalpineclub.org/articles/the-steck-salath-on-yosemites-sentinel-rock/); [American Alpine Journal: John Salathé, a life](https://publications.americanalpineclub.org/articles/12199432100))
+
+### Allen Steck
+
+- **Allen Steck repeated his route on Sentinel Rock in 2000, at the age of 74.** He had made the first climb 50 years earlier. ([American Alpine Journal: Allen Steck, a life](https://americanalpineclub.org/publications/aaj/allen-steck-1926-2023/))
+
+### Royal Robbins
+
+- **Royal Robbins was the first person to climb a big wall alone.** He climbed the west face of the Leaning Tower in 1963. Five years later he made the first solo climb of El Capitan, by the Muir Wall. ([National Geographic, 2017: Royal Robbins](https://www.nationalgeographic.com/adventure/article/father-of-yosemite-rock-climbing-dies-at-82))
+- **Royal Robbins wrote that he and Warren Harding “quickly became friends” and “just as quickly became rivals.”** The words come from his memoir. ([National Geographic, 2017: Royal Robbins](https://www.nationalgeographic.com/adventure/article/father-of-yosemite-rock-climbing-dies-at-82))
+
+### Liz Robbins
+
+- **Liz and Royal Robbins climbed Nutcracker in 1967 without a single piton or bolt.** They protected the whole route with nuts, which they placed and removed by hand. ([Wikipedia: Liz Robbins](https://en.wikipedia.org/wiki/Liz_Robbins); [Wikipedia: Clean climbing](https://en.wikipedia.org/wiki/Clean_climbing); [National Geographic, 2017: Royal Robbins](https://www.nationalgeographic.com/adventure/article/father-of-yosemite-rock-climbing-dies-at-82))
+- **Liz Robbins sewed belay seats and hammocks for climbs with Royal Robbins.** She worked at a sewing machine in their daughter’s nursery, because the gear that they needed did not exist yet. ([Alpinist: Liz Robbins and the clothing company](https://www.alpinist.com/?p=49428))
+
+### Jerry Gallwas
+
+- **Jerry Gallwas forged pitons for Half Dome on an anvil from an abandoned mining camp.** He had found it in 1953. It weighed 80 pounds. ([Gripped: Jerry Gallwas and the history of climbing](https://gripped.com/profiles/jerry-gallwas-preserving-history-with-the-yosemite-climbing-association/))
+
+### Warren Harding
+
+- **Warren Harding drilled 28 bolts through his last night on the Nose.** The final stretch took 14 hours. He pulled onto the top at 6 am. ([W. Harding, “El Capitan,” American Alpine Journal, 1959](https://americanalpineclub.org/publications/aaj/el-capitan/))
+- **Warren Harding climbed the Nose again in 1989, when he was 65.** Mike Corbett helped him up the route, 31 years after the first ascent. ([Mike Corbett, “Mr. El Cap” (news report)](https://www.yahoo.com/news/mr-el-cap-died-led-150330128.html); [Wikipedia: Warren Harding](https://en.wikipedia.org/wiki/Warren_J_Harding))
+- **Warren Harding’s own brand of gear was called “Basically Absurd Technology.”** It gave the world bat hooks and bat tents, hammocks for sleeping on a blank wall. The first letters spell BAT, for a climber whom friends called Batso. ([Wikipedia: Warren Harding](https://en.wikipedia.org/wiki/Warren_J_Harding))
+
+### Wayne Merry
+
+- **On the Nose, Wayne Merry’s team drank water with “a hint of hydrocarbons.”** They carried it in a one-gallon can that had held paint thinner. ([San José State University: Wayne Merry on the Nose](https://blogs.sjsu.edu/wsq/?p=7974))
+- **Wayne Merry helped to turn the climbers of Camp 4 into rescuers.** He told the National Park Service: “Look, you have some of the best climbers in the world over in Camp 4.” Yosemite Search and Rescue grew from that idea. ([Alpinist: Wayne Merry, a life](https://www.alpinist.com/?p=47759); [San José State University: Wayne Merry on the Nose](https://blogs.sjsu.edu/wsq/?p=7974))
+
+### George Whitmore
+
+- **George Whitmore was the last living member of the first team to climb El Capitan.** In 2020, he said: “I get satisfaction from questing after unreachable stars.” ([American Alpine Journal: George Whitmore, a life](https://americanalpineclub.org/publications/aaj/george-whitmore-1931-2021/); [NPR, 2021: George Whitmore](https://www.npr.org/2021/01/05/953636964/legendary-climber-and-conservationist-george-whitmore-dies-at-89))
+
+### Chuck Pratt
+
+- **Chuck Pratt’s clients remembered his patience most of all.** He worked for years as a mountain guide in the Teton Range of Wyoming. Royal Robbins met people who had climbed with him there. ([R. Robbins, American Alpine Journal: Chuck Pratt, a life](https://americanalpineclub.org/publications/aaj/charles-marshall-pratt-1939-2000/))
+
+### Tom Frost
+
+- **Tom Frost climbed his great Yosemite routes a second time almost 40 years later.** His partner was his son, Ryan. Looking back on his climbs, Frost called El Capitan “the biggest surprise of all.” ([American Alpine Journal: Tom Frost, a life](https://americanalpineclub.org/publications/aaj/tom-frost-1937-2018/))
+
+### Yvon Chouinard
+
+- **Yvon Chouinard gave his company away in 2022.** He and his family placed Patagonia in a trust and a nonprofit so that its profits help to protect nature. ([Wikipedia: Yvon Chouinard](https://en.wikipedia.org/wiki/Yvon_Chouinard))
+
+### Galen Rowell
+
+- **Galen Rowell climbed El Capitan in a day when he was 57.** That was in 1997. He had received the Ansel Adams Award for conservation photography in 1984. ([American Alpine Journal: Galen Rowell, a life](https://americanalpineclub.org/publications/aaj/galen-avery-rowell-1940-2002/))
+
+### Jim Bridwell
+
+- **Jim Bridwell helped to create Yosemite Search and Rescue.** He built the team around a core of skilled climbers. Climbers still serve on it today. ([American Alpine Journal: Jim Bridwell, a life](https://americanalpineclub.org/publications/aaj/jim-bridwell-1944-2018/))
+
+### Beverly Johnson
+
+- **Beverly Johnson crossed the Strait of Magellan alone in a kayak.** She had worked in Yosemite as a climber, rescuer, and firefighter before she became a filmmaker. ([Adventure Journal: Beverly Johnson](https://www.adventure-journal.com/?p=234475); [Wikipedia: Beverly Johnson](https://en.wikipedia.org/wiki/Beverly_Johnson_(climber)))
+
+### Sibylle Hechtel
+
+- **Sibylle Hechtel climbed El Capitan in a harness that she had tied herself.** She wore a swami belt, a band of webbing around the waist, with leg loops made from webbing two inches wide. ([Gripped: Sibylle Hechtel on El Capitan](https://gripped.com/?p=38330); [S. Hechtel, “Walls Without Balls,” American Alpine Journal, 1974](https://americanalpineclub.org/publications/aaj/walls-without-balls/))
+- **Beverly Johnson and Sibylle Hechtel had one headlamp between them on El Capitan.** Hechtel remembered the finish: “I’d cleaned the last pitch to here in the dark with no head lamp.” Cleaning a pitch means removing the gear. ([Gripped: Sibylle Hechtel on El Capitan](https://gripped.com/?p=38330))
+
+### John Long
+
+- **Climbers on the Nose asked John Long’s team where their haul bag was.** Billy Westbay told them that they had forgotten it. In fact, the three meant to finish that day. ([J. Long on the Nose in a day](https://home.cs.colorado.edu/~jrblack/long_niad.html))
+
+### John Bachar
+
+- **Climbers around the world train on a Bachar ladder.** It is a slanting ladder that they climb with their hands alone. John Bachar gave it his name. ([Wikipedia: John Bachar](https://en.wikipedia.org/wiki/John_Bachar))
+- **John Bachar and Peter Croft climbed El Capitan and Half Dome in one day in 1986.** Climbers call this a link-up: two great walls, one day. ([Gripped: John Bachar](https://gripped.com/?p=49467); [Wikipedia: Peter Croft](https://en.wikipedia.org/wiki/Peter_Croft_(climber)))
+
+### Ron Kauk
+
+- **For about five years, only two people could climb Midnight Lightning.** Ron Kauk climbed it first, in May 1978, and John Bachar was second. ([Wikipedia: Midnight Lightning](https://en.wikipedia.org/wiki/Midnight_Lightning_(climb)))
+
+### Ray Jardine
+
+- **The park’s own rescuers used Ray Jardine’s cams.** One in the climbing museum is stamped “NPS YOSEMITE” and comes from the rescue cache. ([Yosemite Climbing Museum: a cam from the park’s rescue team](https://hub.catalogit.app/yosemite-climbing-museum/folder/entry/jardine-nps-cam))
+
+### Peter Croft
+
+- **Twenty years passed before anyone matched Peter Croft’s day on Astroman and the Rostrum.** Alex Honnold climbed both without a rope in one day in 2007. ([Wikipedia: Peter Croft](https://en.wikipedia.org/wiki/Peter_Croft_(climber)); [Wikipedia: Alex Honnold](https://en.wikipedia.org/wiki/Alex_Honnold))
+
+### Lynn Hill
+
+- **Yvon Chouinard called Lynn Hill’s free climb of the Nose “the biggest thing that has ever been done on rock.”** She climbed it with Brooke Sandahl in 1993. ([L. Hill, “El Capitan’s Nose Climbed Free,” American Alpine Journal, 1994](https://americanalpineclub.org/publications/aaj/el-capitans-nose-climbed-free/))
+- **Lynn Hill was the first woman to climb Midnight Lightning, in 1998.** The boulder problem in Camp 4 had first been climbed 20 years earlier. ([Wikipedia: Midnight Lightning](https://en.wikipedia.org/wiki/Midnight_Lightning_(climb)))
+- **The Yosemite Climbing Museum in Mariposa displays the shoes that Lynn Hill wore on the Nose.** It also has stove-leg pitons from the first climb of the route, in 1958. ([Adventure.com: inside the Yosemite Climbing Museum](https://adventure.com/the-modern-museum-of-yosemite/))
+
+### Hans Florine
+
+- **Erik Weihenmayer became the first blind person to climb the Nose, in 1996.** He climbed with Hans Florine. In 2001, he also reached the summit of Mount Everest. ([Wikipedia: Hans Florine](https://en.wikipedia.org/wiki/Hans_Florine); [Wikipedia: Erik Weihenmayer](https://en.wikipedia.org/wiki/Erik_Weihenmayer))
+- **By his 100th climb of the Nose, Hans Florine had climbed El Capitan 160 times.** The National Park Service marked the day in 2015 with a news release. ([NPS, 2015: Hans Florine’s 100th climb of the Nose](https://www.nps.gov/yose/learn/news/hansflorine100.htm))
+
+### Dean Potter
+
+- **Dean Potter and Sean Leary climbed the Nose in 2 hours, 36 minutes, and 45 seconds in November 2010.** The time stood until June 2012, when Hans Florine and Alex Honnold were about 13 minutes faster. ([The Nose: history and records](https://home.cs.colorado.edu/~jrblack/histrec.html))
+
+### The Huber brothers
+
+- **Two American climbers made the first free climb of the Salathé Wall in 1988.** Todd Skinner and Paul Piana worked on it for weeks. Alexander Huber repeated it seven years later. ([P. Piana, “The Free Salathé,” American Alpine Journal, 1989](https://americanalpineclub.org/publications/aaj/the-free-salathe/); [The Huber brothers: free climbs on El Capitan](https://m.huberbuam.de/en/alpine-highlights/details/free-el-capitan.html))
+- **The Huber brothers climbed the Nose in 2 hours, 45 minutes, and 45 seconds on October 8, 2007.** It was the record for the route at the time. ([The Nose: history and records](https://home.cs.colorado.edu/~jrblack/histrec.html))
+
+### Tommy Caldwell
+
+- **Kevin Jorgeson needed 11 attempts to climb one pitch of the Dawn Wall.** He finished it on January 9, 2015, their 14th day on the wall. Tommy Caldwell had already climbed it. ([American Alpine Journal, 2015: the Dawn Wall](https://americanalpineclub.org/publications/aaj/the-dawn-wall/))
+- **The phone that Tommy Caldwell dropped from the Dawn Wall is in a museum.** The Yosemite Climbing Museum in Mariposa displays it. ([Adventure.com: inside the Yosemite Climbing Museum](https://adventure.com/the-modern-museum-of-yosemite/))
+
+### Beth Rodden
+
+- **Ten years passed between the first and the second climb of Meltdown.** Beth Rodden made the first on February 14, 2008. The next one came in November 2018. ([Climbing: Meltdown and Beth Rodden](https://www.climbing.com/people/meltdown-beth-rodden/); [Wikipedia: Beth Rodden](https://en.wikipedia.org/wiki/Beth_Rodden))
+
+### Steph Davis
+
+- **Steph Davis spent 11 days on her free climb of the Salathé Wall in October 2005.** In May 2004 she had climbed the neighboring route, Freerider, in a day. ([Wikipedia: Steph Davis](https://en.wikipedia.org/wiki/Steph_Davis); [Alpinist, 2005: the Salathé Wall free](https://www.alpinist.com/climbing-notes/salathe-wall/))
+
+### Alex Honnold
+
+- **Alex Honnold gives one-third of his income to solar energy projects.** He began in 2012. The gifts grew into the Honnold Foundation. ([Wikipedia: Alex Honnold](https://en.wikipedia.org/wiki/Alex_Honnold))
+
+### Emily Harrington
+
+- **Alex Honnold held the rope for part of Emily Harrington’s day on Golden Gate.** She started a little past 1:30 am and reached the top at 10:30 pm. ([NPR, 2020: Emily Harrington on Golden Gate](https://www.npr.org/2020/11/10/933454817/emily-harrington-is-first-woman-to-free-climb-el-capitan-route-in-one-day))
+
+### Mark Wellman
+
+- **Mark Wellman lit the flame of the 1996 Paralympic Games after climbing a rope with the torch.** He climbed 120 feet above the stadium in Atlanta. ([National Mobility Equipment Dealers Association: Mark Wellman](https://nmeda.org/?p=79034); [Wikipedia: Mark Wellman](https://en.wikipedia.org/wiki/Mark_Wellman))
+
+### Mike Corbett
+
+- **Mike Corbett led an 81-year-old climber up El Capitan in 1999.** Gerry Bloch set a new record as the oldest person to climb the wall. ([American Alpine Journal: Mike Corbett, a life](https://americanalpineclub.org/publications/aaj/mike-corbett-1953-2022/))
+
+### Ken Yager
+
+- **Volunteers at the 2026 Yosemite Facelift collected 10,090 pounds of trash.** About 1,625 people gave 14,889 hours of work. ([Yosemite Climbing Association: Facelift 2026](https://www.yosemiteclimbing.org/weekly-newsletter/edition74))
+
+### Lonnie Kauk
+
+- **Lonnie Kauk climbed a route that his father had climbed first.** Ron Kauk made the first free climb of Magic Line in the 1990s. Sources give 1996 or 1997. ([Alpinist: Lonnie Kauk and Magic Line](https://www.alpinist.com/?p=48052); [Wikipedia: Ron Kauk](https://en.wikipedia.org/wiki/Ron_Kauk))
+
+### Chelsea Griffie
+
+- **Chelsea Griffie’s team climbed El Capitan through the night, in 26 hours.** Most teams spend several days on the wall. ([Brown Girls Climb: Chelsea Griffie](https://www.browngirlsclimb.com/2018/03/21/stumble-upon-passion-chelsea-griffie-found-calling-become-rock-climber/); [NPS: Climbing rules](https://www.nps.gov/yose/planyourvisit/climbing_regulations.htm))
+
 ## Timeline of Yosemite
 
-Trace Yosemite’s story across 86 pivotal dates, each paired with a historic image and primary source. Move along the timeline to scan centuries of change, or follow one thread from deep Indigenous roots to modern stewardship.
+Every key date of Yosemite’s story on one line. Drag it to scan centuries of change, or follow one thread from deep Indigenous roots to modern stewardship.
 
 ### Before 1850
 
@@ -3935,7 +4117,7 @@ Trace Yosemite’s story across 86 pivotal dates, each paired with a historic im
 ### 1916 to 1945: the National Park Service
 
 - **August 25, 1916: Congress establishes the National Park Service.** Until this act, no single federal agency oversaw the national parks. Stephen Mather becomes the first director, backed by conservation momentum built after the loss of Hetch Hetchy. ([NPS: The law of August 25, 1916](https://www.nps.gov/yell/learn/management/national-park-service-organic-act-1916.htm); [NPS: Remember Hetch Hetchy](https://www.nps.gov/yose/blogs/Remember-Hetch-Hetchy-The-Raker-Act-and-the-Evolution-of-the-National-Park-Idea.htm); [NPS: Stephen Tyng Mather](https://www.nps.gov/people/stephen-tyng-mather.htm))
-- **Summer 1918: Clare Marie Hodges rides mounted patrol as a park ranger.** With many male rangers serving in World War I, Yosemite Valley schoolteacher Hodges applies for a ranger position and gets hired. She is widely recognized as the National Park Service’s first woman ranger. ([NPS: Clare Marie Hodges](https://www.nps.gov/articles/000/clare-marie-hodges.htm))
+- **Summer 1918: Clare Marie Hodges rides mounted patrol as a park ranger.** With many male rangers serving in World War I, Yosemite Valley schoolteacher Hodges applies for a ranger position and gets hired. She becomes Yosemite’s first woman ranger. ([NPS: Clare Marie Hodges](https://www.nps.gov/articles/000/clare-marie-hodges.htm))
 - **1919: Cables ascend Half Dome and an airplane lands in Yosemite Valley.** The Sierra Club funds cables up Half Dome, and an airplane lands in Leidig Meadow on May 27. Construction on O’Shaughnessy Dam in Hetch Hetchy begins the same year. ([NPS: Half Dome hike](https://www.nps.gov/yose/planyourvisit/halfdome.htm); [NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
 - **Summer 1920: Yosemite launches the first park-led nature walks.** Inspired by nature guides at Lake Tahoe, Stephen Mather hires Harold Bryant and Loye Miller to lead walks and campfire talks. Their work launches interpretive ranger programs across the National Park Service. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
 - **July 7, 1923: Crews complete O’Shaughnessy Dam at Hetch Hetchy.** Rising reservoir water submerges the valley’s meadows, oaks, and river. Water reaches San Francisco in 1934, and engineers raise the dam another 85 feet in 1938. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/); [Wikipedia: O’Shaughnessy Dam](https://en.wikipedia.org/wiki/O%27Shaughnessy_Dam_(California)); [NPS: Hetch Hetchy](https://www.nps.gov/yose/planyourvisit/hh.htm))
@@ -4394,6 +4576,297 @@ For nearly a century, workers pushed glowing red fir coals off Glacier Point on 
 - **The same sunset alignment repeats in October, though the waterfall is usually dry.** From about October 17 to 31, the sun sets through the same western gap, rarely coinciding with flowing water. ([Worked out for this handbook from the shape of the land (AWS Terrain Tiles, USGS 3DEP)](https://registry.opendata.aws/terrain-tiles/); [NPS: Horsetail Fall](https://www.nps.gov/yose/planyourvisit/horsetailfall.htm))
 - **A single 1973 photograph introduced the Horsetail Fall glow to the wider world.** Photographer and climber Galen Rowell captured the image five years after the final Glacier Point Firefall. ([National Geographic: How to see the Yosemite firefall](https://www.nationalgeographic.com/environment/article/yosemite-firefall-national-park-horsetail-fall); [History.com: The Firefall](https://www.history.com/articles/firefall-yosemite-national-park))
 - **Heavy February visitation has created new resource-protection challenges along the Merced River.** On February 19, 2022, 2,433 people gathered to watch the glow. Foot traffic erodes riverbanks, one of which collapsed in 2017, prompting seasonal closures in sensitive areas. ([NPS: Horsetail Fall](https://www.nps.gov/yose/planyourvisit/horsetailfall.htm))
+
+## lives
+
+Yosemite is a story about people as well as rock and water. Meet the families who were here first, and the drivers, cooks, rangers, artists, and troublemakers who came later. Each card holds a life, a place to see, and an idea for a program.
+
+### Tenaya
+
+- **A soldier gave Tenaya’s name to the lake where his people were captured.** Lafayette Bunnell wrote that he told Tenaya about the new name. The answer was that the lake already had one, Pywiack. ([L. H. Bunnell, Discovery of the Yosemite (1880)](https://www.yosemite.ca.us/library/discovery_of_the_yosemite/))
+
+### To-tu-ya
+
+- **A visitor offered To-tu-ya five dollars for her acorn meal, and she pushed the coin away.** She said: “No! Not five dollars one acorn, no! White man drive my people out … my Yosemite.” ([R. H. Taylor, The Last Survivor (1932)](https://www.yosemite.ca.us/library/the_last_survivor/))
+- **To-tu-ya remembered open ground where trees and brush had grown up.** She said that the meadow of her childhood had been a big place, where people played ball. Rose Taylor talked with her every day for a week and published the account. ([R. H. Taylor, The Last Survivor (1932)](https://www.yosemite.ca.us/library/the_last_survivor/))
+
+### Lucy Telles
+
+- **As a child, Lucy Telles played by Galen Clark’s fence and hoped for a soda cracker.** Clark kept a supply for the children. She told the story to a park naturalist in the 1940s. ([Yosemite Nature Notes 27-4, 1948: Lucy Telles](https://www.yosemite.ca.us/library/yosemite_nature_notes/27/27-4.pdf))
+- **Lucy Telles taught her grandson’s wife, Julia Parker.** Parker went on to teach basket weaving in the park for decades. The knowledge passed from hand to hand within one family. ([NPS: Eighty years of basketry](https://www.nps.gov/yose/learn/news/sharing-traditions-exhibit-in-yosemite-showcases-80-years-of-native-basketry-demonstrators-and-art.htm))
+
+### Ta-bu-ce
+
+- **Ta-bu-ce learned to use a microphone and to answer the questions of strangers “with dignity.”** The words come from the historian Shirley Sargent. In 1930 the park paid her $2 a day. ([NPS: Ta-bu-ce](https://www.nps.gov/articles/000/ta-bu-ce.htm))
+- **Nobody knows for certain when Ta-bu-ce was born.** A newspaper, census takers, and later writers give years from about 1857 to 1870. The gap says something about whose lives were written down. ([NPS: Ta-bu-ce](https://www.nps.gov/articles/000/ta-bu-ce.htm))
+
+### Chris Brown
+
+- **Chris Brown sometimes pretended that he spoke no English.** Phoebe Hogan would “translate” for him. One day she had enough and told the visitors to ask him directly. ([J. W. Bingaman, The Ahwahneechees (1966)](https://www.yosemite.ca.us/library/the_ahwahneechees/))
+- **Chris Brown showed a ranger how to weave a carrier for live fishing worms from blue grass.** It was about 10 inches long and kept the worms cool, damp, and lively. The ranger recommended it to other anglers in 1935. ([Yosemite Nature Notes 14-4, 1935](https://www.yosemite.ca.us/library/yosemite_nature_notes/14/14-4.pdf))
+- **A dance headband that Chris Brown brought to the museum holds 412 flicker feathers.** It is made of 84 tail feathers and 328 wing feathers, sewn with thread of milkweed fiber. ([Yosemite Nature Notes 16-3, 1937](https://www.yosemite.ca.us/library/yosemite_nature_notes/16/16-3.pdf))
+
+### Carrie Bethel
+
+- **In the 1930s a collector paid Carrie Bethel $100 for one basket, and people talked about it all over the region.** The buyer was James Schwabacher of San Francisco. In 1978 a park newsletter still called the price unheard of. ([Yosemite Nature Notes 47-17: the Schwabacher baskets](https://www.yosemite.ca.us/library/yosemite_nature_notes/47/47-17.pdf))
+- **A basket by Carrie Bethel that won first prize in Yosemite in 1926 sold for $216,250 in 2006.** She had died 32 years before. ([Wikipedia: Carrie Bethel, with its sources](https://en.wikipedia.org/wiki/Carrie_Bethel))
+
+### Nellie Charlie
+
+- **Nellie Charlie’s daughter Daisy Mallory became a well-known weaver too.** The skill passed through at least three generations of the family. ([Wikipedia: Nellie Charlie, with its sources](https://en.wikipedia.org/wiki/Nellie_Charlie))
+
+### Pete Hilliard
+
+- **Pete Hilliard brought supplies from the railroad to Yosemite Valley, first with horses and later with a truck.** He worked for both the park and the company that ran the hotels. ([J. W. Bingaman, The Ahwahneechees (1966)](https://www.yosemite.ca.us/library/the_ahwahneechees/))
+
+### Julia Parker
+
+- **Queen Elizabeth II received a basket by Julia Parker in 1983.** The queen visited Yosemite in March of that year. ([Wikipedia: Julia F. Parker, with its sources](https://en.wikipedia.org/wiki/Julia_F._Parker))
+- **In 2007 Julia Parker received the nation’s highest honor for traditional arts.** The National Endowment for the Arts named her a National Heritage Fellow. ([National Endowment for the Arts: Julia Parker](https://www.arts.gov/honors/heritage/julia-parker))
+
+### Jay Johnson
+
+- **Jay Johnson was born in the park and worked for it for more than 40 years.** He retired in 1997 and kept working for Wahhoga. ([Sierra News Online 2019: Jay Johnson](https://sierranewsonline.com/memorial-service-for-jay-j-johnson/))
+
+### Emily Dayhoff
+
+- **Emily Dayhoff learned beadwork and her first Miwok words from her great-grandmother.** She was 14. Her great-grandmother had lived in the last Native village in Yosemite Valley. ([NPS: Emily Dayhoff](https://www.nps.gov/articles/000/emily-dayhoff.htm))
+- **A photograph shows Emily Dayhoff in uniform with the tribal elder Les James.** Its caption reads: “Look, one of our own in uniform!” ([NPS: Emily Dayhoff](https://www.nps.gov/articles/000/emily-dayhoff.htm))
+
+### Galen Clark
+
+- **Galen Clark went to the mountains “to take my chances of dying or growing better, which I thought were about even.”** He died in 1910, a few days before his 96th birthday. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm); [NPS: Explorers and recorders](https://www.nps.gov/yose/learn/historyculture/explorers-and-recorders.htm))
+- **John Muir called Galen Clark “the best mountaineer I ever met, and one of the kindest and most amiable of all my mountain friends.”** In 1872 Clark helped Muir to set stakes in a glacier to find out whether it moved. ([NPS: Explorers and recorders](https://www.nps.gov/yose/learn/historyculture/explorers-and-recorders.htm); [NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
+- **Galen Clark wrote his three books when he was about 90 and older.** They are about the Native people of Yosemite (1904), the big trees (1907), and Yosemite Valley (1910). ([S. Sargent, Wawona’s Yesterdays (1961)](https://www.yosemite.ca.us/library/wawonas_yesterdays/); [NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
+- **Near the end of his life, Galen Clark warned that brush was closing in on Yosemite Valley.** He wrote that Native people had kept the ground open, and that thickets had since covered much of it. ([NPS: Galen Clark](https://www.nps.gov/yose/learn/historyculture/galen-clark.htm))
+
+### James Hutchings
+
+- **Before Yosemite, James Hutchings earned his fortune with a joke.** His “Miner’s Ten Commandments” of 1853 sold nearly 100,000 copies. ([NPS: James Hutchings](https://www.nps.gov/yose/learn/historyculture/hutchings.htm))
+- **James Hutchings wrote a book of almost 500 pages about Yosemite and did not name John Muir in it.** Muir had worked for him. The two did not part as friends. ([NPS: James Hutchings](https://www.nps.gov/yose/learn/historyculture/hutchings.htm); [Hutchings 1886, In the Heart of the Sierras](https://www.yosemite.ca.us/library/in_the_heart_of_the_sierras/))
+- **California put James Hutchings in charge of Yosemite Valley after it had taken his land.** He was guardian from 1880 to 1884. ([C. P. Russell, One Hundred Years in Yosemite (1947)](https://www.yosemite.ca.us/library/one_hundred_years_in_yosemite/); [NPS: James Hutchings](https://www.nps.gov/yose/learn/historyculture/hutchings.htm))
+
+### Florence Hutchings
+
+- **Florence Hutchings cleaned and cared for the chapel in Yosemite Valley when it was new.** The chapel was built in 1879. A friend later gave it an organ in her memory. ([Yosemite Nature Notes 24-12, 1945](https://www.yosemite.ca.us/library/yosemite_nature_notes/24/24-12.pdf))
+- **A British author turned Florence Hutchings into the wild heroine of a novel.** The book is “Zanita: A Tale of the Yo-Semite” by Therese Yelverton. ([NPS: Therese Yelverton](https://www.nps.gov/yose/learn/historyculture/yelverton.htm))
+
+### Cosie Hutchings Mills
+
+- **Cosie Hutchings Mills taught the children of Yosemite Valley in the 1890s.** She had been one of its first children herself, born there in October 1867. ([Yosemite Nature Notes 35-2, 1956](https://www.yosemite.ca.us/library/yosemite_nature_notes/35/35-2.pdf))
+
+### James Lamon
+
+- **James Lamon spent a winter alone in Yosemite Valley.** The sources disagree about the year. The cemetery guide gives 1861 to 1862, and another account gives one year later. ([Guide to the Pioneer Cemetery (1959)](https://www.yosemite.ca.us/library/pioneer_cemetery/); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### Albert and Emily Snow
+
+- **Emily Snow told hikers in the middle of summer that there were 11 feet of snow at her house.** She and Albert were the snow. They were both more than five feet tall. ([NPS: Albert and Emily Snow](https://www.nps.gov/yose/learn/historyculture/snow.htm))
+- **Emily Snow served elderberry pie at the foot of Nevada Fall.** She told her guests that the place was “just as near to heaven as you’ll get.” ([NPS: Albert and Emily Snow](https://www.nps.gov/yose/learn/historyculture/snow.htm))
+
+### James McCauley
+
+- **James McCauley is said to have thrown a hen off Glacier Point every day.** A San Francisco humorist wrote in 1882 that the guests met the hen later, walking calmly back up the trail. It is a tall tale, and we do not know how much of it is true. ([L. Degnan and D. Hubbard, Yosemite Yarns (1961)](https://www.yosemite.ca.us/library/yosemite_yarns/))
+
+### John and Bridget Degnan
+
+- **In 1900 the Degnans built a brick oven that could bake more than 100 loaves.** The oven is now at the Yosemite History Center in Wawona. ([NPS: Degnan’s](https://home.nps.gov/yose/learn/historyculture/degnans.htm))
+- **John Degnan painted the sign that welcomed President Roosevelt in 1903.** A drop of the green paint got into his eye and bothered him for the rest of his life. ([Yosemite Nature Notes 30-5, 1951: Roosevelt’s camping trip](https://www.yosemite.ca.us/library/yosemite_nature_notes/30/30-5.pdf))
+
+### David and Jennie Curry
+
+- **Camp Curry had 290 guests in its first summer.** It grew to 650 tents by 1922. ([NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
+- **Jennie Curry led Camp Curry for years after her husband died in 1917.** She was one of several women who ran hotels in Yosemite from the 1860s on. ([NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
+
+### The Washburn family
+
+- **Jean Bruce Washburn gave Wawona its name in 1884.** She was a poet and the wife of Henry Washburn. It is often said that the word means “big tree,” but the editor of the Yosemite Online Library points to a Miwok word for evening primrose. ([S. Sargent, Wawona’s Yesterdays (1961)](https://www.yosemite.ca.us/library/wawonas_yesterdays/))
+- **The Washburns once had a bear cage in Wawona that was also used as a jail.** It was used for that only now and then. ([S. Sargent, Wawona’s Yesterdays (1961)](https://www.yosemite.ca.us/library/wawonas_yesterdays/))
+
+### Mary Curry Tresidder
+
+- **Mary Curry Tresidder wrote “The Trees of Yosemite” in 1932.** Her friend Della Taylor Hoss cut the pictures in linoleum. The whole book is in the Yosemite Online Library. ([Sierra College: Mary Curry Tresidder](https://ejournals.sierracollege.edu/jscnhm/v6n1/tresidder.html))
+- **A ranger met Mary Curry in Matterhorn Canyon, crossing the high country with two other women and three burros.** That evening they sang at the campfire, and one of them played the violin. ([J. W. Bingaman, Guardians of the Yosemite (1961)](https://www.yosemite.ca.us/library/guardians_of_the_yosemite/))
+
+### George Monroe
+
+- **Henry Washburn said: “I have never known another such an all-round reinsman as George Monroe.”** Washburn owned the stage line and hired many drivers. ([NPS: George Monroe](https://www.nps.gov/yose/learn/historyculture/george-monroe.htm))
+- **A writer said of George Monroe: “Probably no man, living or dead, has ever driven so many illustrious people.”** The writer was Ben Truman, who rode with him. ([NPS: George Monroe](https://www.nps.gov/yose/learn/historyculture/george-monroe.htm))
+- **George Monroe’s father, Louis, was the first Black man to register to vote in Mariposa County.** That was in 1870, after the Fifteenth Amendment. He ran a barber shop and spoke up for equal rights. ([NPS: George Monroe](https://www.nps.gov/yose/learn/historyculture/george-monroe.htm))
+- **George Monroe’s mother, Mary, owned a ranch that grew to 480 acres.** She claimed the first 160 acres as a homestead at Pea Ridge. ([NPS: George Monroe](https://www.nps.gov/yose/learn/historyculture/george-monroe.htm))
+- **Drivers used to point out a tiny sugar pine that grew on a stump beside the road and call it “Monroe’s Bouquet.”** The story was that George Monroe had stopped his stage to give it water. ([Yosemite Nature Notes 8-2, 1929](https://www.yosemite.ca.us/library/yosemite_nature_notes/8/8-2.pdf))
+
+### Road workers from China
+
+- **When the first stage came in April 1875, 300 yards of the Wawona Road were still missing.** The workers took the coach apart, carried it across, and put it together again. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm))
+- **The old road to Tioga, 56 miles long, was built in 130 days.** It was meant for a silver mine that never paid. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### Ah You
+
+- **Ah You worked at the Wawona Hotel for 47 years.** In 1909 John Washburn wrote to President Taft: “Come into the kitchen, Your Excellency, and meet Ah You, our most excellent cook.” ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm))
+
+### Tie Sing
+
+- **On the camping trip of 1915, a mule that carried Tie Sing’s best supplies wandered off.** He cooked a splendid dinner without them. His helper, Eugene, washed and ironed the tablecloths with him every day. ([NBC News: How a Chinese cook helped to establish the National Park Service](https://www.nbcnews.com/news/asian-america/how-chinese-cook-helped-establish-yosemite-national-park-service-n890221); [NPS: Glamping gear](https://www.nps.gov/articles/000/50-nifty-finds-12-glamping-gear.htm))
+- **Sing Peak was named in 1899, while Tie Sing was still cooking for the mapmakers.** Few mountains in the Sierra Nevada were named for a cook. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/); [NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm))
+
+### John Conway
+
+- **John Conway’s trail reached the top of Yosemite Falls in 1877.** He sold it to the state in 1885 for $1,500, under protest. ([L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+
+### Nathan “Pike” Phillips
+
+- **Pike Phillips asked for an axe in the best hotel in San Francisco.** He told the bellman that he wanted to blaze a trail, so that he could find his way out again. The story was handed down by people who knew him. ([L. Degnan and D. Hubbard, Yosemite Yarns (1961)](https://www.yosemite.ca.us/library/yosemite_yarns/))
+- **When a rider’s long skirt stayed hooked on her saddle, Pike Phillips turned his back and held up his big hat as a screen.** It is said that she came back years later and paid for his gravestone. ([L. Degnan and D. Hubbard, Yosemite Yarns (1961)](https://www.yosemite.ca.us/library/yosemite_yarns/))
+
+### Kitty Tatch and Katherine Hazelston
+
+- **Kitty Tatch signed postcards of herself dancing on Overhanging Rock.** She was a maid and waitress at the Sentinel Hotel. The cards were sold for years. ([NPS: Women in Yosemite](https://www.nps.gov/yose/learn/historyculture/women.htm))
+
+### Basque sheepherders
+
+- **Basque herders carved names, dates, and pictures into trees around Yosemite.** The oldest that the National Park Service describes is from the 1870s. ([NPS: Basque sheepherders](https://www.nps.gov/yose/learn/historyculture/basque-sheepherders.htm))
+
+### John Lembert
+
+- **For years the maps spelled his name wrong, as Lambert Dome.** The right name is Lembert. ([Farquhar 1926, Place Names of the High Sierra](https://www.yosemite.ca.us/library/place_names_of_the_high_sierra/))
+
+### The Buffalo Soldiers
+
+- **Soldiers of the 9th Cavalry built an arboretum in Wawona in 1904.** It had labels, benches, and paths, long before the parks had nature guides. ([NPS: Buffalo Soldiers](https://www.nps.gov/yose/learn/historyculture/buffalo-soldiers.htm); [L. C. Greene, Yosemite: the Park and its Resources (1987)](https://www.yosemite.ca.us/library/yosemite_resources/))
+- **Colonel Charles Young, who led Black troops in the Sierra Nevada, was in charge of Sequoia, not Yosemite.** The two parks are often mixed up in this story. He was acting superintendent there in 1903. ([NPS: Buffalo Soldiers](https://www.nps.gov/yose/learn/historyculture/buffalo-soldiers.htm))
+
+### Shelton Johnson
+
+- **Shelton Johnson went looking for the families of Buffalo Soldiers.** He wrote about how he found relatives of Private George Metcalf of the 9th Cavalry. ([NPS: Buffalo Soldiers](https://www.nps.gov/yose/learn/historyculture/buffalo-soldiers.htm))
+
+### Archie Leonard and Charles Leidig
+
+- **Charles Leidig made President Roosevelt’s bed from 40 blankets.** The president chose which layer to crawl into. ([L. Degnan and D. Hubbard, Yosemite Yarns (1961)](https://www.yosemite.ca.us/library/yosemite_yarns/); [Yosemite Nature Notes 30-5, 1951: Roosevelt’s camping trip](https://www.yosemite.ca.us/library/yosemite_nature_notes/30/30-5.pdf))
+- **On the second night Roosevelt, Muir, and the two rangers were snowed on near Sentinel Dome.** They shook several inches of new snow off their beds and rode on to Glacier Point. ([Yosemite Nature Notes 30-5, 1951: Roosevelt’s camping trip](https://www.yosemite.ca.us/library/yosemite_nature_notes/30/30-5.pdf))
+
+### Gabriel Sovulewski
+
+- **Gabriel Sovulewski planned and laid out many of the park’s more than 700 miles of trails.** Trails were his great interest until he retired in 1936. ([Guide to the Pioneer Cemetery (1959)](https://www.yosemite.ca.us/library/pioneer_cemetery/))
+
+### Forest Townsley
+
+- **Forest Townsley ordered a trial uniform for rangers from a military tailor in Ohio.** It had a high collar, riding breeches, and a Stetson hat. ([J. W. Bingaman, Guardians of the Yosemite (1961)](https://www.yosemite.ca.us/library/guardians_of_the_yosemite/))
+
+### Clare Marie Hodges
+
+- **Clare Marie Hodges said in 1919: “Women can do all kinds of things and enter new fields of work if they care to.”** A newspaper in Ohio had asked her about her summer as a ranger. ([NPS: Clare Marie Hodges](https://www.nps.gov/articles/000/clare-marie-hodges.htm))
+- **Yosemite did not give Clare Marie Hodges a ranger uniform.** She was a temporary ranger, with a badge and a salary of $900 a year. ([NPS: Clare Marie Hodges](https://www.nps.gov/articles/000/clare-marie-hodges.htm))
+
+### Enid Michael
+
+- **Enid Michael asked for a year-round job as a naturalist in 1923 and was turned down.** Two of the men in charge of nature guiding stood in her way, one in the 1920s and one in the 1930s. ([NPS: A family affair](https://www.nps.gov/articles/000/a-family-affair.htm))
+- **Enid Michael had recorded 130 kinds of birds by 1929.** She earned $80 a month when she began. ([NPS: Women of Yosemite, the employees](https://www.nps.gov/articles/000/women-of-yosemite-the-employees.htm))
+
+### Ansel Hall
+
+- **Ansel Hall opened Yosemite’s first real museum in a painter’s old studio.** Gifts for a new building came later, from the family fund of John D. Rockefeller. ([C. P. Russell, One Hundred Years in Yosemite (1947)](https://www.yosemite.ca.us/library/one_hundred_years_in_yosemite/))
+- **Ansel Hall edited a handbook of Yosemite in 1921.** Scientists and park staff wrote the chapters. It is an ancestor of the book you are reading. ([Wikipedia: Ansel F. Hall, with its sources](https://en.wikipedia.org/wiki/Ansel_Franklin_Hall))
+
+### Harold Bryant
+
+- **Harold Bryant’s field school in Yosemite trained naturalists for the whole National Park Service.** It opened in 1925, and its students learned outdoors. ([J. W. Bingaman, Guardians of the Yosemite (1961)](https://www.yosemite.ca.us/library/guardians_of_the_yosemite/))
+
+### Rose Taylor
+
+- **Rose Taylor began her work in Yosemite when she was past 60.** She helped to train the students of the field school and wrote for Yosemite Nature Notes. ([Yosemite Nature Notes 30-2, 1951: Rose Taylor](https://www.yosemite.ca.us/library/yosemite_nature_notes/30/30-2.pdf))
+
+### George Meléndez Wright
+
+- **George Meléndez Wright warned that “the illusion of the untouchability of this wilderness becomes so strong that it is stronger than reality.”** He meant that parks look safe from change, and are not. ([NPS: George Meléndez Wright](https://www.nps.gov/yose/learn/historyculture/wright.htm))
+- **George Meléndez Wright was in his early 20s when he came to work in Yosemite.** By 29 he led the wildlife work of all the national parks. ([NPS: George Meléndez Wright](https://www.nps.gov/yose/learn/historyculture/wright.htm))
+
+### Carl Sharsmith
+
+- **Carl Sharsmith told a friend after a campfire talk: “You are the eternal rebel against the tyranny of facts.”** The friend was the naturalist Will Neely, who wrote it down with affection. ([W. Neely 1977, Yosemite Nature Notes 46-2](https://www.yosemite.ca.us/library/yosemite_nature_notes/46/2/carl_sharsmith.html))
+- **Carl Sharsmith said that John Muir’s books “set me afire” when he was 15.** He copied long parts of them into notebooks. ([Sierra Club: Carl Sharsmith](https://www.sierraclub.org/john-muir-exhibit/carl-sharsmith))
+
+### Carleton Watkins
+
+- **Carleton Watkins needed at least 12 mules to carry his outfit to Yosemite.** Five of them went with him from view to view. One carried only the dark tent. ([Yosemite Nature Notes 32-4, 1953: Carleton Watkins](https://www.yosemite.ca.us/library/yosemite_nature_notes/32/32-4.pdf))
+- **Carleton Watkins wrote that if photography did not pay, he and his wife would “squat on some government land and raise spuds.”** He was famous and still short of money in 1880. ([Yosemite Nature Notes 32-4, 1953: Carleton Watkins](https://www.yosemite.ca.us/library/yosemite_nature_notes/32/32-4.pdf))
+
+### George Fiske
+
+- **Ansel Adams asked for George Fiske’s last negatives to be kept in a fireproof room.** Nobody listened. They burned in the attic of a sawmill in 1943. ([Wikipedia: George Fiske, with its sources](https://en.wikipedia.org/wiki/George_Fiske))
+
+### Thomas Hill
+
+- **A painting of Yosemite by Thomas Hill hung at the lunch for a new president in 2009.** It was painted in 1865 and was shown at Barack Obama’s inaugural luncheon. ([NPS: Thomas Hill](https://www.nps.gov/yose/learn/historyculture/thomas-hill.htm))
+- **Thomas Hill sold 163 paintings in three years.** Many went to guests of the Wawona Hotel. ([NPS: Thomas Hill](https://www.nps.gov/yose/learn/historyculture/thomas-hill.htm))
+
+### Therese Yelverton
+
+- **Therese Yelverton called side-saddles “diabolical inventions of the tyrant man.”** Women were expected to ride that way, even on the steep trails of Yosemite. ([NPS: Therese Yelverton](https://www.nps.gov/yose/learn/historyculture/yelverton.htm))
+
+### Constance Gordon-Cumming
+
+- **Constance Gordon-Cumming wrote: “I for one have wandered far enough over the wide world to know a unique glory when I am blessed by the sight of one.”** She had been told that two days were enough for Yosemite Valley. ([C. F. Gordon-Cumming, Granite Crags (1884)](https://www.yosemite.ca.us/library/granite_crags/))
+
+### Chris Jorgensen
+
+- **Chris Jorgensen moved out of his house in 1903 so that President Roosevelt could sleep there.** Roosevelt stopped for a drink and rode on to camp at Bridalveil Meadow. ([Yosemite Nature Notes 30-5, 1951: Roosevelt’s camping trip](https://www.yosemite.ca.us/library/yosemite_nature_notes/30/30-5.pdf))
+- **The painter Thomas Hill gave young Chris Jorgensen a key to his studio.** The boy could go in to look and learn when Hill was away. ([Yosemite Nature Notes 23-11, 1944: Chris Jorgensen](https://www.yosemite.ca.us/library/yosemite_nature_notes/23/23-11.pdf))
+
+### Chiura Obata
+
+- **Chiura Obata said: “My aim is to create a bowl full of joy.”** The words open one of his poems. ([NPS: Chiura Obata’s art](https://www.nps.gov/yose/blogs/curious-matters-chiura-obatas-art-and-the-influence-of-yosemite.htm))
+- **Chiura Obata ran an art school with more than 600 students while he was imprisoned.** He was held at Tanforan in California and at Topaz in Utah during World War II. ([Densho Encyclopedia: Chiura Obata](https://encyclopedia.densho.org/Chiura_Obata/))
+
+### Ansel Adams
+
+- **A book by James Hutchings brought Ansel Adams to Yosemite.** He was a boy of 14 when he read it. The book was already 30 years old. ([NPS: Ansel Adams](https://www.nps.gov/yose/learn/historyculture/ansel-adams.htm))
+
+### John Muir
+
+- **In 1870 the professor Joseph LeConte asked the way at a sawmill below Yosemite Falls and met John Muir.** He wrote in his journal: “A man of so much intelligence tending a sawmill! … This is California!” ([Handbook of Yosemite National Park (1921)](https://www.yosemite.ca.us/library/handbook_of_yosemite_national_park/))
+
+### Jessie Benton Frémont
+
+- **Jessie Benton Frémont’s guests in San Francisco included Herman Melville and Thomas Starr King.** Her house at Black Point was a meeting place for people who opposed slavery. ([NPS: Jessie Benton Frémont](https://www.nps.gov/people/jessiebentonfremont.htm))
+
+### Thomas Starr King
+
+- **In the summer of 1860 King wrote eight letters about his trip to Yosemite for the Boston Evening Transcript.** Many people in the East took stories about Yosemite for humbug. They knew King, and they believed him. ([T. Starr King, A Vacation among the Sierras](https://www.yosemite.ca.us/library/vacation_among_the_sierras/))
+
+### Frederick Law Olmsted
+
+- **Frederick Law Olmsted wrote that scenery “employs the mind without fatigue and yet exercises it, tranquilizes it and yet enlivens it.”** He believed that time in nature keeps people healthy, and that only the rich could then count on it. ([F. L. Olmsted’s report of 1865](https://www.yosemite.ca.us/library/olmsted/))
+
+### Joseph LeConte
+
+- **The lodge that was named for Joseph LeConte got a new name after people read his books on race.** It is now the Yosemite Conservation Heritage Center. The Sierra Club still runs it. ([Sierra Club: Dr. Joseph LeConte](https://sierraclub.org/yosemite-heritage-center/dr-joseph-leconte))
+
+### Stephen Mather
+
+- **Stephen Mather used his own money to help buy the old Tioga Road.** It was a broken-down private road of 56 miles. He gave it to the nation in 1915. ([K. A. Trexler, The Tioga Road: a History (1961, 1980)](https://www.yosemite.ca.us/library/tioga_road/))
+
+### Rosalie Edge
+
+- **In 1937 Rosalie Edge helped to save about 8,000 acres of old sugar pines beside Yosemite.** They were about to be cut. Congress bought the land for the park. ([Wikipedia: Rosalie Edge, with its sources](https://en.wikipedia.org/wiki/Rosalie_Edge))
+- **A colleague called Rosalie Edge “the only honest, unselfish, indomitable hellcat in the history of conservation.”** Willard Van Name said it, and he meant it as praise. ([Wikipedia: Rosalie Edge, with its sources](https://en.wikipedia.org/wiki/Rosalie_Edge))
+
+### Tall tales of the stage drivers
+
+- **Stage drivers tried to outdo each other with lies.** Two authors collected the tales in 1961. For each one they wrote down who had told it, and to whom. ([L. Degnan and D. Hubbard, Yosemite Yarns (1961)](https://www.yosemite.ca.us/library/yosemite_yarns/))
+- **The driver Hank Williams wept when he told how his twin brother slid down a mountain in a gold pan.** All that was left, he said, were the copper rivets of his brother’s overalls in a red-hot pan. It was a tall tale for tourists. ([L. Degnan and D. Hubbard, Yosemite Yarns (1961)](https://www.yosemite.ca.us/library/yosemite_yarns/))
+- **Two men in yellow raincoats once emptied half a dozen saddles in a row.** John Degnan and a friend stood under an oak in the rain. Each horse that came by took fright and threw its rider. ([L. Degnan and D. Hubbard, Yosemite Yarns (1961)](https://www.yosemite.ca.us/library/yosemite_yarns/))
+
+### Daily life in the old Valley
+
+- **The butcher of Yosemite Valley once had his white beard painted red with barn paint.** Henry Frost thought that it was a good idea in the evening. In the morning he tried soap, kerosene, and turpentine, and the beard only got brighter. ([L. Degnan and D. Hubbard, Yosemite Yarns (1961)](https://www.yosemite.ca.us/library/yosemite_yarns/))
+- **In 1872 people in Yosemite Valley watched the new telegraph wire to see the messages go by.** The first operator wrote this down many years later. His hotel guests stayed for days, not hours, because there was no road yet. ([W. M. Sell, Yosemite Nature Notes 33-6, 1954](https://www.yosemite.ca.us/library/yosemite_nature_notes/33/33-6.pdf))
+- **The Navy hospital in The Ahwahnee had a bowling alley with six lanes and its own newspaper.** It opened in June 1943 and closed in December 1945. ([NPS: The Ahwahnee as a Navy hospital](https://www.nps.gov/yose/learn/historyculture/navy-hospital.htm))
+
+### How to read an old story
+
+- **Old books often leave out the names of the people who did the work.** Hotel guides name the owners. The names of Chinese cooks, Native guides, and laundry workers mostly come from later research. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm); [J. W. Bingaman, The Ahwahneechees (1966)](https://www.yosemite.ca.us/library/the_ahwahneechees/))
+- **Words of Native people were often written down in broken English by the person who listened.** To-tu-ya’s words come to us that way. They tell us about the listener as well as the speaker. ([R. H. Taylor, The Last Survivor (1932)](https://www.yosemite.ca.us/library/the_last_survivor/))
 
 ## Giant sequoia
 

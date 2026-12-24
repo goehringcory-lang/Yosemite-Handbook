@@ -1,4 +1,4 @@
-// The pages of the Giant sequoias section, beside the page of the tree itself (in species.js).
+// The pages of the pages about giant sequoias, beside the page of the tree itself (in species.js).
 export const SEQ_PAGES = [
   {
     id: 'seq_clark',
@@ -74,7 +74,7 @@ export const SEQ_PAGES = [
   },
   {
     id: 'seq_fire',
-    nav: 'Fire',
+    nav: 'Fire and seedlings',
     name: 'Born in fire',
     short: 'How low-intensity fire regenerates giant sequoias, and when extreme wildfire kills them.',
     s: [
@@ -98,7 +98,7 @@ export const SEQ_PAGES = [
   },
   {
     id: 'seq_groves',
-    nav: 'Groves',
+    nav: 'Three groves',
     name: 'Yosemite’s groves and their story',
     short: 'The Mariposa, Tuolumne, and Merced Groves, from stagecoach tunnels to ecological restoration.',
     s: [
@@ -122,7 +122,7 @@ export const SEQ_PAGES = [
   },
   {
     id: 'seq_future',
-    nav: 'Today',
+    nav: 'Sequoias today',
     name: 'The giants now',
     short: 'Severe wildfire, drought, and bark beetles, and how park managers are responding.',
     s: [

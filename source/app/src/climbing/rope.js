@@ -1,4 +1,5 @@
-// "How a team gets up a wall": the three ways to climb, the rope, hauling, sleeping and how far a fall goes.
+// "How a team gets up a wall": the rope, hauling, sleeping, and how far a fall goes. The styles of climbing have
+// their own picture (styles.js).
 // Drawings to show the ideas, not instruction in how to climb.
 import { H } from '../chart.js';
 import { canvas, calm, rng, words as label } from '../kit.js';
@@ -10,18 +11,6 @@ const SRC = { ...OLD, ...CLIMB_SOURCES, walls: ['NPS: Climbing rules', 'https://
 const ORANGE = '#e0632f';
 
 export const VIEWS = [
-  {
-    id: 'styles',
-    tab: 'Styles',
-    when: 'Three ways to climb',
-    t: 'Read what you see',
-    p: [
-      'In aid climbing, climbers pull on or stand in their gear, often using webbing ladders.',
-      'In free climbing, only hands and feet move climbers upward; the rope and gear serve only to catch a fall.',
-      'In free soloing, a climber uses no rope at all, and a fall from any height can be fatal. Alex Honnold trained for more than a year and practiced on a rope before free-soloing El Capitan.',
-    ],
-    src: 'natgeo',
-  },
   {
     id: 'lead',
     tab: 'Lead',
@@ -80,13 +69,12 @@ export const VIEWS = [
 
 // how it looks in real life, where there is a photograph
 const REAL = {
-  styles: ['cl_tf_coolaid', 'Aid, in 1961'],
   lead: ['cl_tf_roof', 'A leader, 1961'],
   follow: ['cl_follow', 'A real climber'],
   sleep: ['cl_dinner', 'A real night out'],
 };
 
-let view = 'styles';
+let view = 'lead';
 
 export function rope() {
   let g,
@@ -162,7 +150,6 @@ export function rope() {
   function draw(x, W, Hh) {
     const t = calm() ? 1.3 : (performance.now() - t0) / 1000;
     const mark = () => label(x, 'Illustration', 12, Hh - 12, { s: 15, w: 600, c: '#14201f', halo: '#eef3f4' });
-    if (view === 'styles') return styles(x, W, Hh, t), mark();
     const night = view === 'sleep',
       edge = wall(x, W, Hh, W * (W < 520 ? 0.5 : 0.56), night, t);
     if (view === 'lead') lead(x, W, Hh, edge, t);
@@ -302,66 +289,6 @@ export function rope() {
     vline(x, rx, py, end, `${above} ft`, '+ stretch');
     if (W < 520) tag(x, 'last piece', edge(py) + 14, py + 5, 'left');
     else tag(x, 'last piece', edge(py) - s * 1.7, py - 8, 'right');
-  }
-  function styles(x, W, Hh, t) {
-    const cols = [
-        ['Aid', 'stands in the gear', 0],
-        ['Free', 'rope only catches', 1],
-        ['Free solo', 'no rope', 2],
-      ],
-      cw = W / 3;
-    cols.forEach(([name, what, i]) => {
-      x.save();
-      x.beginPath();
-      x.rect(i * cw, 0, cw, Hh);
-      x.clip();
-      x.translate(i * cw, 0);
-      const edge = wall(x, cw, Hh, cw * 0.62, false, t),
-        s = Math.min(Hh * 0.085, cw * 0.19, 46),
-        y = Hh * 0.45 + Math.sin(t * 1.4 + i * 2) * 3;
-      if (i === 0) {
-        const py = y - s * 1.45;
-        piece(x, edge(py), py);
-        piece(x, edge(Hh * 0.66), Hh * 0.66);
-        // the ladder of webbing that the climber stands in
-        x.strokeStyle = '#6d28d9';
-        x.lineWidth = 3;
-        const lx = edge(y) - s * 0.62;
-        x.beginPath();
-        x.moveTo(edge(py) - 7, py);
-        x.lineTo(lx - s * 0.18, y + s * 0.8);
-        x.moveTo(edge(py) - 7, py);
-        x.lineTo(lx + s * 0.2, y + s * 0.8);
-        for (let k = 0; k < 4; k++) {
-          const v = y - s * 0.3 + k * s * 0.34;
-          x.moveTo(lx - s * (0.05 + k * 0.04), v);
-          x.lineTo(lx + s * (0.06 + k * 0.045), v);
-        }
-        x.stroke();
-        cord(x, [[edge(Hh * 0.66) - 6, Hh * 0.66], [edge(y) - s * 0.5, y]]);
-        cord(x, [[edge(Hh * 0.66) - 6, Hh * 0.66], [edge(Hh * 0.95) - s, Hh + 10]]);
-        climber(x, edge(y) - s * 0.62, y, s, -0.2);
-      }
-      if (i === 1) {
-        piece(x, edge(Hh * 0.58), Hh * 0.58);
-        piece(x, edge(Hh * 0.73), Hh * 0.73);
-        cord(x, [[edge(y) - s * 0.5, y + s * 0.1], [edge(Hh * 0.58) - 6, Hh * 0.58], [edge(Hh * 0.73) - 6, Hh * 0.73], [edge(Hh * 0.95) - s, Hh + 10]]);
-        climber(x, edge(y) - s * 0.62, y, s, Math.sin(t * 2));
-      }
-      if (i === 2) climber(x, edge(y) - s * 0.62, y, s, Math.sin(t * 2 + 1));
-      x.restore();
-      const a = i * cw + cw * 0.5;
-      label(x, name, a, 34, { s: cw < 150 ? 19 : 24, w: 700, f: "'National Park',sans-serif", a: 'center', c: '#14201f', halo: '#e9f0f3' });
-      label(x, what, a, 57, { s: cw < 150 ? 13 : 16, w: 600, a: 'center', c: '#2b3d40', halo: '#e9f0f3' });
-      if (i) {
-        x.strokeStyle = 'rgba(20,32,31,.5)';
-        x.lineWidth = 2;
-        x.beginPath();
-        x.moveTo(i * cw, 0);
-        x.lineTo(i * cw, Hh);
-        x.stroke();
-      }
-    });
   }
 }
 

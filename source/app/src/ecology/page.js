@@ -29,6 +29,12 @@ export const ECOLOGY_PAGE = {
       b: ['Your choice', 'annual datasets from across the park, side by side'],
       p: 'Choose two annual records and test for patterns. Start with snowpack and the river’s midpoint day: that link is real and direct. Then try an unexpected pairing. If raven counts appear to track visitation, ask what else changed over the same decades. Two lines moving together raise a question rather than proving a cause.',
     },
+    {
+      k: 'living',
+      t: 'All of them on one mountain',
+      b: ['259 species', 'each at its height and in its month'],
+      p: 'Every photograph stands at the elevation and in the month where people observe that plant or animal most. Choose a group, such as birds or wildflowers, to see how life climbs the mountain with the seasons, and select a photo to read more.',
+    },
   ],
   tell: {
     hook: 'Name anything in Yosemite you think has nothing to do with snow, and let’s trace the connection.',
@@ -38,8 +44,14 @@ export const ECOLOGY_PAGE = {
   },
   know: 'Every connection in the web cites its source. Solid lines rest on published scientific research. Dashed lines mark this project’s own analyses or ecological ideas not yet verified in Yosemite.',
   sure: [
-    ['Strong', 'Links between snowpack and river timing, fire and forest structure, introduced trout and amphibians, and glacial landforms.'],
-    ['Nuance', 'Indigenous cultural burning shaped many valley and foothill landscapes, though park researchers note it was likely not the sole driver of every meadow.'],
+    [
+      'Strong',
+      'Links between snowpack and river timing, fire and forest structure, introduced trout and amphibians, and glacial landforms.',
+    ],
+    [
+      'Nuance',
+      'Indigenous cultural burning shaped many valley and foothill landscapes, though park researchers note it was likely not the sole driver of every meadow.',
+    ],
     [
       'Caution',
       'Two trends can rise or fall together by chance or because a third factor drives both. The comparison chart displays correlation, never cause and effect.',

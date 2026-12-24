@@ -37,7 +37,7 @@ export function sourceLine(parent, sources) {
 // a few paragraphs on what matters most about a page or a whole section
 export function overview(p, o) {
   if (!o) return;
-  const s = section(p, 'Overview', 'overview', 'overview');
+  const s = section(p, o.title || 'Overview', 'overview', o.title ? '' : 'overview');
   o.text.forEach(t => para(s, t));
   if (o.src) sourceLine(s, o.src.split(' ').map(sourceOf));
 }
@@ -237,6 +237,7 @@ export function below(p, c) {
   overview(p, INTRO[c.id]);
   films(p, c);
   species(p, c);
+  if (c.cards) c.cards(p, c);
   if (FACTS[c.id]) facts(p, c);
   if (c.below) c.below(p, c);
   questions(p, c);
@@ -252,6 +253,7 @@ export const jumpsFor = c => {
   if (INTRO[c.id]) o.push(['Overview', '#overview']);
   o.push(...filmJump(c.id));
   if (cards) o.push([`${cards} species cards`, '#species']);
+  if (c.cardCount) o.push([`${c.cardCount} ${c.cardWord || 'people cards'}`, '#people']);
   if (n) o.push([`${n} facts`, '#facts']);
   if (c.jumps) o.push(...c.jumps);
   if (about(QA, 5, c.id).length) o.push(['Questions visitors ask', '#questions']);

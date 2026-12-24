@@ -1,4 +1,4 @@
-// The time machine: forty-two summers from space, a map from the 1890s, the ground under the trees, and one long line
+// The same ground through time: forty-two summers from space, a map from the 1890s, the ground under the trees, and one long line
 import { T2 } from './time2.js';
 import { T3 } from './time3.js';
 export const TS = { ...T2, ...T3 };

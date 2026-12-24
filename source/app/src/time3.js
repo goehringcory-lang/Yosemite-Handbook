@@ -1,4 +1,4 @@
-// Scenes for the time machine, second half: the ground under the trees, and one long line of time
+// Scenes for the same ground through time, second half: the ground under the trees, and one long line of time
 import { H, fmt } from './chart.js';
 import { env, alive, canvas, css, clamp, words, fig, quote, num } from './kit.js';
 import { LZ, img, once, un, grid } from './data.js';

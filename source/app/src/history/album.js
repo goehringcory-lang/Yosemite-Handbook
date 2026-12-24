@@ -6,12 +6,12 @@
 //   spots  places to look at closely: [left %, top %, name, words, zoom]
 //   more   [label, address] of a page that says more;  link  [label, url] for the original
 import { H } from '../chart.js';
-import { LZ, shown as arrived } from '../data.js';
+import { shown as arrived } from '../data.js';
 import { calm, clamp } from '../kit.js';
 import { A } from '../tool.js';
-import { pictureOf, creditOf, visual, miniature, board, thumbKey } from './visuals.js';
+import { pictureOf, creditOf, visual, miniature, board, thumbKey, thumbOf } from './visuals.js';
 
-const PHOTO = ['hist', 'pics', 'stereo', 'hero'],
+const PHOTO = ['hist', 'pics', 'stereo', 'hero', 'lives', 'nps'],
   isPhoto = c => PHOTO.includes(c.show[0]),
   // what stands on the strip for a card without a picture: [class, text, ground]
   SIGN = {
@@ -32,8 +32,7 @@ export function album(cards, { note = '', next = 'Next image', start = 0 } = {})
     area,
     words,
     strip;
-  const small = LZ('thumb'),
-    say = H('span', { class: 'al-n', 'aria-live': 'polite' });
+  const say = H('span', { class: 'al-n', 'aria-live': 'polite' });
 
   A.pane(host => {
     const v = H('div', { class: 'v al' }, host);
@@ -42,8 +41,8 @@ export function album(cards, { note = '', next = 'Next image', start = 0 } = {})
     words = H('div', { class: 't al-t' }, host);
     cards.forEach((c, i) => {
       const b = H('button', { type: 'button', 'aria-label': [c.when, c.t].filter(Boolean).join(': ') }, strip),
-        key = c.thumb || thumbKey(c);
-      if (key && small[key]) H('img', { src: small[key], alt: '', decoding: 'async' }, b);
+        small = thumbOf(c.thumb || thumbKey(c));
+      if (small) H('img', { src: small, alt: '', decoding: 'async' }, b);
       else if (c.show[0] === 'draw') {
         const cv = H('canvas', { width: 192, height: 124, 'aria-hidden': 'true' }, b);
         Promise.resolve(c.ready && c.ready()).then(() => c.show[1](cv.getContext('2d'), 192, 124, 99, true));

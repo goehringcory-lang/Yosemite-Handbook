@@ -588,7 +588,7 @@ export const HUM = [
     ],
     deep: [
       'Galen Clark became the first guardian of the Yosemite Grant in 1866, decades before park rangers existed anywhere.',
-      'Clare Marie Hodges rode horseback patrol during the summer of 1918 while many men served in the war. She is widely recognized as the first woman ranger in the National Park Service.',
+      'Clare Marie Hodges rode horseback patrol during the summer of 1918 while many men served in the war. She was the first woman ranger hired at Yosemite and the third in the National Park Service.',
       'Enid Michael served as a Yosemite ranger-naturalist for about 20 summers beginning in 1921, authoring 537 articles and collecting roughly 1,000 plant specimens by 1929.',
       'Maggie Howard, whose Paiute name was recorded as Ta-bu-ce, demonstrated acorn preparation and basket weaving at the Yosemite Museum from 1929 to 1942.',
       'The Yosemite Field School trained park naturalists from 1925 into the early 1950s, pausing for five years during World War II.',

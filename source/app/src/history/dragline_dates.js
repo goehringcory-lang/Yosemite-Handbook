@@ -1,4 +1,4 @@
-// The extra dates for the line at the head of the Time machine page. The dates that are already in events.js
+// The extra dates for the line at the head of Cultural history. The dates that are already in events.js
 // are on the line too: dragline.js puts the two lists together. Add a date here and it appears on the line.
 //
 // id, y, when, lane, t, p, src, page, show   as in events.js (show is optional: without it the card has no picture)

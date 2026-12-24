@@ -1087,7 +1087,7 @@ export const HUMAN = {
           ['Archie Leonard and Charles Leidig became Yosemite’s first civilian rangers in 1898.', '', 'guardians'],
           [
             'Clare Marie Hodges patrolled Yosemite as a ranger during the summer of 1918.',
-            'Hired while many men had gone to war, Hodges is widely recognized as the first woman ranger in the National Park Service.',
+            'Hired while many men had gone to war, Hodges was the first woman ranger at Yosemite. She was long believed to be the first in any national park; the National Park Service now counts her as the third.',
             'hodges',
           ],
           [

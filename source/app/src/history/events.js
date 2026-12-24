@@ -21,14 +21,6 @@ export const LANES = [
   ['f', 'Fire, flood, and rock'],
 ];
 
-// who was in charge of the land
-export const KEEPERS = [
-  [1864.5, 1891.3, 'State of California'],
-  [1891.3, 1906.6, 'State, US Army'],
-  [1906.6, 1914.4, 'US Army'],
-  [1916.65, 2028, 'National Park Service'],
-];
-
 // kilometers east and south of the northwest corner of the guide's own map, and the name to write there
 export const PLACES = {
   valley: [28.5, 52.3, 'Yosemite Valley'],
@@ -694,7 +686,7 @@ export const EVENTS = [
     when: 'Summer 1918',
     lane: 'c',
     t: 'Clare Marie Hodges rides mounted patrol as a park ranger',
-    p: 'With many male rangers serving in World War I, Yosemite Valley schoolteacher Hodges applies for a ranger position and gets hired. She is widely recognized as the National Park Service’s first woman ranger.',
+    p: 'With many male rangers serving in World War I, Yosemite Valley schoolteacher Hodges applies for a ranger position and gets hired. She becomes Yosemite’s first woman ranger.',
     src: 'hodges',
     page: 'rangers',
     show: ['hist', 'p_patrol', 'A park ranger on patrol, by 1928.'],

@@ -1,4 +1,4 @@
-// The line at the head of the Time machine page: every date of Yosemite history, from before the first written
+// The line at the head of Cultural history: every date of Yosemite history, from before the first written
 // record to this year, on one strip that you drag. The date under the middle of the strip is shown large above it.
 // The dates are those of the timeline (events.js) and the extra ones in dragline_dates.js.
 import { H } from '../chart.js';
@@ -7,8 +7,9 @@ import { get } from '../guide.js';
 import { calm, clamp } from '../kit.js';
 import { A, btn } from '../tool.js';
 import { SOURCES } from '../facts/sources.js';
-import { EVENTS, LANES } from './events.js';
-import { visual, thumbKey } from './visuals.js';
+import { EVENTS, LANES, PLACES } from './events.js';
+import { landIn, relief, view, homeland, protectedLand, place } from './borders.js';
+import { visual, thumbKey, board } from './visuals.js';
 import { ERAS, SKIP, MORE, MORE_SOURCES } from './dragline_dates.js';
 
 export const DATES = [...EVENTS.filter(e => !SKIP.includes(e.id)), ...MORE].sort((a, b) => a.y - b.y);
@@ -25,12 +26,14 @@ const ROW = [0, 60, 170],
   AXIS = 134;
 const ORDER = [1, 2, 0]; // the row of one card after another: the third one later is in the same row again
 const A_YEAR = 12, // pixels for one year, but never less than a step and never more than 2.6 steps
+  PACE = 3600, // milliseconds for one date while the line plays
   SLOW = 0.95; // how much of its speed a flung line keeps from one frame to the next
 
-export function dragline(page, first) {
+// top: the name of the page, which stands above the line. first: the date to open with
+export function dragline(page, top, first) {
   page.classList.add('dl-page');
   const root = H('section', { class: 'dl', 'aria-label': 'Yosemite history timeline' });
-  page.querySelector('.wtop').after(root);
+  top.after(root);
 
   // ---------- the parts, from the top
   const eras = H('div', { class: 'dl-eras', role: 'group', 'aria-label': 'Jump to an era' }, root),
@@ -44,10 +47,16 @@ export function dragline(page, first) {
     foot = H('div', { class: 'dl-foot' }, text),
     links = H('div', { class: 'dl-links' }, foot),
     cite = H('p', { class: 'dl-src' }, foot),
+    side = H('div', { class: 'dl-map' }, read),
     stage = H('div', { class: 'dl-stage' }, root),
     track = H(
       'div',
-      { class: 'dl-track', tabindex: 0, role: 'group', 'aria-label': 'Timeline dates. Drag sideways or use the arrow keys' },
+      {
+        class: 'dl-track',
+        tabindex: 0,
+        role: 'group',
+        'aria-label': 'Timeline dates. Drag sideways or use the arrow keys',
+      },
       stage,
     ),
     world = H('div', { class: 'dl-world' }, track);
@@ -58,8 +67,9 @@ export function dragline(page, first) {
     range = H('input', { type: 'range', min: 0, step: 1, 'aria-label': 'Scroll across the timeline' }, over),
     bar = H('div', { class: 'dl-bar' }, root),
     steps = H('div', { class: 'dl-steps' }, bar);
-  const back = btn(steps, '‹ Back', () => jump(at - 1)),
-    next = btn(steps, 'Next ›', () => jump(at + 1), true),
+  const back = btn(steps, '‹ Back', () => (stop(), jump(at - 1))),
+    next = btn(steps, 'Next ›', () => (stop(), jump(at + 1)), true),
+    play = btn(steps, 'Play', () => (playing ? stop() : start())),
     count = H('span', {}, steps),
     stories = H('div', { class: 'dl-lanes', role: 'group', 'aria-label': 'Filter by topic' }, bar);
 
@@ -85,7 +95,33 @@ export function dragline(page, first) {
     later = 0,
     unaim = 0,
     wide = 0,
+    playing = 0, // the clock while the dates run by themselves
     interacted = !!first;
+
+  // ---------- the small map: the land that was protected at this date
+  let ground = null; // the relief picture, once it is there
+  const map = board((x, W, Hh) => ground && drawMap(x, W, Hh), 'Map: protected land at this date');
+  side.append(map.el);
+  const land = H('p', {}, side);
+  relief().then(im => {
+    ground = im;
+    map.paint();
+  });
+  function drawMap(x, W, Hh) {
+    const e = list[at],
+      v = view(W, Hh),
+      [, now, state] = landIn(e.y);
+    if (now) protectedLand(x, v, ground, { now, state, year: e.y });
+    else homeland(x, v, ground);
+    if (e.at) place(x, v, PLACES[e.at], 15);
+  }
+  function mapped(e) {
+    const [, , , size, more] = landIn(e.y);
+    land.textContent = '';
+    H('strong', {}, land, size);
+    land.append(more);
+    map.paint();
+  }
 
   // ---------- the strip
   function places(step) {
@@ -277,6 +313,7 @@ export function dragline(page, first) {
       k = eraOf(e);
     words(e);
     picture(e);
+    mapped(e);
     light();
     count.textContent = `${at + 1} of ${list.length}`;
     back.disabled = !at;
@@ -290,7 +327,7 @@ export function dragline(page, first) {
     });
     // the address follows, so that "Back" comes here again
     clearTimeout(later);
-    if (interacted) later = setTimeout(() => A.address('time.' + e.id), 400);
+    if (interacted) later = setTimeout(() => A.address('human.' + e.id), 400);
   }
 
   // ---------- moving
@@ -304,6 +341,17 @@ export function dragline(page, first) {
     track.scrollTo({ left: aim, behavior: quick || calm() ? 'auto' : 'smooth' });
     clearTimeout(unaim);
     unaim = setTimeout(() => (aim = null), 1600);
+  }
+  // the dates one after another
+  function stop() {
+    clearInterval(playing);
+    playing = 0;
+    play.textContent = 'Play';
+  }
+  function start() {
+    if (at === list.length - 1) jump(0);
+    play.textContent = 'Pause';
+    playing = setInterval(() => (at < list.length - 1 ? jump(at + 1) : stop()), PACE);
   }
   // the date nearest to the middle of the strip
   function nearest(x) {
@@ -328,6 +376,7 @@ export function dragline(page, first) {
   track.addEventListener('scroll', () => (frameAsked = frameAsked || requestAnimationFrame(moved)), { passive: true });
   const hands = () => {
     still();
+    stop();
     aim = null;
     interacted = true;
     root.classList.add('used');
@@ -382,7 +431,7 @@ export function dragline(page, first) {
   track.addEventListener('click', ev => {
     if (swallow) return;
     const q = ev.target.closest('[data-i]');
-    if (q) jump(+q.dataset.i);
+    if (q) (stop(), jump(+q.dataset.i));
   });
   // where a key goes to, or null for a key that is not ours
   const goal = k =>
@@ -407,6 +456,7 @@ export function dragline(page, first) {
     const to = goal(ev.key);
     if (to === null) return false;
     ev.preventDefault();
+    stop();
     const card = track.contains(document.activeElement);
     jump(to);
     if (card) cards[at][0].focus({ preventScroll: true });
@@ -420,12 +470,13 @@ export function dragline(page, first) {
     H('span', {}, b, years);
     b.addEventListener('click', () => {
       const f = list.findIndex(e => eraOf(e) === k);
-      if (f >= 0) jump(f);
+      if (f >= 0) (stop(), jump(f));
     });
   });
   [['', 'Everything'], ...LANES].forEach(([id, name]) => {
     const b = H('button', { type: 'button', class: id ? 'l-' + id : null, 'aria-pressed': id === lane }, stories, name);
     b.addEventListener('click', () => {
+      stop();
       const y = list[at].y;
       lane = id;
       list = id ? DATES.filter(e => e.lane === id) : DATES;
@@ -458,6 +509,8 @@ export function dragline(page, first) {
   A.on(() => {
     turn++;
     still();
+    stop();
+    map.stop();
     cancelAnimationFrame(frameAsked);
     clearTimeout(soon);
     clearTimeout(later);

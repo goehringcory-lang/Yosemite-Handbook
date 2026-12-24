@@ -1,4 +1,4 @@
-// Scenes for the time machine, first half: the satellite years and the map of the 1890s
+// Scenes for the same ground through time, first half: the satellite years and the map of the 1890s
 import { H, S, fmt, frame, hoverX, path } from './chart.js';
 import { env, alive, canvas, css, clamp, headRoom, words } from './kit.js';
 import { LZ, img, once, un } from './data.js';
@@ -778,7 +778,7 @@ export const T2 = {
       ctl.textContent = '';
       A.read(gave ? f[5] : n ? `Found it: ${f[5]}` : `First try: ${f[5]}`, f[6]);
       // in the middle of what the headline leaves free. On a phone the headline stands above the map
-      const { offsetTop, clientHeight } = T.host;
+      const { offsetTop, clientHeight } = document.querySelector('#map');
       T.view(f[7], false, clamp(headRoom() - offsetTop, 0, clientHeight / 2) / 2);
       T.points(
         done.map((d, j) => ({

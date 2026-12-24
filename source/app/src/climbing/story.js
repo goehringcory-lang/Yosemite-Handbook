@@ -88,7 +88,7 @@ export function cards() {
         [50, 40, 'The North America Wall', 'In shadow here. A team of four completed its first ascent in 1964.', 2.6],
       ],
       link: link('harding59'),
-      more: ['Walk up the route', 'climbing.3'],
+      more: ['Walk up the route', 'climbing.4'],
     },
     {
       show: shot(['cl_tf_team'], ['num', '1960s', 'The golden age']),
@@ -97,7 +97,7 @@ export function cards() {
       t: 'The golden age',
       p: 'In 1960, Royal Robbins, Joe Fitschen, Chuck Pratt, and Tom Frost completed the second ascent of the Nose in a single weeklong push. Iconic new routes followed, including the Salathé Wall in 1961 and the North America Wall in 1964. Here Frost, Robbins, Pratt, and Yvon Chouinard, from left, stand on the summit after climbing the North America Wall. Frost’s black-and-white photographs remain among the finest records of that era.',
       link: link('naWall'),
-      more: ['See Tom Frost’s photographs', 'climbing.2'],
+      more: ['See Tom Frost’s photographs', 'climbing.3'],
     },
     {
       show: [
@@ -138,7 +138,7 @@ export function cards() {
         [63, 81, 'Stoppers', 'Small metal wedges on wires, designed for thin cracks.', 2.6],
       ],
       link: link('cleanw'),
-      more: ['See how the gear works', 'climbing.4'],
+      more: ['See how the gear works', 'climbing.5'],
     },
     {
       show: ['num', '1973', 'First all-women team on El Capitan'],
@@ -196,7 +196,7 @@ export function cards() {
       t: 'Under two hours',
       p: 'Honnold and Tommy Caldwell sped up the Nose in 1 hour, 58 minutes, and 7 seconds, their third speed record in eight days.',
       link: link('honnoldw'),
-      more: ['See how the times fell', 'climbing.6'],
+      more: ['See how the times fell', 'climbing.7'],
     },
     {
       show: shot(['cl_count'], ['num', 'Look', 'Follow the cracks and find the climbers']),

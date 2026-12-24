@@ -23,7 +23,7 @@ P=np.zeros((H,W),'u1')
 from PIL import Image,ImageDraw
 im=Image.new('L',(W*2,H*2)); dr=ImageDraw.Draw(im)
 for b in q['bnd']:
-    p=np.array(b,'f4').reshape(-1,2); dr.polygon([(x/20,z/20) for x,z in p],fill=1)
+    p=np.array(b,'f4').reshape(-1,2); dr.polygon([(x/20,(81000-y)/20) for x,y in p],fill=1)  # the border counts its meters from the south
 P=np.array(im)[::2,::2]; print('park',P.mean(), P.mean()*62*81*247.105,'acres')
 print({K[n-1]:round(float(((out==n)&(P>0)).sum()/P.sum())*100,1) for n in range(1,13)})
 np.savez('block.npz',D=D,k=out,P=P)

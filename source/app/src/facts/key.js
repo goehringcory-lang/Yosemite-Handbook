@@ -1,4 +1,4 @@
-// Facts, quick numbers, and program tips for "Key species". The format is described in land.js.
+// Facts, quick numbers, and program tips for the species pages of "Plants and animals". The format is described in land.js.
 import { BEAR } from './bear.js';
 export const KEY = {
   bear: BEAR,

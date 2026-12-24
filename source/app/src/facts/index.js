@@ -10,6 +10,7 @@ import { PARK_HISTORY } from './parkhistory.js';
 import { CRAFT } from './craft.js';
 import { VILLAGE } from './village.js';
 import { FIREFALL } from './firefall.js';
+import { LIVES } from '../lives/facts.js';
 import { FIELD } from '../field/index.js';
 import { ECOLOGY } from '../ecology/facts.js';
 import { SEQ_FACTS } from '../sequoia/facts.js';
@@ -31,6 +32,7 @@ export const FACTS = {
   ...CRAFT,
   ...VILLAGE,
   ...FIREFALL,
+  ...LIVES,
   ...ECOLOGY,
   ...SEQ_FACTS,
 };

@@ -1,4 +1,4 @@
-// The pictures of the Giant sequoias section: one story in pictures for each page.
+// The pictures of the pages about giant sequoias: one story in pictures for each page.
 import { album } from '../history/album.js';
 import { rng } from '../kit.js';
 

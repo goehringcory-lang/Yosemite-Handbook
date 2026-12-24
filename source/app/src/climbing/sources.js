@@ -60,6 +60,148 @@ export const CLIMB_SOURCES = {
   ],
 };
 
+// ---------- the sources of the climber cards (climbers.js)
+const PUB = 'https://publications.americanalpineclub.org/articles/',
+  NG = 'https://www.nationalgeographic.com/',
+  ALP = 'https://www.alpinist.com/?p=',
+  GRIP = 'https://gripped.com/',
+  YCM = 'https://hub.catalogit.app/yosemite-climbing-museum/folder/entry/';
+Object.assign(CLIMB_SOURCES, {
+  cb_eichorn: ['American Alpine Journal: Jules Eichorn, a life', PUB + '12200145100'],
+  cb_guide: [
+    'Sierra Club, A Climber’s Guide to the High Sierra (1954), in the Yosemite Online Library',
+    'https://www.yosemite.ca.us/library/climbers_guide/yosemite_valley.html',
+  ],
+  cb_leonard: ['American Alpine Journal: Richard Leonard, a life', AAJ + 'richard-manning-leonard-1908-1993/'],
+  cb_leonardw: ['Wikipedia: Richard Leonard', W + 'Richard_M._Leonard'],
+  cb_farquhar: [
+    'Marjory Farquhar, an interview (University of California, Berkeley)',
+    'https://digicoll.lib.berkeley.edu/record/217329/files/sc_women1_2.pdf',
+  ],
+  cb_salathe: ['American Alpine Journal: John Salathé, a life', PUB + '12199432100'],
+  cb_sentinel: [
+    'American Alpine Club: the Steck-Salathé on Sentinel Rock',
+    'https://americanalpineclub.org/articles/the-steck-salath-on-yosemites-sentinel-rock/',
+  ],
+  cb_steck: ['American Alpine Journal: Allen Steck, a life', AAJ + 'allen-steck-1926-2023/'],
+  cb_robbinsng: [
+    'National Geographic, 2017: Royal Robbins',
+    NG + 'adventure/article/father-of-yosemite-rock-climbing-dies-at-82',
+  ],
+  cb_robbinsa: ['Alpinist: Liz Robbins and the clothing company', ALP + '49428'],
+  cb_lizw: ['Wikipedia: Liz Robbins', W + 'Liz_Robbins'],
+  cb_harding: [
+    'The Seattle Times, 2002: Warren Harding',
+    'https://archive.seattletimes.com/archive/20020310/hardingobit08/warren-j-harding-77-rock-climbing-pioneer',
+  ],
+  cb_merry: ['Alpinist: Wayne Merry, a life', ALP + '47759'],
+  cb_merrysj: ['San José State University: Wayne Merry on the Nose', 'https://blogs.sjsu.edu/wsq/?p=7974'],
+  cb_yms: [
+    'Yosemite Mountaineering School: the first 50 years',
+    'https://www.travelyosemite.com/blog/yosemite-mountaineering-school-50th-anniversary',
+  ],
+  cb_whitmore: ['American Alpine Journal: George Whitmore, a life', AAJ + 'george-whitmore-1931-2021/'],
+  cb_whitmoren: [
+    'NPR, 2021: George Whitmore',
+    'https://www.npr.org/2021/01/05/953636964/legendary-climber-and-conservationist-george-whitmore-dies-at-89',
+  ],
+  cb_gallwas: [
+    'Gripped: Jerry Gallwas and the history of climbing',
+    GRIP + 'profiles/jerry-gallwas-preserving-history-with-the-yosemite-climbing-association/',
+  ],
+  cb_gallwasw: ['Wikipedia: Jerry Gallwas', W + 'Jerry_Gallwas'],
+  cb_pratt: ['R. Robbins, American Alpine Journal: Chuck Pratt, a life', AAJ + 'charles-marshall-pratt-1939-2000/'],
+  cb_chouinard: ['Y. Chouinard, “Modern Yosemite Climbing,” American Alpine Journal, 1963', AAJ + 'modern-yosemite-climbing/'],
+  cb_chouinardw: ['Wikipedia: Yvon Chouinard', W + 'Yvon_Chouinard'],
+  cb_rowell: ['American Alpine Journal: Galen Rowell, a life', AAJ + 'galen-avery-rowell-1940-2002/'],
+  cb_rowellm: ['Yosemite Climbing Museum: National Geographic, June 1974', YCM + 'national-geographic-june-1974'],
+  cb_bridwell: ['American Alpine Journal: Jim Bridwell, a life', AAJ + 'jim-bridwell-1944-2018/'],
+  cb_bridwellw: ['Wikipedia: Jim Bridwell', W + 'Jim_Bridwell'],
+  cb_johnson: ['Adventure Journal: Beverly Johnson', 'https://www.adventure-journal.com/?p=234475'],
+  cb_johnsonw: ['Wikipedia: Beverly Johnson', W + 'Beverly_Johnson_(climber)'],
+  cb_hechtel: ['S. Hechtel, “Walls Without Balls,” American Alpine Journal, 1974', AAJ + 'walls-without-balls/'],
+  cb_hechtelg: ['Gripped: Sibylle Hechtel on El Capitan', GRIP + '?p=38330'],
+  cb_niad: ['J. Long on the Nose in a day', 'https://home.cs.colorado.edu/~jrblack/long_niad.html'],
+  cb_longw: ['Wikipedia: John Long', W + 'John_Long_(climber)'],
+  cb_bachar: ['Gripped: John Bachar', GRIP + '?p=49467'],
+  cb_bacharw: ['Wikipedia: John Bachar', W + 'John_Bachar'],
+  cb_bacharng: [
+    'National Geographic, 2009: John Bachar',
+    NG + 'adventure/article/climbing-icon-john-bachar-52-dies-in-fall-near-mammoth-lakes',
+  ],
+  cb_kauk: ['Yosemite Leadership Program: Ron Kauk and Sacred Rok', 'https://ylp.ucmerced.edu/node/75'],
+  cb_kaukw: ['Wikipedia: Ron Kauk', W + 'Ron_Kauk'],
+  cb_ml: ['Wikipedia: Midnight Lightning', W + 'Midnight_Lightning_(climb)'],
+  cb_jardinew: ['Wikipedia: Ray Jardine', W + 'Ray_Jardine'],
+  cb_friend: ['Yosemite Climbing Museum: Ray Jardine’s Friend', YCM + 'ray-jardines-friend'],
+  cb_friendnps: ['Yosemite Climbing Museum: a cam from the park’s rescue team', YCM + 'jardine-nps-cam'],
+  cb_croftw: ['Wikipedia: Peter Croft', W + 'Peter_Croft_(climber)'],
+  cb_croft: ['Gripped: Peter Croft', GRIP + 'profiles/10-peter-croft-rock-climbing-highlights/'],
+  cb_hill93: ['L. Hill, “El Capitan’s Nose Climbed Free,” American Alpine Journal, 1994', AAJ + 'el-capitans-nose-climbed-free/'],
+  cb_florine: ['NPS, 2015: Hans Florine’s 100th climb of the Nose', 'https://www.nps.gov/yose/learn/news/hansflorine100.htm'],
+  cb_florinew: ['Wikipedia: Hans Florine', W + 'Hans_Florine'],
+  cb_weih: ['Wikipedia: Erik Weihenmayer', W + 'Erik_Weihenmayer'],
+  cb_potter: ['American Alpine Journal: Dean Potter, a life', AAJ + 'dean-potter-1972-2015/'],
+  cb_potterng: [
+    'National Geographic, 2015: Dean Potter',
+    NG + 'travel/article/150518-dean-potter-dead-base-jumping-yosemite-climbing-adventure',
+  ],
+  cb_potterw: ['Wikipedia: Dean Potter', W + 'Dean_Potter'],
+  cb_huber: ['The Huber brothers: free climbs on El Capitan', 'https://m.huberbuam.de/en/alpine-highlights/details/free-el-capitan.html'],
+  cb_huberw: ['Wikipedia: Alexander Huber', W + 'Alexander_Huber'],
+  cb_huberw2: ['Wikipedia: Thomas Huber', W + 'Thomas_Huber'],
+  cb_skinner: ['P. Piana, “The Free Salathé,” American Alpine Journal, 1989', AAJ + 'the-free-salathe/'],
+  cb_dawn: ['American Alpine Journal, 2015: the Dawn Wall', AAJ + 'the-dawn-wall/'],
+  cb_caldwellw: ['Wikipedia: Tommy Caldwell', W + 'Tommy_Caldwell'],
+  cb_rodden: ['Climbing: Meltdown and Beth Rodden', 'https://www.climbing.com/people/meltdown-beth-rodden/'],
+  cb_roddenw: ['Wikipedia: Beth Rodden', W + 'Beth_Rodden'],
+  cb_davis: ['Alpinist, 2005: the Salathé Wall free', 'https://www.alpinist.com/climbing-notes/salathe-wall/'],
+  cb_davisw: ['Wikipedia: Steph Davis', W + 'Steph_Davis'],
+  cb_honnold: [
+    'National Geographic, 2017: an interview with Alex Honnold',
+    NG + 'adventure/article/interview-rope-free-solo-climb-yosemite-el-capitan',
+  ],
+  cb_harrington: [
+    'NPR, 2020: Emily Harrington on Golden Gate',
+    'https://www.npr.org/2020/11/10/933454817/emily-harrington-is-first-woman-to-free-climb-el-capitan-route-in-one-day',
+  ],
+  cb_harringtonw: ['Wikipedia: Emily Harrington', W + 'Emily_Harrington'],
+  cb_wellman: ['Yosemite Climbing Museum: Mark Wellman’s rope clamp', YCM + 'mark-wellman-modified-jumar'],
+  cb_wellmanw: ['Wikipedia: Mark Wellman', W + 'Mark_Wellman'],
+  cb_nmeda: ['National Mobility Equipment Dealers Association: Mark Wellman', 'https://nmeda.org/?p=79034'],
+  cb_corbett: ['American Alpine Journal: Mike Corbett, a life', AAJ + 'mike-corbett-1953-2022/'],
+  cb_corbettn: ['Mike Corbett, “Mr. El Cap” (news report)', 'https://www.yahoo.com/news/mr-el-cap-died-led-150330128.html'],
+  cb_modern: ['Adventure.com: inside the Yosemite Climbing Museum', 'https://adventure.com/the-modern-museum-of-yosemite/'],
+  cb_facelift26: ['Yosemite Climbing Association: Facelift 2026', 'https://www.yosemiteclimbing.org/weekly-newsletter/edition74'],
+  cb_lonnie: ['Alpinist: Lonnie Kauk and Magic Line', ALP + '48052'],
+  cb_lonnieg: ['Gripped: Lonnie Kauk', GRIP + '?p=28176'],
+  cb_griffie: [
+    'Brown Girls Climb: Chelsea Griffie',
+    'https://www.browngirlsclimb.com/2018/03/21/stumble-upon-passion-chelsea-griffie-found-calling-become-rock-climber/',
+  ],
+  cb_griffie2: [
+    'Brown Girls Climb: voices from Yosemite Valley',
+    'https://www.browngirlsclimb.com/2019/08/08/voices-from-the-valley-stories-from-the-greats-unknown/',
+  ],
+});
+
+// ---------- the sources of the styles of climbing (styles_text.js)
+Object.assign(CLIMB_SOURCES, {
+  cb_types: ['NPS: Types of climbing', 'https://www.nps.gov/subjects/climbing/types-of-climbing.htm'],
+  cb_rei: ['REI: Types of rock climbing', 'https://www.rei.com/learn/expert-advice/types-of-rock-climbing.html'],
+  cb_lp: [
+    'Lonely Planet: rock climbing in Yosemite',
+    'https://www.lonelyplanet.com/articles/gearheads-guide-to-rock-climbing-in-yosemite',
+  ],
+  cb_boulderw: ['Wikipedia: Bouldering', W + 'Bouldering'],
+  cb_sportw: ['Wikipedia: Sport climbing', W + 'Sport_climbing'],
+  cb_tradw: ['Wikipedia: Traditional climbing', W + 'Traditional_climbing'],
+  cb_aidw: ['Wikipedia: Aid climbing', W + 'Aid_climbing'],
+  cb_freew: ['Wikipedia: Free climbing', W + 'Free_climbing'],
+  cb_bigw: ['Wikipedia: Big wall climbing', W + 'Big_wall_climbing'],
+  cb_yds: ['Wikipedia: Yosemite Decimal System', W + 'Yosemite_Decimal_System'],
+});
+
 // the sources that the story cards link to and that are already in facts/sources.js
 export const OLD = {
   climbing: ['NPS: A granite playground', 'https://www.nps.gov/yose/blogs/yosemite-a-granite-playground.htm'],

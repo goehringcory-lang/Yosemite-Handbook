@@ -312,7 +312,7 @@ export const CH = [
     s: [
       {
         k: 'winter',
-        t: 'One winter across the park',
+        t: 'Snow and melt across the park',
         b: ['61 inches', 'of water stored in snow at Dana Meadows in early April 2023'],
         p: 'Drag through the year to watch the snow line descend each autumn and retreat up the Sierra each spring, swelling park rivers as it melts. The chart below pairs those records: snowpack water above the line and river flow below. Switch to 2026 to compare a sparse snow year, when half of the year’s river flow had already passed by April 12.',
       },

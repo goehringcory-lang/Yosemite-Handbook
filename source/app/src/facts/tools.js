@@ -135,36 +135,17 @@ export const GROUP = {
         'Connect weather data to personal experience by asking visitors what layers they wore this morning and why.',
       ],
       school: [
-        ['Grade 2', '2-ESS1-1', 'Sort geologic changes into fast and slow events: a rockfall, a flood, a glacier, and a river.'],
+        [
+          'Grade 2',
+          '2-ESS1-1',
+          'Sort geologic changes into fast and slow events: a rockfall, a flood, a glacier, and a river.',
+        ],
         ['Grade 4', '4-ESS2-1', 'Find field evidence showing how water, ice, wind, or plant roots weather solid rock.'],
-        ['Middle school', 'MS-ESS2-2', 'Interpret one viewpoint through changes unfolding over a second, a year, and a million years.'],
-      ],
-      epc: 'III',
-    },
-  },
-  seq: {
-    title: 'Giant sequoias',
-    what: 'Galen Clark, the cone on the ranger uniform, seeds and fire, giant growth, Yosemite’s three groves, and modern wildfire challenges.',
-    top: [
-      'sequoia|The Grizzly Giant is about',
-      'seq_cone|A cone the size of',
-      'seq_fire|Heat from a fire opens sequoia',
-      'seq_groves|The Mariposa Grove has more',
-      'seq_future|Since 2015',
-      'seq_emblem|Sequoia cones have been',
-    ],
-    tips: {
-      where: 'Mariposa Grove features accessible trails among Yosemite’s largest trees; Tuolumne Grove and Merced Grove offer smaller, quieter settings.',
-      care: 'Leave all cones and seeds on the forest floor so seedlings can take root, and keep feet off shallow giant sequoia roots. Distinguish clearly between beneficial low-intensity fire and high-severity wildfire.',
-      ask: 'What does a giant sequoia need that fire provides?',
-      tricks: [
-        'Begin with the sequoia cone emblem on a ranger hat band or belt, or pass an interpretive cone around. Ask how many seeds fit inside and what it takes for one seed to grow into the giant behind you.',
-        'Build a grove walk in four linked steps: the tree, the cone, fire, and change. Each stop naturally sets up the next.',
-      ],
-      school: [
-        ['Grade 2', '2-LS4-1', 'Compare a giant sequoia cone with a pine cone. How does each tree disperse its seeds?'],
-        ['Grade 4', '4-LS1-1', 'Explain how thick, fire-resistant bark and heat-opened cones help giant sequoias thrive with fire.'],
-        ['Middle school', 'MS-LS1-5', 'What enables one tiny seed to grow into Earth’s most massive tree? Separate genetic traits from environmental conditions.'],
+        [
+          'Middle school',
+          'MS-ESS2-2',
+          'Interpret one viewpoint through changes unfolding over a second, a year, and a million years.',
+        ],
       ],
       epc: 'III',
     },
@@ -187,62 +168,94 @@ export const GROUP = {
         'Anchor your sky tour on a familiar pattern such as the Big Dipper, then star-hop from bright landmarks to fainter objects.',
         'Check the Moon’s phase and rise time before promising visitors a clear view of the Milky Way.',
       ],
-      school: [['Grade 5', '5-ESS1-2', 'Demonstrate why certain constellations appear in the evening sky only during specific seasons.']],
+      school: [
+        [
+          'Grade 5',
+          '5-ESS1-2',
+          'Demonstrate why certain constellations appear in the evening sky only during specific seasons.',
+        ],
+      ],
     },
   },
-  life: {
-    what: 'Yosemite’s ecosystems: what lives here, where species thrive, how fire shapes habitats, and how organisms depend on one another.',
+  key: {
+    what: 'All 364 species cards, arranged on the tree of life. Start at a kingdom, and go down through class, order, and family to a single species.',
     top: [
+      'bear|Most black bears here',
       'forest|The largest known pine',
-      'plants|The black stripes on the cliffs',
       'birds|A century ago the raven',
+      'sequoia|The Grizzly Giant is about',
+      'plants|The black stripes on the cliffs',
       'mammals|A ranger saw a wolverine',
+      'falcon|The peregrine falcon is',
       'small|Only one of Yosemite’s 13 snakes',
+      'pika|Pikas harvest and cure',
+      'seq_fire|Heat from a fire opens sequoia',
       'water|Trout now live in 245',
+      'dipper|American dippers walk directly',
+      'bats|The largest bat',
+      'seq_cone|A cone can stay green',
+      'seq_cone|A cone the size of',
+      'seq_groves|The Mariposa Grove has more',
+      'seq_future|Since 2015',
+      'seq_emblem|Sequoia cones have been',
     ],
     tips: {
-      where: 'A meadow edge brings grasses, trees, insects, birds, and often mule deer together in a single view.',
-      care: 'Protect wildlife by never feeding, chasing, or calling animals closer for a group. Stay on designated trails and boardwalks beside wet meadows to protect fragile soils.',
+      where:
+        'A meadow edge brings grasses, trees, insects, birds, and often mule deer together in a single view. The Mariposa Grove has accessible trails among the largest sequoias; the Tuolumne and Merced Groves are smaller and quieter.',
+      care: 'Never feed, chase, or call animals closer for a group, and never reveal the location of a nest, den, or rare species, even when visitors ask politely. Stay on trails and boardwalks to protect meadow soils and shallow sequoia roots, and leave cones on the ground. Distinguish clearly between beneficial low-intensity fire and high-severity wildfire.',
+      ask: 'What does a giant sequoia need that fire provides?',
       tricks: [
+        'Walk down the tree of life together. Ask what a chipmunk shares with a bear (hair and milk), with a frog (a backbone), and with a pine (cells with a nucleus).',
         'Interpret what appears in front of your group, not just your prepared outline. Search this handbook the evening before for species likely along your route.',
         'Give visitors an active focus. Counting one type of plant or bird for two minutes sharpens observation.',
         'Invite one full minute of silence. It feels long at first, and birdsong quickly returns.',
+        'Center an entire program on one animal or tree, then weave weather, fire, and human choices into its story.',
+        'Begin with the animal’s daily needs. Every visitor understands the universal search for food, water, and shelter.',
+        'Make size tangible. A length of string, a human hand, or two visitors standing side by side communicates scale better than a raw number.',
+        'Begin with the sequoia cone emblem on a ranger hat band or belt, or pass an interpretive cone around. Ask how many seeds fit inside and what it takes for one seed to grow into the giant behind you.',
+        'Build a grove walk in four linked steps: the tree, the cone, fire, and change. Each stop naturally sets up the next.',
       ],
       school: [
-        ['Grade 2', '2-LS4-1', 'Compare the plants and animals living in an open meadow with those in the bordering forest.'],
+        [
+          'Grade 2',
+          '2-LS4-1',
+          'Compare the plants and animals living in an open meadow with those in the bordering forest.',
+        ],
+        ['Grade 1', '1-LS1-1', 'Choose one animal’s specialized body part. What human tool could mimic how it works?'],
+        ['Grade 2', '2-LS4-1', 'Compare a giant sequoia cone with a pine cone. How does each tree disperse its seeds?'],
         ['Grade 3', '3-LS4-3', 'Why can one species survive in a high mountain habitat while another cannot?'],
-        ['Grade 5', '5-LS2-1', 'Diagram how matter cycles from a plant to an animal, into the soil, and back to new growth.'],
+        [
+          'Grade 4',
+          '4-LS1-1',
+          'Explain how two physical structures help a Yosemite plant or animal survive in its habitat.',
+        ],
+        [
+          'Grade 4',
+          '4-LS1-1',
+          'Explain how thick, fire-resistant bark and heat-opened cones help giant sequoias thrive with fire.',
+        ],
+        [
+          'Grade 5',
+          '5-LS2-1',
+          'Diagram how matter cycles from a plant to an animal, into the soil, and back to new growth.',
+        ],
+        [
+          'Middle school',
+          'MS-LS1-5',
+          'What enables one tiny seed to grow into Earth’s most massive tree? Separate genetic traits from environmental conditions.',
+        ],
+        [
+          'Middle school',
+          'MS-LS2-4',
+          'Select a species that declined or recovered in Yosemite. What evidence explains the change?',
+        ],
       ],
       epc: 'I',
     },
   },
-  key: {
-    what: 'Yosemite’s plants and animals, group by group, from American black bears to wolf lichen, including 14 in-depth species profiles.',
-    top: [
-      'bear|Most black bears here',
-      'seq_cone|A cone can stay green',
-      'falcon|The peregrine falcon is',
-      'pika|Pikas harvest and cure',
-      'dipper|American dippers walk directly',
-      'bats|The largest bat',
-    ],
-    tips: {
-      care: 'Protect sensitive wildlife by never revealing the location of a nest, den, or rare species, even when visitors ask politely.',
-      tricks: [
-        'Center an entire program on one animal or tree, then weave weather, fire, and human choices into its story.',
-        'Begin with the animal’s daily needs. Every visitor understands the universal search for food, water, and shelter.',
-        'Make size tangible. A length of string, a human hand, or two visitors standing side by side communicates scale better than a raw number.',
-      ],
-      school: [
-        ['Grade 1', '1-LS1-1', 'Choose one animal’s specialized body part. What human tool could mimic how it works?'],
-        ['Grade 4', '4-LS1-1', 'Explain how two physical structures help a Yosemite plant or animal survive in its habitat.'],
-        ['Middle school', 'MS-LS2-4', 'Select a species that declined or recovered in Yosemite. What evidence explains the change?'],
-      ],
-      epc: 'II',
-    },
-  },
+  // its tips are those of the timeline, which opens this section: see history.js
   human: {
-    what: 'Yosemite’s human story: the Native American peoples who have lived here for millennia, forced removal, landmark conservation laws, and the workers, artists, climbers, and rangers who shaped the park and its ideas.',
+    what: 'Yosemite’s human story on one line that you drag, from the first peoples to today. Every other page of this section stands below it.',
     top: [
       'first|Seven Tribes are tied',
       'battalion|A girl who was driven out',
@@ -261,29 +274,6 @@ export const GROUP = {
       'names|Tenaya Lake already',
       'minds|For nearly a century,',
       'people|Between 1855 and 1864,',
-    ],
-    tips: {
-      where:
-        'A meadow overlooking Yosemite Valley brings the 1851 Mariposa Battalion, the 1864 Yosemite Grant, and the floods of the Merced River into one frame.',
-      care: 'Yosemite’s seven traditionally associated Tribes are living communities today, so speak of them in the present tense. Leave sacred stories to Tribal members. Choose historic photographs and accounts thoughtfully, as some reflect past bias.',
-      tricks: [
-        'Always attribute quotations. A speaker’s name and year bring historic voices to life.',
-        'Anchor dates in familiar history. Remind visitors that President Lincoln signed the 1864 Yosemite Grant during the Civil War.',
-        'Ask who is missing from a historic photograph or plaque, then share their contributions.',
-        'Hold a historic photograph up beside the exact modern view and invite visitors to spot what changed.',
-        'Ask how visitors traveled to Yosemite today, then compare their journey with the multi-day trip in 1870.',
-      ],
-      school: [
-        ['Grade 3', 'History 3.3', 'Arrange five milestones in Yosemite’s history in chronological order.'],
-        ['Grade 4', 'History 4.4', 'Research how a group of historic roadbuilders constructed Yosemite’s early travel corridors.'],
-        ['High school', 'History 11.2', 'Compare one historic photograph with one primary written account. Where do their perspectives differ?'],
-      ],
-      epc: 'V',
-    },
-  },
-  time: {
-    what: 'Explore Yosemite across deep time and recent decades through an interactive timeline, satellite imagery, historic maps, and lidar terrain scans.',
-    top: [
       'sat|Green comes back long',
       'sat|The satellites see light',
       'oldmap|Yosemite Valley was not',
@@ -291,20 +281,6 @@ export const GROUP = {
       'lidar|About 3,600 years ago',
       'line|El Capitan’s granite turned solid',
     ],
-    tips: {
-      where: 'Any overlook showing a burned slope, an open meadow, or a glacial moraine.',
-      care: 'Historic maps and photographs reflect their makers’ priorities. Ask visitors what the creator chose to leave out.',
-      tricks: [
-        'Focus on one clear change in a single place. Two contrasting images tell a stronger story than ten.',
-        'Give visitors a moment to discover the change themselves before naming it.',
-        'Ask what future visitors might notice about our era a century from now.',
-      ],
-      school: [
-        ['Grade 4', '4-ESS2-2', 'Compare a topographic map and a photograph of the same Yosemite landmark. What does each reveal?'],
-        ['Middle school', 'MS-ESS2-2', 'Match landscape changes to their timescales: a week, a century, or a million years.'],
-      ],
-      epc: 'III',
-    },
   },
   look: {
     what: 'Quick-reference tools: key measurements, every sourced fact on one searchable page, visitor questions, common myths, and seasonal wildlife observations.',
@@ -348,7 +324,11 @@ export const TOOL = {
         'Anchor measurements to something in view, such as a nearby tree, a shuttle bus, or the length of your group.',
       ],
       school: [
-        ['Grade 4', '4-ESS2-2', 'Chart the heights of five Yosemite waterfalls or peaks and look for geographic patterns on a map.'],
+        [
+          'Grade 4',
+          '4-ESS2-2',
+          'Chart the heights of five Yosemite waterfalls or peaks and look for geographic patterns on a map.',
+        ],
         ['Grade 3', '3-ESS2-1', 'Chart and compare monthly weather in Yosemite Valley and Tuolumne Meadows.'],
         ['Grade 3', '3-ESS2-2', 'Compare typical winter conditions in Yosemite with winter weather where you live.'],
       ],
@@ -404,8 +384,16 @@ export const TOOL = {
         'Pick two unexpected species from the list to challenge your group to spot along the trail.',
       ],
       school: [
-        ['Kindergarten', 'K-LS1-1', 'Choose one animal and one plant observed this month. What does each need to survive?'],
-        ['Grade 2', '2-LS4-1', 'Compare species observed in Yosemite Valley and Tuolumne Meadows during the same month.'],
+        [
+          'Kindergarten',
+          'K-LS1-1',
+          'Choose one animal and one plant observed this month. What does each need to survive?',
+        ],
+        [
+          'Grade 2',
+          '2-LS4-1',
+          'Compare species observed in Yosemite Valley and Tuolumne Meadows during the same month.',
+        ],
       ],
     },
   },
@@ -416,7 +404,13 @@ export const TOOL = {
         'Open a walk with an entry from today’s date: “On this day in 1934, right here…” It takes ten seconds and grounds the group in place.',
         'Read a historic ranger note aloud, then invite visitors to compose a one-sentence field observation of their own.',
       ],
-      school: [['Grade 3', '3-ESS2-1', 'Compare today’s weather with what a Yosemite ranger recorded on this same date in the past.']],
+      school: [
+        [
+          'Grade 3',
+          '3-ESS2-1',
+          'Compare today’s weather with what a Yosemite ranger recorded on this same date in the past.',
+        ],
+      ],
     },
   },
   place: {
@@ -427,7 +421,13 @@ export const TOOL = {
         'Check every stop along your walk and note what shifts between them. Those transitions often reveal your core story.',
         'Inspect the parking area where visitors step out of their vehicles. Few people realize what geologic and cultural layers lie right beneath their feet.',
       ],
-      school: [['Grade 4', '4-ESS2-2', 'Compare one low-elevation site and one high-elevation site. What differs between them, and why?']],
+      school: [
+        [
+          'Grade 4',
+          '4-ESS2-2',
+          'Compare one low-elevation site and one high-elevation site. What differs between them, and why?',
+        ],
+      ],
     },
   },
   papers: {

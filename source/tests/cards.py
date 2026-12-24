@@ -1,4 +1,4 @@
-"""The species cards: every group, every card, the tags and the search.
+"""The species cards: the tree of life, every group, every card, the tags and the search.
 
 cards.py [SIZE] [THEME]
 """
@@ -37,6 +37,36 @@ OPEN = """async () => {
   return [n, wrong];
 }"""
 
+# goes down every branch of the tree of life with the buttons beside it. What the branch says must be what the cards show
+TREE = """async () => {
+  const wrong = [], species = new Set(), one = q => document.querySelector(q);
+  let branches = 0;
+  const down = () => [...document.querySelectorAll('.tol-down button')];
+  const visit = async path => {
+    branches++;
+    const says = one('.tol-now small')?.textContent.match(/(\\d+) card/)?.[1],
+      shows = parseInt(one('.sp-bar p').textContent);
+    if (path && +says !== shows) wrong.push(`${path}: says ${says}, shows ${shows}`);
+    if (path && !/^#key\\../.test(location.hash)) wrong.push(`${path}: address ${location.hash}`);
+    const names = down().map(b => b.querySelector('.tol-n').textContent), here = location.hash;
+    if (!names.length || names.some(n => !n.trim())) wrong.push(`${path}: a branch without a name`);
+    for (let i = 0; i < names.length; i++) {
+      const b = down()[i], tip = !b.querySelector('small');
+      b.click();
+      await nap(0);
+      if (tip) {
+        if (!one('.tol-now .btn.main')) wrong.push(`${path} ${names[i]}: no card`);
+        species.add(names[i]);
+      } else await visit(`${path} / ${names[i]}`);
+      location.hash = here || '#key';
+      __yg.go(here.slice(1) || 'key');
+      await nap(0);
+    }
+  };
+  await visit('');
+  return [branches, species.size, wrong];
+}"""
+
 
 async def main():
     size = sys.argv[1] if len(sys.argv) > 1 else "1366x768"
@@ -56,18 +86,20 @@ async def main():
                 [label, value],
             )
 
-        # the page as it opens: the pictures of the groups say how many cards there are, and all of them are below
+        # the page as it opens: all the cards are there, group by group
         await go(page, "key")
-        tiles = await page.evaluate(
-            "[...document.querySelectorAll('.sp-kinds .tile')].map(t => [t.querySelector('strong').textContent, parseInt(t.querySelector('.tx > span').textContent)])"
-        )
         every = await page.evaluate("parseInt(document.querySelector('.sp-bar p').textContent)")
         shown = await page.evaluate(SHOWN)
-        if sum(n for _, n in tiles[:-1]) != every:
-            trouble.append(f"the groups have {sum(n for _, n in tiles[:-1])} cards, and the page says {every}")
-        for (name, n), g in zip(tiles, shown, strict=False):
-            if g["name"] != name or g["says"] != n or (g["shows"] != n if not phone else g["more"] != n and g["shows"] != n):
-                trouble.append(f"{name}: {n} on its picture, below it {g}")
+        tiles = [(g["name"], g["says"]) for g in shown]
+        if sum(n for _, n in tiles) != every:
+            trouble.append(f"the groups have {sum(n for _, n in tiles)} cards, and the page says {every}")
+        for g in shown:
+            if g["shows"] != g["says"] and not (phone and g["more"] == g["says"]):
+                trouble.append(f"{g}: does not show what it says")
+
+        # down every branch of the tree and up again
+        branches, species, wrong = await page.evaluate(TREE)
+        trouble += [f"tree: {w}" for w in wrong]
 
         # each group by its address, and every card in it
         opened = 0
@@ -119,6 +151,7 @@ async def main():
             if not await page.evaluate("a => document.getElementById(a)?.classList.contains('open')", address):
                 trouble.append(f"{address} does not open its card")
         trouble += errors
+    print(f"tree of life: {branches} branches, {species} species")
     print(f"{every} cards in {len(groups)} groups, {opened} times a card was opened")
     print("troubles:", len(trouble))
     for t in trouble[:40]:

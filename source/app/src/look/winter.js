@@ -40,7 +40,7 @@ export function winter({ day = 34, play = false } = {}) {
     fullest = Math.max(...years.flatMap(y => river.cur[y].filter(v => v != null)));
 
   A.map();
-  A.tall(play ? 590 : 500); // the front page has its name and the search above the map
+  A.tall(500);
   TR.set({
     labels: [
       ['Yosemite Valley', 28.5, 51.7],

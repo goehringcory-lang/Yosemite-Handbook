@@ -1,13 +1,14 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 62 MB that needs no internet. Last updated December 24, 2026.
+Result: `../The_Yosemite_Handbook.html`, one file of about 85 MB that needs no internet. Last updated December 24, 2026.
 Until December 22 it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 88 pages in 9 groups of tabs. 2,308 facts, each with a link to its source, 812 of them on 364 species cards.
+What it holds: 91 pages in 6 sections. 2,471 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
+cards of climbers.
 122 visitor questions, 58 lines that need care and 20 that only sound wrong, 33 "what has changed" lines, a timeline of
-86 dates, a drag-across timeline of 257 dates, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
+257 dates to drag across, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
 ## What the handbook is meant to be
 
@@ -81,7 +82,7 @@ The moving pictures have their own folders:
 | `app/src/night/` | The night sky for any hour and date, with the real skyline of four places |
 | `app/src/village/` | The Old Village: a map with a year slider, the 1920 map, Main Street, and the hours of sun |
 | `app/src/firefall/` | The photograph of the Firefall, visits by year, and the light on Horsetail Fall |
-| `app/src/look/` | The large opening pictures: a winter over the park, every night since 1907, a century of the river, the living park, and the two pictures rendered in Blender (the Valley under ice, the park as a block of rock) |
+| `app/src/look/` | The large opening pictures: the whole park in 3D on the front page (`parkmap.js`, rendered in Blender by `scripts/render/park/`, data `d_parkmap`), a winter over the park, every night since 1907, a century of the river, the living mountain, and the two pictures rendered in Blender (the Valley under ice, the park as a block of rock) |
 | `app/src/gov/` | The pictures made from government data: a lightning storm, the smoke of the Washburn Fire, the Dome Fire, earthquakes below the park, the Merced in tree rings, the heat of the ground, two centuries of temperature, the city lights. Their data are `d_domefire`, `d_heat`, `d_nightlights`, `d_quakes`, `d_rings`, `d_smoke`, `d_storms`, `d_valley`, `d_warm`, made by `scripts/gov/` |
 | `app/src/gov/`, second set | Ten real forests and El Capitan made of laser points, the homes of the campers, recorded sounds drawn as mountains, how loud the park is, the journeys of 83 deer, and the snow of two winters. Their data are `d_campers`, `d_deer`, `d_quiet`, `d_sounds`, `d_stands`, `d_wall`, `d_winters`, made by `scripts/gov/`. Each script there starts with what it reads and where that comes from |
 | `app/src/observer/` | The pictures made from the park's own maps: the Valley in flood and between cliffs and river (rendered in Blender), the hour of rockfalls, springs, all lakes at one scale, the forest of the 1930s and of 1997, falcon regions, wilderness rules. A map in these pictures always shows the whole park (`whole()` in `gov/ground.js`). Their data are `d_lakeall`, `d_rockclock`, `d_rules`, `d_springs`, `d_squeeze`, `d_veg37`, `d_vflood`, made by `scripts/observer/` from copies of the park's map layers. The script that made the copies is not in this folder |
@@ -127,22 +128,27 @@ The other files came with version 2, which is not in this repository.
 | Part | Files |
 |---|---|
 | Species cards | `app/src/field/`, one file for each subject page that shows them. `cards.js` draws them |
-| Key species page: all the cards in eleven groups | `app/src/field/all.js`. The list `KINDS` says which cards belong to a group, and which photo stands for it |
+| Tree of life, the opening of Plants and animals | `app/src/life/tree.js`, `tree.json`. After a card is added or renamed: put it into `scripts/life/cards_in_tree.py` and run `scripts/life/build_tree.py` |
+| All the cards in eleven groups, below the tree | `app/src/field/all.js`. The list `KINDS` says which cards belong to a group |
+| The sections, their tiles in parts, and the tabs that unfold | `SECTIONS` in `app/src/guide.js`. Addresses of sections that were joined to another one still work: `JOINED` |
+| Cards of people | `app/src/lives/`, `data/d_lives.json` |
 | Photos on the cards | `data/d_field.json`, made by `scripts/field/field_photos.py` from `scripts/field/picks.json` |
 | Long introductions | `app/src/facts/intros_long.js`, shown through `facts/intros.js` and `facts/overviews.js` |
 | Bear page | `app/src/facts/bear.js` |
-| Giant sequoias tab | `app/src/sequoia/` |
+| Giant sequoia pages | `app/src/sequoia/` |
 | Ecology page | `app/src/ecology/` |
 | Fire page | `app/src/fire/`, `app/src/facts/fire.js`, `data/d_fire2.json` |
 | Mammal map | `app/src/mammals/`, `app/src/picker.js`, `data/d_mamm.json` |
 | Grinnell's slice (Mammals) and the bear food map (Bear) | `app/src/mammals/slice.js`, `app/src/bear/habitat.js`, `data/d_bearfood.json`, `scripts/grinnell_bear/` |
 | Climbing page | `app/src/climbing/`, `data/d_climb.json`, made by `scripts/climbing/make_data.py` from `scripts/climbing/photos/` |
+| “Styles of climbing” on that page | `app/src/climbing/styles.js` draws the picture, `styles_text.js` holds every word and every place on it, `data/d_styles.json` is rendered in Blender by `scripts/climbing/styles/` |
 | Pictures rendered in Blender | `app/src/look/render.js`, `data/d_render.json`, made by `scripts/render/all.sh` |
 | Trees page | `app/src/trees/`, `app/src/facts/trees.js`, `data/d_trees.json`, made by `scripts/trees/` in four steps |
 | Fish and frogs map | `app/src/fishfrog.js`, `data/d_fishfrog.json`, made by `scripts/fishfrog/make_data.py` |
 | Astronomy pages beside Night sky | `app/src/astro/`, and the block between two marker comments in `app/page.css` |
-| Drag-across timeline on Time machine | `app/src/history/dragline.js`, `dragline_dates.js` |
+| Timeline at the head of Cultural history | `app/src/history/dragline.js`, `dragline_dates.js` |
 | Films to watch on the pages, and the Films page | `app/src/films/`: `list.js` says which film stands on which page |
+| Photo archive, and the album of archive photographs at the end of ten pages of Cultural history | `app/src/archive/`, `data/d_nps.json`, `data/d_npsthumb.json`, made by `scripts/archive/make_data.py` from the captions beside it. The titles in the archive can hold slurs: never show them |
 | Trivia quiz | `app/src/trivia*.js`. After a fact is rewritten, run `node scripts/trivia_snapshots.mjs` |
 
 ## Rules built into the data. Please keep them.
@@ -187,9 +193,46 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `words.py 0 4 390x780 dark` | Uses every slider, list and button, and looks each time for words that lie on other words, are cut off, or stand below the edge, also those drawn on a canvas. Long sentences do this first on a phone |
 | `leftovers.py 0 4 1366x768 light` | Uses the controls and compares each drawing with a clean one: old words or marks that were never wiped show up |
 | `tools.py` | Quizzes, lists, search, program builder, saved facts, keyboard |
+| `styles.py 390x780 dark` | “Styles of climbing”: each view, each slip, and the whole hunt “Which is it?” |
 | `prints.py` | Everything that prints, and how many pages it takes |
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
+
+Newest version, December 24, 2026: the styles of climbing (`app/src/climbing/styles.js`, `styles_text.js`, `data/d_styles.json`,
+`scripts/climbing/styles/`), a picture with four climbers rendered in Blender and a section of descriptions. 280 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `styles.py`, `climbers.py`, `content.py`, `tools.py`,
+  `no_3d.py`, and `late.py` on the Climbing page: no troubles. The Climbing page in WebKit and Firefox with its controls: no troubles.
+
+The version before it: 354 photographs from the park archives (`app/src/archive/`, `data/d_nps.json`,
+`data/d_npsthumb.json`), with a page of their own and an album at the end of ten pages of Cultural history. Ten classroom tasks and three
+tips that were lost when the sections were joined are back. 279 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `archive.py` (every photograph, in the albums and in the
+  large view) at three sizes, `late.py` on seven of these pages, `content.py`, `tools.py`, `no_3d.py`: no troubles.
+- The archive page and the ten pages with an album in WebKit (laptop and phone) and Firefox, with every control used: no troubles.
+- The titles in the archive can hold slurs. They are not in this folder and must not be shown.
+
+The version before it: the People page (`app/src/lives/`, `data/d_lives.json`), 58 cards of people with 39 public domain
+portraits, and 13 portraits on the climber cards. 268 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `people.py` at three sizes, `climbers.py`, `content.py`,
+  `tools.py`, `no_3d.py`: no troubles. `late.py` on this page and its neighbors, and every control of the page in WebKit and Firefox: no
+  troubles. The earlier version of the same day was tested in full, see below.
+
+The version before it: Living park, Key species and Sequoias became one section, Plants and animals, which opens on the
+tree of life. Cultural history opens on the timeline and took over the pages of Time machine. The Climbing page has 40 cards of climbers.
+The front page shows the park as a 3D map rendered in Blender (`scripts/render/park/`), and its old picture of snow and melt opens the Snow
+page. The border of the block on the Rock page was corrected. 266 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 and 1366 x 650 and 768 x 1024 (light), 1024 x 768 and 390 x 780 (dark), no errors. `monkey.py`: 9,214
+  presses, no errors. `cards.py` (every branch of the tree and all 364 cards, laptop and phone), `climbers.py`, `tools.py`, `content.py`,
+  `no_3d.py`: no troubles. `words.py` at three sizes: what it still reports was there before.
+- `late.py`: `slow`, `broken` and `press` on 56 pages and pictures. It found one error, in the hunt on the 1890s map in a browser without 3D
+  graphics. That was repaired after the runs above, and the test was run again on that page and on the tree of life.
+- WebKit (at 390 x 780) and Firefox: all of them, no errors. WebKit also took 202 presses on the front page, the tree, the timeline and
+  Climbing. Firefox had no 3D graphics on the test machine. Safari itself has not been tried.
+- `prints.py`: the printed facts of the Fire page take 7 pages, over the limit of 4. That is left as it is.
 
 Later on December 24, 2026: the film windows (`app/src/films/`) and the maps of iNaturalist sightings on the species cards
 (`app/src/field/sightings.js`, `data/d_inat.json`, `scripts/inat/`) were added: 268 pages and pictures.

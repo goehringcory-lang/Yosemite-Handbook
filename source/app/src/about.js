@@ -16,7 +16,7 @@ const DATA = [
       'Elevation: AWS Terrain Tiles, built from the USGS 3D Elevation Program (3DEP) and other sources. The 3D park model is exaggerated vertically by about one-third so slopes read clearly.',
       'Laser scan of Yosemite Valley: USGS 3D Elevation Program lidar survey, flown in October 2019. Displayed at about 16 feet per grid square, covering Yosemite Valley only.',
       'Tree canopy heights: Meta and World Resources Institute canopy height map, derived from satellite imagery and verified against lidar scans.',
-      '3D renderings on the Ice and Rock pages: Created for this handbook in Blender from the datasets above. Ground colors beneath the ice come from a Copernicus Sentinel-2 image from July 6, 2025.',
+      '3D renderings on the front page and the Ice and Rock pages: Created for this handbook in Blender from the datasets above. Ground colors on the front page and beneath the ice come from a Copernicus Sentinel-2 image from July 6, 2025.',
     ],
   ],
   [
@@ -90,6 +90,7 @@ const DATA = [
       'Plant ranges: Museum specimens and iNaturalist observations shared through GBIF. Many records carry noncommercial licenses.',
       'Out this month, Train your eye, and wildlife photographs: 79,880 openly licensed iNaturalist observations from Yosemite.',
       'One-line species notes for 260 species reflect general field-guide knowledge, not measurements taken in Yosemite.',
+      'Tree of life: names and relationships follow the taxonomy of iNaturalist as of November 27, 2026. Scientists still revise parts of it. A few ranks between the main seven are left out.',
       'Sightings maps on the species cards: research-grade observations from the iNaturalist Open Dataset, November 2026, counted in squares of 200 m, or of 1 km for animals that people collect. Many photographs behind them are licensed for noncommercial use. Locations that iNaturalist blurs are left out. No sighting of a protected or rare species is shown or stored.',
       'Mammal map: Museum specimens and photographic sightings shared through GBIF, tallied in 1 km grid squares. Many carry noncommercial licenses. Elevation ranges draw on those records, Grinnell and Storer, later resurveys, park studies, and the California Department of Fish and Wildlife.',
       'Fish and frog map: Waterways from the USGS National Hydrography Dataset. Common species and trout come from GBIF records tallied in 1 km grid squares, many with noncommercial licenses. No locations of protected frogs, toads, or turtles are displayed or stored.',
@@ -104,6 +105,8 @@ const DATA = [
     [
       'Climbing times: Records maintained by the climbing community.',
       'Climbing photographs: Tom Frost and other photographers via Wikimedia Commons and Flickr under Creative Commons licenses, and public-domain images from the National Park Service. Images were resized for this handbook. The Climbing page lists the photographer, license, and source for each image.',
+      'Styles of climbing: 3D renderings created for this handbook in Blender. The climbers are made-up figures shaped from the MakeHuman body (CC0). The Valley behind them is built from the 2019 USGS lidar scan, Sentinel-2 imagery (contains modified Copernicus Sentinel data), and the canopy height map.',
+      'Photo archive: NPGallery, the digital archive of the National Park Service, and nps.gov, public domain. Images were cropped, turned upright, and resized for this handbook. Each one names its photographer, where known, and links to its original.',
       '1890s maps: USGS Historical Topographic Map Collection.',
       'Paintings, photographs, and stereo cards: Smithsonian Institution museums, released into the public domain.',
       'Firefall photograph: “Firefall - The real one!” by Cliff Stone, 1962, via Flickr under a Creative Commons license that prohibits derivatives (CC BY-ND 2.0). Shown unaltered as published.',

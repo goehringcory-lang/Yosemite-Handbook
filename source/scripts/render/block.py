@@ -53,7 +53,7 @@ wd=bpy.data.worlds.new('w'); sc.world=wd; wd.use_nodes=True; b=wd.node_tree.node
 def sun(az,el,e,c,a): l=bpy.data.lights.new('s','SUN'); l.energy=e; l.angle=a; l.color=c; o=bpy.data.objects.new('s',l); sc.collection.objects.link(o); az,el=map(math.radians,(az,el)); o.rotation_euler=Vector((math.sin(az)*math.cos(el),math.cos(az)*math.cos(el),math.sin(el))).to_track_quat('Z','Y').to_euler()
 sun(322,34,4.3,(1,.93,.82),.02); sun(190,22,.7,(.7,.82,1),.2)
 cam=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',cam); sc.collection.objects.link(co); sc.camera=co; cam.lens=70; cam.clip_end=1000
-az,el,dist=math.radians(243),math.radians(38),186; aim=Vector((-1.2,-1.8,-1.2)); co.location=aim+Vector((math.sin(az)*math.cos(el),math.cos(az)*math.cos(el),math.sin(el)))*dist; co.rotation_euler=(aim-co.location).to_track_quat('-Z','Y').to_euler()
+az,el,dist=math.radians(243),math.radians(38),166; aim=Vector((0,0,-1.2)); co.location=aim+Vector((math.sin(az)*math.cos(el),math.cos(az)*math.cos(el),math.sin(el)))*dist; co.rotation_euler=(aim-co.location).to_track_quat('-Z','Y').to_euler()
 R=sc.render; R.engine='CYCLES'; R.resolution_x=W; R.resolution_y=round(W*9/16); R.film_transparent=True; R.filepath=out; R.image_settings.file_format='PNG'; R.image_settings.color_mode='RGBA'
 C=sc.cycles; C.samples=SPP; C.use_denoising=True; C.max_bounces=4; C.device='CPU'; C.use_adaptive_sampling=True; C.adaptive_threshold=.02
 sc.view_settings.view_transform='Standard'; sc.view_settings.look='None'; sc.view_settings.exposure=-.35
