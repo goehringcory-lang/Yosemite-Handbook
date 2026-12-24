@@ -58,6 +58,16 @@ const DATA = [
     ],
   ],
   [
+    'The park’s own maps',
+    [
+      'Yosemite National Park GIS, public map data copied on December 23, 2026: floodplains, buildings, roads, springs, camping and campfire rules, waterbodies from the 2019 laser scan. The park says that the data come as they are, without a guarantee.',
+      'Rockfalls and the hazard line: National Park Service, Yosemite National Park; U.S. Geological Survey.',
+      'Vegetation maps of 1937 and 1997: National Park Service, Yosemite National Park, Vegetation and Restoration Branch, Resources Management and Science Division. The map of 1937 goes back to the survey of A. E. Wieslander, U.S. Forest Service.',
+      'The Valley from above Eagle Peak: rendered in Blender for this handbook from the park’s laser scan and map data and from Sentinel-2 pictures (contains modified Copernicus Sentinel data).',
+      'Left out on purpose: nests and views from nests of falcons and eagles, the springs found in 2022, and everything that the park keeps off its public maps.',
+    ],
+  ],
+  [
     'Fire and trees',
     [
       'Fire: National Park Service fire history for Yosemite and CAL FIRE maps.',

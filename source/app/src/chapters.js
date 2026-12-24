@@ -149,6 +149,12 @@ export const CH = [
         p: 'Each dot is a recorded event, sized by how much rock came down. Play the years. The sudden rush after 2000 is mostly people paying closer attention, not the cliffs speeding up. That is worth telling visitors: a rising count can be a rising number of watchers.',
       },
       {
+        k: 'rfclock',
+        t: 'A year of falling rock, hour by hour',
+        b: ['1,176', 'rockfalls with a known hour'],
+        p: 'Midnight is at both ends and noon is in the middle. January is at the top. The colors behind the dots are the sky at that moment, so you can see which falls came in the dark. Choose heat, and the dots gather on summer afternoons, when the sun has warmed the cliffs for hours. Then open a ring and read what somebody saw.',
+      },
+      {
         k: 'rfmonth',
         t: 'Big ones favor storms',
         b: ['56%', 'of large rockfalls come in December through April'],
@@ -159,6 +165,12 @@ export const CH = [
         t: 'The cliff that breathes',
         b: ['Nearly ½ inch', 'how far one granite sheet swung open in a day'],
         p: 'Scientists wired a 20-ton flake of granite and watched it for years. Every hot afternoon it bowed away from the cliff, and every night it closed. Over seasons, the crack grew. That helps explain falls that seem to have no trigger. The chart shows what the record lists as the cause.',
+      },
+      {
+        k: 'squeeze',
+        t: 'The ground in between',
+        b: ['1 in 10', 'the chance that in 50 years a boulder rolls past the orange line'],
+        p: 'Yosemite Valley is a strip of flat ground between two walls, with a river in it. In most places it is less than a mile wide. Rock can fall from the sides and water can rise from the middle. The orange line is where the park and the U.S. Geological Survey say the danger from falling boulders gets small. The blue land goes under in a 100-year flood. Every dot is a building. After the big rockfalls of 2008 and the flood of 1997 the park moved homes, tents and campsites out of both.',
       },
       {
         k: 'quakes',
@@ -202,6 +214,7 @@ export const CH = [
       ['USGS Open-File Report 92-387, earthquakes and rockfall', 'https://pubs.usgs.gov/of/1992/0387/report.pdf'],
       ['Ryan and others 2020, Geosphere', 'https://experts.arizona.edu/en/publications/unusually-deep-earthquakes-in-the-central-sierra-nevada-californi/'],
       ['Eos 2024: the lithosphere below the Sierra may be peeling away', 'https://eos.org/research-spotlights/deep-beneath-californias-sierra-nevada-earths-lithosphere-may-be-peeling-away'],
+      ['Eos: Reducing rockfall risk in Yosemite National Park', 'https://eos.org/science-updates/reducing-rockfall-risk-yosemite-national-park'],
     ],
   },
 
@@ -364,6 +377,12 @@ export const CH = [
         p: 'People have measured the lower Merced since 1901. Trees have done it for much longer. In a wet year a tree grows a wide ring, and in a dry year a narrow one. Scientists compared the rings of many trees with the measured river, and then read backward to the year 900. Here every ring is as wide as the river was full in that year. Follow the blue water from the heart of the tree to the bark. The driest ten years of all eleven centuries are not in the distant past. They are 1924 to 1933.',
       },
       {
+        k: 'vflood',
+        t: 'When the river takes the Valley',
+        b: ['545 acres', 'of the east Valley lie under water in a 100-year flood'],
+        p: 'This is Yosemite Valley from above Eagle Peak on a summer day. Slide, and the Merced rises: a flood that comes about every other year, one in ten years, one in twenty-five, one in a hundred. First the water fills old channels in the meadows that you hardly notice in August. Then it runs from meadow to meadow. The river made this flat floor, and in a flood it takes it back for a few days.',
+      },
+      {
         k: 'hydro',
         t: 'A hundred years of rivers',
         b: ['April 12', 'the day half of 2026’s water had passed Happy Isles'],
@@ -380,6 +399,12 @@ export const CH = [
         t: 'The summer river is warmer',
         b: ['+0.3 °F', 'per decade in late-summer water temperature'],
         p: 'Trout, insects and frogs live in this water. Its average July to September afternoon temperature has crept up, even after allowing for how much water was flowing. There is a 20-year hole in the record, so be careful with this one: a changed sensor could copy the same pattern.',
+      },
+      {
+        k: 'springs',
+        t: 'The hidden water',
+        b: ['82', 'springs on the national map; in 2022 the park found more than 80 that were missing'],
+        p: 'Rain and melted snow sink into cracks and old glacier gravel, travel in the dark and come out again as springs. They stay cold in August and wet in a dry year, and plants and animals gather around them. Tap a name to visit one: a spring with bubbles, one that is rusty red, and one that thousands of people pass on the way into the Valley.',
       },
     ],
     tell: {
@@ -412,6 +437,9 @@ export const CH = [
       ['Stewart, Cayan & Dettinger 2005, Journal of Climate', DOI + '10.1175/JCLI3321.1'],
       ['Data: tree ring study for the California Department of Water Resources', 'https://catalog.data.gov/dataset/paleo-dendrochronological-tree-ring-hydroclimatic-reconstructions-for-northern-and-souther'],
       ['TreeFlow: the Merced River from tree rings, 900 to 2012', 'https://www.treeflow.info/node/140'],
+      ['Yosemite National Park map data: floodplains, springs', 'https://yose-nps.opendata.arcgis.com/'],
+      ['Yosemite National Park: Springs of Yosemite', 'https://storymaps.arcgis.com/stories/ac1a8e17fbab46daa2d5e365be40d4c9'],
+      ['NPS: Studies of the Merced River and its floods, 2013', 'https://www.nps.gov/yose/learn/management/upload/mrp-hydro-geo-research-2013.pdf'],
     ],
   },
 
@@ -615,6 +643,12 @@ export const CH = [
         p: 'The whole park, colored by the tree that covers the most ground in each patch of forest. Turn it and zoom in. Pick a color to see one tree alone, or tap any spot to ask what stands there.',
       },
       {
+        k: 'forest37',
+        t: 'The same forest, sixty years apart',
+        b: ['More than a third', 'less land led by ponderosa pine than in the 1930s'],
+        p: 'In the 1930s crews of the Forest Service walked these mountains and drew every stand of trees on a map. Sixty years later the park did it again, from air photographs. Slide the line across and choose a tree. The orange belt of ponderosa pine on the west side has shrunk. Where no fire came for a long time, trees that can grow in shade took its place. In parts of the large fires of 1990 and 1996 the map of 1997 shows brush and grass.',
+      },
+      {
         k: 'trees_key',
         t: 'What tree is this?',
         b: ['3 needles', 'at 7,000 feet: nine times in ten, Jeffrey pine'],
@@ -660,6 +694,7 @@ export const CH = [
       ],
       ['Data: SIEN sugar pine inventory 2023', 'https://irma.nps.gov/'],
       ['Data: USGS 3D Elevation Program', 'https://www.usgs.gov/3d-elevation-program'],
+      ['Dolanc and others 2014, Changing forest structure of the Sierra Nevada since the 1930s', 'https://doi.org/10.1890/ES14-00103.1'],
     ],
   },
 
@@ -874,6 +909,12 @@ export const CH = [
         b: ['+11% a year', 'frog numbers across the park, 1993 to 2012'],
         p: 'Across the park the frog has been climbing back: about seven times more in twenty years, as fish were removed and some frogs gained resistance to a deadly fungus. But look at this one well-studied meadow. Counts soared, then collapsed during the drought years. Good news across a whole park can hide bad news in one place.',
       },
+      {
+        k: 'lakeall',
+        t: 'The lakes, side by side',
+        b: ['383', 'lakes, ponds and reservoirs of about two acres or more'],
+        p: 'The park has about 3,200 lakes and ponds, and most of them are small. These are the true outlines of the larger ones, all drawn to one scale. Let them float up to their height above the sea. Most of them hang together in one band, where the glaciers dug into bare rock and nothing has filled the holes yet. That high band was a world without fish until people carried trout there.',
+      },
     ],
     tell: {
       hook: 'For ten thousand years, most of the lakes in this high country had no fish at all.',
@@ -911,6 +952,7 @@ export const CH = [
         'Data: USGS frog demography, Yosemite 2003–2022',
         'https://www.sciencebase.gov/catalog/item/66be9541d34e0338828296e3',
       ],
+      ['Yosemite National Park map data: waterbodies from the 2019 laser scan', 'https://yose-nps.opendata.arcgis.com/'],
     ],
   },
 

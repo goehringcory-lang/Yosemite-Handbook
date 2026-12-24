@@ -34,6 +34,7 @@ const PLACES = [
   ['Tower Peak', 34.2, 6.1],
   ['Crane Flat', 6.9, 47.6],
   ['Mount Hoffmann', 36.6, 39.2],
+  ['Mariposa Grove', 27.4, 75.8],
 ];
 const W = 1550,
   HIGH = 2025; // cells of 40 meters

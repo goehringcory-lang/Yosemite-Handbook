@@ -380,6 +380,12 @@ export const SPC = [
         p: 'DDT, a bug killer, made eggshells so thin that they broke under the parent. Peregrines stopped nesting here in the early 1940s. DDT was banned in 1972. In 1978 climbers saw a pair on a big wall. Since 2009 climbers and biologists have worked together to give nests space each spring, and the number of pairs has more than doubled.',
       },
       {
+        k: 'falcon_land',
+        t: 'Twenty-one pairs',
+        b: ['15 of 21', 'known pairs live in Yosemite Valley'],
+        p: 'The first pair that came back, in 1978, had chosen El Capitan. Each light stands for a whole region and not for a cliff, because we never show where falcons nest. In 2026 the park counted 18 pairs that bred and 20 young. From 2009 to 2026 it counted 428 young peregrines on the cliffs of Yosemite.',
+      },
+      {
         k: 'falcon_spring',
         t: 'One spring on the wall',
         b: ['June 16', 'the average day of the first flight in 2025'],
@@ -427,6 +433,8 @@ export const SPC = [
       ],
       ['Terminal speeds: HyperPhysics', 'https://hyperphysics.gsu.edu/hbase/airfri2.html'],
       ['Grinnell & Storer 1924', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
+      ['NPS: Climbing closures today', 'https://www.nps.gov/yose/planyourvisit/climbingclosures.htm'],
+      ['Yosemite National Park: Cliffside raptors dashboard', 'https://experience.arcgis.com/experience/d7de797c2c7941a6bb2ae466c69445b9'],
     ],
     arrive: 'Tip your head back. The next story happens up there, and it is over in sixteen seconds.',
     leave: 'That bird is here because somebody paid attention. What have we stopped noticing?',

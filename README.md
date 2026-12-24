@@ -10,7 +10,7 @@ Online: **https://goehringcory-lang.github.io/Yosemite-Handbook/**
 
 To use it without the internet:
 
-1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is about 54 MB. GitHub cannot show a file this large on its own page.
+1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is about 55 MB. GitHub cannot show a file this large on its own page.
 2. Open the downloaded file in a browser.
 
 ## This is a draft

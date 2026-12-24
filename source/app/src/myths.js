@@ -434,7 +434,7 @@ export const SAFE = [
   [
     '“Some rockfalls happen on hot, clear afternoons.”',
     'Heat makes slabs of granite swing away from the cliff, and it sets some of them off.',
-    'rockfall.3',
+    'rockfall.4',
   ],
   ['“More than half of California’s kinds of bat live in this park.”', 'Seventeen of twenty-five.', 'bats'],
   [

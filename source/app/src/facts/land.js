@@ -446,7 +446,14 @@ export const LAND = {
       ['Nearly ½ inch', 'how far one slab swings open on a hot day'],
       ['95%', 'less risk since buildings were moved'],
     ],
-    scenes: ['Every fall on record', 'When rock falls', 'What sets a fall off', 'Earthquakes below the park'],
+    scenes: [
+      'Every fall on record',
+      'What hour does rock fall?',
+      'When rock falls',
+      'What sets a fall off',
+      'Between the cliffs and the river',
+      'Earthquakes below the park',
+    ],
     facts: [
       [
         'How often, and how big',
@@ -534,6 +541,51 @@ export const LAND = {
             'rockfall',
           ],
           ['You can help keep the record.', 'If you see or hear a fall, call the park at 209-379-1420.', 'rockfall'],
+        ],
+      ],
+      [
+        'What people saw and heard',
+        [
+          [
+            'Falling rock can light up the night.',
+            'In 2009 a climber saw a block slide down Ahwiyah Point, beside Half Dome, as a long orange streak. Rock was striking sparks from rock.',
+            'ob_falls',
+          ],
+          [
+            'The wind of a rockfall can knock down a power line.',
+            'On January 3, 1923, a rush of air below Middle Brother flattened 500 feet of it and whipped the tops off trees. The rock itself took five to six hundred trees.',
+            'ob_falls',
+          ],
+          [
+            'In 1872 an earthquake and the rockfall that followed moved an inn by two inches.',
+            'Thousands of tons came off Liberty Cap, above the house. The innkeeper was thrown to the ground, probably by the rush of air.',
+            'ob_falls',
+          ],
+          [
+            'A whole ledge of the climb up Half Dome disappeared in 2015.',
+            'Two climbers looked for it in July and found clean rock. It had fallen in the days before, and nobody had known.',
+            'ob_falls',
+          ],
+          [
+            'Falls that are set off by heat come late in the day.',
+            'Of 68 with a known hour, 42 came between noon and 7 PM, and 30 came in July. This is our own count.',
+            'ob_falls',
+          ],
+        ],
+      ],
+      [
+        'Making room',
+        [
+          [
+            'The park has drawn a line where the danger from falling boulders gets small.',
+            'In 50 years there is 1 chance in 10 that a boulder rolls past it.',
+            'ob_eos',
+          ],
+          [
+            'In 2013 more than 200 buildings in Curry Village were taken down.',
+            'They stood on the cliff side of the line. With other steps this cut the risk to people by 95 percent, compared with 2008.',
+            'ob_eos',
+          ],
         ],
       ],
     ],
@@ -839,9 +891,11 @@ export const LAND = {
     scenes: [
       'A century of the river, ridge by ridge',
       'Eleven centuries in one piece of wood',
+      'The Valley in flood, from above',
       'A hundred years of the Merced River',
       'The melt comes earlier',
       'The summer river is warmer',
+      'Where water leaves the ground',
     ],
     facts: [
       [
@@ -920,6 +974,61 @@ export const LAND = {
             'Water is one of the most dangerous things here.',
             'From 2002 to 2011, sixteen people died in the park’s creeks and rivers.',
             'drown',
+          ],
+        ],
+      ],
+      [
+        'When the river leaves its bed',
+        [
+          [
+            'A flood that comes about every other year covers about 135 acres of the east Valley.',
+            'A 100-year flood covers about 545. We measured the land inside the park’s flood lines. They come from a model of 1998.',
+            'ob_flood',
+          ],
+          [
+            'After a certain point a flood in the Valley gets deeper more than wider.',
+            'From a 25-year to a 100-year flood the water gains only about 55 acres, but about a foot of depth. This is our own calculation.',
+            'ob_flood',
+          ],
+          [
+            'In January 1997 water stood in every campsite of Upper River and Lower River.',
+            'Both campgrounds were taken out, and the ground was given back to the river.',
+            'ob_recovery',
+          ],
+          [
+            'That flood set 80 tent cabins afloat at a camp for workers.',
+            'It also filled 189 cabins of the lodge, some of them up to eight feet deep.',
+            'ob_recovery',
+          ],
+          [
+            'A “100-year flood” can come two years in a row.',
+            'The name means a chance of 1 in 100 in any year. In a lifetime of 80 years that adds up to more than half.',
+            'ob_floododds',
+          ],
+        ],
+      ],
+      [
+        'Springs',
+        [
+          [
+            'In 2022 the park began its first full search for springs.',
+            'It added more than 80 that no map had shown. A computer model told the crews where to look.',
+            'ob_springs',
+          ],
+          [
+            'The water of Soda Springs bubbles by itself.',
+            'People used it in place of baking powder for biscuits and pancakes. It comes out at about 46 °F.',
+            'ob_springs',
+          ],
+          [
+            'Bacteria paint Iron Spring rusty red.',
+            'They live on the iron in the water. The spring lies below Mirror Lake.',
+            'ob_springs',
+          ],
+          [
+            'The Sierra Club once owned Soda Springs.',
+            'It bought the land in 1912 and sold it to the park in 1973.',
+            'ob_springs',
           ],
         ],
       ],

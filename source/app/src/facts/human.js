@@ -272,6 +272,26 @@ export const HUMAN = {
           ],
         ],
       ],
+      [
+        'Studios in the Valley',
+        [
+          [
+            'By 1876 there were so many photographers that they needed a license.',
+            'John James Reilly had opened the first studio, in a big white tent in a meadow. He sold pictures for a viewer that made them look deep.',
+            'ob_art',
+          ],
+          [
+            'George Fiske was the first photographer who stayed all year.',
+            'He moved in around 1880. His pictures of snow made people want to come in winter. In 1904 a fire took his cameras and most of his negatives.',
+            'ob_art',
+          ],
+          [
+            'Thomas Hill painted in a pink cottage at Wawona.',
+            'Today it is the visitor center there. In between it was an ice cream parlor and a dance hall.',
+            'ob_art',
+          ],
+        ],
+      ],
     ],
     tips: {
       fact: 'Most of the people who voted to protect this valley had never seen it. Some of them had seen the photographs.',
@@ -419,6 +439,31 @@ export const HUMAN = {
             'The park has four road tunnels and 29 bridges for cars.',
             'It also has about 800 miles of trail and 102 footbridges.',
             'stats',
+          ],
+        ],
+      ],
+      [
+        'Stages, a train and the first car',
+        [
+          [
+            'The first car needed three hours from Wawona to the Valley.',
+            'It was a Locomobile, driven by steam. Its owner had a photo business in Los Angeles.',
+            'ob_move',
+          ],
+          [
+            'By stage, the 27 miles from Wawona to the Valley took six hours.',
+            'The 44 miles from the train at Raymond to Wawona took ten. A fast stage called the Cannonball did the whole way in 12. It had six horses, and changed them every 10 to 15 miles.',
+            'ob_move',
+          ],
+          [
+            'The train made two hard days into four hours.',
+            'That was the way from Merced to El Portal, at the edge of the park.',
+            'ob_move',
+          ],
+          [
+            'Stage drivers sometimes asked everyone to get out and walk.',
+            'Where two wagons met, one had to pass right at the edge of the road.',
+            'ob_move',
           ],
         ],
       ],
@@ -1227,7 +1272,12 @@ export const HUMAN = {
       ['617,000', 'visits in July 2025, the busiest month'],
       ['7 square miles', 'of Yosemite Valley, where most of them go'],
     ],
-    scenes: ['The first tourists and today’s crowd', 'Visits every year since 1906', 'Visits by month, 1979 to 2025'],
+    scenes: [
+      'The first tourists and today’s crowd',
+      'Visits every year since 1906',
+      'Visits by month, 1979 to 2025',
+      'Where you may sleep and light a fire',
+    ],
     facts: [
       [
         'How many',
@@ -1317,6 +1367,41 @@ export const HUMAN = {
             'landmarks',
           ],
           ['Yosemite has been a World Heritage Site since 1984.', '', 'nature'],
+        ],
+      ],
+      [
+        'One night in the wild',
+        [
+          [
+            'The busiest year in the wilderness was 1975.',
+            'People spent nearly 219,000 nights out there. In 2022 it was about half as many.',
+            'ob_wild22',
+          ],
+          [
+            'In 2002, 42 of 100 campsites stood too close to water. In 2020 it was 20.',
+            'Too close means within 100 feet. Crews take the wrong ones apart and let plants come back.',
+            'ob_wild20',
+          ],
+          [
+            'In 2023 a crew of the park worked on 519 campsites and walked 169 miles.',
+            'On one trip of eight days they also picked up six shiny party balloons, far from any road.',
+            'ob_wild23',
+          ],
+          [
+            'Half of the fire rings that crews checked in 2021 stood in a wrong place.',
+            'They were too close to water or a trail, or above 9,600 feet.',
+            'ob_wild21',
+          ],
+        ],
+      ],
+      [
+        'What happens when you flush',
+        [
+          [
+            'In the high season the plant in El Portal cleans about half a million gallons of water a day.',
+            'That fills about three quarters of an Olympic swimming pool. It runs 24 hours a day, all year.',
+            'ob_waste',
+          ],
         ],
       ],
     ],

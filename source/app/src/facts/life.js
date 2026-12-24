@@ -186,6 +186,21 @@ export const LIFE = {
           ],
         ],
       ],
+      [
+        'Mending a meadow',
+        [
+          [
+            'In 2021 the gullies in one Tuolumne meadow were up to 5 feet deep and 15 feet wide.',
+            'The meadow below Pothole Dome measures only 5.65 acres. The gullies drained it like a bathtub, and dry plants and pines moved in.',
+            'ob_thumb',
+          ],
+          [
+            'In 2022 and 2023 crews and volunteers filled them.',
+            'Now water can spread over the whole meadow again.',
+            'ob_thumb',
+          ],
+        ],
+      ],
     ],
     tips: {
       fact: 'Meadows are 3% of this park. About a third of its plant species may live in them.',
@@ -695,7 +710,7 @@ export const LIFE = {
       ['98%', 'fewer mayflies in lakes that have trout'],
       ['11% a year', 'growth in yellow-legged frogs, 1993 to 2012'],
     ],
-    scenes: ['The map: who lives in which water', 'Frogs across the park, and in one meadow'],
+    scenes: ['The map: who lives in which water', 'Frogs across the park, and in one meadow', 'The lakes at one scale'],
     facts: [
       [
         'Fish',
@@ -831,6 +846,26 @@ export const LIFE = {
             'New Zealand mud snails can cover a whole stream bed.',
             'They travel on boots, boats and fishing gear, so dry your gear before you change rivers.',
             'invasive',
+          ],
+        ],
+      ],
+      [
+        'The lakes in numbers',
+        [
+          [
+            'Half of the larger lakes lie between 9,000 and 11,000 feet.',
+            'We counted 383 lakes, ponds and reservoirs of about two acres or more in the park’s laser scan of 2019. Only 20 lie below 7,000 feet.',
+            'ob_lakes',
+          ],
+          [
+            'Two reservoirs make up more than a third of that water.',
+            'Hetch Hetchy and Lake Eleanor cover about 2,900 of 8,100 acres. That is our count.',
+            'ob_lakes',
+          ],
+          [
+            'The largest lake without a dam is Tenaya Lake.',
+            'It covered about 180 acres on the day of the scan.',
+            'ob_lakes',
           ],
         ],
       ],

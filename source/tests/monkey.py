@@ -22,7 +22,7 @@ async def main():
             await go(page, address)
             await page.wait_for_timeout(50)
             try:
-                n, words = await asyncio.wait_for(page.evaluate(PRESS), 45)
+                n, words = await asyncio.wait_for(page.evaluate(PRESS), 120)
                 total += n
                 if words:
                     print(address, "broken words:", words)

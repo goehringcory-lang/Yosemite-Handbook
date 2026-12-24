@@ -38,6 +38,7 @@ import { sheet, factSheet } from './print.js';
 import { CLIMB_SCENES } from './climbing/scenes.js';
 import { LOOK_SCENES } from './look/scenes.js';
 import { GOV_SCENES } from './gov/scenes.js';
+import { OBS_SCENES } from './observer/scenes.js';
 import { name } from './name.json';
 import { reveal } from './field/cards.js';
 
@@ -67,6 +68,7 @@ Object.assign(
   TREE_SCENES,
   LOOK_SCENES,
   GOV_SCENES,
+  OBS_SCENES,
 );
 
 const $ = q => document.querySelector(q),

@@ -5452,6 +5452,9 @@ section.dl .btn:disabled {
   background: none;
   text-shadow: 0 0 10px var(--panel), 0 0 3px var(--panel);
 }
+#bar:has(.over) ~ #view:has(.under-map):has(#map.near) #read {
+  background: rgba(6, 13, 16, 0.72);
+}
 @media (min-width: 901px) and (max-height: 830px), (min-width: 901px) and (max-width: 1240px) and (max-height: 900px) {
   #bar:has(.bigfind) {
     padding-top: 14px;
@@ -5746,3 +5749,37 @@ section.dl .btn:disabled {
   }
 }
 /* ---------- end of the pictures from government data ---------- */
+
+/* the park's own maps: start */
+/* the card with what people saw, beside a rockfall */
+.ob-told {
+  position: absolute;
+  z-index: 3;
+  width: min(340px, calc(100% - 20px));
+  padding: 14px 16px 12px;
+  border-radius: 12px;
+  background: rgba(12, 18, 24, 0.94);
+  color: #eef4f3;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+  font-size: 16px;
+  line-height: 1.42;
+}
+.ob-told[hidden] {
+  display: none;
+}
+.ob-told strong {
+  display: block;
+  font-size: 19px;
+}
+.ob-told span {
+  color: #b9c8c8;
+}
+.ob-told p {
+  margin: 6px 0 10px;
+  color: #eef4f3;
+}
+/* the names of the two maps stand above the bars */
+#view:has(.ob-bars) #wipe b {
+  bottom: calc(clamp(112px, 25%, 190px) + 12px);
+}
+/* the park's own maps: end */
