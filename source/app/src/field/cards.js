@@ -11,6 +11,7 @@ import { A, para, btn } from '../tool.js';
 import { factsOf } from '../facts/index.js';
 import { factCard, section } from '../page.js';
 import { FIELD } from './index.js';
+import { sightings } from './sightings.js';
 
 // the letters in the tags of a card. F is for a card with a page of its own
 const TAGS = {
@@ -54,14 +55,18 @@ export const pageName = id => {
 function detail(k, facts, close) {
   const d = H('div', { class: 'sp-d' }),
     pic = photoOf(k);
+  // the left side: the photo, the drawings of a tree, and the map of sightings
+  const side = H('div', { class: 'sp-side' }, d);
   if (pic || k.el) {
-    const f = H('figure', {}, d);
+    const f = H('figure', {}, side);
     if (pic) {
       H('img', { src: pic.src, alt: k.n, width: 360, height: 360 }, f);
       H('figcaption', {}, f, pic.credit);
     }
     if (k.el) drawings(f, k.el);
   }
+  sightings(side, slug(k.n), k.n);
+  if (!side.children.length) side.remove();
   const t = H('div', {}, d);
   H('h3', {}, t, k.n);
   if (k.s) para(t, k.s, 'sp-sci');

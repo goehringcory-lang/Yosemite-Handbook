@@ -11,7 +11,7 @@ Online: **https://goehringcory-lang.github.io/Yosemite-Handbook/**
 To use it offline:
 
 1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and select **Download raw file**. The file is about 62 MB, which is too large for GitHub to preview directly.
-2. Open the downloaded file in a web browser.
+2. Open the downloaded file in a web browser. Only the films need an internet connection.
 
 ## Draft status
 
@@ -54,4 +54,4 @@ To protect sensitive resources, this handbook does not publish where sensitive s
 
 ## Credits and reuse
 
-Sources are linked beside each fact, and photo credits appear beside each image. Data, photographs, and typefaces retain their original licenses, listed on the About page inside the handbook. They include OpenStreetMap data (Open Database License), the HYG star catalog (CC BY-SA 4.0), and occurrence records shared through GBIF, many licensed for noncommercial use. Cliff Stone's photograph of the Firefall is licensed under CC BY-ND 2.0: share it only unchanged and with credit (`source/scripts/firefall/photo/`). Both typefaces use the SIL Open Font License (`source/fonts/`). No license has been chosen for the text and code.
+Sources are linked beside each fact, and photo credits appear beside each image. Data, photographs, and typefaces retain their original licenses, listed on the About page inside the handbook. They include OpenStreetMap data (Open Database License), the HYG star catalog (CC BY-SA 4.0), and occurrence records shared through GBIF and iNaturalist, many licensed for noncommercial use. Cliff Stone's photograph of the Firefall is licensed under CC BY-ND 2.0: share it only unchanged and with credit (`source/scripts/firefall/photo/`). Both typefaces use the SIL Open Font License (`source/fonts/`). No license has been chosen for the text and code.

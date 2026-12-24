@@ -5877,3 +5877,232 @@ section.dl .btn:disabled {
   }
 }
 /* ---------- end of the second set ---------- */
+/* films: start */
+/* ---------- films: small windows that play when they are pressed (app/src/films/) */
+.fmg {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 26px 30px;
+}
+.fmg.one .fm {
+  display: grid;
+  grid-template-columns: minmax(0, 620px) minmax(240px, 1fr);
+  gap: 10px 30px;
+  align-items: center;
+}
+.fmg.one {
+  grid-template-columns: minmax(0, 1100px);
+}
+.fmg.two {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 480px));
+}
+.fm h3 {
+  font: 650 20px/1.25 var(--disp);
+  margin: 11px 0 1px;
+}
+.fm p {
+  margin: 0 0 5px;
+  text-wrap: pretty;
+}
+.fm .fm-by {
+  color: var(--hi);
+  font: 600 16px/1.3 var(--disp);
+}
+.fm-s {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: 9px;
+  overflow: hidden;
+  background: #0d2226;
+}
+.fm-s > button,
+.fm-s > a {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(160deg, #1d4c52, #0a1a1d);
+}
+.fm-s img,
+.fm-s iframe,
+.fm-s video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  object-fit: cover;
+}
+.fm-s video {
+  object-fit: contain;
+  background: #000;
+}
+/* the title shows only when the still cannot be loaded */
+.fm-t {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  top: 14px;
+  text-align: left;
+  font: 650 21px/1.2 var(--disp);
+}
+.fm-p {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 62px;
+  height: 62px;
+  margin: -31px 0 0 -31px;
+  border-radius: 50%;
+  background: rgba(8, 22, 25, 0.8);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.85);
+  transition: background 0.15s;
+}
+.fm-p::after {
+  content: "";
+  position: absolute;
+  left: 24px;
+  top: 19px;
+  border: solid transparent;
+  border-width: 12px 0 12px 19px;
+  border-left-color: #fff;
+}
+.fm-s > :hover .fm-p {
+  background: #b3471d;
+}
+.fm-s > :focus-visible {
+  outline: 4px solid #ffd34d;
+  outline-offset: -4px;
+}
+.fm-m {
+  position: absolute;
+  right: 9px;
+  bottom: 9px;
+  padding: 1px 8px;
+  border-radius: 5px;
+  background: rgba(8, 22, 25, 0.85);
+  font: 600 16px/1.45 var(--disp);
+}
+.fm-s .fm-no {
+  margin: 0;
+  padding: 18px;
+  color: #fff;
+}
+.fm-no a {
+  color: #a8dcd8;
+}
+@media (max-width: 760px) {
+  .fmg.one .fm {
+    display: block;
+  }
+}
+@media print {
+  .films {
+    display: none;
+  }
+}
+/* films: end */
+
+/* the sightings map on an open species card (app/src/field/sightings.js) */
+.si {
+  margin-top: 16px;
+}
+.sp-d > div > .si:only-child {
+  margin-top: 0;
+}
+.sp-d .si h4 {
+  margin: 0 0 6px;
+  font: 700 18px/1.2 var(--disp);
+}
+.si canvas {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  background: #16262b;
+  touch-action: pan-y;
+}
+.si-views {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.si-views button {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--soft);
+  color: var(--ink);
+  padding: 4px 12px;
+  font-size: 15px;
+}
+.si-views [aria-pressed="true"] {
+  background: var(--hi);
+  border-color: var(--hi);
+  color: var(--hit);
+  font-weight: 600;
+}
+.sp-d .si p {
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--mut);
+}
+.sp-d .si.none {
+  border: 1px dashed var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.sp-d .si.none p {
+  margin: 0;
+}
+.sp-d .si .si-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  color: var(--ink);
+}
+.si-key i {
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  margin-right: 6px;
+  border: 1px solid #222;
+  border-radius: 50%;
+}
+.si-months {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 3px;
+  margin-top: 10px;
+}
+.si-months span {
+  display: flex;
+  align-items: flex-end;
+  height: 34px;
+  border-bottom: 1px solid var(--line);
+}
+.si-months i {
+  flex: 1;
+  border-radius: 2px 2px 0 0;
+  background: #d58a14;
+}
+.si-months b {
+  display: block;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--mut);
+}
+@media (max-width: 760px) {
+  /* on a phone the map comes after the words */
+  .sp-side {
+    display: contents;
+  }
+  .sp-side > .si {
+    order: 2;
+    margin-top: 4px;
+  }
+}

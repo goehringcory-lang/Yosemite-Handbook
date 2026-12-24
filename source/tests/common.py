@@ -5,6 +5,7 @@ OUT  the folder for pictures and prints (default: /tmp/guide_tests)
 """
 
 import os
+import re
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -15,6 +16,8 @@ PAGE = Path(os.environ.get("G", HERE.parent.parent / "The_Yosemite_Handbook.html
 OUT = Path(os.environ.get("OUT", "/tmp/guide_tests"))
 OUT.mkdir(parents=True, exist_ok=True)
 SOFTWARE_3D = ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"]
+# the films and their small pictures are the only things that come from the internet
+FILMS = re.compile(r"i\.ytimg\.com|youtube-nocookie\.com|nps\.gov/nps-audiovideo")
 NO_3D = ["--disable-gpu", "--disable-3d-apis"]
 
 
@@ -37,8 +40,8 @@ async def guide(size="1366x768", theme="light", motion="reduce", args=SOFTWARE_3
         )
         page = await context.new_page()
         page.on("pageerror", lambda e: errors.append(f"page error: {str(e)[:400]}"))
-        page.on("console", lambda m: m.type == "error" and errors.append(f"console: {m.text[:300]}"))
-        page.on("request", lambda r: r.url.startswith("http") and errors.append(f"network: {r.url[:200]}"))
+        page.on("console", lambda m: m.type == "error" and not FILMS.search(m.location.get("url", "") + m.text) and errors.append(f"console: {m.text[:300]}"))
+        page.on("request", lambda r: r.url.startswith("http") and not FILMS.search(r.url) and errors.append(f"network: {r.url[:200]}"))
         await page.goto(PAGE.as_uri())
         await page.wait_for_function("window.__ready", timeout=90000)
         await page.evaluate("window.print = () => {}; window.nap = ms => new Promise(r => setTimeout(r, ms)); 0")

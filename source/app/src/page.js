@@ -14,6 +14,7 @@ import { QA } from './questions.js';
 import { MYTHS, SAFE } from './myths.js';
 import { NEWS, PROPS } from './teach.js';
 import { photo } from './wall.js';
+import { films, filmJump } from './films/films.js';
 import { printFacts, printTips } from './print.js';
 
 const pageOf = id => String(id).split('.')[0];
@@ -234,6 +235,7 @@ function neighbors(p, c) {
 }
 export function below(p, c) {
   overview(p, INTRO[c.id]);
+  films(p, c);
   species(p, c);
   if (FACTS[c.id]) facts(p, c);
   if (c.below) c.below(p, c);
@@ -248,6 +250,7 @@ export const jumpsFor = c => {
     cards = cardsOf(c.id).length,
     o = [];
   if (INTRO[c.id]) o.push(['Overview', '#overview']);
+  o.push(...filmJump(c.id));
   if (cards) o.push([`${cards} species cards`, '#species']);
   if (n) o.push([`${n} facts`, '#facts']);
   if (c.jumps) o.push(...c.jumps);
