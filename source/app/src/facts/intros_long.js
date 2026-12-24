@@ -8,7 +8,7 @@ export const LONG = {
    "Yosemite’s Mediterranean climate brings cool, wet winters and long, dry summers. Pacific storms climb the west slope of the range, cool as they rise, and drop their moisture, much of it as snow above 6,000 feet. About 95% of the year’s rain and snow falls from October to May. Elevation governs everything: the park rises from about 2,000 feet to 13,114 feet, and temperatures drop about 3.5°F for every 1,000 feet you climb.",
    "Snow links the weather to the water. Stored in the high country through spring, snowmelt feeds the waterfalls and fills the Merced and Tuolumne rivers, which carry nearly all of the park’s water west. That system is shifting. By our count of the daily records, Yosemite Valley now averages about 55 fewer freezing nights a year than it did a century ago, and automated snow sensors above 8,600 feet have recorded snowpack declines since 1990, though some of those trends remain uncertain. Fire follows the dry summers: before 1905, it returned to any given spot in the lower forests about every ten years. Wildfire smoke now brings the worst air quality of the year."
   ],
-  "src": "granite geology huber cuffey hut sim hydro weather nstats sheds noaa pillow firehist air"
+  "src": "granite geology huber cuffey hut sim hydro weather nstats sheds noaa pillow scholl air"
  },
  "life": {
   "text": [

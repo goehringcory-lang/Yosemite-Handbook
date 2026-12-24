@@ -3788,18 +3788,18 @@ figcaption small {
 }
 @media (min-width: 1000px) {
   .sp-all > .overview,
-  .dl-page ~ .overview {
+  .wallp ~ .overview {
     columns: 2;
     column-gap: 46px;
   }
   .sp-all > .overview > h2,
   .sp-all > .overview > .fsrc,
-  .dl-page ~ .overview > h2,
-  .dl-page ~ .overview > .fsrc {
+  .wallp ~ .overview > h2,
+  .wallp ~ .overview > .fsrc {
     column-span: all;
   }
   .sp-all > .overview > p,
-  .dl-page ~ .overview > p {
+  .wallp ~ .overview > p {
     break-inside: avoid;
   }
 }
