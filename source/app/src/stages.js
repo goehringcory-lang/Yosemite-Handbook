@@ -20,7 +20,7 @@ const num = o =>
     .map(Number)
     .sort((a, b) => a - b);
 export const ROCK = {
-  meta: ['Older rocks, cooked and squeezed', '#6e5a86', 'before 125 million years'],
+  meta: ['Older metamorphic rocks, heated and compressed', '#6e5a86', 'before 125 million years'],
   fg: ['Western foothill granites', '#c0a13f', 'about 123 to 105 million years'],
   elc: ['El Capitan and Taft granites', '#d9773f', 'about 106 million years'],
   gr: ['Other granites and diorites', '#d9c7ae', 'mostly 120 to 85 million years'],
@@ -30,7 +30,7 @@ export const ROCK = {
   t4: ['Johnson porphyry', '#e8556d', 'last, by about 85 million years'],
   vol: ['Volcanic rocks', '#8a3d2e', 'the last 23 million years or so'],
   ice: ['Glacial deposits', '#b9c7a2', 'ice ages'],
-  sed: ['River gravel, sand and talus', '#dcdcb0', 'recent'],
+  sed: ['River gravel, sand, and talus', '#dcdcb0', 'recent'],
   water: ['Water and glaciers', '#3f7fa6', 'today'],
 };
 const hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
@@ -247,7 +247,7 @@ const wd = i => {
 export const ST = {
   home() {
     mapStage({ view: 'park', labels: LB.park });
-    A.note('Drag to turn the park. Scroll to fly closer. Click anywhere to ask what happened there.');
+    A.note('Drag to rotate the park, scroll to zoom, and click anywhere to explore its natural and human history.');
   },
   rockmap() {
     mapStage({ view: 'park', relief: 1, labels: LB.park });
@@ -257,7 +257,7 @@ export const ST = {
         u = g && D.geo.u[g - 1];
       u ? A.read(u[1], `${ROCK[u[3]][0]}, ${ROCK[u[3]][2]}`) : A.read('Not mapped here', '');
     });
-    A.note('Click the map to name the rock. Some small units are grouped by their closest family.');
+    A.note('Click the map to identify the rock unit. Some minor units are grouped with their closest geologic family.');
     A.legend(
       Object.values(ROCK).map(r => ({ c: r[1], l: r[0] })),
       1,
@@ -266,13 +266,13 @@ export const ST = {
   rockbuild() {
     mapStage({ view: 'tuol', relief: 1, labels: LB.tuol });
     const st = [
-      ['meta', 'Before the granite', 'Old sea-floor rocks, folded and heated'],
-      ['fg', '123 to 105 million years ago', 'Western foothill granites arrive'],
-      ['elc', 'About 106 million years ago', 'El Capitan and Taft granites'],
-      ['t1', 'About 95 million years ago', 'The rim of the Tuolumne bullseye'],
-      ['t2', '93 to 89 million years ago', 'Half Dome Granodiorite, batch by batch'],
-      ['t3', 'After 89 million years ago', 'Cathedral Peak Granodiorite fills the middle'],
-      ['t4', 'By about 85 million years ago', 'The last small pulse in the center'],
+      ['meta', 'Before the granite', 'Ancient seafloor rocks, folded and heated'],
+      ['fg', '123 to 105 million years ago', 'Western foothill granites form'],
+      ['elc', 'About 106 million years ago', 'El Capitan and Taft granites intrude'],
+      ['t1', 'About 95 million years ago', 'Outer rim of the Tuolumne Intrusive Suite'],
+      ['t2', '93 to 89 million years ago', 'Half Dome Granodiorite arrives in pulses'],
+      ['t3', 'After 89 million years ago', 'Cathedral Peak Granodiorite fills the center'],
+      ['t4', 'By about 85 million years ago', 'Final small pulse in the center'],
     ];
     const go = i => {
       const on = new Set(st.slice(0, i + 1).map(s => s[0]));
@@ -285,7 +285,7 @@ export const ST = {
       1,
     );
     A.note(
-      'Other granites of the same age range are left uncolored here because we have not matched a date to each one.',
+      'Other granites of similar age remain uncolored here because individual dates have not been matched to each unit.',
     );
   },
   rocktime() {
@@ -296,7 +296,7 @@ export const ST = {
           ['El Capitan Granite', 106.1, 104.9, ROCK.elc[1]],
           ['Whole Tuolumne suite', 95, 85, '#5f8fa8'],
           ['Half Dome Granodiorite alone', 92.8, 88.8, ROCK.t2[1]],
-          ['One big blob, cooling (model)', 92.8, 92.3, c.mut],
+          ['Single cooling magma body (model)', 92.8, 92.3, c.mut],
         ];
       const f = frame(h, {
         x: [126, 82],
@@ -372,8 +372,8 @@ export const ST = {
         t <= 0
           ? 'Ice at its greatest extent'
           : t >= 1
-            ? 'Only scraps of ice are left near Mount Lyell'
-            : 'Low ice goes first. High basins hold on longest.',
+            ? 'Only small remnants of ice remain near Mount Lyell'
+            : 'Lower-elevation ice melts first; high basins hold on longest.',
       );
     };
     A.slider({ min: 0, max: 100, v: 0, label: 'Melt the ice', play: 45, on: go });
@@ -387,17 +387,17 @@ export const ST = {
         t = g.ice[i] * 6 * FT;
       A.read(
         t > 0 ? `About ${fmt(Math.round(t / 50) * 50)} feet of ice here` : 'No ice here at the peak',
-        'Our estimate at the ice maximum, about 20,000 years ago',
+        'Estimated ice thickness at the glacial maximum, about 20,000 years ago',
       );
     });
     A.note(
-      'Click the ice to read its depth. Extent is mapped. Depth is our estimate, and the order of melting is an illustration.',
+      'Click the ice to read its estimated depth. Extent is mapped; depth is our estimate, and the melting sequence is illustrative.',
     );
   },
   valleyage() {
     mapStage({ view: 'valleyW', labels: LB.valley });
     A.legend([]);
-    A.note('Look down the Valley from the west. Drag to stand where you like.');
+    A.note('Look into Yosemite Valley from the west. Drag to adjust your viewpoint.');
   },
   lyell() {
     mapStage({
@@ -410,7 +410,7 @@ export const ST = {
       mask: true,
     });
     A.note(
-      'Satellite image from September 17, 2025, when most of the winter snow has melted. What is left of the ice sits on the shaded north side, just below these two peaks. From space, bare ice, old snow and pale granite can look alike.',
+      'Satellite image from September 17, 2025, after most winter snow has melted. Remaining glacial ice sits on the shaded north flank below these two peaks. From space, bare ice, old snow, and pale granite can look alike.',
     );
   },
   rfmap() {
@@ -552,7 +552,7 @@ export const ST = {
       r.map(q => [q[0].replace('|', ' '), q[1]]),
     );
     A.note(
-      '“Heating and cooling” is rarely written down because it leaves no storm to blame. The crack study suggests it does more than this chart shows.',
+      'Thermal stress (“heating and cooling”) is rarely recorded because it leaves no obvious storm trigger, yet crack-monitoring studies suggest it plays a larger role than this chart reflects.',
     );
   },
   temp() {
@@ -649,7 +649,7 @@ export const ST = {
     };
     A.slider({ min: 0, max: 8, step: 0.5, v: 0, label: 'Warming, °F', play: 350, on: go });
     A.legend(ZN.map(z => ({ c: z[3], l: z[0] })));
-    A.note('Arithmetic, not a forecast. It assumes 3.5 °F per 1,000 feet and moves the zone lines by that much.');
+    A.note('A simple calculation, not a climate forecast. It assumes cooling of 3.5 °F per 1,000 feet of elevation and shifts life-zone boundaries accordingly.');
   },
   snowsat() {
     mapStage({ view: [31, 41, 100, 180, 56], a: 'dry', b: 'wet', wipe: 0.5, labels: LB.park, mask: true });
@@ -812,7 +812,7 @@ export const ST = {
       { c: 'var(--c1)', l: 'One winter' },
       { c: 'var(--c2)', l: 'Straight-line trend' },
     ]);
-    A.note('One station on one mountain is noisy. Trust the pattern across stations more than any single number.');
+    A.note('Data from a single snow sensor varies widely from year to year. Rely on the broader pattern across stations rather than any one figure.');
   },
   hydro() {
     let yr = 2026;
@@ -887,7 +887,7 @@ export const ST = {
       { c: 'var(--mut)', l: 'Other years' },
     ]);
     A.note(
-      'Lines show five-day averages, so single flood days are taller than drawn. A water year runs October to September.',
+      'Lines show five-day averages, so single flood peaks rise higher than drawn. A water year runs from October through September.',
     );
   },
   half() {
@@ -944,7 +944,7 @@ export const ST = {
     });
     A.read(
       `${Math.abs(r.b * 10).toFixed(1)} days earlier per decade`,
-      'Simple trend. Allowing for wet and dry years gives about 1 day per decade.',
+      'Simple linear trend; accounting for wet and dry years yields about 1 day earlier per decade.',
     );
     tbl(
       ['Water year', 'Half-flow day'],
@@ -1185,14 +1185,14 @@ export const ST = {
             ]
           : [
               { c: '#d65c20', l: 'Wildfire' },
-              { c: '#7e5cb2', l: 'Lightning fire allowed to burn' },
-              { c: '#4a94c4', l: 'Lit on purpose by crews' },
+              { c: '#7e5cb2', l: 'Managed lightning fire' },
+              { c: '#4a94c4', l: 'Prescribed fire' },
             ],
       );
     A.seg(
       [
         ['a', 'How recent'],
-        ['t', 'What kind'],
+        ['t', 'Fire type'],
       ],
       m,
       v => {
@@ -1220,7 +1220,7 @@ export const ST = {
         h,
         [
           [
-            'Before 1905|natural and Native-lit fire',
+            'Before 1905|lightning and Indigenous fire',
             13,
             c.b,
             ['Before 1905', ['13 years', 'to burn an area the size of the forest']],
@@ -1239,7 +1239,7 @@ export const ST = {
         ['After 1905', 378],
       ],
     );
-    A.note('From fire scars in one old mixed-conifer forest in Yosemite. Scholl and Taylor 2010.');
+    A.note('Based on fire-scar records from an old-growth mixed-conifer forest in Yosemite (Scholl and Taylor 2010).');
   },
   frid() {
     const nm = {
@@ -1335,8 +1335,8 @@ export const ST = {
     go('x');
     A.legend([
       { c: '#d65c20', l: 'Wildfire' },
-      { c: '#7e5cb2', l: 'Lightning fire allowed to burn' },
-      { c: '#4a94c4', l: 'Lit on purpose by crews' },
+      { c: '#7e5cb2', l: 'Managed lightning fire' },
+      { c: '#4a94c4', l: 'Prescribed fire' },
     ]);
   },
   elevator() {
@@ -1350,12 +1350,12 @@ export const ST = {
       A.read(
         `${fmt(v)} feet: ${zone(v)}`,
         L.length
-          ? `Who lives here: ${L.slice(0, 7)
+          ? `Species found here: ${L.slice(0, 7)
               .map(p => p.n)
               .join(', ')}`
           : v > 12000
-            ? 'Lichen on rock, and a few cushion plants'
-            : 'Few records in our data at this height',
+            ? 'Lichen on rock and a few cushion plants'
+            : 'Few records in our dataset at this elevation',
       );
     };
     A.slider({ min: 2000, max: 13000, step: 250, v: 4000, label: 'Elevation, feet', play: 260, on: go });
@@ -1419,7 +1419,7 @@ export const ST = {
       R.map(r => [r.n, r.s, r.k, ...r.q]),
     );
     A.note(
-      'Click a plant for its calendar. Bars run from the 5th to the 95th percentile of records. The tick is the middle one.',
+      'Click a plant to view its seasonal pattern. Bars span the 5th to 95th percentile of records; the tick marks the median.',
     );
   },
   meadow() {
@@ -1439,7 +1439,7 @@ export const ST = {
       x.putImageData(im, 0, 0);
     });
     A.legend([{ c: '#78e254', l: 'Mapped meadow, 1997 park vegetation map' }]);
-    A.note('Each square is 40 meters. Small meadows look larger than they are.');
+    A.note('Each grid square measures 40 meters across, so small meadows appear larger than their actual area.');
   },
   birdfind() {
     let c = 'CLNU';
@@ -1496,17 +1496,17 @@ export const ST = {
       go,
     );
     go(c);
-    A.note('Owls, hawks, falcons and other sensitive birds are left out on purpose.');
+    A.note('Owls, hawks, falcons, and other sensitive species are intentionally omitted to protect nesting sites.');
   },
   birdyear() {
     let c = 'GCKI';
     const B = D.birds,
       SP = [...B.sp].sort((a, b) => a.n.localeCompare(b.n));
     const nt = {
-      GCKI: 'A drop after 2021. The cause is not known.',
-      BBWO: 'A burned-forest specialist. 2016 is three years after the Rim Fire.',
-      CORA: 'One raven in Grinnell’s surveys, 1914 to 1920.',
-      HEWA: 'Falls after canopy fires, even where the park total looks steady.',
+      GCKI: 'Numbers dropped after 2021; the cause remains unknown.',
+      BBWO: 'A burned-forest specialist; 2016 was three years after the Rim Fire.',
+      CORA: 'Grinnell’s surveys recorded only one raven from 1914 to 1920.',
+      HEWA: 'Numbers fall after stand-replacing canopy fires, even when parkwide totals appear steady.',
     };
     A.select(
       'Bird',
@@ -1623,7 +1623,7 @@ export const ST = {
       { c: 'var(--mut)', l: 'Not clear' },
     ]);
     tbl(['Bird', 'Ratio after fire', 'Low', 'High'], R);
-    A.note('Rim, Meadow and Red/Rodgers/Washburn fires. This project’s analysis: preliminary, not published.');
+    A.note('Rim, Meadow, and Red/Rodgers/Washburn fires. This project’s analysis: preliminary, not published.');
   },
   raven() {
     A.chart(h => {
@@ -1665,7 +1665,7 @@ export const ST = {
   mamband() {
     const M = [
       ['Alpine chipmunk', [7800, 14000], [9860, 14000], 'Lower edge about 2,060 feet higher'],
-      ['Montane shrew', [6900, 10800], [4000, 10800], 'Came down about 3,000 feet, to the Valley floor'],
+      ['Montane shrew', [6900, 10800], [4000, 10800], 'Moved down about 3,000 feet to the Yosemite Valley floor'],
       ['Lodgepole chipmunk', [6200, 10350], [6200, 10350], 'Barely moved'],
       ['Golden-mantled ground squirrel', [5500, 10500], [6300, 10500], 'Lower edge about 800 feet higher'],
       ['American water shrew', [5500, 10350], [7180, 10350], 'Lower edge about 1,680 feet higher'],
@@ -1722,7 +1722,7 @@ export const ST = {
       { c: '#e0662a', l: 'Striped: lost' },
       { c: '#2f78c4', l: 'Striped: gained' },
     ]);
-    A.note('Elevation only, not habitat. The resurvey was in 2003 to 2006.');
+    A.note('Elevation only, not habitat. The resurvey took place from 2003 to 2006.');
   },
   mamcount() {
     A.chart(h => {
@@ -1745,7 +1745,7 @@ export const ST = {
         ['Grew', 6],
       ],
     );
-    A.note('Thirty small and medium mammals with enough records to compare across a century.');
+    A.note('Thirty small and medium-sized mammal species with enough records to compare across a century.');
   },
   bears() {
     const R = [
@@ -1805,7 +1805,7 @@ export const ST = {
       });
     });
     tbl(['Year', 'Surveys', 'Captures', 'Different frogs'], F);
-    A.note('2012 to 2016 was California’s severe drought. A match in time is a clue, not proof.');
+    A.note('California experienced severe drought from 2012 to 2016. Coincidence in timing offers a clue, not proof.');
   },
   pollen() {
     const R = [
@@ -1853,7 +1853,7 @@ export const ST = {
         'text',
         { x: f.X(1851) + (right ? 8 : -8), y: f.m.t + 6, class: 'dl', 'text-anchor': right ? 'start' : 'end' },
         f.g,
-        right ? '1851: driven out' : '1851: people driven out',
+        right ? '1851: Tribes forced out' : '1851: Tribes forced out',
       );
     });
     tbl(
@@ -1861,7 +1861,7 @@ export const ST = {
       R.flatMap(r => r[1].map(b => [r[0].replace('|', ', '), ...b])),
     );
     A.note(
-      'Dates carry an error of decades. Burning surely happened at other times and places that left no trace here.',
+      'Dates carry an uncertainty of several decades. Cultural burning also occurred at other times and places that left no pollen record here.',
     );
   },
   visits() {
@@ -2146,7 +2146,7 @@ export const ST = {
           `${cm.length} years in common, correlation ${q.r.toFixed(2)}. This is not proof of cause.`,
         );
       } else {
-        H('p', { class: 'empty' }, r, 'These two records share fewer than five years, so there is nothing to compare.');
+        H('p', { class: 'empty' }, r, 'These two records share fewer than five years, so no comparison is possible.');
         A.read('Not enough shared years', 'Pick another pair');
       }
       tbl(

@@ -1,149 +1,149 @@
 // The facts of the Giant sequoias section, from the research for it. One entry for each page, by its id in guide.js.
 export const SEQ_FACTS = {
   "sequoia": {
-    "what": "A giant sequoia holds more wood in one trunk than any other tree on Earth. Yosemite has three groves of them: the Mariposa Grove, the Tuolumne Grove and the Merced Grove.",
+    "what": "A giant sequoia holds more wood in a single trunk than any other tree on Earth. In Yosemite, these ancient trees survive in three groves: the Mariposa Grove, the Tuolumne Grove, and the Merced Grove.",
     "glance": [
       [
         "About 3,000 years",
-        "the best estimate of the Grizzly Giant’s age"
+        "best scientific estimate of the Grizzly Giant’s age"
       ],
       [
         "209 feet",
-        "tall, and 96 feet around at the base"
+        "height of the Grizzly Giant, with a 96-foot base circumference"
       ],
       [
         "3,266 years",
-        "the age of the oldest known sequoia, when it was cut"
+        "age of the oldest known giant sequoia when it was felled"
       ],
       [
         "100 feet",
-        "or more: how far the roots can reach on every side"
+        "or more: distance mature roots can spread in every direction"
       ],
       [
         "2 feet",
-        "thick: the bark of an old tree can be this or more"
+        "or thicker: protective bark depth on an ancient trunk"
       ],
       [
         "Over 500",
-        "full-grown sequoias in the Mariposa Grove"
+        "mature giant sequoias standing in the Mariposa Grove"
       ]
     ],
     "scenes": [
       "Look closely at a giant sequoia",
       "How many people fit around the Grizzly Giant",
-      "Three thousand years of rings",
-      "Seedlings after three kinds of fire"
+      "Three thousand years of growth rings",
+      "Seedlings after three severities of fire"
     ],
     "facts": [
       [
         "Records",
         [
           [
-            "It is the biggest tree, not the tallest or the oldest.",
-            "Coast redwoods grow taller. The oldest known sequoia lived 3,266 years, and one bristlecone pine has reached 4,844.",
+            "It is the biggest tree on Earth by trunk volume, not the tallest or the oldest.",
+            "Coast redwoods grow taller. The oldest known giant sequoia lived 3,266 years, whereas one Great Basin bristlecone pine has reached 4,844 years.",
             "seqres"
           ],
           [
-            "The largest sequoia of all is the General Sherman, in Sequoia National Park.",
-            "Its trunk holds about 52,000 cubic feet of wood.",
+            "The largest living giant sequoia is the General Sherman Tree in Sequoia National Park.",
+            "Its trunk contains about 52,000 cubic feet of wood.",
             "silvics"
           ],
           [
-            "The Grizzly Giant is about 2,995 years old, give or take 250.",
-            "Nobody has counted all of its rings. Scientists worked it out in 2019 from its size and how fast it grows.",
+            "The Grizzly Giant is about 2,995 years old, give or take 250 years.",
+            "No one has counted all of its rings; scientists estimated its age in 2019 from its size and growth rate.",
             "seqres"
           ],
           [
-            "One of its branches is thicker than most trees.",
-            "Galen Clark measured it at 6 feet 7 inches across.",
+            "One branch on the Grizzly Giant is thicker than most full-grown forest trees.",
+            "Early guardian Galen Clark measured that single limb at 6 feet 7 inches in diameter.",
             "galen"
           ]
         ]
       ],
       [
-        "Roots, wood and name",
+        "Roots, wood, and name",
         [
           [
-            "The roots are shallow and very wide.",
-            "They can reach more than 100 feet from the trunk on every side.",
+            "Giant sequoia roots are surprisingly shallow and remarkably wide.",
+            "A mature tree’s root mat can extend more than 100 feet from the trunk in every direction.",
             "seqres"
           ],
           [
             "The biggest sequoias are not always the oldest.",
-            "Large sequoias are often large because they grew fast.",
+            "Many massive trees reached their girth because favorable water and sunlight let them grow rapidly.",
             "seqres"
           ],
           [
-            "Young sequoias can sprout from a stump, and old ones cannot.",
-            "Sprouting works up to about 20 years of age.",
+            "Young giant sequoias can resprout from a cut stump, whereas mature trees cannot.",
+            "Stump sprouting occurs only up to about 20 years of age.",
             "silvics"
           ],
           [
-            "Old sequoia wood is brittle.",
-            "Felled giants often shattered, so much of what was logged ended up as shingles and fence posts.",
+            "Mature giant sequoia wood is brittle rather than strong lumber.",
+            "Felled giants often shattered on impact, so most logged timber ended up as roof shingles and fence posts.",
             "silvics hartes"
           ],
           [
-            "The name of its genus means “sequoia tree”.",
-            "Why the first name, Sequoia, was chosen is not known. A link to the Cherokee scholar Sequoyah is possible and unproven.",
+            "The giant sequoia’s genus name means “sequoia tree.”",
+            "Why botanists chose the name Sequoia remains uncertain; a connection to the Cherokee scholar Sequoyah is possible but unproven.",
             "nhm"
           ]
         ]
       ]
     ],
     "tips": {
-      "fact": "This tree was probably already growing before there was a city of Rome.",
-      "where": "The Mariposa Grove has the giants and flat trails. The Tuolumne and Merced Groves are smaller and quieter.",
-      "care": "Stay on the trail, because the roots are shallow and wide. Do not call it the tallest or the oldest tree on Earth.",
+      "fact": "This tree was likely already growing before the city of Rome existed.",
+      "where": "Visit the Mariposa Grove for towering giants and accessible trails, or hike to the Tuolumne and Merced Groves for quieter forest settings.",
+      "care": "Stay on designated trails and boardwalks to protect shallow, wide-spreading roots. Never describe giant sequoias as the tallest or oldest trees on Earth.",
       "tricks": [
-        "Ask people to show you with their hands how big the cone is. Then show them one. It is the size of an egg."
+        "Ask visitors to show with their hands how big they imagine a giant sequoia cone to be, then hold up a teaching cone the size of an egg."
       ],
       "school": [
         [
           "Grade 2",
           "2-LS2-2",
-          "Act out how a squirrel, the wind and a fire each help the seeds."
+          "Act out how a Douglas squirrel, the wind, and a low fire each help giant sequoia seeds disperse and sprout."
         ],
         [
           "Grade 3",
           "3-LS1-1",
-          "Put the life of a sequoia in order, and mark where fire comes in."
+          "Arrange the life stages of a giant sequoia in order and mark where fire plays a role."
         ],
         [
           "Middle school",
           "MS-LS2-5",
-          "The grove is dry and a lightning fire has started two miles away. Compare three plans."
+          "The grove is dry and a lightning fire has ignited two miles away. Compare three management plans."
         ]
       ],
       "epc": "III"
     }
   },
   "seq_clark": {
-    "what": "A sick man moved to the mountains, found giant trees above his home and became their first guardian.",
+    "what": "Searching for mountain air to restore his failing health, Galen Clark encountered towering sequoias above his cabin and became their first guardian.",
     "glance": [
       [
         "1854",
-        "Galen Clark comes to California, aged about forty"
+        "Galen Clark arrives in California at about age forty"
       ],
       [
         "1857",
-        "he builds a cabin on the South Fork of the Merced"
+        "he builds a cabin beside the South Fork of the Merced River"
       ],
       [
         "1864",
-        "a law sets aside the grove and the Valley"
+        "federal law protects the Mariposa Grove and Yosemite Valley"
       ],
       [
         "1866",
-        "he becomes their first guardian"
+        "Clark is appointed the first guardian of the Yosemite Grant"
       ],
       [
         "95",
-        "years that he lived"
+        "years Galen Clark lived"
       ],
       [
         "1910",
-        "he dies, and is buried in Yosemite Valley"
+        "he dies and is buried in Yosemite Valley"
       ]
     ],
     "facts": [
@@ -151,28 +151,28 @@ export const SEQ_FACTS = {
         "Galen Clark",
         [
           [
-            "Galen Clark went to the mountains expecting that he might die there.",
-            "He wrote that his chances of dying or growing better “were about even”. He lived more than fifty years longer.",
+            "Galen Clark moved to the Sierra Nevada expecting he might die there.",
+            "He wrote that his chances of dying or recovering “were about even.” He lived more than fifty years longer.",
             "clarkwiki galen"
           ],
           [
-            "The first guardian of the grove was Galen Clark.",
-            "He served from 1866 to 1880 and from 1889 to 1896. He was 75 when the second term began.",
+            "Galen Clark served as the first guardian of the Mariposa Grove and Yosemite Valley.",
+            "He held the post from 1866 to 1880 and again from 1889 to 1896, beginning his second term at age 75.",
             "galen clarkwiki"
           ],
           [
-            "Clark described what fire does for sequoia seed in 1907.",
-            "Where fire had burned away the dry covering, he wrote, “the young trees spring up as thick as grain in a field”.",
+            "In 1907, Galen Clark described how fire prepares the forest floor for sequoia seeds.",
+            "Where fire had burned away the dry forest litter, he wrote, “the young trees spring up as thick as grain in a field.”",
             "bigtrees"
           ],
           [
-            "Clark was buried beside sequoias that he had planted.",
-            "He dug his own grave in the Valley cemetery and set seedlings from the Mariposa Grove around it.",
+            "Galen Clark rests beside giant sequoias he planted himself.",
+            "He dug his own grave in the Yosemite Valley cemetery and planted seedlings brought from the Mariposa Grove around it.",
             "galen"
           ],
           [
-            "A giant sequoia in the Mariposa Grove carries his name.",
-            "So do Mount Clark and the Clark Range.",
+            "A giant sequoia in the Mariposa Grove bears Galen Clark’s name.",
+            "Mount Clark and the Clark Range in Yosemite’s high country honor him as well.",
             "clarkwiki"
           ]
         ]
@@ -181,56 +181,56 @@ export const SEQ_FACTS = {
         "The law of 1864",
         [
           [
-            "A law of 1864 set aside the Mariposa Grove together with Yosemite Valley.",
-            "President Lincoln signed it on June 30, during the Civil War. The land was to be held for public use for all time.",
+            "The Yosemite Grant Act of 1864 protected the Mariposa Grove alongside Yosemite Valley.",
+            "President Abraham Lincoln signed the bill on June 30 during the Civil War, setting the land aside for public use for all time.",
             "galen founding clarkwiki"
           ],
           [
-            "A man from a steamship company wrote the letter that asked for the law.",
-            "Israel Raymond wrote to Senator John Conness on February 20, 1864, and sent photographs along.",
+            "A steamship company representative wrote the letter that launched the 1864 legislation.",
+            "Israel Raymond wrote to Senator John Conness on February 20, 1864, enclosing photographs to make the case for preservation.",
             "huth"
           ]
         ]
       ]
     ],
     "tips": {
-      "fact": "Galen Clark moved to these mountains thinking his chances were about even. He lived more than fifty years longer.",
-      "where": "Wawona, where he settled, or among the trees of the Mariposa Grove.",
-      "care": "Call him a protector, not the only one. Say that Native people knew and tended these groves long before him.",
+      "fact": "Galen Clark moved to these mountains thinking his odds of survival were about even, then lived more than fifty years longer.",
+      "where": "Wawona, where he built his home, or beneath the ancient trees of the Mariposa Grove.",
+      "care": "Present Galen Clark as one dedicated steward rather than the first or sole protector, and acknowledge that Indigenous peoples knew and tended these groves long before his arrival.",
       "tricks": [
-        "Ask people to guess how long he lived after he moved here sick. Then tell them."
+        "Ask visitors to guess how many years Clark lived after moving to the mountains gravely ill, then share his age at death."
       ],
-      "story": "In the 1850s a man with sick lungs moved to the South Fork of the Merced. He thought his chances were about even. In the hills he found trees wider than his cabin, and he showed them to anyone who would listen. In 1864 a law set aside the grove and the Valley. He became their first guardian, and he lived to be 95.",
-      "do": "Each person names one place they would speak up for. Then ask who would have to hear them, and what would convince that person.",
-      "ask": "Who would you write to if a place you love needed protection, and what would you send them?"
+      "story": "In the 1850s, a man with failing lungs settled beside the South Fork of the Merced River, believing his odds of surviving were about even. Exploring the hills above his cabin, he encountered trees wider than his home and guided anyone willing to look. In 1864, Congress and President Lincoln protected the grove and Yosemite Valley. Galen Clark became their first guardian and lived to age 95.",
+      "do": "Invite each person to name one place they would advocate to protect, then discuss who would need to listen and what evidence would move them.",
+      "ask": "If a place you care about needed lasting protection, who would you write to and what would you send them?"
     }
   },
   "seq_emblem": {
-    "what": "The cone on the ranger’s hat band and belt, the tree on the arrowhead patch, and why neither is on the badge.",
+    "what": "Giant sequoia cones adorn the ranger hat band and belt, and a giant sequoia stands on the National Park Service arrowhead, yet no sequoia appears on the metal badge.",
     "glance": [
       [
         "1920",
-        "about when the cone became the Park Service emblem"
+        "about when the sequoia cone became the National Park Service emblem"
       ],
       [
         "1930",
-        "cones on the ranger’s hat band are made official"
+        "sequoia cones become official on the ranger hat band"
       ],
       [
         "1940",
-        "the belt with cones is written into the uniform rules"
+        "uniform standards add the sequoia-cone tooled leather belt"
       ],
       [
         "1951",
-        "the arrowhead is approved, with a sequoia on it"
+        "the National Park Service arrowhead is approved, featuring a giant sequoia"
       ],
       [
         "3",
-        "sleeve cones once meant chief ranger"
+        "sleeve cones once signified the rank of chief ranger"
       ],
       [
         "0",
-        "sequoias on the ranger badge"
+        "giant sequoias depicted on the ranger badge"
       ]
     ],
     "facts": [
@@ -238,23 +238,23 @@ export const SEQ_FACTS = {
         "Cones on the uniform",
         [
           [
-            "The sequoia cone was the emblem of the Park Service before the arrowhead.",
-            "It was adopted around 1920 and used through the 1920s and 1930s.",
+            "The giant sequoia cone served as the National Park Service emblem before the arrowhead.",
+            "Adopted around 1920, the cone symbol represented the agency throughout the 1920s and 1930s.",
             "nifty"
           ],
           [
-            "Sequoia cones have been on the ranger’s hat band since 1930.",
-            "The tooled leather band has a metal cone at each end: sterling silver at first, gold plate from 1981, solid brass since 1984.",
+            "Sequoia cones have been worn on the National Park Service ranger hat band since 1930.",
+            "The tooled leather band carries a metal cone at each end: originally sterling silver, gold-plated starting in 1981, and solid brass since 1984.",
             "nifty uniorn"
           ],
           [
-            "The uniform belt is tooled with sequoia cones too.",
-            "It was written into the uniform rules in 1940 and is still worn.",
+            "The National Park Service uniform belt also features tooled sequoia cones.",
+            "Added to official uniform standards in 1940, the patterned leather belt remains in service today.",
             "nifty"
           ],
           [
-            "Rank was once counted in sequoia cones.",
-            "Sleeve patches from 1928 showed one, two or three cones for ranger, assistant chief and chief ranger.",
+            "Ranger rank was once displayed in sequoia cones.",
+            "Beginning in 1928, sleeve insignia showed one cone for a ranger, two for an assistant chief ranger, and three for a chief ranger.",
             "nifty"
           ]
         ]
@@ -263,56 +263,56 @@ export const SEQ_FACTS = {
         "The arrowhead and the badge",
         [
           [
-            "A sequoia stands on the arrowhead patch.",
-            "The arrowhead was approved in 1951. The tree and the bison stand for plants and wildlife.",
+            "A giant sequoia stands prominently on the National Park Service arrowhead patch.",
+            "Approved in 1951, the emblem pairs a sequoia and a bison to represent all plant life and wildlife protected in national parks.",
             "uniorn"
           ],
           [
-            "The ranger badge has no sequoia on it.",
-            "It shows the buffalo seal of the Department of the Interior, with mountains and a rising sun.",
+            "The metal ranger badge does not include a giant sequoia.",
+            "Instead, it displays the Department of the Interior’s bison seal set against mountains and a rising sun.",
             "unibadge"
           ]
         ]
       ]
     ],
     "tips": {
-      "fact": "The cones on a ranger’s hat band are giant sequoia cones.",
-      "where": "Anywhere a ranger wears the flat hat: at a campfire, on a walk or at a desk.",
-      "care": "The sequoia is on the arrowhead patch, the hat band and the belt. It is not on the badge.",
+      "fact": "The embossed cones circling a park ranger’s hat band are giant sequoia cones.",
+      "where": "Anywhere a ranger wears the flat hat: at a campfire program, along a trail, or at a visitor center desk.",
+      "care": "Keep the uniform details accurate: the giant sequoia appears on the arrowhead patch, hat band, and belt, but not on the metal badge.",
       "tricks": [
-        "Let people find the cones on the hat band before you say what they are."
+        "Invite visitors to spot the embossed cones along the ranger hat band before naming what tree they come from."
       ],
-      "story": "Look at the hat band. Those are sequoia cones, and they have been there since 1930. Around 1920 the National Park Service took the sequoia cone as its emblem. In 1951 the arrowhead was approved in its place, and the tree came along: a sequoia stands on the patch, for the plants of all the parks.",
-      "do": "Show the arrowhead and let the group work out what each part stands for. Then ask what they would add.",
-      "ask": "If one thing had to stand for all the national parks, what would you choose?"
+      "story": "Look closely at a ranger’s hat band. Those embossed shapes are giant sequoia cones, worn officially since 1930. Around 1920, the National Park Service chose the sequoia cone as its emblem. When the arrowhead replaced it in 1951, the tree stayed: a giant sequoia stands tall on the patch to represent the plant life of every national park.",
+      "do": "Show the arrowhead emblem and invite the group to decode what each symbol represents, then ask what additional feature they would include.",
+      "ask": "If you had to choose a single natural symbol to represent every national park, what would you pick?"
     }
   },
   "seq_cone": {
-    "what": "A cone the size of a hen’s egg, seeds like flakes of oatmeal, and the four things that let them out.",
+    "what": "Earth’s most massive tree begins inside a cone no bigger than a hen’s egg, holding seeds like flakes of oatmeal that wait for fire, squirrels, beetles, or falling limbs to set them free.",
     "glance": [
       [
         "About 200",
-        "seeds in one cone"
+        "seeds packed inside a single giant sequoia cone"
       ],
       [
         "393",
-        "the most seeds ever reported in one cone"
+        "highest seed count ever reported in one cone"
       ],
       [
         "About 5,000",
-        "seeds in one ounce"
+        "sequoia seeds required to weigh one ounce"
       ],
       [
         "20 years",
-        "a cone can stay green and shut"
+        "time a cone can remain green and sealed on the tree"
       ],
       [
         "10,000 to 30,000",
-        "cones on one big tree"
+        "cones carried by a single mature tree"
       ],
       [
         "300,000",
-        "seeds that one tree may shed in a year"
+        "seeds one mature sequoia may shed in a single year"
       ]
     ],
     "facts": [
@@ -320,23 +320,23 @@ export const SEQ_FACTS = {
         "Seeds",
         [
           [
-            "A cone the size of a chicken’s egg holds about 200 seeds.",
-            "Averages run from 200 to 230. The most ever reported in one cone is 393.",
+            "A cone the size of a chicken’s egg holds about 200 giant sequoia seeds.",
+            "Typical cones average 200 to 230 seeds, and the highest count ever recorded in a single cone is 393.",
             "seqfs silvics"
           ],
           [
-            "It takes about 5,000 sequoia seeds to make an ounce.",
-            "That is roughly 78,000 to a pound.",
+            "It takes about 5,000 giant sequoia seeds to weigh one ounce.",
+            "That equals roughly 78,000 seeds per pound.",
             "seqfs"
           ],
           [
-            "The seed looks like a flake of oatmeal.",
-            "It is flat and pale gold, a few millimeters long, with a narrow wing around it.",
+            "A giant sequoia seed looks like a tiny flake of rolled oats.",
+            "Each seed is flat, pale gold, only a few millimeters long, and rimmed by a narrow papery wing.",
             "seqfs bigtrees"
           ],
           [
-            "Once it is out of the cone, a seed does not last long.",
-            "Seed left lying on the ground went from 45 in 100 alive to none in 20 days.",
+            "Once shed from its cone, a giant sequoia seed loses viability quickly.",
+            "In one test, seeds resting on the forest floor dropped from 45 in 100 alive to none surviving after 20 days.",
             "silvics"
           ]
         ]
@@ -345,23 +345,23 @@ export const SEQ_FACTS = {
         "Cones by the thousand",
         [
           [
-            "One big tree can carry 10,000 to 30,000 cones.",
-            "At 200 seeds each, that is between 2 and 6 million seeds. The multiplication is ours.",
+            "One mature giant sequoia can carry 10,000 to 30,000 cones at a time.",
+            "At 200 seeds per cone, that canopy stores between 2 and 6 million seeds. The multiplication is ours.",
             "seqfs"
           ],
           [
-            "A tree may shed about 300,000 seeds a year.",
-            "That is an estimate: 1,500 cones with 200 seeds each.",
+            "A single mature sequoia may release about 300,000 seeds each year.",
+            "That estimate assumes roughly 1,500 opening cones carrying 200 seeds each.",
             "seqfs"
           ],
           [
-            "John Muir counted 480 cones on two small branches.",
-            "The branches were one and a half and two inches thick.",
+            "John Muir once counted 480 cones on just two slender sequoia branches.",
+            "The branches measured only one and a half and two inches in diameter.",
             "mcfarland"
           ],
           [
-            "The dust that falls with the seeds can be used as ink.",
-            "It is full of reddish tannin. Muir wrote letters with it in the Mariposa Grove.",
+            "Reddish dust that falls alongside sequoia seeds can serve as ink.",
+            "Rich in natural tannins, this pigment dissolves in water, and John Muir used it to write letters from the Mariposa Grove.",
             "mcfarland"
           ]
         ]
@@ -370,67 +370,67 @@ export const SEQ_FACTS = {
         "Waiting and opening",
         [
           [
-            "A cone can stay green and shut for 20 years.",
-            "Eight to twelve years is common. The oldest green cone on record was 22.",
+            "A cone can stay green and shut on a giant sequoia for 20 years.",
+            "Remaining closed for eight to twelve years is common, and the oldest living green cone on record reached 22 years.",
             "seqfs"
           ],
           [
-            "Green cones keep the seeds alive while they wait.",
-            "In one study about 20 in 100 seeds sprouted from 2-year-old cones and 52 in 100 from 5-year-old cones.",
+            "Green cones keep seeds viable while waiting for the right conditions.",
+            "In one study, about 20 in 100 seeds germinated from 2-year-old cones, rising to 52 in 100 from 5-year-old cones.",
             "silvics"
           ],
           [
-            "Douglas squirrels help by being messy.",
-            "One can cut hundreds of cones in less than an hour. It eats the green scales, and the seeds fall out.",
+            "Douglas squirrels help giant sequoias reproduce through messy eating.",
+            "One squirrel can clip hundreds of cones in under an hour, chewing the fleshy green scales and scattering seeds onto the forest floor.",
             "seqfs"
           ],
           [
-            "A small beetle opens cones too.",
-            "The young of a small long-horned beetle, Phymatodes nitidus, tunnel through the middle of the cone. It dries, and the scales open.",
+            "A tiny native beetle also triggers giant sequoia cones to open.",
+            "Larvae of the long-horned beetle Phymatodes nitidus bore through the cone’s core, drying the scales so they open and drop seeds.",
             "conesblog"
           ]
         ]
       ]
     ],
     "tips": {
-      "fact": "The biggest tree on Earth grows a cone about the size of a hen’s egg.",
-      "where": "Beside a big tree, with a cone from your teaching kit, never one from the grove floor.",
-      "care": "Leave cones and seeds where they lie. In a national park, natural things stay.",
+      "fact": "The largest tree by volume on Earth produces a cone roughly the size of a hen’s egg.",
+      "where": "Beside a mature giant sequoia, using a cone from an approved teaching kit rather than picking one from the grove floor.",
+      "care": "Leave fallen cones and seeds where they lie so natural ecological processes continue undisturbed in the national park.",
       "tricks": [
-        "Ask people to show the size of the cone with their hands before they see one. Most go far too big.",
-        "Bring a spoonful of rolled oats to show what a seed looks like."
+        "Ask visitors to show with their hands how large a sequoia cone must be before revealing one; almost everyone guesses far too big.",
+        "Bring a spoonful of rolled oats to show the size and shape of giant sequoia seeds."
       ],
-      "story": "Hold up a cone the size of a hen’s egg. Inside are about 200 seeds, each like a flake of oatmeal. The tree can keep the cone green and shut for twenty years. Then heat from a fire, a squirrel, a beetle or a broken branch lets the seeds go.",
-      "do": "Give each pair a pinch of 200 small flakes to stand for one cone. Spread a sheet of leaf litter beside a tray of bare soil and ask where a seed could drink.",
-      "ask": "Why would a tree keep its cones shut for twenty years?"
+      "story": "Hold up a cone the size of a hen’s egg. Tucked inside are about 200 seeds, each resembling a tiny flake of oatmeal. The tree can keep that cone green and tightly sealed for twenty years, waiting until heat from a fire, a Douglas squirrel, a burrowing beetle, or a snapped branch sets the seeds free.",
+      "do": "Give each pair a pinch of 200 small oat flakes to represent one cone. Place a mat of leaf litter beside a tray of bare mineral soil and ask where a seed’s root could reach moisture.",
+      "ask": "Why would a tree hold its cones sealed for twenty years instead of dropping every seed each fall?"
     }
   },
   "seq_fire": {
-    "what": "Fire opens cones, clears a seedbed and lets in light. Which fire helps these trees, and which fire kills them.",
+    "what": "Low fire opens giant sequoia cones, clears bare mineral soil, and admits sunlight to the forest floor. Yet extreme wildfire can overwhelm even ancient trees.",
     "glance": [
       [
         "99,000",
-        "seedlings per hectare where a fire burned very hot"
+        "seedlings per hectare recorded where fire burned intensely"
       ],
       [
         "18,500",
-        "seedlings per hectare where it burned lightly"
+        "seedlings per hectare recorded where fire burned lightly"
       ],
       [
         "None",
-        "where nothing burned"
+        "seedlings found where the forest floor stayed unburned"
       ],
       [
         "15 to 17 years",
-        "between fires at the foot of one tree, in the past"
+        "historic interval between fires at the base of one tree"
       ],
       [
         "3,000 years",
-        "of fire written in one grove’s tree rings"
+        "fire history preserved in a single grove’s tree rings"
       ],
       [
         "1970",
-        "the park begins to burn on purpose"
+        "year Yosemite began restoring prescribed fire"
       ]
     ],
     "facts": [
@@ -438,23 +438,23 @@ export const SEQ_FACTS = {
         "What fire does",
         [
           [
-            "Heat from a fire opens sequoia cones.",
-            "Hot air rising from the fire dries the cones high in the tree. They open, and seeds fall on bare ground.",
+            "Heat from a fire opens sequoia cones high in the canopy.",
+            "Rising hot air dries the sealed cones overhead so their scales open and release seeds onto freshly bared soil.",
             "seqres seqfs"
           ],
           [
-            "Fire makes the seedbed.",
-            "Scientists counted more than 99,000 seedlings per hectare where a fire burned very hot, 18,500 where it burned lightly, and none where nothing burned.",
+            "Fire creates the bare mineral seedbed giant sequoias require.",
+            "Researchers counted more than 99,000 seedlings per hectare where fire burned very hot, 18,500 where it burned lightly, and none where the ground stayed unburned.",
             "seqfs"
           ],
           [
-            "A sequoia seed needs to touch soil.",
-            "First-year seedlings were 30 to 150 times more numerous on burned or bulldozed ground than on the untouched forest floor.",
+            "A giant sequoia seed must touch bare mineral soil to sprout.",
+            "First-year seedlings appeared 30 to 150 times more densely on burned or bulldozed soil than on untouched forest litter.",
             "silvics"
           ],
           [
-            "Hotter patches raise the trees that last.",
-            "After 7 to 9 years, 27 in 100 seedlings were alive on hot-burn ground, 3.5 in 100 on other treated ground, and none on undisturbed ground.",
+            "Hotter burned patches nurture the seedlings most likely to survive.",
+            "After 7 to 9 years, 27 in 100 seedlings survived on hot-burn soil, 3.5 in 100 on other treated ground, and none on undisturbed forest floor.",
             "silvics"
           ]
         ]
@@ -463,18 +463,18 @@ export const SEQ_FACTS = {
         "Built to live through it",
         [
           [
-            "The bark is soft, thick and hard to burn.",
-            "It can be two feet deep or more on an old tree, and it has almost no resin.",
+            "The bark is soft, thick, and fire-resistant on a mature giant sequoia.",
+            "Bark on an ancient trunk can exceed two feet in thickness and contains almost no flammable resin.",
             "seqfs"
           ],
           [
-            "A fire used to reach the foot of each tree about every 15 to 17 years.",
-            "Fire scars in the rings record it.",
+            "Historically, surface fire reached the base of each giant sequoia about every 15 to 17 years.",
+            "Fire scars preserved inside annual tree rings document that recurring cycle.",
             "seqfs"
           ],
           [
-            "One grove’s rings hold about 3,000 years of fire.",
-            "In the Giant Forest, south of Yosemite, fire was most frequent in the warm, dry centuries from about 800 to 1300.",
+            "Growth rings from a single sequoia grove preserve about 3,000 years of fire history.",
+            "In Sequoia National Park’s Giant Forest south of Yosemite, fire occurred most frequently during the warm, dry centuries from about 800 to 1300.",
             "swetnam"
           ]
         ]
@@ -483,56 +483,56 @@ export const SEQ_FACTS = {
         "People and fire",
         [
           [
-            "For about a century people kept fire out, and hardly any young trees came up.",
-            "The park began to burn on purpose in 1970.",
+            "During roughly a century of fire suppression, almost no young giant sequoias regenerated.",
+            "Yosemite National Park began restoring prescribed fire in 1970.",
             "seqres"
           ],
           [
-            "Every full-grown sequoia in the Mariposa Grove lived through the Washburn Fire of 2022.",
-            "Crews had burned around them since the 1970s, so the fire had less to climb.",
+            "Every mature giant sequoia in the Mariposa Grove survived the 2022 Washburn Fire.",
+            "Decades of prescribed burning since the 1970s had cleared dense understory fuels, giving flames little ladder into the canopy.",
             "wash hankin"
           ]
         ]
       ]
     ],
     "tips": {
-      "fact": "Fire gives a sequoia seed its chance: it opens cones, bares the soil and lets in light.",
-      "where": "Beside a tree with a black scar, or where a planned fire burned a few years ago.",
-      "care": "Say plainly which fire helps and which fire kills. Keep feet off the roots.",
+      "fact": "Fire unlocks a giant sequoia’s future: it dries closed cones, bares mineral soil, and opens sunlit gaps in the canopy.",
+      "where": "Beside a giant sequoia showing a dark basal fire scar, or along ground treated with prescribed fire in recent years.",
+      "care": "Distinguish clearly between beneficial low-to-moderate fire and destructive crown wildfire. Keep groups on designated trails to protect shallow roots.",
       "tricks": [
-        "Set a tray of leaf litter beside a tray of bare soil and ask where a seed could drink."
+        "Set a tray of thick leaf litter beside a tray of bare mineral soil and ask visitors where a tiny seed’s root could reach moisture."
       ],
-      "story": "Find the black scar. This tree has met fire many times. A low fire dries the cones high up, so seed rains down. It burns off the needles, so seed reaches soil. It kills small firs, so the sun gets in. When people stopped every fire for about a century, hardly any young sequoias came up.",
-      "do": "Give people parts: leaf litter, young firs, an old sequoia and a seed. Walk a pretend low fire through, then ask who is left and what changed for the seed.",
-      "ask": "If this grove had been yours to protect in 1950, would you have let fire in?"
+      "story": "Look at that dark basal scar. This ancient tree has met fire dozens of times. Gentle heat dries high cones so seeds shower down, clears thick needles so roots reach bare soil, and thins competing firs so sunlight breaks through. When people suppressed every fire for nearly a century, almost no young giant sequoias took root.",
+      "do": "Assign visitors roles as leaf litter, young firs, a mature sequoia, and a seed. Walk a simulated surface fire through the group and discuss who remains and what changes for the seed.",
+      "ask": "If you had been responsible for protecting this grove in 1950, would you have let fire return?"
     }
   },
   "seq_groves": {
-    "what": "Yosemite’s three groves, the first words written about them, and what people did to the trees and then undid.",
+    "what": "Yosemite shelters three giant sequoia groves whose history mirrors a century of changing ideas about how people care for living monuments.",
     "glance": [
       [
         "3",
-        "groves of giant sequoias in Yosemite"
+        "wild giant sequoia groves protected in Yosemite"
       ],
       [
         "Over 500",
-        "full-grown trees in the Mariposa Grove"
+        "mature giant sequoias standing in the Mariposa Grove"
       ],
       [
         "About two dozen",
-        "in each of the other two groves"
+        "mature giant sequoias in each of the Tuolumne and Merced Groves"
       ],
       [
         "1833",
-        "the first written mention of these trees"
+        "year of the first written European-American account of giant sequoias"
       ],
       [
         "1881",
-        "a tunnel is cut through the Wawona Tree"
+        "year workers carved a road tunnel through the Wawona Tree"
       ],
       [
         "2018",
-        "the Mariposa Grove opens again after three years closed"
+        "year the restored Mariposa Grove reopened after a three-year closure"
       ]
     ],
     "facts": [
@@ -540,13 +540,13 @@ export const SEQ_FACTS = {
         "The groves today",
         [
           [
-            "The Mariposa Grove has more than 500 full-grown trees. The other two have about two dozen each.",
-            "The Tuolumne and Merced Groves are each a walk of a mile or more, and it is uphill on the way out.",
+            "The Mariposa Grove has more than 500 mature giant sequoias, while Yosemite’s other two groves hold about two dozen each.",
+            "Reaching either the Tuolumne Grove or the Merced Grove requires hiking a mile or more down into the trees, with a steady uphill climb on the return.",
             "seqvisit"
           ],
           [
-            "The Mariposa Grove closed for three years to give the roots a rest.",
-            "Roads became trails and the main parking lot moved two miles away. The grove opened again in June 2018.",
+            "Yosemite closed the Mariposa Grove for three years to restore its soils and protect shallow roots.",
+            "Crews converted paved roads back into trails and relocated the main parking area two miles away before reopening the grove in June 2018.",
             "seqres restore"
           ]
         ]
@@ -555,66 +555,66 @@ export const SEQ_FACTS = {
         "Early days",
         [
           [
-            "The first written mention came from an expedition of 1833.",
-            "Zenas Leonard of the Walker party wrote of “trees of the redwood species, incredibly large”. His book came out in 1839.",
+            "An 1833 expedition produced the first known written mention of giant sequoias.",
+            "Zenas Leonard of the Walker party wrote of “trees of the redwood species, incredibly large.” His narrative was published in 1839.",
             "hartes"
           ],
           [
-            "Word of the big trees spread only after 1852.",
-            "A hunter, A. T. Dowd, came on the Calaveras Grove while following a bear.",
+            "Wider public awareness of giant sequoias spread only after 1852.",
+            "Hunter A. T. Dowd encountered the Calaveras Grove north of Yosemite while tracking a wounded bear.",
             "hartes"
           ],
           [
-            "A giant was stripped of its bark for a show.",
-            "The bark of the Mother of the Forest, in Calaveras, was taken off to 120 feet and shown in England.",
+            "Promoters once stripped a living giant sequoia of its bark for exhibition.",
+            "Workers peeled the bark from the Mother of the Forest in Calaveras up to 120 feet and reassembled it for display in England.",
             "hartes"
           ],
           [
             "The tree that you could drive through fell in the winter of 1968 to 1969.",
-            "The hole was cut in 1881. You can still walk through the California Tree, which was cut in 1895 and is alive.",
+            "Workers cut the tunnel through the Wawona Tree in 1881. Visitors can still walk through the living California Tunnel Tree, cut in 1895.",
             "tunnel"
           ]
         ]
       ]
     ],
     "tips": {
-      "fact": "People once drove stagecoaches through a living giant sequoia.",
-      "where": "The Mariposa Grove for the giants. The Tuolumne or Merced Grove for quiet.",
-      "care": "The Tuolumne and Merced Groves are uphill on the way out. Say so before people start down.",
+      "fact": "Early park promoters once drove stagecoaches straight through a tunnel carved in a living giant sequoia.",
+      "where": "Explore the Mariposa Grove for Yosemite’s largest stand, or hike to the Tuolumne or Merced Grove for quiet solitude.",
+      "care": "Remind visitors before they head down to the Tuolumne or Merced Grove that the return hike is steadily uphill.",
       "tricks": [
-        "Show the old pictures of stages in the trees, then ask what would be allowed today."
+        "Hold up historic photographs of stagecoaches passing through the Wawona Tree and ask what practices would still be permitted today."
       ],
-      "story": "People have treated these trees in many ways. In another grove, far to the north, promoters cut one down to show it off. Here, tunnels were cut through two so that people could drive through. One of those trees fell in the winter of 1968 to 1969. From 2015 to 2018 the Mariposa Grove was closed and rebuilt, so that the roots could rest.",
-      "do": "Hold an old picture of a stage in a tree next to the ground today. List together what has changed, and why.",
-      "ask": "Would you cut a tunnel through one today? What would you want to know first?"
+      "story": "People have expressed awe for giant sequoias in strikingly different ways. Far to the north, promoters felled a giant to put it on tour. Here in the Mariposa Grove, workers carved tunnels through two living trees so travelers could drive right through. One fell during the winter of 1968 to 1969. Between 2015 and 2018, the National Park Service closed and restored the grove, replacing roads over fragile roots with trails and boardwalks.",
+      "do": "Hold a historic photograph of a stagecoach inside the Wawona Tree beside the restored grove today, then list together what changed and why.",
+      "ask": "Would you carve a tunnel through a living giant sequoia today? What questions would you ask before deciding?"
     }
   },
   "seq_future": {
-    "what": "Fires hotter than these trees are built for, with drought and beetles, and what parks are trying.",
+    "what": "Unusually severe wildfires, prolonged drought, and native bark beetles now challenge giant sequoias in ways they never evolved to face, prompting new conservation debates.",
     "glance": [
       [
         "About 1 in 6",
-        "large sequoias killed by wildfire since 2015"
+        "large giant sequoias on Earth killed by wildfire since 2015"
       ],
       [
         "17.6%",
-        "of all large sequoias killed by wildfire since 1984"
+        "of all large giant sequoias lost to wildfire since 1984"
       ],
       [
         "82%",
-        "of the groves’ area burned from 2015 to 2024"
+        "of all giant sequoia grove area burned from 2015 to 2024"
       ],
       [
         "24%",
-        "burned in the hundred years before that"
+        "of grove area burned across the entire century before 2015"
       ],
       [
         "2025",
-        "smokejumpers climb burning sequoias to put them out"
+        "smokejumpers climb burning giant sequoias to extinguish flames"
       ],
       [
         "65,000",
-        "seedlings planted in one grove to the south in 2024"
+        "sequoia seedlings planted in one burned grove south of Yosemite in 2024"
       ]
     ],
     "facts": [
@@ -622,23 +622,23 @@ export const SEQ_FACTS = {
         "What has been lost",
         [
           [
-            "Since 2015 wildfires have killed about one in six of the large sequoias on Earth.",
-            "Those fires were much hotter than the ones these trees grew up with.",
+            "Since 2015, severe wildfires have killed about one in six of the large giant sequoias on Earth.",
+            "Those blazes burned far hotter than the low surface fires giant sequoias evolved to survive.",
             "league"
           ],
           [
-            "Most of these trees died in two years, 2020 and 2021.",
-            "Counted from 1984, wildfires have killed about 17.6% of all large sequoias.",
+            "Most of those mature giant sequoias died during two extreme fire seasons, 2020 and 2021.",
+            "Measured since 1984, wildfires have killed about 17.6% of all large giant sequoias.",
             "seqstate"
           ],
           [
-            "From 2015 to 2024 wildfire burned through 82% of the area of all the groves on Earth.",
-            "In the hundred years before, it was 24%.",
+            "From 2015 to 2024, wildfire swept across 82% of the world’s giant sequoia grove area.",
+            "Across the preceding hundred years, only 24% of grove area burned.",
             "seqstate"
           ],
           [
-            "Fire, drought and beetles together can kill a giant.",
-            "In 2025 scientists measured burns on 142 trees in five groves, one of them the Mariposa Grove, and searched 89 for bark beetles. The beetles win only when a fire has badly burned the base of a tree and a drought has weakened it.",
+            "Severe fire, drought, and bark beetles acting together can kill an ancient giant sequoia.",
+            "In 2025, researchers assessed fire injury on 142 trees across five groves, including the Mariposa Grove, and checked 89 for bark beetles. Beetles succeeded only when intense fire severely scorched a tree’s base and drought weakened its defenses.",
             "ys26"
           ]
         ]
@@ -647,43 +647,43 @@ export const SEQ_FACTS = {
         "What helps, and what comes next",
         [
           [
-            "A healthy sequoia can fight off the beetles.",
-            "Most trees that have not been badly burned still defend themselves well.",
+            "Healthy giant sequoias still defend themselves effectively against bark beetles.",
+            "Most trees spared severe basal burning continue to repel beetle attacks.",
             "ys26"
           ],
           [
-            "Sequoias seem to drink from deep in the ground.",
-            "That may help them when the soil near the top dries out.",
+            "Giant sequoias appear to tap deep underground moisture.",
+            "Access to deep groundwater may help buffer them when shallow surface soils dry out.",
             "ys26"
           ],
           [
-            "In 2025 smokejumpers climbed burning sequoias and put them out.",
-            "It was during the Garnet Fire, at the McKinley Grove south of the park. Rain and cool air helped, and most of the old trees came through.",
+            "In 2025, smokejumpers climbed burning giant sequoias to extinguish active flames.",
+            "During the Garnet Fire at McKinley Grove south of Yosemite, climbers paired with rain and cool air to help most mature trees survive.",
             "garnet ys26"
           ],
           [
-            "Crews are planting sequoias in some burned groves south of Yosemite.",
-            "About 65,000 seedlings went into Redwood Mountain Grove in 2024.",
+            "Restoration crews are hand-planting giant sequoia seedlings in severely burned groves south of Yosemite.",
+            "Workers planted about 65,000 seedlings in Redwood Mountain Grove in 2024.",
             "replant"
           ],
           [
-            "In June 2026 scientists climbed the Grizzly Giant.",
-            "They found two small sugar pines growing on its branches and Douglas squirrels living in a hollow. The water pressure inside was that of a healthy tree.",
+            "In June 2026, researchers climbed the Grizzly Giant to assess its health.",
+            "They discovered two young sugar pines growing aloft on its massive limbs and Douglas squirrels nesting in a hollow, and measured internal water pressure matching a healthy tree.",
             "league"
           ]
         ]
       ]
     ],
     "tips": {
-      "fact": "Since 2015 wildfires have killed about one in six of the large sequoias on Earth.",
-      "where": "Where people can see burned and unburned ground together.",
-      "care": "Lay out the argument about planting and burning fairly, and let people weigh it.",
+      "fact": "Since 2015, severe wildfires have killed roughly one in six of the large giant sequoias on Earth.",
+      "where": "A vantage point where visitors can compare burned and unburned forest side by side.",
+      "care": "Present competing perspectives on replanting and prescribed burning objectively so visitors can weigh the stewardship trade-offs themselves.",
       "tricks": [
-        "Give the bad news with the good: where fire burned gently or crews had thinned and burned first, the big trees mostly lived."
+        "Pair the stark losses with evidence of hope: where fire burned gently or crews had previously thinned and burned fuels, mature giant sequoias mostly survived."
       ],
-      "story": "For most of history a grown sequoia was close to fireproof. Fires since 2015 have burned hotter and wider than anything in the century before, and thousands of large trees have died, mostly south of Yosemite. Where crews had thinned and burned first, the big trees mostly lived. In 2022 the Mariposa Grove came through the Washburn Fire without losing one.",
-      "do": "Make two sets of cards: causes (fuel, drought, heat, beetles) and actions (burning, thinning, planting, waiting). Let the group match each action to the causes it answers.",
-      "ask": "When trees do not come back on their own, should people plant them, even in wilderness?"
+      "story": "For millennia, a mature giant sequoia stood nearly fireproof. Since 2015, hotter and wider wildfires have killed thousands of ancient trees, mainly south of Yosemite. Yet where crews had thinned understory fuels and restored prescribed fire beforehand, the giants largely survived. In 2022, Yosemite’s Mariposa Grove came through the Washburn Fire without losing a single mature sequoia.",
+      "do": "Create two sets of cards: pressures (fuel buildup, drought, heat, beetles) and responses (prescribed burning, thinning, replanting, waiting). Invite the group to match each response to the pressures it addresses.",
+      "ask": "When ancient trees cannot regenerate on their own after an extreme fire, should managers plant seedlings even inside designated wilderness?"
     }
   }
 };

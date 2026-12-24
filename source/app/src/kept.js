@@ -66,7 +66,7 @@ export function keepButton(parent, id) {
     const on = isKept(id);
     b.textContent = on ? 'Kept' : 'Keep';
     b.setAttribute('aria-pressed', on);
-    b.title = on ? 'Take this fact off your list' : 'Put this fact on your list';
+    b.title = on ? 'Remove this fact from your saved list' : 'Save this fact to your list';
   };
   b.addEventListener('click', () => {
     toggle(id);
@@ -92,14 +92,14 @@ async function copy(button) {
     await navigator.clipboard.writeText(asText());
     button.textContent = 'Copied';
   } catch (e) {
-    button.textContent = 'This browser does not allow copying';
+    button.textContent = 'This browser does not allow clipboard copying';
   }
 }
 
 const printKept = () =>
   A.print(f => {
     para(f, name, 'ck');
-    H('h1', {}, f, 'Facts that I kept');
+    H('h1', {}, f, 'Facts I kept');
     kept().forEach(({ id, note }) => {
       const k = factById(id),
         d = H('div', { class: 'it' }, f);
@@ -140,7 +140,7 @@ export function keptPage(host) {
     const b = H('div', { class: 'bar' }, a);
     if (i) btn(b, 'Move up', () => move(i, -1));
     if (i < all.length - 1) btn(b, 'Move down', () => move(i, 1));
-    btn(b, 'Take it off', () => {
+    btn(b, 'Remove', () => {
       toggle(id);
       draw();
     });
@@ -149,12 +149,12 @@ export function keptPage(host) {
     const L = kept();
     tools.textContent = list.textContent = '';
     if (!L.length) {
-      para(tools, 'You have not kept any facts yet. Press “Keep” under a fact, and it will be here.');
+      para(tools, 'You have not saved any facts yet. Select “Keep” under any fact in the handbook to collect it here.');
       btn(tools, 'Go to all the facts', () => A.go('facts'), true);
       return;
     }
     btn(tools, `Print ${L.length === 1 ? 'this fact' : `these ${L.length} facts`}`, printKept, true);
-    btn(tools, 'Copy them as text', copy);
+    btn(tools, 'Copy as text', copy);
     L.forEach(row);
   };
   draw();

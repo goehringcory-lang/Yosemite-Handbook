@@ -5,16 +5,16 @@ import { sources, grow } from './cite.js';
 
 // [title, across and down in the drawing, words, sources]
 const SPOTS = [
-  ['Peaks above the ice', 57, 7, 'Only steep, sharp peaks and ridges stuck out above the ice. Ground the ice covered was worn smooth.', 'tioga'],
-  ['Lakes in scraped hollows', 36, 38.8, 'The ice left thousands of lakes and ponds. Waterfalls kept fish from most of the high ones, so frogs and insects had them to themselves until people stocked trout.', 'aquatic fish'],
-  ['The top of the last glacier', 7.5, 29, 'Below this line the glacier scoured away soil and weathered rock. Above it the ground kept its soil and plants.', 'tioga'],
-  ['Bare, polished granite', 12, 45, 'Where the ice wore the rock bare, soil is slow to return. Some granite is also so poor in phosphorus, a plant food, that it stays nearly bare.', 'tioga hahm'],
-  ['Waterfalls off the walls', 85.5, 42, 'Glaciers widened, steepened and deepened the canyons. Side creeks now drop off the walls as waterfalls.', 'falls'],
-  ['A ridge of rubble', 24, 58.5, 'A moraine marks where a glacier paused. In 1879 Galen Clark blasted boulders out of one in Yosemite Valley to drain the meadow behind it, and the river has cut deeper since.', 'matthes'],
-  ['A flat floor that is a fill', 36, 70.5, 'The ice dug far deeper than the floor you walk on. Rivers and lakes filled the hole with sand, gravel and mud, up to 2,000 feet of it in Yosemite Valley.', 'hut'],
-  ['Meadows on flat, wet ground', 66, 52, 'Meadows form on flat ground surrounded by steep slopes. They soak up snowmelt and hold it like an underground water tower.', 'meadows'],
-  ['The river feeds the meadow', 51, 54, 'In spring the rising river and groundwater flood the meadows and bring them the nutrients that keep them going.', 'meadows'],
-  ['Black oaks and the people who tend them', 36, 49, 'Native people burned under the black oaks, pruned them and planted them. Tribes and the park care for them together today.', 'stewards littlefires'],
+  ['Peaks above the ice', 57, 7, 'Only steep, sharp peaks and ridges rose above the ice; glaciers ground lower rock smooth.', 'tioga'],
+  ['Lakes in scraped hollows', 36, 38.8, 'Glaciers carved thousands of lake basins and ponds. Waterfalls blocked fish from reaching most high lakes, leaving them to native frogs and insects until people stocked trout.', 'aquatic fish'],
+  ['The top of the last glacier', 7.5, 29, 'Below this trimline, glaciers scoured away soil and weathered rock. Above it, slopes retained older soils and vegetation.', 'tioga'],
+  ['Bare, polished granite', 12, 45, 'Where glaciers scraped bedrock bare, soil returns slowly. Some granite also lacks phosphorus, an essential plant nutrient, leaving slopes nearly bare.', 'tioga hahm'],
+  ['Waterfalls off the walls', 85.5, 42, 'Glaciers widened, steepened, and deepened the main canyons, leaving tributary creeks to plunge from hanging valleys as waterfalls.', 'falls'],
+  ['A ridge of rubble', 24, 58.5, 'A moraine marks where a glacier paused. In 1879, Galen Clark blasted boulders from a moraine in Yosemite Valley to drain the meadow behind it, allowing the Merced River to cut deeper.', 'matthes'],
+  ['A flat floor that is a fill', 36, 70.5, 'Glaciers carved far deeper than today’s valley floor. Rivers and ancient lakes filled the basin with up to 2,000 feet of sand, gravel, and mud in Yosemite Valley.', 'hut'],
+  ['Meadows on flat, wet ground', 66, 52, 'Meadows form on flat ground framed by steep slopes, absorbing snowmelt and storing water like an underground reservoir.', 'meadows'],
+  ['The river feeds the meadow', 51, 54, 'Each spring, rising river water and groundwater flood the meadows, delivering nutrients that sustain meadow ecosystems.', 'meadows'],
+  ['Black oaks and the people who tend them', 36, 49, 'Native American people burned beneath California black oaks, pruned them, and planted them. Tribes and the National Park Service steward these groves together today.', 'stewards littlefires'],
 ];
 
 // the drawing is 100 wide and 76 high
@@ -169,7 +169,7 @@ export function ground() {
     });
   }
 
-  A.read('The glaciers are gone. Their shapes still decide who lives where.', 'Press a number.');
+  A.read('The glaciers are gone, yet their carved landscape still shapes where every species lives.', 'Press a number.');
   A.chart(h => {
     const size = h.clientWidth >= 760 ? 'wide' : h.clientWidth >= 500 ? 'mid' : 'slim';
     h.classList.add('eco', 'ground', size);

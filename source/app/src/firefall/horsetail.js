@@ -225,7 +225,7 @@ export function horsetail() {
     A.read(
       `${nameDay(day)}, ${clock(last.ms + minutes * 6e4)}`,
       minutes > 1 || !shines
-        ? 'The Sun is gone from the fall.'
+        ? 'Sunlight has left the waterfall.'
         : `The light is ${nameOf(here.alt)}.${feet ? ` The sunlit strip is ${round(feet).toLocaleString('en-US')} feet wide.` : ''}`,
     );
   }
@@ -307,7 +307,7 @@ export function horsetail() {
       });
       A.read(
         'Red light, a narrow strip, and water',
-        'All three come together only in the middle and the end of February.',
+        'All three conditions align only in mid- to late February.',
       );
       A.chart(host => {
         const starts = MO.map((_, m) => (Date.UTC(YEAR, m, 1) - Date.UTC(YEAR, 0, 1)) / 864e5 + 15),
@@ -384,6 +384,6 @@ export function horsetail() {
   A.tall(500);
   evening();
   A.note(
-    'Worked out for this handbook, for clear air: the place of the Sun, the horizon, the shape of El Capitan from the laser scan, and the color that the air leaves. Water and trees are drawn. Clouds and haze can spoil every evening.',
+    'Calculated for this handbook assuming clear skies: solar position, horizon profile, El Capitan’s shape from the laser scan, and atmospheric color. Water and trees are illustrated. Clouds and haze can dim or block the glow on any evening.',
   );
 }

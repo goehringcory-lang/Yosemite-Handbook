@@ -345,7 +345,7 @@ async function begin() {
       'p',
       { class: 'nogl' },
       el.map,
-      'This browser could not start 3D graphics, so the maps are blank. The facts, charts, pictures and games still work.',
+      'This browser could not start 3D graphics, so the maps are unavailable. The facts, charts, images, and interactive features still work.',
     );
     TR = noMap();
   }

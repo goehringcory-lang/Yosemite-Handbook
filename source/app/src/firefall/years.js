@@ -10,13 +10,13 @@ const TIMES = [
   [1917, 1968, 'every summer'],
 ];
 const EVENTS = [
-  [1872, 'About 1872: the first fire', 'James McCauley runs the hotel at Glacier Point. For $1.50 he pushes a fire over the edge.'],
-  [1900, 'About 1900: David Curry brings it back', 'McCauley has lost his lease, and there have been no fires. Curry makes it the evening show of his camp.'],
-  [1913, '1913: stopped', 'The government punishes Curry in a quarrel over his camp. The park has 13,735 visits.'],
-  [1917, '1917: it is back', 'It will run for 51 summers.'],
-  [1943, '1942 to 1945: it goes on', 'Many accounts say that it stopped in the war. The newspaper of the park’s employees reports it in each of these summers.'],
-  [1954, '1954: one million', 'For the first time the park has more than a million visits in one year. In the meadows cars take the place of flowers.'],
-  [1968, 'January 25, 1968: the last one', 'The park had 2,238,300 visits the year before. The Park Service ends the show.'],
+  [1872, 'About 1872: the first fire', 'James McCauley runs the Glacier Point hotel. For $1.50, he pushes a fire over the cliff edge.'],
+  [1900, 'About 1900: David Curry brings it back', 'After McCauley loses his lease and the fires stop, Curry revives the spectacle as his camp’s evening highlight.'],
+  [1913, '1913: stopped', 'Federal officials halt the show during a dispute over Curry’s camp. The park records 13,735 visits.'],
+  [1917, '1917: it returns', 'The Firefall resumes and runs for 51 summers.'],
+  [1943, '1942 to 1945: it continues', 'Many accounts claim the Firefall stopped during the war, but the park employees’ newspaper reports it in each of those summers.'],
+  [1954, '1954: one million', 'For the first time, the park exceeds one million visits in a year. Parked cars crowd the meadows where wildflowers once grew.'],
+  [1968, 'January 25, 1968: the last Firefall', 'After 2,238,300 visits the year before, the National Park Service ends the show.'],
 ]; // prettier-ignore
 
 export function crowd() {
@@ -57,7 +57,7 @@ export function crowd() {
         f.g,
       );
     });
-    S('text', { x: f.X(1905), y: f.Y(0) - 12, 'text-anchor': 'end', class: 'dl' }, f.g, f.W > 600 ? 'nobody counted yet' : 'no counts'); // prettier-ignore
+    S('text', { x: f.X(1905), y: f.Y(0) - 12, 'text-anchor': 'end', class: 'dl' }, f.g, f.W > 600 ? 'no counts yet' : 'no counts'); // prettier-ignore
     mark = S('g', {}, f.g);
     mark.place = i => {
       mark.textContent = '';
@@ -102,5 +102,5 @@ export function crowd() {
     ]),
     'visits by year',
   );
-  A.note('Visits counted by the National Park Service. A visit is not a person: who comes twice counts twice.');
+  A.note('Visitation counts come from the National Park Service. A visit is not a unique person: someone who enters twice counts twice.');
 }

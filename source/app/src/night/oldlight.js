@@ -137,7 +137,7 @@ export async function oldLight() {
       when = month(s.ra);
     A.read(
       `${s.name}: its light left in about ${Math.round(s.y)}`,
-      `${Math.round(s.far)} light-years away. ${s.dec > 60 ? 'You can see it all year, in the north.' : `Look for it on evenings around ${MONTH[when]}.`}`,
+      `${Math.round(s.far)} light-years away. ${s.dec > 60 ? 'Visible all year in the northern sky.' : `Best seen on evenings around ${MONTH[when]}.`}`,
     );
     g.redraw();
   }
@@ -187,7 +187,7 @@ export async function oldLight() {
   });
   g.cv.addEventListener('pointerup', () => (held = false));
   A.note(
-    `Each star stands at the year in which the light that you see tonight left it. Distances come from the Hipparcos satellite and are good to a few percent. ${stars.length} stars are shown, all of them bright enough for the bare eye.`,
+    `Each star sits at the year when the starlight you see tonight began its journey. Distances come from the Hipparcos satellite and are accurate within a few percent. All ${stars.length} stars shown are visible to the unaided eye.`,
   );
   A.table(
     ['Light left about', 'Star', 'Light-years', 'Best on evenings around', 'Yosemite at that time'],

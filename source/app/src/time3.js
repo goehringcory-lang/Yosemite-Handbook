@@ -88,7 +88,7 @@ const SHAPES = [
     v: [24.5, 52.68, 2, 246, 40],
     a: 0,
     n: 'The El Capitan moraine',
-    p: 'A glacier paused here and piled up rubble along its front edge, the way a bulldozer leaves a line of dirt when it backs up. In 1929 Ansel Hall wrote that it “looks much like a railroad embankment.” In 1879 Galen Clark blasted some of its boulders out of the river so the meadow upstream would drain.',
+    p: 'A glacier paused here and piled up rubble along its front edge, much as a bulldozer leaves a ridge of dirt when it backs up. In 1929 Ansel Hall wrote that it “looks much like a railroad embankment.” In 1879 Galen Clark blasted some of its boulders out of the river so the meadow upstream would drain.',
     o: [
       [
         [24.43, 52.555],
@@ -109,7 +109,7 @@ const SHAPES = [
     v: [25.5, 52.36, 2.9, 190, 46],
     a: 2,
     n: 'The great El Capitan rockfall',
-    p: 'About 3,600 years ago part of El Capitan let go. Eight million tons of rock ran almost half a mile out from the cliff and shoved the Merced River into the bend that is still there. People had lived in this region for thousands of years by then. Someone may have heard it.',
+    p: 'About 3,600 years ago, part of El Capitan broke free. Eight million tons of rock swept almost half a mile out from the cliff and pushed the Merced River into the bend it still follows today. People had lived in this region for thousands of years by then; someone may have heard it.',
     o: [
       [
         [25.23, 52.18],
@@ -130,8 +130,8 @@ const SHAPES = [
     z: 51.05,
     v: [28.5, 51, 2.4, 180, 56],
     a: 1,
-    n: 'Places where the river used to be',
-    p: 'The Merced wanders. It eats the outside of each bend and drops sand on the inside, until one day it cuts across and leaves the old loop behind. In a wet spring the old bends fill first. Look for darker, wetter grass.',
+    n: 'Places where the river used to flow',
+    p: 'The Merced River wanders. It erodes the outside of each bend and deposits sand on the inside, until one day it cuts across and leaves the old loop behind. In a wet spring, those old bends fill first. Look for darker, wetter grass.',
     o: [
       [
         [28.24, 50.95],
@@ -156,13 +156,13 @@ const SHAPES = [
     ],
   },
   {
-    t: 'A sharp ridge runs down the middle of the upper Valley, starting at the point between two canyons.',
+    t: 'A sharp ridge runs down the middle of the upper valley, starting at the point between two canyons.',
     x: 31.8,
     z: 51.08,
     v: [31.75, 51.05, 2.4, 196, 44],
     a: 0,
     n: 'Where two glaciers met',
-    p: 'Ice came down Tenaya Canyon on one side and the Merced’s canyon on the other. Each carried rubble along its edge, and where the two joined, the rubble ran down the middle. Joseph LeConte walked it in 1870 and wrote: “Mr. Muir thinks this unmistakably a medial moraine.” Muir was right.',
+    p: 'Ice flowed down Tenaya Canyon on one side and Merced Canyon on the other. Each glacier carried rubble along its edge, and where the two joined, that rubble formed a ridge down the middle. Joseph LeConte walked it in 1870 and wrote: “Mr. Muir thinks this unmistakably a medial moraine.” Muir was right.',
     o: [
       [
         [31.55, 50.965],
@@ -174,13 +174,13 @@ const SHAPES = [
     ],
   },
   {
-    t: 'Below the great waterfall the creek splits into a dozen threads across a gentle, spreading slope.',
+    t: 'Below the great waterfall, the creek splits into a dozen threads across a gentle, spreading slope.',
     x: 28.92,
     z: 49.97,
     v: [28.92, 50.02, 1.9, 186, 50],
     a: 1,
     n: 'The fan of Yosemite Creek',
-    p: 'Fast water carries gravel. When the creek leaves the cliff and reaches flat ground it slows, drops its load, and blocks its own path. Then it finds a new one. Do that for thousands of years and you get a fan.',
+    p: 'Fast-moving water carries gravel. When the creek leaves the cliff and reaches flat ground, it slows, drops its load, and blocks its own channel, then carves a new one. Over thousands of years, those shifting channels build a fan.',
     o: [
       [
         [28.79, 49.77],
@@ -199,13 +199,13 @@ const SHAPES = [
     ],
   },
   {
-    t: 'Deep gutters run straight down the slope. Each has a raised rim on both sides.',
+    t: 'Deep gullies run straight down the slope. Each has a raised rim on both sides.',
     x: 26.08,
     z: 53.35,
     v: [26.1, 53.35, 2.6, 176, 50],
     a: 3,
     n: 'Debris-flow channels',
-    p: 'In a violent storm, loose rock and mud can start to move together, as thick as wet concrete. The biggest boulders get pushed to the sides and stop there, which builds the rims. Water alone does not leave rims like these.',
+    p: 'During a violent storm, loose rock and mud can move together as thick as wet concrete. The flow pushes the largest boulders to the sides, where they stop and build raised rims. Water alone does not leave rims like these.',
     o: [
       [
         [25.93, 53.16],
@@ -226,13 +226,13 @@ const SHAPES = [
     ],
   },
   {
-    t: 'High above the floor, thin lines run side by side along the slope, like the rings in a bathtub.',
+    t: 'High above the floor, thin lines run side by side along the slope, like rings in a bathtub.',
     x: 36.1,
     z: 50.45,
     v: [36.15, 50.6, 3, 186, 48],
     a: 0,
     n: 'Lines left by shrinking ice',
-    p: 'The Merced Glacier filled this side canyon. Each time its surface dropped and held steady for a while, it left another ridge along its edge. Each line is an old ice level, and each lower one is younger.',
+    p: 'The Merced Glacier filled this side canyon. Each time its surface dropped and held steady for a while, it left another ridge along its edge. Each line marks an earlier ice level, and each lower line is younger.',
     o: [
       [
         [35.8, 50.285],
@@ -253,13 +253,13 @@ const SHAPES = [
     ],
   },
   {
-    t: 'Hundreds of blocks sit in one heap at the foot of the wall. Some are bigger than a house.',
+    t: 'Hundreds of blocks sit in one heap at the foot of the wall. Some are larger than a house.',
     x: 32.12,
     z: 50.93,
     v: [32.05, 50.95, 2, 210, 42],
     a: 2,
     n: 'A field of fallen boulders',
-    p: 'Falling rock does not sort itself. Big blocks and small ones end up in one steep, sharp-edged pile, and the largest often roll farthest. A river would have rounded them. A glacier would have mixed them with fine powder.',
+    p: 'Falling rock does not sort itself. Large blocks and small fragments land in one steep, sharp-edged pile, and the largest often roll farthest. A river would have rounded them; a glacier would have mixed them with fine powder.',
     o: [
       [
         [32.02, 50.78],
@@ -281,7 +281,7 @@ const SHAPES = [
     v: [23.4, 53.05, 2.3, 196, 46],
     a: 0,
     n: 'The farthest moraine',
-    p: 'The last glacier probably reached about this far down the Valley and no farther. Mapmakers mark this end as uncertain. Behind it, meltwater ponded, and the flat floor of the Valley began to fill.',
+    p: 'The last glacier probably reached about this far down Yosemite Valley and no farther. Mapmakers mark this limit as uncertain. Behind it, meltwater ponded, and the flat floor of the valley began to fill.',
     o: [
       [
         [23.48, 52.84],
@@ -319,8 +319,8 @@ const ALL = 105e6,
       d = t.toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' }),
       c = t
         .toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', second: '2-digit', timeZone: 'UTC' })
-        .replace(' AM', ' a.m.')
-        .replace(' PM', ' p.m.');
+        .replace(' AM', ' am')
+        .replace(' PM', ' pm');
     return { d, c, left: (a / ALL) * 365 * 86400 };
   };
 // [years ago, title, words, what stands beside them]
@@ -328,49 +328,49 @@ const DAY = [
   [
     105e6,
     'El Capitan hardens',
-    'Miles underground, the magma of El Capitan’s granite turns to crystal. Volcanoes stand overhead. Set the clock running.',
+    'Miles underground, the magma of El Capitan’s granite cools into crystal. Volcanoes rise overhead. Set the clock running.',
     s => num(s, '105 million', 'years ago'),
   ],
   [
     90.8e6,
     'Half Dome’s rock arrives',
-    'Batch after batch, over four million years. By the middle of March the last of the granite in the high country is in place, and still nothing at the surface looks like Yosemite.',
+    'Batch after batch arrives over four million years. By mid-March, the last of the high-country granite is in place, yet nothing at the surface looks like Yosemite.',
     s => num(s, '92.8 to 88.8 million', 'years ago'),
   ],
   [
     66e6,
-    'The dinosaurs are gone',
-    'An asteroid ends their time. The volcanoes above Yosemite have already gone quiet. Rain and rivers are taking the mountains apart, grain by grain.',
+    'The dinosaurs disappear',
+    'An asteroid ends their era. The volcanoes above Yosemite have already gone quiet. Rain and rivers wear the overlying mountains down, grain by grain.',
     s => num(s, '66 million', 'years ago'),
   ],
   [
     5e6,
-    'The Valley gets deep',
-    'All summer and fall, rivers cross a gentler land. Then, eleven days before Christmas, the canyon starts to cut down fast.',
+    'Yosemite Valley deepens',
+    'All summer and fall, rivers cross a gentler landscape. Then, eleven days before Christmas, the canyon begins cutting down rapidly.',
     s => num(s, 'About 5 million', 'years ago. It could be as many as 10.'),
   ],
   [
     2.5e6,
     'Ice',
-    'The first glaciers grind down the canyons two days before Christmas. They will come and go many times.',
+    'The first glaciers grind down the canyons two days before Christmas. They will advance and retreat many times.',
     s => num(s, 'About 2.5 million', 'years ago'),
   ],
   [
     2e4,
     'The last great ice',
-    'New Year’s Eve, late evening. Ice nearly 4,000 feet thick fills the canyon of the Tuolumne. Only the highest summits stand clear.',
+    'New Year’s Eve, late evening. Ice nearly 4,000 feet thick fills the Tuolumne Canyon. Only the highest summits rise clear.',
     s => num(s, 'About 20,000', 'years ago'),
   ],
   [
     1.5e4,
-    'The Valley is free',
-    'The ice has left the Valley floor. In a quarter of an hour of our clock, it is gone from almost everywhere.',
+    'The valley is ice-free',
+    'The ice retreats from the valley floor. Within a quarter of an hour on our clock, it disappears from almost everywhere.',
     s => num(s, 'About 15,000', 'years ago'),
   ],
   [
     1e4,
     'People',
-    'People are here. The North Fork Rancheria says for over ten thousand years. The park says as long as eight thousand. Several tribes say since time immemorial.',
+    'People are here. The North Fork Rancheria states over ten thousand years. The park estimates as long as eight thousand. Several Tribes say since time immemorial.',
     s =>
       quote(
         s,
@@ -381,31 +381,31 @@ const DAY = [
   [
     3600,
     'El Capitan falls',
-    'Part of the wall comes down and pushes the river aside. It is the largest rockfall anyone has found on the Valley floor.',
+    'Part of the cliff breaks free and pushes the river aside. It is the largest rockfall identified on the valley floor.',
     s => num(s, 'About 3,600', 'years ago'),
   ],
   [
     2995,
     'A seed sprouts',
-    'It is a giant sequoia, and it will be called the Grizzly Giant. It is a quarter to midnight.',
+    'A giant sequoia sprouts, the tree that will become known as the Grizzly Giant. It is a quarter to midnight.',
     s => fig(s, 'grizzly', 'The Grizzly Giant in 1861'),
   ],
   [
     175,
     'Soldiers ride in',
-    'The Mariposa Battalion enters the Valley to drive the Ahwahneechee out. Less than a minute is left in the year.',
+    'The Mariposa Battalion enters Yosemite Valley to drive out the Ahwahneechee. Less than a minute remains in the year.',
     s => num(s, '52 seconds', 'before midnight'),
   ],
   [
     136,
     'A national park',
-    'Congress sets the high country aside. The park has existed for the last 41 seconds of the year.',
+    'Congress protects the high country. The national park has existed for the last 41 seconds of the year.',
     s => num(s, '41 seconds', 'before midnight'),
   ],
   [
     80,
     'A lifetime',
-    'If you live to be eighty, this is all the time you get: 24 seconds.',
+    'If you live to be eighty, this is your entire span: 24 seconds.',
     s => num(s, '24 seconds', 'from birth to midnight'),
   ],
 ];
@@ -417,7 +417,7 @@ const LANE = [
     s: [
       [105e6, 85e6, 'Granite forms', 9],
       [85e6, 1e7, 'Rivers wear the old mountains down', 6],
-      [5e6, 0, 'The Valley deepens fast', 8],
+      [5e6, 0, 'The valley deepens rapidly', 8],
     ],
     m: [
       [105e6, 'El Capitan’s granite', 7],
@@ -429,13 +429,13 @@ const LANE = [
     n: 'Ice',
     c: '--c1',
     s: [
-      [2.5e6, 15e3, 'Glaciers come and go', 9],
-      [28e3, 15e3, 'The last big advance', 8],
+      [2.5e6, 15e3, 'Glaciers advance and retreat', 9],
+      [28e3, 15e3, 'The last major advance', 8],
     ],
     m: [
       [2e4, 'Peak of the last ice', 7],
       [154, 'Muir measures a moving glacier, 1872', 6],
-      [13, 'The Lyell Glacier found to have stopped, 2013', 6],
+      [13, 'Lyell Glacier stops flowing, 2013', 6],
     ],
   },
   {
@@ -446,8 +446,8 @@ const LANE = [
       [2995, 0, 'The life of the Grizzly Giant', 9],
     ],
     m: [
-      [66e6, 'The dinosaurs end', 9],
-      [104, 'The last grizzly near here is shot, early 1920s', 6],
+      [66e6, 'The dinosaurs disappear', 9],
+      [104, 'Last grizzly near here is shot, early 1920s', 6],
       [13, 'Rim Fire, 2013', 5],
       [36, 'A-Rock Fire, 1990', 3],
     ],
@@ -466,7 +466,7 @@ const LANE = [
       [126, 'The first car, 1900', 5],
       [108, 'First woman ranger, 1918', 4],
       [58, 'The last Firefall, 1968', 5],
-      [42, 'Satellite pictures begin, 1984', 4],
+      [42, 'Satellite imagery begins, 1984', 4],
     ],
   },
 ];
@@ -487,13 +487,13 @@ const WALK = {
     [
       [105e6, 'El Capitan’s granite hardens, miles underground.'],
       [88.8e6, 'The last of Half Dome’s rock is in place.'],
-      [66e6, 'The dinosaurs end.'],
-      [5e6, 'The Valley begins to cut down fast.'],
-      [2.5e6, 'The first glaciers.'],
-      [2e4, 'The last great ice, at its peak.'],
+      [66e6, 'The dinosaurs disappear.'],
+      [5e6, 'Yosemite Valley begins cutting down rapidly.'],
+      [2.5e6, 'The first glaciers arrive.'],
+      [2e4, 'The last great ice reaches its peak.'],
       [1e4, 'People are here.'],
       [2995, 'The Grizzly Giant sprouts.'],
-      [175, '1851. Soldiers enter the Valley.'],
+      [175, '1851. Soldiers enter Yosemite Valley.'],
       [0, 'You.'],
     ],
   ],
@@ -501,23 +501,23 @@ const WALK = {
     'Since the last great ice',
     2e4,
     [
-      [2e4, 'Ice nearly 4,000 feet thick in the canyon of the Tuolumne.'],
-      [1.5e4, 'Ice leaves the Valley.'],
+      [2e4, 'Ice nearly 4,000 feet thick fills the Tuolumne Canyon.'],
+      [1.5e4, 'Ice retreats from Yosemite Valley.'],
       [1e4, 'People are here, by the North Fork Rancheria’s account.'],
-      [8000, 'People are here, by the park’s count.'],
-      [3600, 'Part of El Capitan falls and shoves the river aside.'],
+      [8000, 'People are here, by the park’s estimate.'],
+      [3600, 'Part of El Capitan falls and pushes the river aside.'],
       [2995, 'The Grizzly Giant sprouts.'],
-      [175, '1851. Soldiers enter the Valley.'],
-      [136, '1890. The national park.'],
+      [175, '1851. Soldiers enter Yosemite Valley.'],
+      [136, '1890. Yosemite becomes a national park.'],
       [0, 'You.'],
     ],
   ],
   tree: [
-    'The life of one big tree',
+    'The life of one giant sequoia',
     3000,
     [
       [2995, 'The Grizzly Giant sprouts, give or take 250 years.'],
-      [2026, 'The start of the calendar we use.'],
+      [2026, 'The start of the calendar we use today.'],
       [534, '1492. Columbus sails.'],
       [250, '1776. The United States declares independence.'],
       [175, '1851. Soldiers enter Yosemite Valley.'],
@@ -529,16 +529,16 @@ const WALK = {
     'Since 1851',
     175,
     [
-      [175, '1851. The Mariposa Battalion drives the Ahwahneechee from the Valley.'],
-      [162, '1864. Lincoln signs the Yosemite Grant.'],
-      [136, '1890. The national park.'],
-      [126, '1900. The first car.'],
+      [175, '1851. The Mariposa Battalion drives the Ahwahneechee from Yosemite Valley.'],
+      [162, '1864. Abraham Lincoln signs the Yosemite Grant.'],
+      [136, '1890. Yosemite becomes a national park.'],
+      [126, '1900. The first car arrives.'],
       [113, '1913. Congress approves the dam at Hetch Hetchy.'],
-      [110, '1916. The National Park Service.'],
-      [102, '1924. Grinnell and Storer publish their animal survey.'],
-      [58, '1968. The last Firefall.'],
-      [56, '1970. Fire is brought back on purpose.'],
-      [13, '2013. The Rim Fire.'],
+      [110, '1916. Congress establishes the National Park Service.'],
+      [102, '1924. Grinnell and Storer publish their wildlife survey.'],
+      [58, '1968. The last Firefall takes place.'],
+      [56, '1970. Park managers return fire intentionally.'],
+      [13, '2013. The Rim Fire burns.'],
       [0, 'You.'],
     ],
   ],
@@ -561,20 +561,20 @@ export const T3 = {
       on: v => {
         T.trees(v / 100);
         A.read(
-          v > 60 ? 'Yosemite Valley with its forest' : v > 4 ? 'Going' : 'The ground under the trees',
+          v > 60 ? 'Yosemite Valley with its forest' : v > 4 ? 'Fading out' : 'The ground beneath the trees',
           v > 60
-            ? `${fmt(L.n)} of its trees, each drawn at its own height.`
+            ? `${fmt(L.n)} of its trees, each drawn at its estimated height.`
             : v > 4
-              ? 'Watch the floor.'
-              : 'Now look for anything long, lumpy or curved. Nothing out here is long and straight by accident.',
+              ? 'Watch the valley floor.'
+              : 'Now look for anything long, lumpy, or curved. Nothing out here is long and straight by accident.',
         );
       },
     });
-    const V = { lid: 'Whole Valley', a: 'El Capitan Meadow', b: 'Old river bends', c: 'Upper Valley' },
+    const V = { lid: 'Whole valley', a: 'El Capitan Meadow', b: 'Old river bends', c: 'Upper valley' },
       W = { lid: 'lid', a: [25, 52.5, 4, 200, 40], b: [28.7, 50.7, 4.4, 186, 48], c: [31.9, 51.1, 4, 205, 42] };
     A.seg(Object.entries(V), 'lid', k => T.view(W[k]));
     A.note(
-      'Ground: U.S. Geological Survey laser scan, October 2019, shown in 16-foot squares. Trees: a computer’s estimate from satellite pictures (Meta and World Resources Institute). Heights are stretched by a third.',
+      'Ground: US Geological Survey laser scan, October 2019, shown in 16-foot squares. Trees: computer estimate from satellite imagery (Meta and World Resources Institute). Heights are stretched by a third.',
     );
   },
 
@@ -593,9 +593,9 @@ export const T3 = {
       T.view(s.v);
       T.points(null);
       T.label([['Look here', s.x, s.z, 30, 'tag']]);
-      A.read(`${i + 1} of ${SHAPES.length}. What made this?`, s.t);
+      A.read(`${i + 1} of ${SHAPES.length}. What shaped this?`, s.t);
       WHAT.forEach((w, j) => A.btn(w, () => tell(j)));
-      A.note('The trees are off. Drag to turn the ground, and scroll or pinch to get closer.');
+      A.note('The trees are hidden. Drag to rotate the terrain, and scroll or pinch to zoom in.');
     };
     const tell = j => {
       const s = SHAPES[i],
@@ -617,18 +617,18 @@ export const T3 = {
       }
       A.read(`${y ? 'Yes.' : 'Not this time.'} ${WHAT[s.a]}`, s.p);
       A.btn(
-        i < SHAPES.length - 1 ? 'Next shape' : 'See how you did',
+        i < SHAPES.length - 1 ? 'Next feature' : 'See your results',
         () => {
           i++;
           i < SHAPES.length ? ask() : end();
         },
         true,
       );
-      A.btn('Put the trees back', b => {
+      A.btn('Show the trees', b => {
         const on = b.dataset.on !== '1';
         b.dataset.on = on ? '1' : '';
         T.trees(on ? 1 : 0);
-        b.textContent = on ? 'Take the trees off' : 'Put the trees back';
+        b.textContent = on ? 'Hide the trees' : 'Show the trees';
       });
       A.note('');
     };
@@ -647,8 +647,8 @@ export const T3 = {
         ].map(([c, l]) => ({ c, l })),
       );
       A.read(
-        `You read ${ok} of ${SHAPES.length}`,
-        'Four kinds of force, still working on one valley floor. Only the ice has stopped.',
+        `You identified ${ok} of ${SHAPES.length}`,
+        'Four geologic forces, still shaping one valley floor. Only the ice has stopped.',
       );
       A.btn(
         'Start again',
@@ -682,27 +682,27 @@ export const T3 = {
         const n = L.least[v];
         if (T.lidTrees) T.lidTrees.geometry.instanceCount = n;
         T.dirty = true;
-        A.read(`${fmt(n)} trees`, `look at least ${Math.round(v * 3.281)} feet tall`);
+        A.read(`${fmt(n)} trees`, `estimated at least ${Math.round(v * 3.281)} feet tall`);
       },
     });
     A.seg(
       [
-        ['w', 'Whole Valley'],
-        ['e', 'Upper Valley'],
-        ['l', 'Lower Valley'],
+        ['w', 'Whole valley'],
+        ['e', 'Upper valley'],
+        ['l', 'Lower valley'],
       ],
       'w',
       k => T.view({ w: [28.6, 51.3, 13, 214, 38], e: [31.6, 50.8, 5, 205, 40], l: [24.6, 52.7, 5, 205, 40] }[k]),
     );
     A.table(
-      ['At least this tall, feet', 'Trees'],
+      ['Minimum height (feet)', 'Trees'],
       Array.from({ length: Math.floor((top - 9) / 3) + 1 }, (_, i) => [
         Math.round((9 + i * 3) * 3.281),
         L.least[9 + i * 3],
       ]),
     );
     A.note(
-      'Heights are a computer’s estimate from satellite pictures, not a tape measure. Treat each one as a good guess. The scan covers the Valley and the slopes above it.',
+      'Heights are computer estimates from satellite imagery, not field measurements. Treat each value as an approximation. The scan covers Yosemite Valley and the slopes above it.',
     );
   },
 
@@ -771,8 +771,8 @@ export const T3 = {
                 : r === 1
                   ? ['Midnight', 'Midnight']
                   : r === 2
-                    ? ['11 p.m.', 'Midnight']
-                    : ['11:59 p.m.', 'Midnight'];
+                    ? ['11 pm', 'Midnight']
+                    : ['11:59 pm', 'Midnight'];
             if (W > 560) {
               words(x, D[1], l + w, y - 7, { s: 15, w: 500, a: 'right', c: css('--mut') });
             }
@@ -820,7 +820,7 @@ export const T3 = {
       DAY.map(d => [yearAt(d[0]).d + ', ' + yearAt(d[0]).c, d[1], d[0]]),
     );
     A.note(
-      'The arithmetic: 105 million years divided by one year. A day is 287,700 years, an hour is 12,000, a minute is 200 and a second is 3⅓.',
+      'The math: 105 million years divided by one year. One day equals 287,700 years, one hour equals 12,000, one minute equals 200, and one second equals 3⅓.',
     );
   },
 
@@ -963,11 +963,11 @@ export const T3 = {
       );
     }, 'plain');
     A.table(
-      ['Lane', 'What', 'From, years ago', 'To, years ago'],
+      ['Lane', 'Event', 'From (years ago)', 'To (years ago)'],
       LANE.flatMap(L => [...L.s.map(s => [L.n, s[2], s[0], s[1]]), ...L.m.map(m => [L.n, m[1], m[0], null])]),
     );
     A.note(
-      'Dates come from the pages of this handbook, where the sources and the doubts are listed. Round numbers are estimates.',
+      'Dates come from the pages of this handbook, where sources and uncertainties are listed. Round numbers are estimates.',
     );
   },
 
@@ -1025,7 +1025,7 @@ export const T3 = {
           'p',
           { class: 'lede' },
           b,
-          `Each step is ${SPAN(span / n)}. You need about ${fmt(Math.round((n * FT) / 10) * 10)} feet of trail. Give each stop to one person in the group, and have them stand there and say their line.`,
+          `Each step represents ${SPAN(span / n)}. You need about ${fmt(Math.round((n * FT) / 10) * 10)} feet of trail. Assign each stop to one person in the group, and have them stand there and read their line.`,
         );
         const l = H('ol', {}, b);
         rows().forEach(r => {
@@ -1067,7 +1067,7 @@ export const T3 = {
               'p',
               {},
               f,
-              `Each step is ${SPAN(span / n)}. Allow about ${fmt(Math.round((n * FT) / 10) * 10)} feet of trail. Give each stop to one person, and have them say their line when the group arrives.`,
+              `Each step represents ${SPAN(span / n)}. Allow about ${fmt(Math.round((n * FT) / 10) * 10)} feet of trail. Assign each stop to one person, and have them read their line when the group arrives.`,
             );
             const u = H('ul', {}, f);
             rows().forEach(r => H('li', {}, u, `${r.w}: ${r.t}`));
@@ -1076,12 +1076,12 @@ export const T3 = {
               'p',
               {},
               f,
-              'Which stop surprised you by coming so late? Look back at how far you walked before anyone was here to see it.',
+              'Which stop surprised you by arriving so late? Look back at how far you walked before anyone was here to see it.',
             );
           }),
         true,
       );
     }, 'walkp');
-    A.note('A step here is 2½ feet. Count your own steps over 25 feet of trail and adjust.');
+    A.note('One step equals 2½ feet here. Count your own steps over 25 feet of trail and adjust.');
   },
 };

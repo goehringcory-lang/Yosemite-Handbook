@@ -298,7 +298,7 @@ export const S3 = {
     bt.n = A.btn('Try again', () => go(k), true);
     go('d');
     A.note(
-      'The view is drawn to scale for your height of eye. Rules from the National Park Service: 25 feet from deer and most animals, 150 feet from bears. The fist and thumb tricks are our own arithmetic for an average hand.',
+      'This view is drawn to scale at eye level. National Park Service regulations require staying at least 25 feet from deer and most wildlife and 150 feet from bears. The fist and thumb estimates reflect our own calculations for an average hand.',
     );
   },
   // ---- cause and effect
@@ -306,7 +306,7 @@ export const S3 = {
     const N = {
         lion: ['Mountain lion', 15, 20],
         deer: ['Mule deer', 47, 17],
-        fire: ['Careful fire', 86, 18],
+        fire: ['Prescribed fire', 86, 18],
         young: ['Young oaks', 70, 46],
         acorn: ['Acorns', 46, 64],
         bird: ['Woodpeckers', 76, 86],
@@ -325,33 +325,33 @@ export const S3 = {
       ];
     const R = {
       b: [
-        'Pay for dead lions',
+        'Pay bounties on lions',
         [
-          ['lion', -1, 'From 1907 to 1963 California paid for every dead lion.'],
-          ['deer', 1, 'With fewer hunters, more deer live longer.'],
-          ['young', -1, 'Deer love young oak leaves. Fewer seedlings get past the first few years.'],
-          ['acorn', -1, 'An oak needs about twenty years to bear. The gap shows up a generation later.'],
-          ['bird', -1, 'Woodpeckers have less to store.'],
-          ['bear', -1, 'Bears lose their best autumn food.'],
+          ['lion', -1, 'From 1907 to 1963, California paid bounties on mountain lions.'],
+          ['deer', 1, 'With fewer predators, more mule deer survive.'],
+          ['young', -1, 'Deer browse heavily on young oak shoots, so fewer seedlings survive their first years.'],
+          ['acorn', -1, 'An oak needs about 20 years to bear acorns; the gap appears a generation later.'],
+          ['bird', -1, 'Acorn woodpeckers have fewer acorns to store.'],
+          ['bear', -1, 'Black bears lose their richest autumn food source.'],
         ],
       ],
       c: [
-        'Put cages on seedlings',
+        'Protect seedlings with cages',
         [
-          ['young', 1, 'Two out of three seedlings live, not one in fourteen.'],
-          ['acorn', 1, 'About twenty years later the first acorns fall.'],
-          ['bird', 1, 'A family of woodpeckers can stay the winter.'],
-          ['bear', 1, 'Bears find food in the forest and not in a car.'],
-          ['people', 1, 'Families can gather here again.'],
+          ['young', 1, 'Two out of three seedlings survive, instead of one in fourteen.'],
+          ['acorn', 1, 'About 20 years later, the first acorns drop.'],
+          ['bird', 1, 'An acorn woodpecker family can overwinter.'],
+          ['bear', 1, 'Bears find natural food in the forest instead of breaking into vehicles.'],
+          ['people', 1, 'Families can harvest acorns here again.'],
         ],
       ],
       f: [
-        'Bring back careful fire',
+        'Restore prescribed fire',
         [
-          ['fire', 1, 'A low fire, lit on purpose by people who know how.'],
-          ['young', 1, 'It opens the shade of the conifers and clears the ground.'],
-          ['acorn', 1, 'Sunlit oaks bear more, and the crop is easier to pick up.'],
-          ['people', 1, 'This is how people here kept the groves for centuries.'],
+          ['fire', 1, 'Trained crews apply low-intensity fire under carefully planned conditions.'],
+          ['young', 1, 'Flames thin competing conifers and clear the forest floor.'],
+          ['acorn', 1, 'Sunlit oaks produce more acorns, and cleared ground makes harvesting easier.'],
+          ['people', 1, 'Indigenous peoples tended Yosemite’s oak groves this way for centuries.'],
         ],
       ],
     };
@@ -473,7 +473,7 @@ export const S3 = {
     });
     run('b');
     A.note(
-      'Arrows show which way a change passes along. They do not show how strong it is, and scientists still argue about that for lions and deer.',
+      'Arrows show the direction of ecological effects, not their strength. Scientists still debate how strongly mountain lions regulate deer populations.',
     );
     A.table(
       ['You do this', 'What changes', 'Why'],
@@ -606,7 +606,7 @@ export const S3 = {
     });
     A.btn('Sing', sing, true);
     A.note(
-      'Start the river, then sing at different pitches. If you have no sound, watch whether your note rises above the water. The river’s shape here is typical of rushing water, not a recording. The green band is measured in the European dipper.',
+      'Start the river, then test different pitches. Without audio, watch whether your note rises above the water’s noise profile. The river curve represents typical rushing water rather than a recording; the green band reflects measurements from the European dipper.',
     );
   },
   // ---- hold your breath
@@ -816,7 +816,7 @@ export const S3 = {
       say();
     });
     say();
-    A.note('Dives of wild dippers last about 5 to 15 seconds. The number of insects is invented.');
+    A.note('Wild American dipper dives typically last 5 to 15 seconds. Insect counts here are illustrative.');
   },
   bat_meet: () => meet('bats'),
   bat_ears() {
@@ -842,7 +842,7 @@ export const S3 = {
       for (let q = 0; q < 3; q++) chirp(f * (BATS[i][1] < 12 ? 1.25 : 1.9), f, 0.06, 0.28, 0, 0.05 + q * 0.75);
       A.read(
         BATS[i][0],
-        `Its real pitch is about ${fmt(BATS[i][1] * 1000)} hertz. You are hearing it ten times lower and slower.`,
+        `Its actual frequency is about ${fmt(BATS[i][1] * 1000)} hertz, played ten times lower and slower here.`,
       );
       g.redraw();
     };
@@ -984,7 +984,7 @@ export const S3 = {
       f();
     });
     A.note(
-      'Start the tone with the volume low, then slide up until you can no longer hear it. Tap a bat to hear a call built from its published pitch, slowed ten times. Many speakers fade above 15,000 hertz.',
+      'Start the tone at low volume, then slide upward until the sound fades out. Tap any bat to hear a synthesized call based on its published frequency, slowed ten times. Many device speakers roll off above 15,000 hertz.',
     );
   },
   // ---- see with sound
@@ -1009,7 +1009,7 @@ export const S3 = {
       flash = [];
     const say = () =>
       A.read(
-        end ? `Three moths, ${calls} calls` : got ? `${got} caught` : 'There is a moth out there',
+        end ? `Three moths, ${calls} calls` : got ? `${got} caught` : 'A moth is flying in the dark',
         end
           ? `It took ${((end - T0) / 1000).toFixed(0)} seconds. A real bat speeds up at the end, to 100 calls a second or more.`
           : `${calls} calls so far. Click, or press the space bar, to call. Move onto the moth to catch it.`,
@@ -1157,7 +1157,7 @@ export const S3 = {
       { c: '#ffd34d', l: 'The echo coming back' },
     ]);
     A.note(
-      'Sound is slowed down about five hundred times so that you can see it travel. You see the moth only when an echo has touched it, and it has already moved on by then.',
+      'Sound waves travel about 500 times slower here so you can watch them move. The moth appears only where an echo strikes it, after it has already flown on.',
     );
   },
   snow_meet: () => meet('snowplant'),
@@ -1208,7 +1208,7 @@ export const S3 = {
           xf: v => ({ 1: 'Jan', 91: 'Apr', 182: 'Jul', 274: 'Oct' })[v],
           yt: [4000, 8000, 12000],
           m: { l: 56, r: 8, t: 24, b: 26 },
-          yl: 'Height in feet of every photograph',
+          yl: 'Elevation (feet) of each photograph',
         });
       S(
         'rect',
@@ -1240,7 +1240,7 @@ export const S3 = {
           `Around ${day(d)}`,
           o.length
             ? `Only ${o.length} photograph${o.length > 1 ? 's' : ''} of ${n.toLowerCase()} in these three weeks`
-            : `No photographs of ${n.toLowerCase()} yet, or none any more`,
+            : `No photographs of ${n.toLowerCase()} in these three weeks`,
         );
       } else {
         const lo = o[Math.floor(o.length * 0.1)],
@@ -1290,10 +1290,10 @@ export const S3 = {
     sl();
     A.legend([]);
     A.note(
-      'The band covers the middle four fifths of the photographs. People photograph what they can reach, so roads, passes and weekends shape this picture too.',
+      'The band spans the middle four-fifths of observations. Because visitors photograph what they can reach, roads, mountain passes, and weekends also shape the pattern.',
     );
     A.table(
-      ['Flower', 'Photographs', 'Middle date', 'Middle height, feet'],
+      ['Wildflower', 'Photographs', 'Median date', 'Median elevation (feet)'],
       B.map(b => {
         const q = SP.dots[b[0]],
           a = [],
@@ -1314,19 +1314,19 @@ export const S3 = {
     const TX = {
       null: [
         'The tree pays for everyone',
-        'Gold is sugar, made from sunlight in the needles. Blue is water and minerals, brought by the fungus. Take one partner away.',
+        'Gold dots show sugars made from sunlight in the tree’s needles. Blue dots show water and minerals delivered by the fungus. Remove one partner to see what happens.',
       ],
       tree: [
         'Without the tree, nobody eats',
-        'No needles, no sugar. The fungus starves, and then the snow plant starves with it.',
+        'Without needles, photosynthesis stops. The fungus starves, and the snow plant starves with it.',
       ],
       fungus: [
         'Without the fungus, the line is cut',
-        'The snow plant cannot reach the sugar. The tree lives on, but it takes up water and minerals less easily.',
+        'The snow plant loses its connection to the tree’s sugars. The conifer survives, but absorbs water and minerals less efficiently.',
       ],
       snow: [
         'Without the snow plant, the trade goes on',
-        'The tree and its fungus carry on. As far as anyone has shown, they lose nothing.',
+        'The tree and its mycorrhizal fungus continue exchanging nutrients. As far as researchers have shown, neither suffers.',
       ],
     };
     A.pane(h => {
@@ -1528,7 +1528,7 @@ export const S3 = {
             'snow',
           );
         },
-        { 'aria-label': 'A fir tree, a fungus and a snow plant trading sugar and water under the ground' },
+        { 'aria-label': 'A fir tree, a fungus, and a snow plant exchanging sugar and water underground' },
       );
       calm() ? g.redraw() : g.run();
     });
@@ -1551,6 +1551,6 @@ export const S3 = {
       { c: '#ffd23f', l: 'Sugar' },
       { c: '#58b4e8', l: 'Water and minerals' },
     ]);
-    A.note('A diagram, not to scale. The threads of a real fungus are finer than a hair.');
+    A.note('A schematic diagram, not to scale. Real fungal threads (hyphae) are finer than a human hair.');
   },
 };

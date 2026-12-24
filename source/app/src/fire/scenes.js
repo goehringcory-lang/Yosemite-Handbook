@@ -14,8 +14,8 @@ const NOW = 2026,
   CELL = 0.08;
 const KIND = {
   WF: ['Wildfire', '#d65c20'],
-  ML: ['Lightning fire left to burn', '#7e5cb2'],
-  RX: ['Lit on purpose by crews', '#4a94c4'],
+  ML: ['Managed lightning fire', '#7e5cb2'],
+  RX: ['Prescribed fire', '#4a94c4'],
 };
 const RECENT = [
   ['This year or last', '#ff5c14'],
@@ -48,19 +48,19 @@ const NICE = {
   15: 'Mountain mahogany',
   16: 'Pinyon and juniper',
   101: 'Meadow or wetland',
-  102: 'Rock, water, snow or buildings',
+  102: 'Rock, water, snow, or buildings',
 };
 // [name in the fire records, year, title, words, other names]
 const BIG = [
-  ['Rim', 2013, 'The Rim Fire, 2013', 'A hunter’s illegal fire got away on August 17. It burned more than 255,000 acres, about 77,000 of them in the park. It is the largest on record here.'],
-  ['Ackerson', 1996, 'The Ackerson Fire, 1996', 'The second largest on record here, with about 46,875 acres in the park.'],
+  ['Rim', 2013, 'The Rim Fire, 2013', 'An illegal hunter’s campfire escaped on August 17, burning more than 255,000 acres, including about 77,000 inside Yosemite. It remains the largest fire on record here.'],
+  ['Ackerson', 1996, 'The Ackerson Fire, 1996', 'The second-largest fire on record here, burning about 46,875 acres inside the park.'],
   ['A-Rock', 1990, 'A-Rock and Steamboat, 1990', 'Lightning fires closed Yosemite Valley from August 9 to 20 and burned most of Foresta.', ['A-Rock', 'Steamboat']],
-  ['Ferguson', 2018, 'The Ferguson Fire, 2018', 'A hot piece of a vehicle lit it. Smoke and fire closed the Valley from July 25 to August 14.'],
-  ['Big Meadow', 2009, 'Big Meadow, 2009', 'A planned burn of 91 acres got away and burned 7,425.'],
-  ['Blue Jay', 2020, 'The Blue Jay Fire, 2020', 'Lightning lit it near White Wolf, and crews let it burn, using granite as walls.'],
-  ['Washburn', 2022, 'The Washburn Fire, 2022', 'It reached the Mariposa Grove, where crews had burned for 50 years. No mature sequoia died.'],
-  ['Dome', 2026, 'The Dome Fire, 2026', 'It began with a campfire that was left behind. It burned 6,788 acres and was contained on October 17.'],
-  ['Starr King', 1974, 'The Starr King Fire, 1974', 'One of the first big lightning fires left to burn, more than 3,700 acres.'],
+  ['Ferguson', 2018, 'The Ferguson Fire, 2018', 'A superheated vehicle part ignited it. Smoke and fire closed Yosemite Valley from July 25 to August 14.'],
+  ['Big Meadow', 2009, 'Big Meadow, 2009', 'A 91-acre prescribed burn escaped containment and burned 7,425 acres.'],
+  ['Blue Jay', 2020, 'The Blue Jay Fire, 2020', 'Lightning ignited it near White Wolf, and crews managed it using natural granite barriers.'],
+  ['Washburn', 2022, 'The Washburn Fire, 2022', 'Flames reached Mariposa Grove, where crews had used prescribed fire for 50 years. Every mature giant sequoia survived.'],
+  ['Dome', 2026, 'The Dome Fire, 2026', 'An unattended campfire sparked it. It burned 6,788 acres before containment on October 17.'],
+  ['Starr King', 1974, 'The Starr King Fire, 1974', 'One of the first large lightning fires managed for resource benefit, burning more than 3,700 acres.'],
 ];
 const isBig = (f, b) => f[0] === b[1] && (b[4] || [b[0]]).some(n => f[1].trim().toLowerCase() === n.toLowerCase());
 
@@ -264,7 +264,7 @@ export const FIRE_SCENES = {
     A.seg(
       [
         ['a', 'How recent'],
-        ['t', 'What kind'],
+        ['t', 'Fire type'],
         ['n', 'Times burned'],
       ],
       mode,
@@ -325,7 +325,7 @@ export const FIRE_SCENES = {
         F = firesAt(q.x, q.z).sort((a, b) => b[0] - a[0]),
         n = F.length,
         nm = f => (f[1].trim() && f[1].trim() !== 'Nan' ? f[1].trim() : 'unnamed');
-      let more = t && t[2] ? `Before 1850 fire came back about every ${t[2]} years in this kind of forest (${t[3]} to ${t[4]}). ` : '';
+      let more = t && t[2] ? `Before 1850, fire returned about every ${t[2]} years in this forest type (${t[3]} to ${t[4]}). ` : '';
       if (n)
         more += `Last mapped fire: ${F[0][0]}, ${nm(F[0])}. ${
           n > 1 ? 'Before that: ' + F.slice(1, 4).map(f => `${f[0]} ${nm(f)}`).join(', ') + '.' : ''
@@ -335,7 +335,7 @@ export const FIRE_SCENES = {
         more,
       );
     });
-    A.note('Tap any spot for its kind of forest and its fires. Fires of about 5 acres or more are drawn.');
+    A.note('Tap any spot to view its forest type and fire history. Fires of about 5 acres or larger are shown.');
   },
 
   // one tree, drawn: its rings and its fire scars
@@ -476,16 +476,16 @@ export const FIRE_SCENES = {
         A.read(
           `${v}: ${n} fire scar${n === 1 ? '' : 's'}`,
           v <= 1905
-            ? 'A ring grows each year. A low fire kills a strip of bark, the tree heals over it, and the scar keeps the date.'
+            ? 'A ring grows each year. A low-intensity fire kills a strip of bark, the tree heals over the wound, and the scar records the year.'
             : v < LAST
-              ? 'After about 1905 fire nearly stopped. New rings grow, but no new scars.'
-              : 'A planned fire leaves a new scar. Fire is coming back.',
+              ? 'After about 1905, fire suppression nearly eliminated fire. New rings grow without new scars.'
+              : 'A prescribed fire leaves a new scar as fire returns to the forest.',
         );
         if (g) g.redraw();
       },
     });
     A.note(
-      'The years in the drawing are made up to show the pattern. In a real Yosemite forest, burning an area the size of the study forest took 13 years before 1905 and 378 years after it (Scholl and Taylor 2010).',
+      'The scar years in this illustration are stylized to show the pattern. In an actual Yosemite mixed-conifer forest, burning an area equal to the study site took 13 years before 1905 and 378 years afterward (Scholl and Taylor 2010).',
     );
   },
 
@@ -590,15 +590,15 @@ export const FIRE_SCENES = {
           { c: 'color-mix(in srgb,var(--c2) 42%,var(--panel))', l: 'Somewhat overdue' },
           { c: 'color-mix(in srgb,var(--mut) 20%,var(--panel))', l: 'Within its historic range' },
         ]);
-        A.note('Our calculation from the park’s maps of missed fires. It is not published.');
+        A.note('Our calculation from park fire-return-interval departure maps; not published.');
       } else {
-        A.read('How often fire came, then and now', 'Before 1850 a low forest burned every ten or fifteen years. In the middle 1900s it would have taken centuries. Since 1972 the gap has shrunk, but not far enough.');
+        A.read('How often fire came, then and now', 'Before 1850, low-elevation forests burned every 10 to 15 years. By the mid-1900s, fire suppression stretched that interval to centuries. Since 1972, the gap has narrowed, though not enough.');
         A.legend([
           { c: 'var(--c4)', l: 'Before 1850 (bar: the range)' },
           { c: '#8a8f94', l: '1930 to 1971' },
           { c: '#e2622b', l: 'Since 1972' },
         ]);
-        A.note('The old figure is the usual years between fires at one spot. The others are the years fire needs to cover an area as large as that forest, a close cousin. Triangles are beyond 1,000 years. Our calculation from park fire maps.');
+        A.note('Historic figures represent typical years between fires at one spot; later figures show fire rotation (years needed to burn an area equal to that forest), a closely related measure. Triangles indicate more than 1,000 years. Our calculation from park fire maps.');
       }
     };
     A.seg(
@@ -846,10 +846,10 @@ export const FIRE_SCENES = {
         `After the fire: ${alive} of ${BIGS.length} big trees are alive`,
         `${small} of ${o.young.length} young trees are left. ` +
           (alive === BIGS.length
-            ? 'A low fire. The old trees live, and the ground is cleared.'
+            ? 'A low-intensity surface fire. Old trees survive, and the forest floor clears.'
             : alive > BIGS.length / 2
-              ? 'Young trees made a ladder, and some crowns caught.'
-              : 'A crown fire. Flames climbed the young trees and ran through the tops.'),
+              ? 'Young trees acted as ladder fuels, carrying flames into some crowns.'
+              : 'A crown fire. Flames climbed ladder fuels and raced through the upper canopy.'),
       );
     };
     const before = () => {
@@ -865,7 +865,7 @@ export const FIRE_SCENES = {
       if (g) g.redraw();
     };
     A.pane(h => {
-      g = canvas(h, draw, { 'aria-label': 'A drawing of a forest from the side, with big pines, young trees and brush, before and after a fire.' });
+      g = canvas(h, draw, { 'aria-label': 'Side view of a forest with mature pines, young trees, and brush before and after a fire.' });
     });
     A.slider({
       min: 0,
@@ -903,7 +903,7 @@ export const FIRE_SCENES = {
       true,
     );
     A.btn('Start again', before);
-    A.note('Wind, dry air and slope matter as much as fuel. The drawing leaves out slope, and fire runs faster uphill.');
+    A.note('Wind, dry air, and slope matter as much as fuel. This illustration omits slope, though fire spreads faster uphill.');
   },
 
   fireagain() {
@@ -925,13 +925,13 @@ export const FIRE_SCENES = {
           );
         });
         A.read('Recently burned ground seldom burns again', 'The chance that a spot in yellow pine or mixed forest burns in any one year, by how long it had been.');
-        A.note('Lightning fires and wildfires, 1974 to 2026, our calculation from park fire maps, not published. 2013 was the year of the Rim Fire, and leaving it out changes the middle bar most.');
+        A.note('Lightning fires and wildfires from 1974 to 2026; our calculation from park fire maps, not published. Omitting 2013, the year of the Rim Fire, changes the middle bar most.');
       } else {
         const rows = [
           ['Had burned very hot before', 49],
           ['Never treated or burned', 38],
           ['Thinned, or surface fuel cleared', 30],
-          ['Planned burn only', 12],
+          ['Prescribed burn only', 12],
           ['Thinned, then burned', 1.5],
         ];
         A.chart(h => {
@@ -941,7 +941,7 @@ export const FIRE_SCENES = {
             { max: 60, l: Math.min(210, h.clientWidth * 0.46), r: 58, t: 14 },
           );
         });
-        A.read('Rim Fire, 2013: how much burned very hot', 'High severity means nearly all the trees died. What had been done on the ground before made a large difference.');
+        A.read('Rim Fire, 2013: share burned at high severity', 'High severity means nearly all trees died. Prior fuel treatments made a major difference.');
         A.note('Lydersen and others 2017. The Rim Fire burned 33% of its whole area at high severity.');
       }
     };
@@ -976,7 +976,7 @@ export const FIRE_SCENES = {
       CAUSE = [
         ['Lightning', '#e2a200'],
         ['People', '#c9427b'],
-        ['Crews, on purpose', '#2f9e77'],
+        ['Prescribed fire', '#2f9e77'],
       ];
     const n = [0, 1, 2].map(c => S0.filter(s => s[2] === c).length);
     const share = (c, key, edges) => {
@@ -1040,8 +1040,8 @@ export const FIRE_SCENES = {
           });
         });
         A.legend([{ c: CAUSE[0][1], l: 'A year. A bigger circle means more acres burned by lightning fires' }]);
-        A.read('After little snow, more lightning fires', 'In years with little snow, lightning started about twice as many fires as after big winters. It is a tendency and not a rule: some large burns followed deep snow, as in 1996 and 2017.');
-        return A.note('1980 to 2019. Snow is the water in the April 1 snowpack at 18 sensors in and around the park. Our calculation, not published.');
+        A.read('After little snow, more lightning fires', 'In low-snow years, lightning started about twice as many fires as after deep winters. This is a tendency, not a rule: some large burns followed heavy snowpacks, as in 1996 and 2017.');
+        return A.note('1980 to 2019. Snowpack values reflect April 1 snow water equivalent across 18 automated sensors in and around the park. Our calculation, not published.');
       } else {
         const edges = [0, 100, 250, 500, 1000, 2000, 4000, 8000, 1e9],
           names = ['under 330 ft', '330 to 820 ft', '820 ft to 0.3 mi', '0.3 to 0.6 mi', '0.6 to 1.2 mi', '1.2 to 2.5 mi', '2.5 to 5 mi', 'over 5 mi'],
@@ -1051,7 +1051,7 @@ export const FIRE_SCENES = {
         legend([{ l: 'Any spot that can burn', c: '#8a8f94' }]);
         A.read('People start fires near roads', 'Half of the fires that people caused began within about 720 feet of a road. For lightning fires it was about 1.9 miles.');
       }
-      A.note('Fire starts with a known cause in the park’s records, 1980 to 2019. Our count, not published. Causes were seldom recorded before 1980.');
+      A.note('Ignitions with a recorded cause in park fire records from 1980 to 2019; our count, not published. Causes were seldom recorded before 1980.');
     };
     A.seg(
       [
@@ -1072,24 +1072,24 @@ export const FIRE_SCENES = {
 
   firetime() {
     const E = [
-      [1843, 'Over 4,000 years', 'Native people use fire', 'For more than 4,000 years Native people burn here to grow plants for string, baskets and food.'],
-      [1849, '1700s and 1800s', 'Burning quickens', 'Tree rings show that burning roughly doubled in the late 1700s and early 1800s.'],
-      [1866, '1866', 'Fire becomes a crime', 'The rules of the Yosemite Grant make setting a fire a crime.'],
-      [1889, '1889', 'Fire in the Mariposa Grove', 'A wildfire gets into the grove of giant sequoias.'],
-      [1891, '1891', 'The Army takes charge', 'Soldiers guard the new national park and fight its fires.'],
-      [1898, '1898', 'A warning', 'The man in charge of the park writes that putting out every fire is a mistake.'],
-      [1905, 'About 1905', 'Fire nearly stops', 'In the forests whose scars were studied, fire all but stops.'],
-      [1935, '1935', 'Out by 10 a.m.', 'The Forest Service sets a goal of putting out every fire by 10 the next morning.'],
-      [1970, '1970', 'First planned burn', 'The park lights its first fire on purpose.'],
-      [1972, '1972', 'Lightning fires allowed', 'Some lightning fires may now burn above 8,000 feet.'],
+      [1843, 'Over 4,000 years', 'Indigenous people use fire', 'For more than 4,000 years, Native American people burn here to tend plants for cordage, baskets, and food.'],
+      [1849, '1700s and 1800s', 'Burning quickens', 'Tree-ring records show that fire frequency roughly doubled in the late 1700s and early 1800s.'],
+      [1866, '1866', 'Fire becomes a crime', 'Yosemite Grant regulations make setting fires illegal.'],
+      [1889, '1889', 'Fire in Mariposa Grove', 'Wildfire burns into the Mariposa Grove of giant sequoias.'],
+      [1891, '1891', 'The US Army takes charge', 'US Army cavalry troops patrol the new national park and suppress its fires.'],
+      [1898, '1898', 'An early warning', 'The acting superintendent warns that putting out every fire is a mistake.'],
+      [1905, 'About 1905', 'Fire nearly stops', 'In studied mixed-conifer forests, fire scars almost disappear.'],
+      [1935, '1935', 'Out by 10 am', 'The US Forest Service adopts a policy of suppressing every fire by 10 am the next morning.'],
+      [1970, '1970', 'First prescribed burn', 'Yosemite ignites its first prescribed fire.'],
+      [1972, '1972', 'Managed lightning fires', 'Park policy allows selected lightning fires to burn naturally above 8,000 feet.'],
       [1990, '1990', 'A-Rock and Steamboat', 'Lightning fires close Yosemite Valley and burn most of Foresta.'],
-      [1996, '1996', 'Ackerson Fire', 'About 46,875 acres burn in the park.'],
-      [2009, '2009', 'Big Meadow', 'A planned burn gets away and burns 7,425 acres.'],
-      [2013, '2013', 'Rim Fire', 'The largest fire on record here, more than 255,000 acres in all.'],
-      [2018, '2018', 'Ferguson Fire', 'Smoke and fire close the Valley for about three weeks.'],
-      [2022, '2022', 'Washburn Fire', 'The Mariposa Grove comes through with every mature sequoia alive.'],
-      [2025, '2025', 'Cultural burning', 'Tribal crews burn in Yosemite Valley again, in December.'],
-      [2026, '2026', 'Dome Fire', 'A campfire left behind starts a fire that burns 6,788 acres.'],
+      [1996, '1996', 'Ackerson Fire', 'About 46,875 acres burn inside the park.'],
+      [2009, '2009', 'Big Meadow Fire', 'A prescribed burn escapes containment and burns 7,425 acres.'],
+      [2013, '2013', 'Rim Fire', 'The largest fire on record here burns more than 255,000 acres in total.'],
+      [2018, '2018', 'Ferguson Fire', 'Smoke and wildfire close Yosemite Valley for about three weeks.'],
+      [2022, '2022', 'Washburn Fire', 'Mariposa Grove comes through with every mature giant sequoia alive.'],
+      [2025, '2025', 'Cultural burning', 'Tribal crews return cultural burning to Yosemite Valley in December.'],
+      [2026, '2026', 'Dome Fire', 'An unattended campfire sparks a wildfire that burns 6,788 acres.'],
     ];
     let at = E.length - 1;
     A.tall(480);
@@ -1154,6 +1154,6 @@ export const FIRE_SCENES = {
     });
     A.chart(chart);
     A.legend(Object.values(KIND).map(([l, c]) => ({ l, c })));
-    A.note('Tap a mark or press Play. The bars are acres burned inside the park each year, from the park’s fire records.');
+    A.note('Tap a marker or press Play. Bars show acres burned inside the park each year, from park fire records.');
   },
 };

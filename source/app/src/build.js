@@ -112,7 +112,7 @@ const LOOK = [
   'Ask everyone to choose something to look at closely when you stop.',
 ];
 const closing = p =>
-  `Come back to where you began: “${chap(p.st[0]).tell.hook.split(/(?<=[.?!])\s/)[0]}” Ask what they would say now. Then give them your theme in your own words, and stop talking.`;
+  `Return to where you began: “${chap(p.st[0]).tell.hook.split(/(?<=[.?!])\s/)[0]}” Ask what visitors would say now. Then share your theme in your own words, and stop talking.`;
 const honest = p =>
   p.st.flatMap(id =>
     chap(id)
@@ -121,12 +121,12 @@ const honest = p =>
       .map(s => [chap(id).nav, s[0], s[1]]),
   );
 const CHECK = [
-  'Can you say the theme in one sentence, with no notes?',
-  'Would your first line make somebody look up from a phone?',
-  'Do you know which parts are certain and which are not?',
-  'Is there one thing that they will find out for themselves?',
-  'Does your last line leave a door open?',
-  'If somebody asks “So what?”, what will you say?',
+  'Can you state your theme in one sentence without notes?',
+  'Would your opening line make someone look up from a phone?',
+  'Do you know which points are well established and which remain uncertain?',
+  'Will visitors discover at least one thing for themselves?',
+  'Does your closing line leave a door open for reflection?',
+  'If someone asks “So what?”, how will you respond?',
 ];
 const props = p => PROPS.filter(q => p.st.includes(q.ch.split('.')[0]));
 
@@ -158,7 +158,7 @@ LS3.build = arg => {
     };
     draw();
   }, 'progp');
-  A.note('Everything here is a starting point. Change the words until they sound like you.');
+  A.note('Treat this outline as a starting point. Adapt the wording until it sounds like your own voice.');
 };
 const bar = (h, C) => {
   const b = H('div', { class: 'tl' }, h);
@@ -186,7 +186,7 @@ function sheet(h, p) {
   if (n > fit)
     para(
       top,
-      `${n} stops in ${LEN.find(l => l[0] === p.m)[1]} is a lot. One idea done well beats five done fast. Try ${fit === 1 ? 'one' : fit}, or take more time.`,
+      `${n} stops in ${LEN.find(l => l[0] === p.m)[1]} is crowded. One idea explored deeply beats five rushed through. Try ${fit === 1 ? 'one' : fit}, or allow more time.`,
       'pg-w',
     );
   C.forEach(c => {
@@ -241,7 +241,7 @@ function sheet(h, p) {
     H('b', {}, i, `${w}: `);
     i.append(t);
   });
-  if (!honest(p).length) para(a, 'Nothing here is in serious doubt.');
+  if (!honest(p).length) para(a, 'No major scientific uncertainties apply to these stops.');
   const b = H('div', {}, e);
   H('h3', {}, b, 'Before you go out');
   const v = H('ul', {}, b);
@@ -256,7 +256,7 @@ function sheet(h, p) {
 function panel(p) {
   para(
     p,
-    `Start with a program that is ready to go, or build your own from any of the ${GR.flatMap(g => g.ch.map(get)).filter(c => c.tell).length} subjects. Each stop is a complete short talk with its facts. The handbook writes the walk between them. Press “Keep” under a fact anywhere in the handbook, and it will be here at the right stop.`,
+    `Start with a ready-made program, or build your own from any of the ${GR.flatMap(g => g.ch.map(get)).filter(c => c.tell).length} topics. Each stop provides a short interpretive talk with supporting facts, and the handbook adds transitions between stops. Select “Keep” under any fact in the handbook to surface it automatically at the matching stop.`,
   );
   const w = H('div', { class: 'bd' }, p);
   side = () => {
@@ -414,7 +414,7 @@ function rehearse(p) {
       H('h2', {}, w, 'That is a program.');
       para(
         w,
-        `You took ${Math.floor(T / 60)} minutes and ${Math.round(T % 60)} seconds. The plan was ${p.m} minutes, with a live group and a walk between the stops.`,
+        `You took ${Math.floor(T / 60)} minutes and ${Math.round(T % 60)} seconds. Your plan is ${p.m} minutes, including a live group and walking between stops.`,
         'rh-p',
       );
       const L = R.map((r, j) => [r, used[j] || 0]).filter(([r, u]) => u > r.m * 60 * 1.25);
@@ -430,7 +430,7 @@ function rehearse(p) {
   }, 'rhp');
   A.on(() => clearInterval(iv));
   A.note(
-    'Say it out loud, in your own words. Peek only when you are stuck. Move to the next card when you are done, even if the clock is not.',
+    'Speak aloud in your own words. Peek at the text only when stuck, and move to the next card as soon as you finish, even if time remains.',
   );
 }
 // ---------- on paper
@@ -489,8 +489,8 @@ export const TOOLS3 = [
     id: 'build',
     nav: 'Build a program',
     k: 'build',
-    theme: 'Choose the stops. Get a complete program with a clock, walks between the stops, and a sheet to print.',
-    short: 'Fifteen programs ready to go, or make your own and rehearse it.',
+    theme: 'Choose your stops to build a timed interpretive program with transitions and a printable running sheet.',
+    short: 'Start from fifteen ready-made programs, or build and rehearse your own.',
     side: panel,
     words: 'program talk walk outline script plan campfire',
     tile: b => {

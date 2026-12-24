@@ -7,20 +7,20 @@ import { SEQ_SECTION } from '../sequoia/intro.js';
 const SHORT = {
   astro: {
     text: [
-      'Yosemite’s night is one of its resources. Far from big cities, the high country still shows thousands of stars and the Milky Way, while almost 80 percent of the people in North America cannot see the Milky Way from where they live. City light reaches even this wilderness, and darkness is something that a program can name and protect.',
-      'The night has its own calendar. Only about one hour in five of the year is truly dark, and the shortest night has less than five and a half hours of it. Your eyes need 20 to 30 minutes to get used to the dark, and dim red light keeps them there. The sky turns with the seasons: the bright middle of the Milky Way is easiest to see from July to October. Every single star you see belongs to our own galaxy.',
+      'Darkness is one of Yosemite’s living resources. Far from city glare, the high country still reveals thousands of stars and the band of the Milky Way, a sight hidden from nearly 80% of people in North America where they live. Even here, distant urban light reaches the horizon, making natural darkness a heritage that interpretive programs can name and help protect.',
+      'Night follows its own calendar. True darkness fills only about one hour in five across the year, shrinking to less than five and a half hours on the shortest summer night. Give your eyes 20 to 30 minutes to adjust to the dark, and use dim red light to keep them adapted. As the sky turns with the seasons, the bright core of the Milky Way shines most clearly from July to October. Every individual star you see belongs to our own galaxy.',
     ],
     src: 'night falchi skycalc adapt stargaze sgra',
   },
   look: {
     text: [
-      'This is the reference shelf. Here you can look up heights, distances and counts, search every fact in the handbook, read short answers to questions visitors often ask, check things people say that may be wrong or out of date, see which plants and animals people photograph this month, read what happened on this day, find a study, and click a spot on the map to learn about it. Facts change, so before you put a number on a sign or a handout, open its source and check the date.',
+      'Think of this section as your reference shelf. Look up heights, distances, and counts; search every fact in the handbook; read short answers to frequent visitor questions; and check common claims that may be outdated or mistaken. You can also see which plants and animals people photograph this month, read what happened on this day, find a study, or click any spot on the map to explore it. Facts change, so open the source and check its date before putting any number on a sign or handout.',
     ],
     src: '',
   },
   prog: {
     text: [
-      'Good programs begin with care, not with a pile of facts. Researchers who sat in on 376 ranger programs in 24 national parks found that the best ones came from people who cared and showed it, and that programs built on facts alone left visitors less satisfied. The facts are what you build with. This section gathers what has worked, keeps the facts you choose, suggests small things to carry, tests your eye with a picture quiz, offers paths through the handbook, and builds a timed program that you can print.',
+      'Effective interpretive programs begin with care, not with a pile of facts. Researchers who observed 376 ranger programs across 24 national parks found that the strongest programs came from people who cared and showed it, whereas programs built on facts alone left visitors less satisfied. Facts are what you build with. This section gathers what has worked, saves the facts you choose, suggests small items to carry, tests your eye with a photo quiz, offers paths through the handbook, and builds a timed program you can print.',
     ],
     src: 'stern greatprog',
   },

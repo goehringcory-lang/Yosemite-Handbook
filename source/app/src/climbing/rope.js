@@ -15,9 +15,9 @@ export const VIEWS = [
     when: 'Three ways to climb',
     t: 'Read what you see',
     p: [
-      'In aid climbing, people pull on or stand in their gear, often in ladders of webbing.',
-      'In free climbing, only hands and feet move them up. The rope and gear are there to catch a fall.',
-      'In free soloing there is no rope at all, and a fall from any height can kill. Alex Honnold trained for more than a year, and practiced on a rope, before climbing El Capitan this way.',
+      'In aid climbing, climbers pull on or stand in their gear, often using webbing ladders.',
+      'In free climbing, only hands and feet move climbers upward; the rope and gear serve only to catch a fall.',
+      'In free soloing, a climber uses no rope at all, and a fall from any height can be fatal. Alex Honnold trained for more than a year and practiced on a rope before free-soloing El Capitan.',
     ],
     src: 'natgeo',
   },
@@ -27,7 +27,7 @@ export const VIEWS = [
     when: 'Step 1',
     t: 'The leader goes first',
     p: [
-      'The leader climbs, sets gear in cracks and clips the rope through each piece. The belayer below feeds the rope through a device that holds it if the leader falls.',
+      'The leader climbs first, placing gear in cracks and clipping the rope through each piece. The belayer below manages the rope through a device that holds it if the leader falls.',
       'At the end of a rope length, the leader builds a strong anchor.',
     ],
     src: 'fall',
@@ -36,9 +36,9 @@ export const VIEWS = [
     id: 'follow',
     tab: 'Follow',
     when: 'Step 2',
-    t: 'The second takes the gear out',
+    t: 'The second removes the gear',
     p: [
-      'The leader fixes the rope to the anchor. The second climbs it with two clamps, called ascenders or jumars, and takes the gear out on the way, to use again higher up.',
+      'The leader fixes the rope to the anchor. The second climber ascends the rope with two clamps, called ascenders or jumars, removing the gear along the way to reuse higher up.',
     ],
     src: 'walls',
   },
@@ -48,8 +48,8 @@ export const VIEWS = [
     when: 'Step 3',
     t: 'Everything comes up',
     p: [
-      'Water, food, sleeping bags and waste go in a haul bag, pulled up on its own rope through a pulley.',
-      'A team on a big wall may spend several days there, and must carry every drop of water it needs.',
+      'Water, food, sleeping bags, and waste go inside a haul bag pulled up on its own rope through a pulley.',
+      'A team on a big wall may spend several days there and must carry every drop of water it needs.',
     ],
     src: 'walls',
   },
@@ -59,8 +59,8 @@ export const VIEWS = [
     when: 'At night',
     t: 'A night on the wall',
     p: [
-      'Climbers sleep on ledges, or on portaledges, cots that hang from an anchor. Nothing may be thrown off: waste goes into the bags and down with the team.',
-      'Anyone who spends the night on a big wall needs a free wilderness permit. From the meadow their lamps look like small stars.',
+      'Climbers sleep on natural ledges or on portaledges, folding cots suspended from an anchor. Nothing may be thrown from the wall; teams pack all waste out with them.',
+      'Anyone spending the night on a big wall needs a free wilderness permit. From the meadow below, climbers’ lamps look like small stars.',
     ],
     src: 'stewardship',
   },
@@ -70,8 +70,8 @@ export const VIEWS = [
     when: 'Try it',
     t: 'How far is a fall?',
     p: [
-      'A leader who slips drops to the last piece of gear, then about as far again below it, and then the rope stretches.',
-      'So a fall is about twice the height above the last piece, plus stretch. The stretch makes the stop soft enough for the body and the gear to take.',
+      'A leader who slips drops to the last piece of gear, falls roughly the same distance below it, and then stretches the rope.',
+      'A fall therefore covers about twice the height above the last piece, plus rope stretch. That stretch softens the stop for both the climber and the gear.',
     ],
     src: 'fall',
   },
@@ -99,7 +99,7 @@ export function rope() {
     },
   );
   seg.classList.add('cl-seg');
-  A.note('A drawing to show the idea. It is not instruction in how to climb.');
+  A.note('Conceptual illustration only. This diagram is not climbing instruction.');
   open();
 
   function open() {
@@ -141,7 +141,7 @@ export function rope() {
     H('h3', {}, box, q.t);
     q.p.forEach(t => H('p', {}, box, t));
     if (view === 'fall')
-      H('p', { class: 'cl-res maybe' }, box, `${above} feet above the last piece: a fall of about ${above * 2} feet, plus the stretch of the rope.`);
+      H('p', { class: 'cl-res maybe' }, box, `${above} feet above the last piece: a fall of about ${above * 2} feet, plus rope stretch.`);
     const s = H('p', { class: 'al-cr' }, box, 'Source: ');
     H('a', { href: SRC[q.src][1], target: '_blank', rel: 'noopener' }, s, SRC[q.src][0]);
   }
@@ -149,7 +149,7 @@ export function rope() {
   // ---------- the drawing
   function draw(x, W, Hh) {
     const t = calm() ? 1.3 : (performance.now() - t0) / 1000;
-    const mark = () => label(x, 'A drawing', 12, Hh - 12, { s: 15, w: 600, c: '#14201f', halo: '#eef3f4' });
+    const mark = () => label(x, 'Illustration', 12, Hh - 12, { s: 15, w: 600, c: '#14201f', halo: '#eef3f4' });
     if (view === 'styles') return styles(x, W, Hh, t), mark();
     const night = view === 'sleep',
       edge = wall(x, W, Hh, W * (W < 520 ? 0.5 : 0.56), night, t);

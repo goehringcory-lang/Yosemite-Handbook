@@ -89,23 +89,23 @@ const edge = (x, i, c, w) => {
 };
 // what to look for in some of the pictures
 const LOOK = {
-  1984: 'The first summer of the record. Look at the dark forest west of the Valley.',
-  1990: 'Two August fires, A-Rock and Steamboat, burned the hills west of the Valley.',
-  1996: 'The Ackerson Fire, the largest in the park until 2013. The picture was taken while it still smoked.',
-  1998: 'A deep winter. The summits are still white at the end of August.',
-  2009: 'The Big Meadow Fire was lit on purpose and got away. Its smoke is in the picture.',
-  2013: 'The Rim Fire is burning in this picture, one week after it started. The pale blue haze is its smoke.',
-  2014: 'One year after the Rim Fire. The burn covers the northwest corner of the park.',
-  2015: 'The fourth year of a long drought. Look for snow. There is almost none.',
-  2017: 'Smoke spreads a blue haze over the south. Up high, last winter’s deep snow is still there.',
-  2018: 'The Ferguson Fire reached the park’s western edge in this summer.',
-  2022: 'The Washburn Fire burned to the Mariposa Grove in July. The Red Fire is still going.',
-  2023: 'Late August, and the high country is white after the deepest snow in decades.',
-  2026: 'The newest picture in the set.',
+  1984: 'The first summer in the satellite record. Notice the dark forest west of Yosemite Valley.',
+  1990: 'Two August fires, A-Rock and Steamboat, burned the hills west of Yosemite Valley.',
+  1996: 'The Ackerson Fire was Yosemite’s largest until 2013. The satellite passed overhead while it still smoked.',
+  1998: 'After a deep winter, the highest summits remain white at the end of August.',
+  2009: 'The Big Meadow Fire began as a prescribed burn that escaped containment. Its smoke is visible here.',
+  2013: 'The Rim Fire burns here one week after ignition. The pale blue haze is its smoke.',
+  2014: 'One year after the Rim Fire, the burn scar covers the park’s northwest corner.',
+  2015: 'In the fourth year of severe drought, almost no snow remains on the high peaks.',
+  2017: 'Smoke spreads a blue haze across the south while deep snow from winter lingers in the high country.',
+  2018: 'The Ferguson Fire reached the park’s western edge this summer.',
+  2022: 'The Washburn Fire burned to the Mariposa Grove in July, and the Red Fire is still burning.',
+  2023: 'In late August, the high country remains white after the deepest snowpack in decades.',
+  2026: 'The most recent summer image in the series.',
 };
 const FOLLOW = {
   f: [
-    { c: '#3f7f4a', l: 'Living plants' },
+    { c: '#3f7f4a', l: 'Living vegetation' },
     { c: '#8c2f25', l: 'Fresh burn' },
     { c: '#c79a86', l: 'Bare rock and dry ground' },
     { c: '#4fc6e8', l: 'Snow and ice' },
@@ -155,8 +155,8 @@ export function story(ys, v, F) {
 const SPOTS = [
   { n: 'A hillside above Foresta', w: 'burned in 1990 and again in 2009', x: 15.8, z: 51 },
   { n: 'Below Clouds Rest', w: 'the Meadow Fire of 2014', x: 39, z: 48.6 },
-  { n: 'Near Miguel Meadow', w: 'two fires, and still low', x: 6.6, z: 28.2 },
-  { n: 'Near Bald Mountain', w: 'the same two fires, a fast return', x: 13.4, z: 38.2 },
+  { n: 'Near Miguel Meadow', w: 'two fires, slow recovery', x: 6.6, z: 28.2 },
+  { n: 'Near Bald Mountain', w: 'the same two fires, fast recovery', x: 13.4, z: 38.2 },
   { n: 'Illilouette Creek', w: 'where lightning fires are allowed to burn', x: 33, z: 58.2 },
   { n: 'Beside the Mariposa Grove', w: 'the Washburn Fire of 2022', x: 27.8, z: 74.6 },
   {
@@ -164,16 +164,16 @@ const SPOTS = [
     w: 'no fire, but look at 2016',
     x: 9,
     z: 49.8,
-    s: 'No fire is on record here. Between the summers of 2015 and 2016 the signal fell from 72 to 54. Four years of drought had weakened the trees, and bark beetles were killing pines all over the Sierra.',
+    s: 'No fire is on record here. Between the summers of 2015 and 2016, the vegetation index dropped from 72 to 54 after four years of drought weakened trees and bark beetles killed pines across the Sierra Nevada.',
   },
   {
     n: 'Basket Dome',
-    w: 'a climb of more than thirty years',
+    w: 'a climb of more than 30 years',
     x: 33.4,
     z: 47.8,
-    s: 'A lightning fire burned here in 1981, just before the record starts. The signal rose from 8 in 1984 to 49 in 2015. On thin soil over granite, that climb took more than thirty years.',
+    s: 'A lightning fire burned here in 1981, just before the record begins. The vegetation index rose from 8 in 1984 to 49 in 2015, taking more than 30 years on thin soil over granite.',
   },
-  { n: 'South of Grant Lakes', w: 'forty-two quiet years', x: 32.2, z: 35.8 },
+  { n: 'South of Grant Lakes', w: '42 quiet years', x: 32.2, z: 35.8 },
 ];
 const near = (x, z) => {
   const p = env.D.places
@@ -185,93 +185,93 @@ const near = (x, z) => {
 // ---------- things to find on the old map: clue, hint, km place, how close counts, the story, where the camera goes to show it
 const FIND = [
   [
-    'Yosemite Valley was not in the national park when this map was drawn. Find the edge of the park that was wrapped around it.',
-    'Look for a line of dashes that boxes in the Valley.',
+    'Yosemite Valley lay outside the national park when this map was drawn. Find the boundary that surrounded it.',
+    'Look for a dashed line boxing in Yosemite Valley.',
     27.8,
     47.6,
     1.6,
-    'The state park line',
-    'From 1864 to 1906 California ran the Valley. The national park of 1890 was drawn around it like a doughnut. Soldiers guarded one side of this line and a state Guardian ran the other.',
+    'The state park boundary',
+    'From 1864 to 1906, California managed Yosemite Valley, so the 1890 national park surrounded it like a doughnut. US Army soldiers guarded one side of this line while a state guardian oversaw the other.',
     [28.5, 50, 17, 180, 74],
   ],
   [
     'Find the hotels and stores of the 1890s village.',
-    'Follow the Merced to the widest part of the Valley floor. Look for a row of small black squares beside a bridge.',
+    'Follow the Merced River to the widest part of the valley floor and look for a row of small black squares beside a bridge.',
     29.05,
     50.8,
     1,
-    'The old village',
-    'Each black square is a building. The hotels, the stores, the chapel and the saloon stood on the damp, shaded south side. The village moved to the sunny side in the 1920s.',
+    'The Old Village',
+    'Each black square marks a building. Hotels, stores, the chapel, and the saloon stood on the damp, shaded south side until the village relocated to the sunny north side in the 1920s.',
     [29.4, 50.4, 8, 180, 76],
   ],
   [
-    'Find the mirror that people were trying to save.',
-    'It is a small blue lake in the canyon below Half Dome.',
+    'Find the reflective lake that managers tried to preserve.',
+    'Look for a small blue lake in the canyon below Half Dome.',
     32.7,
     50,
     0.9,
     'Mirror Lake',
-    'Visitors loved the reflection, so a low dam went up in 1889 to hold the lake, and crews dug sand out of it for decades. The last digging was in the summer of 1971. Now the lake is turning into a meadow, which is what lakes here do.',
+    'Because visitors prized its reflection, workers built a low dam in 1889 and dredged sand for decades. Dredging ended in the summer of 1971, and the lake is now naturally filling in to become a meadow.',
     [32.7, 50, 8, 180, 76],
   ],
   [
-    'A mining company cut a road through the high country in 1883. Find where it crosses the biggest meadow.',
-    'Two thin lines side by side mean a wagon road. Look in the northeast.',
+    'A mining company built a road through the high country in 1883. Find where it crosses the largest meadow.',
+    'Two parallel thin lines mark a wagon road. Look in the northeast.',
     47.8,
     36.6,
     1.7,
     'The mining road',
-    'The Great Sierra Wagon Road was built to reach a silver mine that never shipped any ore. It was already falling apart when this map was drawn. Today it is the Tioga Road.',
+    'Built to reach a silver mine that never shipped ore, the Great Sierra Wagon Road was already deteriorating when this map was drawn. Today it is the Tioga Road.',
     [48.5, 36.4, 12, 180, 74],
   ],
   [
-    'Find cold water that fizzes.',
-    'It is on the north side of Tuolumne Meadows.',
+    'Find cold water that fizzes naturally.',
+    'Look on the north side of Tuolumne Meadows.',
     49.9,
     36.2,
     0.8,
     'Soda Springs',
-    'Carbon dioxide bubbles up through the granite here. Nobody is sure where the gas comes from. John Muir and Robert Underwood Johnson camped nearby in 1889 and talked about making a national park.',
+    'Carbon dioxide bubbles up through the granite here, though its exact source remains uncertain. John Muir and Robert Underwood Johnson camped nearby in 1889 and discussed creating a national park.',
     [49.9, 36.3, 8, 180, 76],
   ],
   [
-    'The mapmaker spelled a dome wrong. Find it.',
-    'It is the big dome at the east end of Tuolumne Meadows.',
+    'The mapmaker misspelled a dome’s name. Find it.',
+    'Look for the prominent dome at the east end of Tuolumne Meadows.',
     51.9,
     35.7,
     1,
     '“Lambert Dome”',
-    'It should say Lembert, for John Lembert, who homesteaded in the meadows in 1885 and sold butterflies to museums. A wrong name on a government map is hard to get rid of.',
+    'The correct name is Lembert, honoring John Lembert, who homesteaded in Tuolumne Meadows in 1885 and sold butterflies to museums. Once printed on a government map, a misspelling is hard to erase.',
     [51.5, 35.9, 8, 180, 76],
   ],
   [
-    'Find the glacier that has lost the most since this map.',
-    'Go to the highest mountain in the park. Look for blue lines curving across white.',
+    'Find the glacier that has lost the most ice since this map was drawn.',
+    'Look on the park’s highest mountain for blue contour lines curving across white.',
     57.5,
     51.3,
     1.5,
-    'The Lyell Glacier',
-    'On this map the ice is one wide sheet across the head of the canyon. Two small patches are left, and they no longer creep downhill.',
+    'Lyell Glacier',
+    'On this map, ice forms one broad sheet across the head of the canyon. Only two small patches remain, and they no longer creep downhill.',
     [57.4, 51.2, 8, 180, 72],
   ],
   [
-    'Find a grove of trees that got its own box on the map.',
-    'Go to the far south. The box is printed with words, not trees.',
+    'Find a grove of trees enclosed in its own box on the map.',
+    'Look in the far south. The box contains words rather than tree symbols.',
     27.2,
     75.4,
     1.8,
-    'The Mariposa Grove',
-    'Congress gave the Big Trees to California in 1864, along with the Valley. That made a park of two pieces, 15 miles apart, before there was any national park at all.',
+    'Mariposa Grove',
+    'In 1864, Congress granted the Mariposa Grove of giant sequoias to California along with Yosemite Valley, creating a two-part reserve 15 miles apart before any national park existed.',
     [27.2, 75.2, 11, 180, 74],
   ],
   [
-    'Find a place that stood half in and half out of the park.',
-    'It is on the South Fork of the Merced, on the way to the Big Trees.',
+    'Find a settlement divided by the original park boundary.',
+    'Look along the South Fork of the Merced River on the way to the giant sequoias.',
     22.9,
     73.3,
     1.5,
     'Wawona',
-    'The first park line ran straight through here. The hotel and its meadows stayed outside until 1932, when 8,785 acres of the Wawona basin joined the park.',
+    'The original park boundary ran straight through Wawona. The hotel and its meadows remained outside Yosemite until 1932, when 8,785 acres of the Wawona basin joined the park.',
     [23.2, 73, 12, 180, 74],
   ],
 ];
@@ -367,7 +367,7 @@ export const T2 = {
           (B ? `Largest fire in the park: ${B[0][1] || 'unnamed'}, ${acres(B[0])} acres` : 'No large fire in the park'),
       );
       A.note(
-        `Taken ${day(d[1])}, ${y}, by ${SAT[d[0]]}. Colors are matched from year to year. A small difference between two years may mean nothing.`,
+        `Captured ${day(d[1])}, ${y}, by ${SAT[d[0]]}. Colors are matched across years, so small year-to-year shifts may not indicate real change.`,
       );
       const c = await summer(k, v);
       if (!live() || t !== n) return;
@@ -383,7 +383,7 @@ export const T2 = {
     A.seg(
       [
         ['f', 'Burns and snow'],
-        ['n', 'As the eye sees it'],
+        ['n', 'Natural color'],
       ],
       k,
       v => {
@@ -406,7 +406,7 @@ export const T2 = {
     A.legend(FOLLOW.f);
     A.click(q => A.place(q));
     A.table(
-      ['Summer', 'Picture taken', 'Satellite', 'Largest fire in the park', 'Acres in the park'],
+      ['Summer', 'Image date', 'Satellite', 'Largest fire in the park', 'Acres in the park'],
       ys.map((y, j) => {
         const b = burned(y)[0];
         return [
@@ -447,28 +447,28 @@ export const T2 = {
       );
       T.label(F.map(f => [`${f[1]} ${f[0]}`, ...middle(f), 200, 'tag']));
       const say = !v
-        ? 'Mostly bare rock or water. There is too little green here for the signal to mean anything.'
+        ? 'Mostly bare rock or water, with too little vegetation for the signal to be meaningful.'
         : R.length
           ? R.slice(-2)
               .map(
                 r =>
-                  `The ${r.f[1]} Fire of ${r.f[0]} took it from ${r.b} to ${r.a}. ${r.back ? `It took ${r.back} years to get most of that back.` : r.cut ? `It had not recovered when it burned again in ${r.cut}.` : `It has not recovered yet.`}`,
+                  `The ${r.f[1]} Fire of ${r.f[0]} dropped the index from ${r.b} to ${r.a}. ${r.back ? `It took ${r.back} years to regain most of that cover.` : r.cut ? `It had not yet recovered when it burned again in ${r.cut}.` : `It has not yet recovered.`}`,
               )
               .join(' ')
-          : `${F.length ? 'Fire passed through and barely changed the signal.' : 'No mapped fire since 1984.'} It ${(d => (Math.abs(d) < 4 ? 'is about where it began' : d > 0 ? 'is higher than it began' : 'is lower than it began'))(mean(v.slice(-4)) - mean(v.slice(0, 4)))}.`;
+          : `${F.length ? 'Fire passed through and barely changed the index.' : 'No mapped fire since 1984.'} The vegetation index ${(d => (Math.abs(d) < 4 ? 'remains near where it began' : d > 0 ? 'is higher than where it began' : 'is lower than where it began'))(mean(v.slice(-4)) - mean(v.slice(0, 4)))}.`;
       A.read(q.n || near(q.x, q.z), q.s || say);
       A.inset(h => {
         h.classList.add('wide');
         h.textContent = '';
-        if (!v) return H('p', { class: 'empty' }, h, 'No line for bare rock.');
+        if (!v) return H('p', { class: 'empty' }, h, 'No data line for bare rock or water.');
         const f = frame(h, {
           x: [1983.5, 2026.5],
           y: [0, 94],
           yt: [0, 20, 40, 60, 80],
-          yl: 'Strength of the plant signal, 0 to 80',
+          yl: 'Vegetation index, 0 to 80',
           xt: [1985, 1995, 2005, 2015, 2025],
           m: { l: 36, r: 12, t: 28, b: 26 },
-          label: 'Plant signal each summer',
+          label: 'Vegetation index each summer',
         });
         F.forEach(e => {
           const x = f.X(e[0]);
@@ -511,11 +511,11 @@ export const T2 = {
             f.g,
           ),
         );
-        hoverX(f, ys, i => [String(ys[i]), [String(v[i]), 'plant signal', css('--c4')]]);
+        hoverX(f, ys, i => [String(ys[i]), [String(v[i]), 'vegetation index', css('--c4')]]);
       });
       if (v)
         A.table(
-          ['Summer', 'Plant signal', 'Mapped fire'],
+          ['Summer', 'Vegetation index', 'Mapped fire'],
           ys.map((y, i) => [
             y,
             v[i],
@@ -538,7 +538,7 @@ export const T2 = {
     look(SPOTS[0], T.reduced);
     go(SPOTS[0]);
     A.note(
-      'Or click any spot. The number compares near and shortwave infrared light, times 100. Full forest is 50 to 70, a fresh burn is near 0. Smoke or late snow can bend a single year.',
+      'Or click any spot on the map. The index compares near-infrared and shortwave-infrared light, scaled by 100: dense forest measures 50 to 70, while a fresh burn falls near 0. Smoke or late snow can skew a single year.',
     );
   },
 
@@ -569,7 +569,7 @@ export const T2 = {
       const d = y => `${day(L.dates[at(y)][1])}, ${y}`;
       A.read(`${a} and ${b}`, PAIR.find(p => p[0] === a && p[1] === b)?.[3] || `Left: ${d(a)}. Right: ${d(b)}.`);
       A.note(
-        `Left: ${d(a)}, ${SAT[L.dates[at(a)][0]]}. Right: ${d(b)}, ${SAT[L.dates[at(b)][0]]}. Drag the map to look around.`,
+        `Left: ${d(a)}, ${SAT[L.dates[at(a)][0]]}. Right: ${d(b)}, ${SAT[L.dates[at(b)][0]]}. Drag the map to explore.`,
       );
     };
     const PAIR = [
@@ -577,28 +577,28 @@ export const T2 = {
         2011,
         2014,
         'The Rim Fire',
-        'The Rim Fire burned in 2013. Follow its edge along the right side.',
+        'The Rim Fire burned in 2013. Follow its burn edge along the right side.',
         [13, 29, 44, 196, 48],
       ],
       [
         2015,
         2017,
         'Dry year, snowy year',
-        'The left picture was taken in July, the right one four weeks later in the season. The later one has far more snow.',
+        'The left image was captured in July, the right one four weeks later in the season, yet the later summer still holds far more snow.',
         [42, 30, 46, 196, 46],
       ],
       [
         1989,
         1991,
         'Above El Portal, 1990',
-        'Two fires in August 1990 cleared the hills west of the Valley.',
+        'Two fires in August 1990 burned the hills west of Yosemite Valley.',
         [17, 52, 30, 190, 48],
       ],
       [
         1984,
         2026,
         'First and last',
-        'Forty-two years apart, from two different satellites. Ignore the overall tint and look at the edges of the forest.',
+        'Forty-two years apart, captured by two different satellites. Look past the overall tint and trace the forest edges.',
         [31.5, 42, 92, 180, 50],
       ],
     ];
@@ -622,7 +622,7 @@ export const T2 = {
     });
     A.seg(
       [
-        ['n', 'As the eye sees it'],
+        ['n', 'Natural color'],
         ['f', 'Burns and snow'],
       ],
       k,
@@ -662,17 +662,17 @@ export const T2 = {
     const P = {
       v: [
         'Yosemite Valley',
-        'Every small black square is a building. The river keeps the same big bends it had then. The village has moved: the thickest row of squares, by the old bridge, is where it used to be.',
+        'Each small black square marks a building. The Merced River keeps the same major bends today, while the village relocated from the dense row of squares near the old bridge.',
         [29.4, 50.8, 15, 180, 62],
         [
           ['Mirror Lake', 32.7, 50, 60, 'tag'],
-          ['Old village', 29.05, 50.95, 60, 'tag'],
+          ['Old Village', 29.05, 50.95, 60, 'tag'],
           ['El Capitan', 25.4, 50.2, 60, 'tag'],
         ],
       ],
       t: [
         'Tuolumne Meadows',
-        'The old map has a wagon road, a few trails and two or three buildings at Soda Springs. The campground, the store and the visitor center are all newer than this map.',
+        'The 1890s map shows a wagon road, a few trails, and two or three buildings at Soda Springs. The campground, store, and visitor center came later.',
         [48.6, 36.6, 14, 180, 62],
         [
           ['Soda Springs', 49.9, 36.2, 60, 'tag'],
@@ -681,13 +681,13 @@ export const T2 = {
       ],
       l: [
         'Mount Lyell',
-        'The white fan with blue lines, just north of the summit, is the Lyell Glacier when it was one sheet of ice. Slide it away.',
+        'The white fan with blue contour lines just north of the summit is the Lyell Glacier when it formed one sheet of ice. Slide the bar to compare.',
         [57.4, 51.4, 9, 180, 64],
         [['Mount Lyell', 57.25, 52.35, 60, 'tag']],
       ],
       g: [
         'Mariposa Grove and Wawona',
-        'The Big Trees had their own small park inside a box. Wawona was cut in two by the park line.',
+        'The Mariposa Grove of giant sequoias had its own small rectangular reserve, while the original park boundary cut Wawona in two.',
         [25.4, 71.6, 17, 180, 62],
         [
           ['Wawona', 22.8, 73.25, 60, 'tag'],
@@ -696,7 +696,7 @@ export const T2 = {
       ],
       a: [
         'The whole park',
-        'Most of it was drawn in four summers by one surveyor and a few helpers.',
+        'One surveyor and a small crew mapped most of the park in four summers.',
         [31.5, 41, 94, 180, 66],
         [],
       ],
@@ -729,7 +729,7 @@ export const T2 = {
     });
     go('v');
     A.note(
-      'Maps: U.S. Geological Survey, surveyed 1891 to 1899. The far northeast corner was surveyed 1905 to 1909. The old map does not line up perfectly with the land.',
+      'Maps: US Geological Survey, surveyed 1891 to 1899; the far northeast corner was surveyed 1905 to 1909. Historical survey lines do not align exactly with modern terrain.',
     );
   },
 
@@ -760,7 +760,7 @@ export const T2 = {
       });
       A.btn('Take me there', () => hit(true));
       A.btn('See the whole map', () => T.view([31.5, 41, 94, 180, 70]));
-      A.note('Click the map where you think it is. Drag to move, scroll or pinch to zoom.');
+      A.note('Click the map where you think it is. Drag to pan, and scroll or pinch to zoom.');
       T.points(done.map(d => ({ x: d[2], z: d[3], c: '#2f8a5f', s: 11 })));
     };
     const hit = gave => {
@@ -805,7 +805,7 @@ export const T2 = {
             T.dirty = true;
           },
         });
-        A.btn('Put the old map back', () => {
+        A.btn('Restore the historical map', () => {
           document.querySelector('#wipe').hidden = true;
           T.U.uWipe.value = -1;
           T.dirty = true;
@@ -819,7 +819,7 @@ export const T2 = {
       T.view([31.5, 41, 94, 180, 70]);
       T.label(done.map(f => [f[5], f[2], f[3], 140, 'tag']));
       T.points(done.map(d => ({ x: d[2], z: d[3], c: '#2f8a5f', s: 13 })));
-      A.read(`You found ${won} of ${FIND.length} on your own`, 'Nine small stories, one old map. Pick one.');
+      A.read(`You found ${won} of ${FIND.length} on your own`, 'Nine stories on one historical map.');
       A.btn(
         'Start again',
         () => {
@@ -843,7 +843,7 @@ export const T2 = {
       const m = d * 0.6214;
       A.read(
         m > 14 ? 'Freezing' : m > 7 ? 'Cold' : m > 3 ? 'Warmer' : 'Hot',
-        `${m > 14 ? 'You are more than fourteen miles away.' : m > 7 ? 'You are more than seven miles away.' : m > 3 ? 'Within seven miles.' : 'Within three miles. Look closely.'} ${f[0]}`,
+        `${m > 14 ? 'More than 14 miles away.' : m > 7 ? 'More than 7 miles away.' : m > 3 ? 'Within 7 miles.' : 'Within 3 miles. Look closely.'} ${f[0]}`,
       );
       T.points([
         ...done.map(d => ({ x: d[2], z: d[3], c: '#2f8a5f', s: 11 })),
@@ -942,13 +942,13 @@ export const T2 = {
             x.lineTo(W / 2, 12);
             x.fill();
           }
-          words(x, st < 2 ? `The view from ${s.n}` : 'Both lines are drawn', 18, 28, {
+          words(x, st < 2 ? `View from ${s.n}` : 'Both sightlines drawn', 18, 28, {
             s: 20,
             c: '#18282b',
             halo: 'rgba(255,255,255,.75)',
           });
         },
-        { 'aria-label': 'The view from the summit. Turn it with the left and right arrow keys.', tabindex: 0 },
+        { 'aria-label': 'Panorama from the summit. Rotate with the left and right arrow keys.', tabindex: 0 },
       );
       // the sheet of paper on the board
       const m = canvas(
@@ -1096,8 +1096,8 @@ export const T2 = {
             {},
             tx,
             st
-              ? `You climbed down, walked, and climbed again. Turn until the red wire crosses ${p.n}, and draw the second line.`
-              : `You are on ${s.n} with a drawing board. Drag the view until the red wire crosses the top of ${p.n}. Then draw the line.`,
+              ? `You descended, hiked to the second summit, and climbed again. Rotate the view until the red sighting wire crosses ${p.n}, then draw the second line.`
+              : `You stand on ${s.n} with a plane-table drawing board. Drag the view until the red sighting wire crosses the top of ${p.n}, then draw the line.`,
           );
           btn(
             'Draw the line',
@@ -1115,13 +1115,13 @@ export const T2 = {
               'p',
               { class: 'dim' },
               tx,
-              `${p.n} is somewhere along the first line. One line alone cannot say how far.`,
+              `${p.n} lies somewhere along the first line. One line alone cannot tell how far away it is.`,
             );
         } else {
           const c = cross();
           if (!c || c.t < 0) {
             H('h3', {}, tx, 'The lines never meet');
-            H('p', {}, tx, 'At least one line missed. Try it again.');
+            H('p', {}, tx, 'At least one sightline missed. Try again.');
           } else {
             const off = Math.hypot(c.x - p.x, c.z - p.z) * 3280.84;
             H(
@@ -1137,10 +1137,10 @@ export const T2 = {
               {},
               tx,
               off < 400
-                ? 'That is good work with a ruler. Two summits, two lines, and a peak nobody had to climb is on the map.'
+                ? 'Strong surveying with a ruler. From two summits and two sightlines, you mapped a peak nobody had to climb.'
                 : p.n === 'Mount Conness'
-                  ? 'Seen from here, the two lines run almost side by side. A tiny slip in one slides the crossing a long way. Mapmakers chose summits far apart for this reason.'
-                  : 'A small slip in the angle grows with distance. Surveyors drew a third line, from a third summit, to catch it.',
+                  ? 'From these two summits, the sightlines run nearly parallel, so a tiny angle slip shifts their crossing a long way. Mapmakers chose widely spaced summits for this reason.'
+                  : 'A small error in angle grows with distance. Surveyors drew a third line from a third summit to check their accuracy.',
             );
           }
           btn(
@@ -1168,7 +1168,7 @@ export const T2 = {
       start(0);
     }, 'survey');
     A.note(
-      'The view is built from today’s elevation data and stretched upward a little. Real surveyors sighted along a brass ruler called an alidade, on a board called a plane table.',
+      'This panorama uses modern elevation data with slight vertical exaggeration. Historical surveyors sighted along a brass ruler called an alidade mounted on a drawing board called a plane table.',
     );
   },
 };

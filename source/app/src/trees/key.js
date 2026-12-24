@@ -21,21 +21,21 @@ const KINDS = [
 const CHECK = {
   gra: 'The trunk forks, the crown is thin and gray, and the heavy cone has claws.',
   kno: 'The cones stay shut and cling to the trunk and branches for years.',
-  pon: 'Prickles on the cone point out and hurt your hand.',
-  jef: 'Prickles point in, so the cone is gentle to hold. The bark smells sweet.',
+  pon: 'Cone prickles point outward and feel sharp to the touch.',
+  jef: 'Cone prickles curve inward, making the cone gentle to hold; bark smells sweet.',
   sug: 'The longest cones of any pine, hanging from the tips of long, level limbs.',
   wwp: 'A slim, curved cone, about half as long as a sugar pine’s.',
   wbp: 'A purple cone that never opens by itself. Often several stems from one root.',
   lod: 'The only pine here with two needles. Thin, scaly bark.',
   pin: 'One round, stiff needle. Very rare in the park.',
-  nut: 'The tips prick like pins. The seed looks like a green plum.',
+  nut: 'Needle tips prick like pins; the seed resembles a green plum.',
   dfi: 'Three-pointed tags stick out between the scales of the cone.',
   wfi: 'Flat needles in two neat rows. Gray bark.',
   rfi: 'Needles curve up like hockey sticks. Dark red bark.',
   hem: 'The top of the tree droops. The needles stand like small stars.',
   ced: 'Flat sprays that smell of pencils. The cone opens like a duck’s bill.',
   seq: 'Sharp scales all around the twig. It grows wild in only three groves.',
-  jun: 'Blue berries, and a stout trunk on bare granite.',
+  jun: 'Blue-black berry-like cones and a stout trunk anchored on bare granite.',
   ilo: 'Shiny above and yellow-green below. A pointed acorn in a scaly cup.',
   blu: 'Blue-green, with a wavy or smooth edge. Pale, flaky bark.',
   vlo: 'Deep, round lobes with no bristles. A long acorn.',
@@ -46,7 +46,7 @@ const CHECK = {
   ald: 'A saw-toothed edge, tiny woody cones, and water close by.',
   bay: 'Crush a leaf. It smells sharply of camphor.',
   cot: 'Dark above and silvery below. Cotton flies in midsummer.',
-  dog: 'The veins curve along the edge. Red seeds in fall.',
+  dog: 'Leaf veins curve smoothly toward the tip; tight clusters of red seeds appear in fall.',
   asp: 'A round leaf on a flat stem. It trembles in the lightest wind.',
 };
 const SPOTS = [
@@ -105,7 +105,7 @@ export function keyed() {
   const ctl = document.querySelector('#ctl');
   ctl.prepend(chips);
   ctl.append(ctl.querySelector('.rib'));
-  A.note('From 711 field plots (1988 to 1999). Leaves and cones are drawn at one scale, in inches.');
+  A.note('Based on 711 field plots surveyed from 1988 to 1999. Leaves and cones are drawn to a single scale, in inches.');
   // every card again when the room for it changes
   const watch = new ResizeObserver(() => paint());
   watch.observe(parts.table);
@@ -166,15 +166,15 @@ export function keyed() {
         low = d.b[0] + seen.indexOf(true) * d.b[1];
       A.read(
         `No ${kind[2]} at ${high}`,
-        e > top ? `Field crews met none above about ${about(top, 100)} feet.` : `Field crews met none below about ${about(low, 100)} feet.`,
+        e > top ? `Field crews recorded none above about ${about(top, 100)} feet.` : `Field crews recorded none below about ${about(low, 100)} feet.`,
       );
     } else {
       const words = most >= 95 ? 'Almost surely ' : most >= 75 ? 'Most likely ' : most >= 58 ? 'Probably ' : '';
       A.read(
         words ? words + soft(first) : `${cap(soft(first))} or ${soft(second)}`,
         all < 4
-          ? `Crews seldom met ${a} ${kind[2]} near ${high}. When they did, ${most} times in 100 it was ${soft(first)}.`
-          : `When crews noted ${a} ${kind[2]} near ${high}, ${most} times in 100 it was ${soft(first)}.`,
+          ? `Crews seldom recorded ${a} ${kind[2]} near ${high}. When they did, ${most} times in 100 it was ${soft(first)}.`
+          : `When crews recorded ${a} ${kind[2]} near ${high}, ${most} times in 100 it was ${soft(first)}.`,
       );
     }
     const head = document.querySelector('#read');

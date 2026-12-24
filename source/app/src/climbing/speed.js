@@ -7,9 +7,9 @@ import { A } from '../tool.js';
 const hm = (h, m = 0, s = 0) => h + m / 60 + s / 3600;
 // year (with a part of a year), hours, who. kind: team (the fastest time), free (free climbing in one push), women
 export const TIMES = [
-  { y: 1958.86, h: 45 * 24, k: 'team', time: '45 days of climbing', who: 'Warren Harding, Wayne Merry and George Whitmore, over 18 months' },
-  { y: 1960.7, h: 7 * 24, k: 'team', time: 'about 7 days', who: 'Royal Robbins, Joe Fitschen, Chuck Pratt and Tom Frost' },
-  { y: 1975.4, h: 17.75, k: 'team', time: 'about 16 to 18 hours', who: 'Jim Bridwell, John Long and Billy Westbay, the first in one day' },
+  { y: 1958.86, h: 45 * 24, k: 'team', time: '45 days of climbing', who: 'Warren Harding, Wayne Merry, and George Whitmore, over 18 months' },
+  { y: 1960.7, h: 7 * 24, k: 'team', time: 'about 7 days', who: 'Royal Robbins, Joe Fitschen, Chuck Pratt, and Tom Frost' },
+  { y: 1975.4, h: 17.75, k: 'team', time: 'about 16 to 18 hours', who: 'Jim Bridwell, John Long, and Billy Westbay, the first ascent in one day' },
   { y: 1990.6, h: hm(6, 40), k: 'team', time: '6 h 40 min', who: 'Peter Croft and Dave Schultz' },
   { y: 1991.6, h: hm(4, 48), k: 'team', time: '4 h 48 min', who: 'Peter Croft and Dave Schultz' },
   { y: 1992.6, h: hm(4, 22), k: 'team', time: '4 h 22 min', who: 'Peter Croft and Hans Florine' },
@@ -25,13 +25,13 @@ export const TIMES = [
   { y: 1994.72, h: 23, k: 'free', time: 'about 23 hours, free', who: 'Lynn Hill, with Steve Sutton' },
   { y: 2005.79, h: 11.5, k: 'free', time: 'under 12 hours, free', who: 'Tommy Caldwell' },
   { y: 2025.5, h: 9.5, k: 'free', time: 'about 9 and a half hours, free', who: 'Connor Herson' },
-  { y: 1992.3, h: 16.9, k: 'women', time: 'just under 17 hours', who: 'Sue McDevitt and Nancy Feagin, the first team of women in a day' },
+  { y: 1992.3, h: 16.9, k: 'women', time: 'just under 17 hours', who: 'Sue McDevitt and Nancy Feagin, the first women’s team in a day' },
   { y: 2014.83, h: hm(4, 43), k: 'women', time: '4 h 43 min', who: 'Mayan Smith-Gobat and Libby Sauter' },
 ];
 const KINDS = [
   ['team', 'Fastest team', 'var(--c2)'],
-  ['free', 'Free climbing, without pulling on gear', 'var(--c1)'],
-  ['women', 'Fastest team of women', 'var(--c3)'],
+  ['free', 'Free climbing (without pulling on gear)', 'var(--c1)'],
+  ['women', 'Fastest women’s team', 'var(--c3)'],
 ];
 const year = q => String(Math.floor(q.y));
 
@@ -40,7 +40,7 @@ let span = 'all';
 export function speed() {
   A.seg(
     [
-      ['all', 'Since 1958, squeezed scale'],
+      ['all', 'Since 1958, compressed scale'],
       ['day', 'Since 1975, hours'],
     ],
     span,
@@ -99,13 +99,13 @@ export function speed() {
     S('text', { x: f.X(2027), y: Y(best.h) - 9, class: 'dl halo', 'text-anchor': 'end' }, f.g, '1:58:07');
     if (!narrow) say(at('women', 2014), '2014: women’s record', 8, -8);
   });
-  A.read('From 45 days to under 2 hours', 'Point at a dot, or tap it, to see who and how long.');
+  A.read('From 45 days to under 2 hours', 'Hover over or select a dot to see the team and time.');
   A.legend(KINDS.map(([, l, c]) => ({ c, l })));
   A.note(
-    'Times are kept by climbers, and lists differ, for 1975 by more than an hour. People who later died in accidents are not named.',
+    'Climbers keep these records informally, and lists vary (by more than an hour for 1975). People who later died in accidents are not named.',
   );
   A.table(
-    ['Year', 'Time', 'Kind', 'Climbers'],
+    ['Year', 'Time', 'Category', 'Climbers'],
     [...TIMES].sort((a, b) => a.y - b.y).map(q => [year(q), q.time, KINDS.find(k => k[0] === q.k)[1], q.who]),
     'every time',
   );

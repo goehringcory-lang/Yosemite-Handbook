@@ -110,7 +110,7 @@ export const TRIVIA_SCENES = {
             end(m, n, t, got) {
               H('strong', { class: 'qz-k' }, m, `${n} of ${t}`);
               const missed = now.list.filter((_, i) => got[i] === false);
-              H('h3', {}, m, missed.length ? 'These will come back next time' : 'All of them. Now try one on somebody.');
+              H('h3', {}, m, missed.length ? 'These will return in a future round' : 'Perfect score. Now try sharing one with a visitor.');
               missed.forEach(x => {
                 const f = factOf(x.ref),
                   d = H('div', { class: 'tv-miss' }, m);
@@ -145,7 +145,7 @@ function side(p) {
     });
   };
   panel();
-  para(p, 'The dark bar counts questions that you have answered correctly twice. The pale bar counts those right once.', 'dim');
+  para(p, 'Dark bars count questions answered correctly twice; pale bars count questions answered correctly once.', 'dim');
 }
 
 export const TRIVIA_TOOL = {
@@ -154,7 +154,7 @@ export const TRIVIA_TOOL = {
   title: 'Yosemite trivia',
   k: 'trivia',
   kind: 'tool',
-  theme: 'A quiz about Yosemite, with a source for every answer.',
+  theme: 'Test your Yosemite knowledge with ten-question rounds backed by cited sources.',
   short: 'Quiz yourself on the park, ten questions at a time.',
   side,
   words: 'trivia quiz questions test yourself game',

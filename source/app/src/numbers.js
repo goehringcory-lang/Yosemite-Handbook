@@ -7,22 +7,22 @@ import { sourceOf } from './facts/sources.js';
 // ---------- the numbers
 // name, height in feet, more, kind: cliff, fall or building
 const TALL = [
-  ['Half Dome', 4733, 'from the Valley floor to the top', 'cliff'],
-  ['El Capitan', 3593, 'from its base to its top', 'cliff'],
-  ['North Dome', 3562, 'above the Valley floor', 'cliff'],
-  ['Glacier Point', 3214, 'above the Valley floor', 'cliff'],
-  ['Sentinel Rock', 3068, 'above the Valley floor', 'cliff'],
-  ['Yosemite Point', 2970, 'above the Valley floor', 'cliff'],
-  ['Yosemite Falls', 2425, 'in three parts: 1,430, 675 and 320 feet', 'fall'],
+  ['Half Dome', 4733, 'above the Yosemite Valley floor', 'cliff'],
+  ['El Capitan', 3593, 'from base to summit', 'cliff'],
+  ['North Dome', 3562, 'above the Yosemite Valley floor', 'cliff'],
+  ['Glacier Point', 3214, 'above the Yosemite Valley floor', 'cliff'],
+  ['Sentinel Rock', 3068, 'above the Yosemite Valley floor', 'cliff'],
+  ['Yosemite Point', 2970, 'above the Yosemite Valley floor', 'cliff'],
+  ['Yosemite Falls', 2425, 'in three drops: 1,430, 675, and 320 feet', 'fall'],
   ['Sentinel Falls', 2000, 'in several drops', 'fall'],
-  ['Ribbon Fall', 1612, 'in one drop', 'fall'],
+  ['Ribbon Fall', 1612, 'in a single drop', 'fall'],
   ['Wapama Falls', 1400, 'at Hetch Hetchy', 'fall'],
   ['Horsetail Fall', 1000, 'on the east side of El Capitan', 'fall'],
-  ['Bridalveil Fall', 620, 'runs all year', 'fall'],
-  ['Nevada Fall', 594, 'runs all year', 'fall'],
-  ['Vernal Fall', 317, 'runs all year', 'fall'],
+  ['Bridalveil Fall', 620, 'flows year-round', 'fall'],
+  ['Nevada Fall', 594, 'flows year-round', 'fall'],
+  ['Vernal Fall', 317, 'flows year-round', 'fall'],
   ['Burj Khalifa', 2717, 'in Dubai, the tallest building in the world', 'building'],
-  ['Empire State Building', 1454, 'in New York, with its antenna', 'building'],
+  ['Empire State Building', 1454, 'in New York, including its antenna', 'building'],
   ['Eiffel Tower', 1083, 'in Paris', 'building'],
 ];
 // average high, low (°F) and rain and melted snow (inches), 1991 to 2020
@@ -83,38 +83,38 @@ const TABLES = [
     r: [
       ['Size', '1,187 square miles', '759,620 acres'],
       ['Wilderness', '704,624 acres', 'more than nine-tenths of the park'],
-      ['Lowest and highest', 'about 2,000 to 13,114 feet', 'from El Portal to Mount Lyell'],
-      ['First protected', 'June 30, 1864', 'the Valley and the Mariposa Grove'],
-      ['National park', 'October 1, 1890', 'the Valley and the grove were added in 1906'],
+      ['Elevation range', 'about 2,000 to 13,114 feet', 'from El Portal to Mount Lyell'],
+      ['First protected', 'June 30, 1864', 'Yosemite Valley and the Mariposa Grove'],
+      ['National park', 'October 1, 1890', 'Yosemite Valley and the Mariposa Grove were added in 1906'],
       ['World Heritage Site', '1984', ''],
-      ['Visits in 2025', '4.3 million', '5.0 million in 2016, the busiest year'],
+      ['Visits in 2025', '4.3 million', '5.0 million in 2016, the busiest year on record'],
       ['Paved roads', '214 miles', 'with 29 bridges and 4 tunnels'],
       ['Trails', 'about 800 miles', 'with 102 footbridges'],
-      ['Lakes', 'about 3,200', 'and two reservoirs'],
+      ['Lakes', 'about 3,200', 'plus two reservoirs'],
       ['Streams', 'about 1,700 miles', ''],
-      ['Campsites', '485 in the Valley', 'and 1,043 in the rest of the park, without group camps'],
-      ['Staff', '674 in summer', '499 in winter, for the National Park Service'],
+      ['Campsites', '485 in Yosemite Valley', 'plus 1,043 elsewhere in the park, excluding group camps'],
+      ['National Park Service staff', '674 in summer', '499 in winter'],
     ],
     s: 'nstats stats sheds founding visits',
   },
   {
-    t: 'Heights above the sea',
-    c: ['Place', 'Feet', 'More'],
+    t: 'Elevations above sea level',
+    c: ['Place', 'Feet', 'Notes'],
     r: [
-      ['Mount Lyell', 13114, 'the highest point in the park'],
+      ['Mount Lyell', 13114, 'highest point in the park'],
       ['Mount Dana', 13057, ''],
       ['Kuna Peak', 13002, ''],
-      ['Mount Hoffmann', 10850, 'close to the middle of the park'],
-      ['Tioga Pass', 9945, 'the highest highway pass in California'],
+      ['Mount Hoffmann', 10850, 'near the geographic center of the park'],
+      ['Tioga Pass', 9945, 'highest highway pass in California'],
       ['Clouds Rest', 9926, ''],
-      ['Half Dome', 8842, '4,733 feet above the Valley floor'],
+      ['Half Dome', 8842, '4,733 feet above the Yosemite Valley floor'],
       ['Tuolumne Meadows', 8575, ''],
       ['Sentinel Dome', 8122, ''],
-      ['El Capitan', 7569, '3,593 feet from base to top'],
-      ['North Dome', 7542, '3,562 feet above the Valley floor'],
-      ['Glacier Point', 7214, '3,214 feet above the Valley floor'],
-      ['Sentinel Rock', 7038, '3,068 feet above the Valley floor'],
-      ['Yosemite Point', 6936, '2,970 feet above the Valley floor'],
+      ['El Capitan', 7569, '3,593 feet from base to summit'],
+      ['North Dome', 7542, '3,562 feet above the Yosemite Valley floor'],
+      ['Glacier Point', 7214, '3,214 feet above the Yosemite Valley floor'],
+      ['Sentinel Rock', 7038, '3,068 feet above the Yosemite Valley floor'],
+      ['Yosemite Point', 6936, '2,970 feet above the Yosemite Valley floor'],
       ['Yosemite Valley', 4000, ''],
       ['Wawona', 4000, ''],
     ],
@@ -122,204 +122,204 @@ const TABLES = [
   },
   {
     t: 'Waterfalls',
-    c: ['Waterfall', 'Feet', 'When it runs'],
+    c: ['Waterfall', 'Feet', 'Typical flow'],
     r: [
-      ['Yosemite Falls', 2425, 'November to July. Upper 1,430, middle 675, Lower 320'],
-      ['Chilnualna Falls', 2200, 'all year, near Wawona. In several drops'],
-      ['Sentinel Falls', 2000, 'March to June. In several drops'],
+      ['Yosemite Falls', 2425, 'November to July. Upper 1,430, middle 675, and Lower 320 feet'],
+      ['Chilnualna Falls', 2200, 'year-round, near Wawona; multiple drops'],
+      ['Sentinel Falls', 2000, 'March to June; multiple drops'],
       ['Ribbon Fall', 1612, 'March to June'],
-      ['Wapama Falls', 1400, 'all year, at Hetch Hetchy'],
+      ['Wapama Falls', 1400, 'year-round, at Hetch Hetchy'],
       ['Silver Strand Falls', 1170, ''],
       ['Horsetail Fall', 1000, 'December to April'],
-      ['Bridalveil Fall', 620, 'all year'],
-      ['Nevada Fall', 594, 'all year'],
-      ['Illilouette Fall', 370, 'all year'],
-      ['Vernal Fall', 317, 'all year'],
+      ['Bridalveil Fall', 620, 'year-round'],
+      ['Nevada Fall', 594, 'year-round'],
+      ['Illilouette Fall', 370, 'year-round'],
+      ['Vernal Fall', 317, 'year-round'],
     ],
-    n: 'Most of them are fullest in May.',
+    n: 'Most waterfalls reach peak flow in May.',
     s: 'falls nstats',
   },
   {
-    t: 'Weather in Yosemite Valley, by month',
-    c: ['Month', 'High', 'Low', 'Rain and snow'],
+    t: 'Monthly weather in Yosemite Valley',
+    c: ['Month', 'High', 'Low', 'Precipitation'],
     r: MONTH.map((m, i) => [
       m,
       NORMAL.valley.hi[i] + ' °F',
       NORMAL.valley.lo[i] + ' °F',
       NORMAL.valley.wet[i].toFixed(1) + ' in',
     ]),
-    n: 'Averages from 1991 to 2020 at 4,000 feet. Snow is counted as the water in it.',
+    n: 'Averages from 1991 to 2020 at 4,000 feet. Snow is measured as melted water equivalent.',
     s: 'weather',
   },
   {
-    t: 'Weather at Tuolumne Meadows, by month',
-    c: ['Month', 'High', 'Low', 'Rain and snow'],
+    t: 'Monthly weather at Tuolumne Meadows',
+    c: ['Month', 'High', 'Low', 'Precipitation'],
     r: MONTH.map((m, i) => [
       m,
       NORMAL.tuol.hi[i] + ' °F',
       NORMAL.tuol.lo[i] + ' °F',
       NORMAL.tuol.wet[i].toFixed(1) + ' in',
     ]),
-    n: 'Averages from 1991 to 2020 at 8,600 feet. Snow is counted as the water in it.',
+    n: 'Averages from 1991 to 2020 at 8,600 feet. Snow is measured as melted water equivalent.',
     s: 'weather',
   },
   {
-    t: 'Weather records in Yosemite Valley',
-    c: ['Record', '', 'When'],
+    t: 'Yosemite Valley weather records',
+    c: ['Record', 'Value', 'Date'],
     r: [
       ['Hottest', '106 °F', 'August 14, 1933'],
-      ['Coldest', '−6 °F', 'January 2, 1924 and January 21, 1937'],
+      ['Coldest', '−6 °F', 'January 2, 1924, and January 21, 1937'],
       ['Wettest day', '6.92 inches', 'December 23, 1955'],
       ['Most snow in a day', '29 inches', 'January 14, 1907'],
       ['Snowiest winter', '192 inches', '1992 to 1993'],
       ['Wettest year', '61.1 inches', '1937 to 1938, October to September'],
       ['Driest year', '11.5 inches', '1976 to 1977, October to September'],
     ],
-    n: 'We read these from the daily records of the station at park headquarters, which start in 1905.',
+    n: 'Derived from daily records at the park headquarters weather station, beginning in 1905.',
     s: 'noaa',
   },
   {
-    t: 'By car from Yosemite Valley',
-    c: ['To', 'Miles', 'Time'],
+    t: 'Driving distances from Yosemite Valley',
+    c: ['Destination', 'Miles', 'Driving time'],
     r: FAR.map(([n, mi, m]) => [n, mi, time(m)]),
-    n: 'Without traffic or snow. The Tioga, Glacier Point and Mariposa Grove roads close in winter.',
+    n: 'Assumes clear roads without traffic or snow. The Tioga, Glacier Point, and Mariposa Grove roads close in winter.',
     s: 'drive',
   },
   {
-    t: 'How many kinds live here',
-    c: ['Group', 'Kinds', 'More'],
+    t: 'Species diversity',
+    c: ['Group', 'Species', 'Notes'],
     r: [
-      ['Flowering plants', 'about 1,500', 'more than 160 of them are rare'],
+      ['Flowering plants', 'about 1,500', 'more than 160 are rare'],
       ['Lichens', 'probably over 500', ''],
-      ['Birds', '262', 'about 165 are regular'],
-      ['Butterflies', '100', 'seen on the yearly count since 2011'],
-      ['Mammals', 'about 90', '17 of them are bats'],
+      ['Birds', '262', 'about 165 occur regularly'],
+      ['Butterflies', '100', 'recorded on the annual count since 2011'],
+      ['Mammals', 'about 90', 'including 17 bat species'],
       ['Trees', '35', ''],
-      ['Reptiles', '22', '13 snakes, 8 lizards and 1 turtle'],
-      ['Amphibians', '12', '11 of them are native'],
+      ['Reptiles', '22', '13 snakes, 8 lizards, and 1 turtle'],
+      ['Amphibians', '12', '11 are native'],
       ['Native fish', '6', ''],
     ],
     s: 'nstats animals lichen bcount',
   },
   {
-    t: 'Dates',
-    c: ['Year', 'What happened'],
+    t: 'Key dates',
+    c: ['Year', 'Event'],
     r: [
-      ['1851', 'The Mariposa Battalion drives the people of the Valley out'],
-      ['1855', 'The first party of tourists, and the first drawing'],
-      ['1859', 'The first photographs'],
-      ['1864', 'Lincoln signs the law that protects the Valley and the Mariposa Grove'],
-      ['1866', 'Galen Clark becomes the first guardian'],
-      ['1868', 'John Muir arrives'],
-      ['1874', 'The first two wagon roads reach the Valley'],
-      ['1875', 'George Anderson reaches the top of Half Dome'],
-      ['1883', 'The road over the mountains to the Tioga mine'],
-      ['1890', 'The national park'],
-      ['1891', 'The Army arrives'],
-      ['1898', 'The first two rangers'],
-      ['1900', 'The first car'],
-      ['1903', 'Roosevelt and Muir camp together'],
-      ['1906', 'The Valley and the Mariposa Grove join the national park'],
+      ['1851', 'The Mariposa Battalion enters Yosemite Valley and forces out its Indigenous residents'],
+      ['1855', 'The first tourist party visits, and the first drawing is made'],
+      ['1859', 'The first photographs of Yosemite are taken'],
+      ['1864', 'President Abraham Lincoln signs the Yosemite Grant, protecting Yosemite Valley and the Mariposa Grove'],
+      ['1866', 'Galen Clark becomes the first guardian of Yosemite'],
+      ['1868', 'John Muir arrives in Yosemite'],
+      ['1874', 'The first two wagon roads reach Yosemite Valley'],
+      ['1875', 'George Anderson reaches the summit of Half Dome'],
+      ['1883', 'The road over the mountains to the Tioga mine opens'],
+      ['1890', 'Congress establishes Yosemite National Park'],
+      ['1891', 'The US Army arrives to patrol the park'],
+      ['1898', 'The first two park rangers are hired'],
+      ['1900', 'The first automobile reaches Yosemite'],
+      ['1903', 'President Theodore Roosevelt and John Muir camp together in Yosemite'],
+      ['1906', 'Yosemite Valley and the Mariposa Grove join the national park'],
       ['1907', 'The railroad reaches El Portal'],
-      ['1913', 'Congress allows the dam at Hetch Hetchy'],
-      ['1920', 'The first official nature programs'],
-      ['1923', 'The dam is finished'],
-      ['1926', 'The road up the Merced canyon opens'],
+      ['1913', 'Congress authorizes a dam at Hetch Hetchy'],
+      ['1920', 'The first official nature programs begin'],
+      ['1923', 'The dam at Hetch Hetchy is completed'],
+      ['1926', 'The road up the Merced River canyon opens'],
       ['1927', 'The Ahwahnee opens'],
-      ['1940', 'The last bear-feeding show'],
-      ['1954', 'One million visits in a year for the first time'],
-      ['1958', 'The first climb of El Capitan'],
-      ['1968', 'The last Firefall'],
-      ['1970', 'The first fires lit on purpose by the park'],
-      ['1978', 'Peregrine falcons are found nesting again'],
-      ['1984', 'World Heritage Site'],
-      ['1990', 'The last trout put into the lakes'],
-      ['1996', 'The rockfall at Happy Isles'],
-      ['1997', 'The largest flood on record'],
+      ['1940', 'The last bear-feeding show is held'],
+      ['1954', 'Annual visitation passes one million for the first time'],
+      ['1958', 'The first ascent of El Capitan is completed'],
+      ['1968', 'The last Firefall takes place'],
+      ['1970', 'The park conducts its first prescribed fires'],
+      ['1978', 'Peregrine falcons are confirmed nesting in the park again'],
+      ['1984', 'Yosemite is designated a World Heritage Site'],
+      ['1990', 'The last trout are stocked in park lakes'],
+      ['1996', 'A major rockfall strikes Happy Isles'],
+      ['1997', 'The largest flood on record occurs'],
       ['2013', 'The Rim Fire'],
-      ['2016', 'Five million visits'],
-      ['2018', 'The Wahhoga agreement with the Southern Sierra Miwuk Nation'],
+      ['2016', 'Annual visitation reaches five million'],
+      ['2018', 'The park signs the Wahhoga agreement with the Southern Sierra Miwuk Nation'],
       ['2022', 'The Washburn Fire reaches the Mariposa Grove'],
-      ['2025', 'About 900 acres go back to the Southern Sierra Miwuk Nation'],
+      ['2025', 'About 900 acres return to the Southern Sierra Miwuk Nation'],
     ],
     s: 'founding law1864 disrupt hutchings guardians roads flood1 henness',
   },
   {
-    t: 'When good sources disagree',
+    t: 'When authoritative sources disagree',
     wide: 1,
-    c: ['Question', 'One answer', 'Another answer', 'Why, and what we use'],
+    c: ['Question', 'One figure', 'Another figure', 'Why they differ, and which this handbook uses'],
     r: [
       [
-        'How big is the park?',
+        'How large is the park?',
         '759,620 acres',
         '747,956 acres',
-        'Two official pages count the land in different ways. We use the first.',
+        'Two official park pages measure acreage differently. This handbook uses the first.',
       ],
       [
         'How many visits in 2025?',
         '4.3 million',
         '4.45 million',
-        'The first counts visits for fun. The second counts everybody who enters. We use the first.',
+        'The first counts recreational visits. The second counts all park entries. This handbook uses the first.',
       ],
       [
-        'How much meadow is there?',
+        'How much meadow is in the park?',
         'about 21,000 acres',
         '36,620 acres',
-        'It depends on what is called a meadow. Both are on park pages.',
+        'The total depends on how meadow habitat is defined. Both figures appear on park pages.',
       ],
       [
-        'How many lakes?',
+        'How many lakes are in the park?',
         'about 3,200',
         '2,655',
-        'The first counts every pond over about 1,000 square feet. The second counts those that crews surveyed for fish and frogs.',
+        'The first counts every pond larger than about 1,000 square feet. The second counts lakes surveyed by crews for fish and frogs.',
       ],
       [
-        'How many birds?',
-        '262 kinds',
-        'about 165 kinds',
-        'The first is every bird ever recorded. The second is those that come every year.',
+        'How many bird species occur here?',
+        '262 species',
+        'about 165 species',
+        'The first includes every species ever recorded in the park. The second counts species that occur regularly each year.',
       ],
       [
-        'How high is El Capitan?',
+        'How tall is El Capitan?',
         '3,593 feet',
         '3,000 feet',
-        'The first is measured from the base. The second is the steep wall alone, rounded.',
+        'The first is measured from base to summit. The second is a rounded figure for the sheer cliff face alone.',
       ],
       [
-        'How cold has the Valley been?',
+        'How cold has Yosemite Valley been?',
         '−6 °F',
         '6 °F',
-        'The daily records show minus 6. A park page has the same day without the minus sign.',
+        'Daily weather records show minus 6 °F. One park page lists the same date without the minus sign.',
       ],
       [
-        'How much snow falls in the Valley?',
+        'How much snow falls in Yosemite Valley?',
         'about 43 inches a year',
         '29 inches a year',
-        'We averaged the daily records since 1991. The park page does not say which years it used.',
+        'This project’s calculation averages daily records since 1991. The park page does not state which years it averaged.',
       ],
       [
-        'How big was the Rim Fire in the park?',
+        'How large was the Rim Fire inside the park?',
         '79,151 acres',
         '77,254 acres',
-        'Two maps of the same fire. We use the park’s fire history map.',
+        'Two maps delineate the same fire differently. This handbook uses the park’s fire history map.',
       ],
       [
         'How much rock fell at Middle Brother in 1987?',
         'about 20,000 cubic meters',
         '600,000 cubic meters',
-        'Lasers and old photographs measured it again in 2020. The older number was a guess.',
+        'Laser scans and historical photographs remeasured the scar in 2020; the older figure was an estimate.',
       ],
       [
-        'When did the Merced canyon road open?',
+        'When did the Merced River canyon road open?',
         '1926',
         '1927',
-        'It opened in July 1926. The first full year was 1927.',
+        'It opened in July 1926; 1927 was its first full year of operation.',
       ],
       [
-        'How many people use Hetch Hetchy water?',
+        'How many people rely on Hetch Hetchy water?',
         '2.7 million',
         '2.5 or 2.6 million',
-        'The number grows. We use the newest park page.',
+        'Service-area population has grown over time. This handbook uses the newest park figure.',
       ],
     ],
     s: 'nstats stats founding visits meadows sheds knapp00 birds noaa wildfire firehist guerin roads hetch',
@@ -329,9 +329,9 @@ const TABLES = [
 const sources = keys => keys.split(' ').map(sourceOf).filter(Boolean);
 export function numbersBelow(p) {
   const s = H('section', { id: 'tables' }, p);
-  H('h2', {}, s, 'All the tables');
+  H('h2', {}, s, 'All tables');
   const w = H('div', { class: 'filters' }, s),
-    i = H('input', { type: 'search', placeholder: 'Find a number', 'aria-label': 'Find a number' }, w),
+    i = H('input', { type: 'search', placeholder: 'Filter tables by keyword', 'aria-label': 'Find a number' }, w),
     none = para(w, '', 'dim'),
     g = H('div', { class: 'numg' }, s),
     all = [];
@@ -370,7 +370,7 @@ export function numbersBelow(p) {
       b.hidden = !any;
       n += any;
     });
-    none.textContent = W.length ? (n ? `${n} rows` : 'Nothing found. Try one plain word.') : '';
+    none.textContent = W.length ? (n ? `${n} rows` : 'No matching rows. Try a single plain word.') : '';
   });
 }
 
@@ -379,7 +379,7 @@ const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).
 const INK = {
   cliff: ['--c3', 'Cliff or dome'],
   fall: ['--c1', 'Waterfall'],
-  building: ['--mut', 'Building, for scale'],
+  building: ['--mut', 'Building (for scale)'],
 };
 // the outline of one column: a rough cliff, falling water, or a stepped tower. x and w in pixels, y from the ground up
 function outline(kind, i, x, w, top, base) {
@@ -422,7 +422,7 @@ function tall() {
   const pick = () => TALL.filter(t => t[3] === 'building' || show === 'all' || t[3] === show);
   A.seg(
     [
-      ['all', 'Everything'],
+      ['all', 'All features'],
       ['cliff', 'Cliffs and domes'],
       ['fall', 'Waterfalls'],
     ],
@@ -468,9 +468,9 @@ function tall() {
         y: [0, max * 1.04],
         noX: true,
         yf: v => fmt(v),
-        yl: 'Feet from bottom to top',
+        yl: 'Height, base to top (feet)',
         m: { l: 50, r: 6, t: 30, b: 62 },
-        label: 'Heights of cliffs, waterfalls and buildings on one scale',
+        label: 'Heights of cliffs, waterfalls, and buildings on one scale',
       }),
       cw = f.X(1) - f.X(0);
     L.forEach((l, i) => {
@@ -517,10 +517,10 @@ function tall() {
     });
   });
   A.legend(Object.values(INK).map(([c, l]) => ({ c: `var(${c})`, l })));
-  A.read('One scale for all of them', 'Half Dome stands almost a mile above the Valley floor.');
-  A.note('Heights: National Park Service. The shapes are only drawings. The heights are to scale.');
+  A.read('One scale for all features', 'Half Dome rises nearly a mile above the Yosemite Valley floor.');
+  A.note('Heights: National Park Service. Silhouettes are stylized drawings; heights are drawn to scale.');
   A.table(
-    ['Name', 'Feet', 'More'],
+    ['Name', 'Feet', 'Notes'],
     TALL.map(t => t.slice(0, 3)),
   );
 }
@@ -549,10 +549,17 @@ export function year() {
         yf: v => v + '°',
         xt,
         xf,
-        yl: 'Average high and low, °F',
+        yl: 'Average high and low (°F)',
         m: { l: 40, r: 8, b: 26 },
       }),
-      w = frame(b, { x: [0, 12], y: [0, 8], xt, xf, yl: 'Rain and melted snow, inches', m: { l: 40, r: 8, b: 26 } }),
+      w = frame(b, {
+        x: [0, 12],
+        y: [0, 8],
+        xt,
+        xf,
+        yl: 'Precipitation, rain and melted snow (inches)',
+        m: { l: 40, r: 8, b: 26 },
+      }),
       cw = t.X(1) - t.X(0),
       bw = Math.min(26, cw * 0.36);
     S('line', { x1: t.m.l, x2: t.W - t.m.r, y1: t.Y(32), y2: t.Y(32), class: 'ref' }, t.g);
@@ -574,8 +581,8 @@ export function year() {
     S('text', { x: t.W - t.m.r, y: t.Y(32) - 5, 'text-anchor': 'end', style: rim }, t.s, 'freezing');
   });
   A.legend(P.map(p => ({ c: p.color, l: p.name })));
-  A.read('A normal year', 'Summer is almost dry. Winter brings nearly all of the rain and snow.');
-  A.note('Averages for 1991 to 2020, from the National Park Service.');
+  A.read('An average year', 'Summers are nearly dry; winter delivers almost all of the park’s rain and snow.');
+  A.note('Climate normals for 1991 to 2020, National Park Service.');
   A.table(
     ['Month', ...P.flatMap(p => [`${p.name.split(',')[0]}, high °F`, 'low °F', 'inches'])],
     MONTH.map((m, i) => [m, ...P.flatMap(p => [p.hi[i], p.lo[i], p.wet[i]])]),
@@ -611,24 +618,24 @@ function far() {
     ['Start: Yosemite Valley', 28.6, 50.6, 120, 'tag'],
     ...[...L].sort((a, b) => b[2] - a[2]).map(f => [`${f[0]}, ${time(f[2]).replace('minutes', 'min')}`, f[3], f[4]]),
   ]);
-  A.hover(p => p.far && [p.far[0], p.far[2] ? [time(p.far[2]), `${p.far[1]} miles from the Valley`] : 'The start']);
+  A.hover(p => p.far && [p.far[0], p.far[2] ? [time(p.far[2]), `${p.far[1]} miles from Yosemite Valley`] : 'Starting point']);
   A.click(q => {
     const n = L.map(f => [Math.hypot(f[3] - q.x, f[4] - q.z), f]).sort((a, b) => a[0] - b[0])[0][1];
-    A.read(`${n[0]}: ${time(n[2])}`, `${n[1]} miles from Yosemite Valley by car`);
+    A.read(`${n[0]}: ${time(n[2])}`, `${n[1]} miles by car from Yosemite Valley`);
   });
-  A.read('By car from Yosemite Valley', 'Click a place, or open the table for cities outside the park.');
+  A.read('Driving times from Yosemite Valley', 'Click a destination, or open the table for cities outside the park.');
   A.legend(
     [
       [20, '20 minutes or less'],
       [40, 'up to 40 minutes'],
-      [60, 'up to an hour'],
-      [75, 'an hour and a quarter'],
-      [105, 'an hour and a half or more'],
+      [60, 'up to 1 hour'],
+      [75, '1 hour 15 minutes'],
+      [105, '1 hour 30 minutes or more'],
     ].map(([m, l]) => ({ c: shade(m), l })),
   );
-  A.note('Times from the National Park Service, without traffic or snow. White lines are the main roads.');
+  A.note('Driving times from the National Park Service, assuming no traffic or snow. White lines show main park roads.');
   A.table(
-    ['From Yosemite Valley to', 'Miles', 'Time by car'],
+    ['From Yosemite Valley to', 'Miles', 'Driving time'],
     FAR.map(([n, mi, m]) => [n, mi, time(m)]),
   );
 }

@@ -21,7 +21,7 @@ const angle = (ax, ay, bx, by) =>
 const hour = v => {
   const h = Math.floor(v),
     m = Math.round((v - h) * 60);
-  return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'a.m.' : 'p.m.'}`;
+  return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}`;
 };
 // people in curved rows, as they gather around somebody who stands in front of the view
 const ROWS = { 8: [8], 16: [7, 9], 30: [8, 10, 12] },
@@ -78,38 +78,38 @@ export function stand() {
           behind
             ? `${behind === 1 ? 'One person sees' : behind + ' people see'} only your back.`
             : near <= 4
-              ? 'You are almost standing on somebody’s toes. Take a step back.'
+              ? 'You are standing too close to the group. Take a step back.'
               : aside
                 ? `${aside === 1 ? 'One person sees' : aside + ' people see'} you only from the side.`
-                : 'Everybody can see your face.',
+                : 'Everyone can see your face.',
         ],
         [
           far <= HEAR,
           far <= HEAR
-            ? 'Everybody can hear you.'
-            : `The last person is ${Math.round(far)} feet away and misses half of it. Come closer.`,
+            ? 'Everyone can hear you.'
+            : `The farthest person is ${Math.round(far)} feet away and misses much of what you say. Move closer.`,
         ],
         [
           off <= 50,
           off <= 28
-            ? `${VIEWS[view][0]} is right behind you.`
+            ? `${VIEWS[view][0]} is directly behind you.`
             : off <= 50
-              ? `They can see you and ${VIEWS[view][0]} together.`
+              ? `Visitors can see both you and ${VIEWS[view][0]}.`
               : off <= 105
-                ? `They have to turn their heads to see ${VIEWS[view][0]}.`
-                : `${VIEWS[view][0]} is behind them. They will turn around, and away from you.`,
+                ? `Visitors must turn their heads to see ${VIEWS[view][0]}.`
+                : `${VIEWS[view][0]} is behind them, so they will turn away from you.`,
         ],
         [
           blind <= group.length / 4,
           blind > group.length / 4
-            ? `The Sun is in their eyes: ${blind} of ${group.length} cannot look at you.`
+            ? `The Sun is in their eyes: ${blind} of ${group.length} visitors cannot look toward you.`
             : !up
-              ? 'The Sun is down.'
+              ? 'The Sun is below the horizon.'
               : !low
-                ? 'The Sun is high and blinds nobody.'
+                ? 'The Sun is high enough that it blinds no one.'
                 : mine
-                  ? 'The Sun is in your eyes and not in theirs. That is how it should be.'
-                  : 'The Sun is at the side or behind them.',
+                  ? 'The Sun is in your eyes instead of theirs, right where it belongs.'
+                  : 'The Sun is to the side or behind the group.',
         ],
       ],
     };
@@ -297,7 +297,7 @@ export function stand() {
     });
     const b = H('button', { type: 'button', class: 'btn' }, said, 'Show me a good place');
     b.addEventListener('click', best);
-    H('p', { class: 'dim' }, said, 'Drag yourself around the group, or use the arrow keys. Then change the hour.');
+    H('p', { class: 'dim' }, said, 'Drag yourself around the group, or use the arrow keys, then adjust the hour.');
     g && g.redraw();
   }
   function best() {
@@ -401,6 +401,6 @@ export function stand() {
     },
   );
   A.note(
-    `The Sun stands where it really is on the 15th of the month. The cliffs can hide it earlier. Our rules of thumb: people hear you up to ${HEAR} feet away, and nobody can look closer than ${GLARE} degrees to a low Sun.`,
+    `The Sun’s position is calculated for the 15th of the month, though valley cliffs can block it earlier. Rules of thumb used here: voices carry up to ${HEAR} feet, and visitors cannot look comfortably within ${GLARE} degrees of a low Sun.`,
   );
 }

@@ -24,7 +24,7 @@ const PHOTO = ['hist', 'pics', 'stereo', 'hero'],
     sides: (a, b) => ['two', '', `linear-gradient(90deg, ${a[1]} 49%, #213635 49% 51%, ${b[1]} 51%)`],
   };
 
-export function album(cards, { note = '', next = 'Next picture', start = 0 } = {}) {
+export function album(cards, { note = '', next = 'Next image', start = 0 } = {}) {
   let at = -1,
     turn = 0, // counts changes, so that a picture that loads too late is dropped
     shown = null, // a map, chart or drawing that is up now
@@ -38,7 +38,7 @@ export function album(cards, { note = '', next = 'Next picture', start = 0 } = {
   A.pane(host => {
     const v = H('div', { class: 'v al' }, host);
     area = H('div', { class: 'al-pic' }, v);
-    strip = H('div', { class: 'al-strip', role: 'group', 'aria-label': 'All pictures' }, v);
+    strip = H('div', { class: 'al-strip', role: 'group', 'aria-label': 'All images' }, v);
     words = H('div', { class: 't al-t' }, host);
     cards.forEach((c, i) => {
       const b = H('button', { type: 'button', 'aria-label': [c.when, c.t].filter(Boolean).join(': ') }, strip),
@@ -164,7 +164,7 @@ export function album(cards, { note = '', next = 'Next picture', start = 0 } = {
       });
     }
     if (close) {
-      const b = H('button', { type: 'button', class: 'btn' }, words, 'See the whole picture');
+      const b = H('button', { type: 'button', class: 'btn' }, words, 'View full image');
       b.addEventListener('click', () => look(null));
     }
     if (c.more) {

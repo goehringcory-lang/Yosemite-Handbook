@@ -3,7 +3,7 @@
 // in the same form as the files in ../facts.
 export const PLANTS = {
  "title": "Plants by type",
- "lede": "About 1,500 kinds of flowering plants grow here, with ferns, mosses, fungi and lichens besides. These are the ones to know, sorted by type. Trees have their own page. Leave rare plants where you find them.",
+ "lede": "About 1,500 flowering plant species grow in Yosemite alongside ferns, mosses, fungi, and lichens. Explore key species sorted by type; trees have their own page. Leave rare plants undisturbed where you find them.",
  "groups": [
   {
    "g": "Shrubs of the foothills and canyons",
@@ -12,14 +12,14 @@ export const PLANTS = {
      "n": "Chamise",
      "s": "Adenostoma fasciculatum",
      "t": "K",
-     "st": "Uncommon on the park list.",
+     "st": "Uncommon on the park species list.",
      "where": "Hot, dry foothill slopes.",
-     "why": "The classic chaparral shrub.",
-     "know": "Bunches of tiny needle-like leaves about a quarter inch long. Small white flowers in clusters. Reddish young stems, shreddy gray old bark.",
+     "why": "The signature shrub of California chaparral.",
+     "know": "Bundles of tiny needle-like leaves about a quarter inch long, clusters of small white flowers, reddish young stems, and shreddy gray mature bark.",
      "facts": [
       [
-       "Chamise leaves look like tiny needles.",
-       "They are about a quarter inch long, grow in bunches and stay all year.",
+       "Chamise leaves resemble tiny pine needles.",
+       "About a quarter inch long, they grow in tight bundles and stay green year-round.",
        "chamise"
       ]
      ]
@@ -30,22 +30,22 @@ export const PLANTS = {
      "t": "K",
      "st": "Uncommon.",
      "where": "Dry foothill slopes.",
-     "why": "A fire-following foothill shrub that deer browse all year.",
-     "know": "Stiff branches, small firm leaves in opposite pairs, early spring flowers (February to April).",
+     "why": "A fire-following foothill shrub that deer browse year-round.",
+     "know": "Stiff branches, small firm leaves in opposite pairs, and early spring flowers from February to April.",
      "facts": [
       [
-       "Buckbrush seed pods burst with a pop.",
-       "In spring the capsules split and can throw seeds about 35 feet.",
+       "Buckbrush seed pods burst open with an audible pop.",
+       "In spring, splitting capsules can fling seeds about 35 feet.",
        "feisceacun"
       ],
       [
-       "Fire kills buckbrush, and it comes back from seed.",
-       "Heat helps wake the seeds that were waiting in the soil.",
+       "Fire kills buckbrush, and new shrubs regenerate from seed.",
+       "Heat breaks the dormancy of seeds waiting in the soil.",
        "feisceacun"
       ],
       [
-       "Bacteria in buckbrush roots add nitrogen to the soil.",
-       "One estimate is about 54 pounds per acre each year.",
+       "Bacteria in buckbrush roots enrich soil with nitrogen.",
+       "One estimate places the contribution at about 54 pounds per acre each year.",
        "feisceacun"
       ]
      ]
@@ -54,34 +54,34 @@ export const PLANTS = {
      "n": "Whiteleaf and Mariposa manzanita",
      "s": "Arctostaphylos viscida",
      "t": "KHV",
-     "st": "Mariposa manzanita (ssp. mariposa) Common; whiteleaf (ssp. viscida) Uncommon.",
+     "st": "Mariposa manzanita (ssp. mariposa) is common; whiteleaf manzanita (ssp. viscida) is uncommon.",
      "where": "Dry foothill and lower forest slopes.",
-     "why": "A sign of dry foothill country, a bear food and a Native food.",
-     "know": "Smooth dark red-brown bark, pale silvery leaves, small bell flowers. 3 to 13 feet tall.",
+     "why": "A defining shrub of dry foothill country, an important bear food, and a traditional Native American food.",
+     "know": "Smooth dark red-brown bark, pale silvery leaves, and small bell-shaped flowers; grows 3 to 13 feet tall.",
      "facts": [
       [
-       "Fire often kills whiteleaf manzanita, and a new crop starts from seed.",
-       "Its hard seeds wait in the soil, and fire breaks their rest.",
+       "Fire often kills whiteleaf manzanita, prompting a new crop to sprout from seed.",
+       "Its hard-coated seeds wait in the soil until fire breaks their dormancy.",
        "manzwhite"
       ],
       [
-       "Manzanita leaves can turn edge-on to the sun.",
-       "On hot days this keeps them cooler and saves water.",
+       "Manzanita leaves can angle edge-on toward the sun.",
+       "Turning edgewise keeps leaves cooler and conserves water on hot days.",
        "manzwhite"
       ],
       [
        "Manzanita means “little apple” in Spanish.",
-       "The name is for the berries that ripen in late summer.",
+       "The name refers to the small apple-shaped berries that ripen in late summer.",
        "littleapple"
       ],
       [
-       "Yosemite’s black bears eat many manzanita berries.",
-       "A study published in 1983 found manzanita and acorns led their late summer and fall diet.",
+       "Yosemite’s black bears feed heavily on manzanita berries.",
+       "A study published in 1983 found manzanita berries and acorns dominated their late-summer and fall diet.",
        "graber83"
       ],
       [
-       "Native people made a cider from dried manzanita berries.",
-       "They also sucked the leaves to ease thirst and burned the hard wood to heat cooking stones.",
+       "Native American peoples made a refreshing cider from dried manzanita berries.",
+       "People also chewed the leaves to ease thirst and burned the dense wood to heat cooking stones.",
        "plantuse"
       ]
      ]
@@ -91,18 +91,18 @@ export const PLANTS = {
      "s": "Cercis occidentalis",
      "t": "HV",
      "st": "Common.",
-     "where": "Below about 5,000 feet, for example along Highway 140 up to and past Arch Rock.",
-     "why": "The first big color of spring in the canyon, and a basket plant.",
-     "know": "Pink-purple pea flowers before heart-shaped leaves. Dark red pods.",
+     "where": "Below about 5,000 feet, including along Highway 140 up to and past Arch Rock.",
+     "why": "Brings the first burst of spring color to the lower canyon and provides prized basketry shoots.",
+     "know": "Pink-purple pea-like flowers emerging before heart-shaped leaves, followed by dark red pods.",
      "facts": [
       [
-       "Redbud flowers come out before the leaves.",
-       "The pink-purple flowers are shaped like pea flowers. Heart-shaped leaves follow.",
+       "Western redbud blooms before its leaves emerge.",
+       "Clusters of pink-purple, pea-shaped flowers open first, followed by rounded heart-shaped leaves.",
        "redbudblog"
       ],
       [
-       "Last year’s dark red seed pods often still hang on redbud branches.",
-       "The pods look like pea pods.",
+       "Dark red seed pods from the previous year often hang on western redbud branches.",
+       "The flat pods resemble pea pods.",
        "redbudblog"
       ]
      ]
@@ -111,29 +111,29 @@ export const PLANTS = {
      "n": "Poison oak",
      "s": "Toxicodendron diversilobum",
      "t": "V",
-     "st": "Uncommon on the park list, and common up to 5,000 feet in the Sierra parks to the south.",
-     "where": "Foothills and canyons, for example along El Portal Road.",
-     "why": "The plant visitors most need to know.",
-     "know": "Leaflets usually in threes with rounded lobes; shiny new leaves; red or yellow in fall; whitish berries; bare in winter.",
+     "st": "Uncommon on the park species list, though common up to 5,000 feet in the Sierra Nevada parks to the south.",
+     "where": "Foothills and lower canyons, including along El Portal Road.",
+     "why": "The single plant Yosemite visitors most need to recognize.",
+     "know": "Leaflets usually in threes with rounded lobes, glossy new growth, red or yellow fall foliage, whitish berries, and bare stems in winter.",
      "facts": [
       [
-       "Poison oak can give you a rash even in winter.",
-       "Its oil is there all year, even on bare stems.",
+       "Poison oak can cause a skin rash even in winter.",
+       "Its irritating oil remains active year-round, including on bare winter stems.",
        "npspoison"
       ],
       [
        "Never burn poison oak.",
-       "Breathing its smoke can cause a severe reaction.",
+       "Inhaling its smoke can trigger a severe reaction.",
        "npspoison"
       ],
       [
-       "Poison oak leaves usually come in threes, but not always.",
-       "Some stems have five, seven or nine leaflets.",
+       "Poison oak leaflets usually grow in threes, though not always.",
+       "Some stems carry five, seven, or nine leaflets.",
        "npspoison"
       ],
       [
-       "Poison oak can be a shrub or a vine.",
-       "Shade favors the vine. Full sun favors thick bushes.",
+       "Poison oak grows as either a shrub or a climbing vine.",
+       "Shady spots favor climbing vines, while full sun produces dense bushes.",
        "npspoison"
       ]
      ]
@@ -143,13 +143,13 @@ export const PLANTS = {
      "s": "Philadelphus lewisii",
      "t": "H",
      "st": "Uncommon.",
-     "where": "A 1958 book lists it among foothill plants.",
-     "why": "Its shoots made prized arrows.",
-     "know": "A fragrant shrub 4 to 11 feet tall.",
+     "where": "A 1958 park reference lists it among foothill plants.",
+     "why": "Its straight shoots made prized arrow shafts.",
+     "know": "Fragrant flowering shrub growing 4 to 11 feet tall.",
      "facts": [
       [
-       "Mock orange shoots made prized arrows.",
-       "Arrow makers used second-year shoots.",
+       "Mock orange shoots made prized arrow shafts.",
+       "Arrow makers selected straight second-year shoots.",
        "plantuse wfsfoot"
       ]
      ]
@@ -159,18 +159,18 @@ export const PLANTS = {
      "s": "Calycanthus occidentalis",
      "t": "H",
      "st": "Uncommon.",
-     "where": "Moist, shady streambanks and canyons, below about 5,000 feet.",
-     "why": "An unusual flower and another arrow plant.",
-     "know": "Fragrant wine-red flowers in May and June, scented leaves.",
+     "where": "Moist, shady streambanks and canyons below about 5,000 feet.",
+     "why": "Bears unusual wine-red flowers and supplied lightweight arrow shafts.",
+     "know": "Fragrant wine-red flowers in May and June, paired with aromatic leaves.",
      "facts": [
       [
-       "Western spicebush has wine-red flowers with a strong scent.",
-       "It blooms in May and June in moist, shady places. Its leaves are fragrant too.",
+       "Western spicebush bears wine-red flowers with a strong fragrance.",
+       "It blooms in May and June in moist, shady spots, and its leaves are scented too.",
        "arbspice calspice"
       ],
       [
-       "Spicebush shoots made light arrow shafts.",
-       "They were softer than mock orange.",
+       "Western spicebush shoots made lightweight arrow shafts.",
+       "Its wood was softer than mock orange.",
        "plantuse"
       ]
      ]
@@ -179,11 +179,11 @@ export const PLANTS = {
      "n": "Sourberry",
      "s": "Rhus",
      "t": "H",
-     "why": "Tribal members gather it for weaving today.",
+     "why": "Tribal members continue to gather its shoots for basket weaving today.",
      "facts": [
       [
-       "Sourberry sticks are gathered for weaving.",
-       "The park’s plant gathering page shows a Southern Sierra Miwuk Nation grandmother and granddaughter doing it.",
+       "Tribal basket weavers gather sourberry sticks for weaving.",
+       "Yosemite’s traditional plant gathering page highlights a Southern Sierra Miwuk Nation grandmother and granddaughter harvesting sourberry together.",
        "gathering"
       ]
      ]
@@ -197,19 +197,19 @@ export const PLANTS = {
      "n": "Willows",
      "s": "Salix",
      "t": "KH",
-     "st": "Arctic, Eastwood’s, Jepson’s, Orestera and tea-leaved willows are Common; several are Uncommon; a few are Rare.",
-     "where": "From foothill rivers to tiny mats near the summits.",
-     "why": "They hold stream banks, shelter wildlife and have long been used for baskets.",
-     "know": "Simple leaves, one after another on the stem. Male and female catkins on separate plants.",
+     "st": "Arctic, Eastwood’s, Jepson’s, Orestera, and tea-leaved willows are common; several species are uncommon, and a few are rare.",
+     "where": "From foothill rivers up to low mats near alpine summits.",
+     "why": "Stabilize streambanks, shelter wildlife, and provide enduring basketry material.",
+     "know": "Simple leaves arranged alternately along the stem, with male and female catkins on separate plants.",
      "facts": [
       [
-       "Some Yosemite willows are only 4 to 6 inches tall.",
-       "The alpine willow grows on moist slopes near tree line.",
+       "Some Yosemite willows stand only 4 to 6 inches tall.",
+       "Alpine willows hug moist slopes near tree line.",
        "broadleaf"
       ],
       [
-       "Willow twigs were widely used for baskets.",
-       "Brockman’s 1947 park tree book records it.",
+       "Willow twigs were widely used in basketry.",
+       "C. Frank Brockman’s 1947 park tree book documents this use.",
        "broadleaf"
       ]
      ]
@@ -219,28 +219,28 @@ export const PLANTS = {
      "s": "Chamaebatia foliolosa",
      "t": "KV",
      "st": "Common.",
-     "where": "Open pine forest, about 2,000 to 7,000 feet.",
-     "why": "It carpets the ground under ponderosa pine and carries fire.",
-     "know": "Low (half a foot to 2 feet), sticky fern-like leaves, strong smell.",
+     "where": "Open pine forest from about 2,000 to 7,000 feet.",
+     "why": "Carpets the forest floor under ponderosa pines and carries low-intensity surface fire.",
+     "know": "Low shrub (half a foot to 2 feet tall) with sticky, fern-like leaves and a pungent resinous scent.",
      "facts": [
       [
-       "Mountain misery smells strong all growing season.",
-       "Its sticky, fern-like leaves give off the odor, and most animals leave it alone.",
+       "Mountain misery gives off a strong scent throughout the growing season.",
+       "Its sticky, fern-like leaves release the odor, which deters most grazing animals.",
        "feischafol"
       ],
       [
-       "Mountain misery sprouts back from its roots after a fire.",
-       "Its resinous leaves burn easily and help carry the fire.",
+       "Mountain misery resprouts quickly from its roots after fire.",
+       "Its resinous foliage ignites easily and helps carry surface fires.",
        "feischafol"
       ],
       [
-       "Black-tailed deer eat mountain misery, mostly in winter.",
-       "Deer eat more of it than other animals do.",
+       "Black-tailed deer browse mountain misery, mostly in winter.",
+       "Deer eat more of it than other wildlife species do.",
        "feischafol"
       ],
       [
-       "Mountain misery is also called kit-kee-dizze.",
-       "The Forest Service lists that among its names.",
+       "Mountain misery is also known as kit-kee-dizze.",
+       "The US Forest Service lists it among the shrub’s common names.",
        "feischafol"
       ]
      ]
@@ -250,13 +250,13 @@ export const PLANTS = {
      "s": "Ceanothus integerrimus",
      "t": "K",
      "st": "Common.",
-     "where": "Lower and middle forests.",
-     "why": "A main deer food and a fire follower.",
-     "know": "A loose, spreading shrub 3 to 18 feet tall with clusters of white, lilac or pink flowers. Sheds most leaves in a dry summer.",
+     "where": "Lower and middle montane forests.",
+     "why": "A primary forage shrub for deer and an energetic fire follower.",
+     "know": "Loose, spreading shrub 3 to 18 feet tall with clusters of white, lilac, or pink flowers; sheds most leaves during dry summers.",
      "facts": [
       [
-       "Deer brush can drop most of its leaves in summer.",
-       "Losing leaves saves water in the dry season.",
+       "Deer brush can drop most of its leaves during summer.",
+       "Shedding foliage helps the shrub conserve water through the dry season.",
        "deerbrush"
       ]
      ]
@@ -266,23 +266,23 @@ export const PLANTS = {
      "s": "Rhododendron occidentale",
      "t": "V",
      "st": "Common.",
-     "where": "Stream banks and wet places.",
-     "why": "Fragrant, showy and poisonous.",
-     "know": "Clusters of 5 to 20 white to pink flowers with a yellow stripe or blotch.",
+     "where": "Streambanks and damp ground.",
+     "why": "Fragrant, showy, and toxic in every part.",
+     "know": "Clusters of 5 to 20 white to pink flowers marked with a yellow stripe or blotch.",
      "facts": [
       [
-       "You can smell western azalea from far off.",
-       "Its scent can carry more than 100 meters, over 300 feet.",
+       "Western azalea’s fragrance carries far across meadows and canyons.",
+       "Its scent can travel more than 100 meters, over 300 feet.",
        "fsazalea"
       ],
       [
-       "Every part of western azalea is poisonous, even the nectar.",
-       "Smell it, but do not taste it.",
+       "Every part of western azalea is poisonous, including its nectar.",
+       "Enjoy its scent, but never taste any part of the plant.",
        "ucazalea"
       ],
       [
-       "Western azalea has bloomed under the oaks at the west end of El Capitan Meadow.",
-       "A park blog reported its white, yellow-splashed flowers there in June 2013.",
+       "Western azalea has bloomed beneath oaks at the west end of El Capitan Meadow.",
+       "A park blog featured its white, yellow-splashed blossoms there in June 2013.",
        "azaleablog"
       ]
      ]
@@ -291,19 +291,19 @@ export const PLANTS = {
      "n": "Creek dogwood",
      "s": "Cornus sericea",
      "t": "HV",
-     "st": "Listed both Common and Uncommon.",
-     "where": "Stream banks and moist ground.",
-     "why": "Bright stems in winter; a basket plant.",
-     "know": "Smooth-edged leaves in opposite pairs, white to bluish berries, bright red bark in winter.",
+     "st": "Listed as both common and uncommon.",
+     "where": "Streambanks and moist soils.",
+     "why": "Adds vivid red stems to winter landscapes and supplies basketry shoots.",
+     "know": "Smooth-edged leaves in opposite pairs, white to bluish berries, and bright red winter bark.",
      "facts": [
       [
-       "Creek dogwood bark turns bright red in winter.",
-       "Miwok weavers used young red shoots gathered in winter in some of their baskets.",
+       "Creek dogwood stems turn bright red in winter.",
+       "Miwok weavers gathered young red shoots in winter for select baskets.",
        "plantuse"
       ],
       [
-       "Bears, birds and small mammals eat creek dogwood fruit.",
-       "Deer browse the stems.",
+       "Bears, birds, and small mammals eat creek dogwood berries.",
+       "Deer also browse the stems.",
        "feiscorser"
       ]
      ]
@@ -314,22 +314,22 @@ export const PLANTS = {
      "t": "KH",
      "st": "Uncommon.",
      "where": "Lower canyons and open moist ground.",
-     "why": "Food for many birds; a Native flute wood; host of a threatened beetle.",
-     "know": "Flat-topped clusters of cream flowers, then small berries. Usually 6.5 to 13 feet tall.",
+     "why": "Feeds many birds, provides hollow wood for traditional flutes, and hosts a federally threatened beetle.",
+     "know": "Flat-topped clusters of cream-colored flowers followed by small berries; usually 6.5 to 13 feet tall.",
      "facts": [
       [
-       "People have made flutes from elderberry stems.",
-       "The stems are hollow.",
+       "People have crafted traditional flutes from elderberry stems.",
+       "Removing the soft core leaves a naturally hollow tube.",
        "feissamnigc"
       ],
       [
        "Raw elderberry roots and stems are poisonous.",
-       "Do not chew on them.",
+       "Never chew on raw stems or roots.",
        "feissamnigc"
       ],
       [
-       "Many birds eat elderberries and spread the seeds.",
-       "Bluebirds, house finches and woodpeckers are among them.",
+       "Many birds eat blue elderberries and disperse their seeds.",
+       "Bluebirds, house finches, and woodpeckers all feed on the fruit.",
        "feissamnigc"
       ]
      ]
@@ -340,22 +340,22 @@ export const PLANTS = {
      "t": "H",
      "st": "Common.",
      "where": "Moist forest understory.",
-     "why": "Nuts for wildlife and people; straight shoots for baskets.",
-     "know": "Toothed, hairy leaves; nuts in a stiff husk with a long beak.",
+     "why": "Produces nutritious nuts for wildlife and people, plus straight shoots prized for basketry.",
+     "know": "Toothed, hairy leaves and nuts enclosed in stiff, long-beaked husks.",
      "facts": [
       [
-       "Hazel nuts hide in a husk with a long beak.",
-       "The nuts grow in clusters of two to six.",
+       "California hazelnuts grow inside stiff husks tipped with a long beak.",
+       "The nuts develop in clusters of two to six.",
        "feiscorcor"
       ],
       [
-       "Native people burned hazel patches to get nuts and straight shoots.",
-       "Light fires roasted fallen nuts, and the next year’s shoots went into baskets. This is from hazel country in general, not only Yosemite.",
+       "Native American peoples burned hazel patches to foster nuts and straight basketry shoots.",
+       "Light fires roasted fallen nuts and stimulated straight shoots the following year. This account comes from hazel country generally, not solely Yosemite.",
        "feiscorcor"
       ],
       [
-       "Jays help plant hazels.",
-       "Steller’s Jays and scrub-jays hide the nuts, which spreads the shrub.",
+       "Jays help plant California hazel across the forest.",
+       "Steller’s jays and scrub-jays cache the nuts underground, spreading the shrub.",
        "feiscorcor"
       ]
      ]
@@ -364,24 +364,24 @@ export const PLANTS = {
      "n": "Sierra gooseberry and currants",
      "s": "Ribes roezlii",
      "t": "K",
-     "st": "Wax currant is common. Sierra gooseberry grows in the Crane Flat forest plot.",
+     "st": "Wax currant is common; Sierra gooseberry grows in the Crane Flat forest study plot.",
      "where": "Forests from about 3,500 to 8,500 feet.",
-     "why": "Food for wildlife, and a host of the rust that kills white pines.",
+     "why": "Feeds wildlife and serves as an alternate host for the rust fungus killing white pines.",
      "know": "Prickly stems and spine-covered fruit.",
      "facts": [
       [
-       "Sierra gooseberry fruit is covered in spines.",
-       "The stems are prickly too.",
+       "Sierra gooseberry fruit bristles with sharp spines.",
+       "Its stems are prickly as well.",
        "feisribroe"
       ],
       [
-       "Gooseberry seeds can wait in the soil for decades.",
-       "Some seeds buried for 40 years still sprouted.",
+       "Gooseberry seeds can lie dormant in forest soil for decades.",
+       "Seeds buried for 40 years have still germinated.",
        "feisribroe"
       ],
       [
-       "Gooseberries and currants carry the rust that kills white pines.",
-       "Pulling up these shrubs has not stopped the disease.",
+       "Gooseberries and currants host the fungal rust that kills white pines.",
+       "Large-scale eradication of these shrubs failed to halt the disease.",
        "feisribroe"
       ]
      ]
@@ -396,18 +396,18 @@ export const PLANTS = {
      "s": "Arctostaphylos patula",
      "t": "K",
      "st": "Common.",
-     "where": "Montane chaparral and open forest, about 5,000 to 7,000 feet, higher with Jeffrey pine.",
-     "why": "The main manzanita of the middle and upper forest.",
-     "know": "3 to 7 feet tall, smooth red bark, evergreen leaves.",
+     "where": "Montane chaparral and open forest from about 5,000 to 7,000 feet, ranging higher with Jeffrey pine.",
+     "why": "The dominant manzanita of Yosemite’s middle and upper forests.",
+     "know": "3 to 7 feet tall, with smooth reddish bark and bright evergreen leaves.",
      "facts": [
       [
-       "Greenleaf manzanita can sprout again 10 days to 3 weeks after a fire.",
-       "Buds in a woody burl at its base survive the heat.",
+       "Greenleaf manzanita can resprout within 10 days to 3 weeks after a fire.",
+       "Dormant buds inside a woody burl at its base survive the heat.",
        "feisarcpat"
       ],
       [
-       "Greenleaf manzanita seeds can wait in the soil for hundreds of years.",
-       "Fire or other disturbance wakes them.",
+       "Greenleaf manzanita seeds can remain dormant in soil for centuries.",
+       "Fire or other soil disturbance triggers them to germinate.",
        "feisarcpat"
       ]
      ]
@@ -417,18 +417,18 @@ export const PLANTS = {
      "s": "Arctostaphylos nevadensis",
      "t": "K",
      "st": "Common.",
-     "where": "Forest and rocky ground, 2,000 to 10,000 feet across its range.",
-     "why": "The low mat under high-elevation forest.",
-     "know": "A spreading or flat mat 1 to 2 feet high.",
+     "where": "Forests and rocky slopes from 2,000 to 10,000 feet across its range.",
+     "why": "Forms the low evergreen carpet beneath high-elevation conifers.",
+     "know": "Low, spreading mat 1 to 2 feet high.",
      "facts": [
       [
-       "Fire kills pinemat manzanita, and it starts over from seed.",
-       "New plants come up in the first growing season after a fire.",
+       "Fire kills pinemat manzanita, which regenerates exclusively from seed.",
+       "Seedlings emerge during the first growing season following fire.",
        "feisarcnev"
       ],
       [
-       "Bears, deer, coyotes and birds eat pinemat manzanita berries.",
-       "Rodents eat them too.",
+       "Bears, deer, coyotes, and birds eat pinemat manzanita berries.",
+       "Forest rodents feed on them too.",
        "feisarcnev"
       ]
      ]
@@ -438,18 +438,18 @@ export const PLANTS = {
      "s": "Chrysolepis sempervirens",
      "t": "K",
      "st": "Common.",
-     "where": "Dry slopes, most common 1,500 to 6,000 feet and reaching much higher.",
-     "why": "A main shrub of mountain chaparral.",
-     "know": "Leaves golden underneath; nuts in spiny burs.",
+     "where": "Dry slopes, most common from 1,500 to 6,000 feet and reaching much higher.",
+     "why": "A foundational shrub of mountain chaparral.",
+     "know": "Evergreen leaves with golden undersides and nuts tucked inside spiny burs.",
      "facts": [
       [
-       "Bush chinquapin leaves shine gold underneath.",
-       "Turn one over to see it. The nuts grow inside spiny burs.",
+       "Bush chinquapin leaves shimmer gold underneath.",
+       "Turn a leaf over to see the golden sheen; its nuts ripen inside spiny burs.",
        "feischrsem"
       ],
       [
-       "Bush chinquapin sprouts back after fire.",
-       "New growth comes from its roots, root crown and stump.",
+       "Bush chinquapin sprouts vigorously after fire.",
+       "New stems shoot up from its roots, root crown, and stump.",
        "feischrsem"
       ]
      ]
@@ -459,18 +459,18 @@ export const PLANTS = {
      "s": "Quercus vacciniifolia",
      "t": "K",
      "st": "Common.",
-     "where": "Dry, windy ridges and rocky slopes, up to about 10,000 feet.",
-     "why": "A tiny oak that covers high dry ridges.",
-     "know": "A spreading evergreen 2 to 4 feet tall with acorns.",
+     "where": "Dry, windswept ridges and rocky slopes up to about 10,000 feet.",
+     "why": "A dwarf evergreen oak blanketing exposed high-elevation ridges.",
+     "know": "Spreading evergreen shrub 2 to 4 feet tall that bears tiny acorns.",
      "facts": [
       [
-       "Huckleberry oak is an oak only 2 to 4 feet tall.",
-       "It covers dry, windy ridges as high as about 10,000 feet.",
+       "Huckleberry oak is a true oak standing only 2 to 4 feet tall.",
+       "It blankets dry, windswept ridges as high as about 10,000 feet.",
        "feisquevac"
       ],
       [
-       "Bears, deer, grouse and quail eat huckleberry oak acorns.",
-       "Rodents and small birds eat them too.",
+       "Bears, deer, grouse, and quail eat huckleberry oak acorns.",
+       "Rodents and songbirds feed on them as well.",
        "feisquevac"
       ]
      ]
@@ -480,23 +480,23 @@ export const PLANTS = {
      "s": "Ceanothus cordulatus",
      "t": "K",
      "st": "Common.",
-     "where": "About 2,100 to 11,000 feet, on open slopes.",
-     "why": "An important summer food for mule deer, and a fire follower.",
-     "know": "Flat-topped, 2 to 5 feet, spiny branch ends, leaves with three main veins.",
+     "where": "Open slopes from about 2,100 to 11,000 feet.",
+     "why": "Provides essential summer forage for mule deer and thrives after fire.",
+     "know": "Flat-topped shrub 2 to 5 feet tall with spiny twig tips and leaves showing three main veins.",
      "facts": [
       [
-       "Mountain whitethorn ends its branches in sharp spines.",
-       "Each leaf has three main veins from the base.",
+       "Mountain whitethorn tips its branches with sharp spines.",
+       "Each small leaf displays three main veins radiating from the base.",
        "feisceacor"
       ],
       [
-       "Whitethorn is a big part of what Sierra mule deer eat in summer.",
-       "It is not enough alone. Deer do better eating it with other plants.",
+       "Mountain whitethorn forms a major share of Sierra Nevada mule deer summer diets.",
+       "Deer cannot thrive on whitethorn alone and do best when combining it with other forage.",
        "feisceacor"
       ],
       [
-       "Fire helps mountain whitethorn.",
-       "It can sprout from its stump, and heat wakes its seeds.",
+       "Fire rejuvenates mountain whitethorn.",
+       "It can resprout from its stump while heat stimulates buried seeds to germinate.",
        "feisceacor"
       ]
      ]
@@ -512,12 +512,12 @@ export const PLANTS = {
      "t": "V",
      "st": "Common.",
      "where": "Moist, rocky subalpine slopes and meadows.",
-     "why": "One of the showy low shrubs of the high country.",
+     "why": "One of the showiest low shrubs in Yosemite’s high country.",
      "know": "Needle-like leaves and clusters of broad bell-shaped flowers on short upright stems.",
      "facts": [
       [
-       "Red mountain heather looks as if it has pine needles.",
-       "Each “needle” is a leaf with its edges rolled under.",
+       "Red mountain heather looks as if it carries pine needles.",
+       "Each “needle” is actually a narrow leaf with tightly rolled margins.",
        "calheather"
       ]
      ]
@@ -527,13 +527,13 @@ export const PLANTS = {
      "s": "Cassiope mertensiana",
      "t": "V",
      "st": "Common.",
-     "where": "Rocky ridges and under ledges near tree line.",
-     "why": "A classic plant of high rocky ledges.",
-     "know": "Small white hanging bells, stems up to 12 inches.",
+     "where": "Rocky ridges and beneath granite ledges near tree line.",
+     "why": "A signature shrub of high rocky ledges.",
+     "know": "Dainty white hanging bell flowers on stems up to 12 inches tall.",
      "facts": [
       [
-       "White heather hangs small white bells from rocky ledges near tree line.",
-       "Its stems are no more than about 12 inches high.",
+       "White heather hangs tiny white bells along rocky ledges near tree line.",
+       "Its woody stems rarely exceed about 12 inches high.",
        "wfshigh"
       ]
      ]
@@ -543,18 +543,18 @@ export const PLANTS = {
      "s": "Kalmia polifolia",
      "t": "V",
      "st": "Common.",
-     "where": "Wet meadows, lake shores, streams and boggy ground.",
-     "why": "A flower with a trigger.",
-     "know": "Mostly under 8 inches, deep pink bowl-shaped flowers.",
+     "where": "Wet meadows, lake shores, streams, and boggy ground.",
+     "why": "Uses a spring-loaded pollination trigger.",
+     "know": "Usually under 8 inches tall, with deep pink bowl-shaped flowers.",
      "facts": [
       [
-       "Alpine laurel flings pollen onto bees.",
-       "Its stamens are held like springs in little pockets. A bumblebee that lands sets them off.",
+       "Alpine laurel catapults pollen onto visiting bees.",
+       "Its stamens stay cocked like springs in tiny petal pockets until a landing bumble bee trips them.",
        "fskalmia"
       ],
       [
-       "Alpine laurel may be poisonous.",
-       "All the laurels in its group are suspected of poisoning people and livestock, though it is rarely eaten.",
+       "Alpine laurel is suspected of being poisonous.",
+       "All laurels in its group are suspected of poisoning people and livestock, though it is rarely eaten.",
        "fskalmia"
       ]
      ]
@@ -563,14 +563,14 @@ export const PLANTS = {
      "n": "Dwarf bilberry and western blueberry",
      "s": "Vaccinium caespitosum, Vaccinium uliginosum",
      "t": "V",
-     "st": "Both Common.",
-     "where": "Meadow edges and damp forest.",
-     "why": "The small blueberry relatives of high meadows.",
-     "know": "Very low shrubs with blueberry-like fruit.",
+     "st": "Both are common.",
+     "where": "Meadow margins and damp subalpine forest.",
+     "why": "Miniature blueberry relatives carpeting high meadows.",
+     "know": "Very low shrubs bearing small blueberry-like fruit.",
      "facts": [
       [
-       "Dwarf bilberry, a low cousin of the blueberry, grows around Tuolumne Meadows.",
-       "A park survey found it common on the dry edges of the meadows, especially along the tree line.",
+       "Dwarf bilberry, a low relative of the blueberry, grows around Tuolumne Meadows.",
+       "A park survey found it common on dry meadow margins, especially along tree line.",
        "tuolveg"
       ]
      ]
@@ -579,19 +579,19 @@ export const PLANTS = {
      "n": "Mountain sagebrush",
      "s": "Artemisia tridentata",
      "t": "V",
-     "st": "Uncommon. Rothrock’s sagebrush (A. rothrockii) is Common.",
-     "where": "Dry high meadow edges and slopes.",
-     "why": "The gray, scented shrub of dry high ground.",
-     "know": "Gray evergreen leaves with a strong scent; the tips often have three teeth (that is what tridentata means).",
+     "st": "Uncommon; Rothrock’s sagebrush (A. rothrockii) is common.",
+     "where": "Dry high-meadow edges and slopes.",
+     "why": "The aromatic silver-gray shrub of dry high country.",
+     "know": "Aromatic gray evergreen leaves often ending in three teeth, giving rise to the species name tridentata.",
      "facts": [
       [
-       "Fire kills mountain sagebrush, and it does not sprout back.",
-       "New plants have to start from seed.",
+       "Fire kills mountain sagebrush, which cannot resprout.",
+       "Populations must recover entirely from seed.",
        "feisarttriv"
       ],
       [
-       "Tuolumne was the only meadow in one park survey with patches of sagebrush.",
-       "The authors suggest that past grazing may be the reason.",
+       "Tuolumne Meadows was the only meadow in one park survey with patches of sagebrush.",
+       "Researchers suggested that historic livestock grazing may explain its presence there.",
        "tuolveg"
       ]
      ]
@@ -599,26 +599,26 @@ export const PLANTS = {
    ]
   },
   {
-   "g": "Wildflowers of the low slopes and the Valley",
+   "g": "Wildflowers of the low slopes and Yosemite Valley",
    "cards": [
     {
      "n": "Poppies",
      "s": "Eschscholzia caespitosa, Eschscholzia californica",
      "t": "HV",
-     "st": "Native; both are on the park’s species list as uncommon.",
-     "where": "Dry grassy and rocky slopes, low elevation.",
-     "why": "The California poppy is the state flower.",
-     "know": "Four orange petals and finely cut blue-green leaves. The California poppy has a flat pink rim under the flower that the tufted poppy lacks.",
+     "st": "Native; both appear on the park species list as uncommon.",
+     "where": "Dry grassy and rocky slopes at low elevation.",
+     "why": "Includes the California poppy, California’s official state flower.",
+     "know": "Four bright orange petals above finely divided blue-green leaves; California poppy has a flat pink rim beneath the flower that tufted poppy lacks.",
      "general": true,
      "facts": [
       [
-       "Tufted poppies are among the first flowers on Yosemite’s low slopes.",
-       "The park’s flower guide lists them from March to May.",
+       "Tufted poppies are among the earliest wildflowers to open on Yosemite’s lower slopes.",
+       "Yosemite’s wildflower guide lists them blooming from March to May.",
        "bloom"
       ],
       [
-       "The California poppy, the state flower, closes every night.",
-       "It stays shut on cloudy days too.",
+       "The California poppy, California’s state flower, closes its petals every night.",
+       "It remains closed on cloudy days as well.",
        "fspoppy"
       ]
      ]
@@ -627,23 +627,23 @@ export const PLANTS = {
      "n": "Lupines",
      "s": "Lupinus stiversii",
      "t": "HV",
-     "st": "Native. The rare slender lupine is under rare plants.",
-     "where": "Spider and harlequin lupines on low slopes. Other lupines climb high into the mountains.",
-     "know": "Leaflets spread like fingers from one point; pea-like flowers in spikes.",
+     "st": "Native. The rare slender lupine appears under rare plants.",
+     "where": "Spider and harlequin lupines grow on low slopes, while other lupine species climb high into the mountains.",
+     "know": "Leaflets radiating like fingers from a central point and tall spikes of pea-like flowers.",
      "general": true,
      "facts": [
       [
-       "Harlequin lupine is the only lupine in Yosemite with both yellow and pink petals.",
-       "It grows at the lower elevations.",
+       "Harlequin lupine is Yosemite’s only lupine with both yellow and pink petals.",
+       "It grows at lower elevations.",
        "commonfl"
       ],
       [
-       "Gray’s lupine was first described from plants collected at Wawona.",
-       "Botanists call such a place the type locality of a species.",
+       "Gray’s lupine was first described from specimens collected at Wawona.",
+       "Botanists call the site where a species was first collected its type locality.",
        "commonfl"
       ],
       [
-       "A lupine that William Brewer collected near Yosemite Valley in June 1863 now carries his name.",
+       "A lupine that William Brewer collected near Yosemite Valley in June 1863 bears his name.",
        "Its scientific name is Lupinus breweri.",
        "botany78"
       ]
@@ -655,12 +655,12 @@ export const PLANTS = {
      "t": "V",
      "st": "Native.",
      "where": "Low grassy slopes.",
-     "know": "Fiddlenecks carry orange-yellow flowers on a coiled tip; popcorn flowers are tiny and white; owl’s clover makes purple-pink brushes; baby blue eyes are sky-blue cups.",
+     "know": "Fiddlenecks hold orange-yellow flowers along a coiled tip, popcorn flowers are tiny and white, owl’s clover forms purple-pink brushes, and baby blue eyes open sky-blue cups.",
      "general": true,
      "facts": [
       [
-       "Fiddlenecks, popcorn flowers and owl’s clover open on Yosemite’s low slopes from March to May.",
-       "Baby blue eyes are out by mid-May.",
+       "Fiddlenecks, popcorn flowers, and owl’s clover bloom on Yosemite’s lower slopes from March to May.",
+       "Baby blue eyes join them by mid-May.",
        "bloom"
       ]
      ]
@@ -670,22 +670,22 @@ export const PLANTS = {
      "s": "Chlorogalum pomeridianum",
      "t": "HV",
      "st": "Native.",
-     "where": "Dry foothill slopes and open woods.",
-     "know": "A clump of long wavy leaves, then a tall branched stalk of small white flowers that open late in the day.",
+     "where": "Dry foothill slopes and open woodlands.",
+     "know": "Basal clump of long wavy leaves sending up a tall branched stalk of small white flowers that open late in the day.",
      "facts": [
       [
        "Soaproot flowers open in the evening.",
-       "Each has six white parts with a green midline, on a stalk that can reach 6 feet.",
+       "Each blossom has six white petals marked with a green midline, held on a stalk up to 6 feet tall.",
        "fssoaproot"
       ],
       [
-       "Soaproot gave California Indian people soap, brushes and glue.",
-       "Miwok brushes were made from the fibers of the bulb, with bulb paste for a handle.",
+       "Soaproot provided Native American peoples of California with soap, brushes, and glue.",
+       "Miwok craftspeople bound bulb fibers into brushes using cooked bulb paste as a handle.",
        "soapbrush nrcsuses"
       ],
       [
-       "Raw soaproot bulbs are poisonous, but baked ones are sweet.",
-       "Miwok people baked them.",
+       "Raw soaproot bulbs are poisonous, yet slow-baked bulbs become sweet.",
+       "Miwok people baked the bulbs for food.",
        "fssoaproot bulbs"
       ]
      ]
@@ -695,18 +695,18 @@ export const PLANTS = {
      "s": "Asclepias speciosa",
      "t": "KHV",
      "st": "Native.",
-     "where": "Meadows and open ground, low to middle elevation.",
-     "why": "Food plant for monarch butterflies.",
-     "know": "Gray-green velvety leaves in opposite pairs, 4 to 7 inches long; round heads of rose-purple flowers; fat woolly pods.",
+     "where": "Meadows and open ground from low to middle elevations.",
+     "why": "Essential host plant for monarch butterfly caterpillars.",
+     "know": "Velvety gray-green leaves in opposite pairs 4 to 7 inches long, globe-shaped heads of rose-purple flowers, and stout woolly seed pods.",
      "facts": [
       [
-       "Monarch butterflies lay their eggs only on milkweeds, such as Yosemite’s showy milkweed.",
-       "The sap holds heart poisons, and caterpillars that eat it taste bad to birds.",
+       "Monarch butterflies lay their eggs exclusively on milkweeds, including Yosemite’s showy milkweed.",
+       "Toxic sap protects caterpillars that eat the leaves by making them distasteful to birds.",
        "milkweedguide trailvalley"
       ],
       [
-       "Showy milkweed sends silky seeds out of woolly pods in autumn.",
-       "The pods are 3 to 5 inches long.",
+       "Showy milkweed releases silky-plumed seeds from woolly pods in autumn.",
+       "The pods grow 3 to 5 inches long.",
        "milkweedguide trailvalley"
       ]
      ]
@@ -717,16 +717,16 @@ export const PLANTS = {
      "t": "V",
      "st": "Native.",
      "where": "Moist meadows and streambanks.",
-     "know": "Very tall coarse stalks, huge toothed leaves, flat lacy white heads.",
+     "know": "Tall coarse stalks, broad toothed leaves, and flat lacy heads of white flowers.",
      "facts": [
       [
-       "Cow parsnip sap can make skin blister in sunlight.",
-       "The plant’s chemicals make skin very sensitive to the sun, so keep it off bare skin.",
+       "Cow parsnip sap can cause painful skin blisters in sunlight.",
+       "Compounds in the sap make skin acutely sensitive to UV light, so keep it off bare skin.",
        "cowparsnip"
       ],
       [
-       "Cow parsnip holds broad, flat heads of creamy flowers over wet meadows.",
-       "Each head is made of 15 to 30 smaller clusters, and the plant grows up to about 8,000 feet.",
+       "Cow parsnip lifts broad, flat umbrellas of creamy flowers above wet meadows.",
+       "Each head combines 15 to 30 smaller clusters, and the plant ranges up to about 8,000 feet.",
        "trailvalley"
       ]
      ]
@@ -736,18 +736,18 @@ export const PLANTS = {
      "s": "Calochortus venustus",
      "t": "HV",
      "st": "Native.",
-     "where": "Gravelly ground, foothills to high country.",
-     "know": "Three broad petals forming a cup, often marked inside; a few grass-like leaves that wither early.",
+     "where": "Gravelly ground from the foothills into the high country.",
+     "know": "Three broad cup-forming petals, often vividly marked inside, above a few narrow grass-like leaves that wither early.",
      "general": true,
      "facts": [
       [
        "The mariposa lily takes its name from the Spanish word for butterfly.",
-       "Leichtlin’s mariposa, white with a dark purple spot on each petal, keeps to gravelly ground.",
+       "Leichtlin’s mariposa, white with a dark purple spot on each petal, favors gravelly soils.",
        "trailsub"
       ],
       [
        "Miwok people roasted mariposa lily bulbs in hot ashes.",
-       "After about twenty minutes they were soft like boiled potatoes.",
+       "After about twenty minutes, the bulbs softened to the texture of boiled potatoes.",
        "bulbs"
       ]
      ]
@@ -757,23 +757,23 @@ export const PLANTS = {
      "s": "Lilium parvum, Lilium washingtonianum",
      "t": "V",
      "st": "Native.",
-     "where": "Tiger lily in wet meadows and along streams; Washington lily in open forest and brush.",
-     "know": "The tiger lily has small orange flowers with dark spots; the Washington lily is tall, white and fragrant.",
+     "where": "Sierra tiger lily grows in wet meadows and along streams; Washington lily favors open forest and brush.",
+     "know": "Sierra tiger lily has small spotted orange blossoms; Washington lily stands tall with fragrant white flowers.",
      "general": true,
      "facts": [
       [
        "Leopard lilies bloom in Yosemite’s wet meadows.",
-       "The park’s flower guide lists them beside corn lily and shooting stars.",
+       "Yosemite’s wildflower guide groups them alongside corn lily and shooting stars.",
        "bloom"
       ],
       [
-       "The Washington lily is named for Martha Washington, not for the state.",
-       "Albert Kellogg named it in 1859.",
+       "The Washington lily honors Martha Washington rather than the state.",
+       "Botanist Albert Kellogg named the species in 1859.",
        "fswashlily"
       ],
       [
-       "The Washington lily can grow as tall as a person and smells sweet.",
-       "It reaches about 6.5 feet and grows from about 1,300 to 7,200 feet in its range.",
+       "The sweet-scented Washington lily can grow taller than a person.",
+       "It reaches about 6.5 feet high and grows from about 1,300 to 7,200 feet across its range.",
        "fswashlily"
       ]
      ]
@@ -789,17 +789,17 @@ export const PLANTS = {
      "t": "KH",
      "st": "Native.",
      "where": "Wet and moist meadows.",
-     "know": "Small flat-topped white flower clusters on thin stems, with few narrow leaflets.",
+     "know": "Small flat-topped white flower clusters on slender stems with few narrow leaflets.",
      "general": true,
      "facts": [
       [
-       "Parish’s yampah is one of the most common plants in Yosemite’s monitored wetlands.",
-       "It turned up in 13 of 16 (our count from the monitoring data, preliminary).",
+       "Parish’s yampah is one of the most widespread plants in Yosemite’s monitored wetlands.",
+       "It occurred in 13 of 16 monitored wetlands (our count from the monitoring data, preliminary).",
        "sienwet"
       ],
       [
        "Miwok people boiled yampah roots and ate them like potatoes.",
-       "Barrett and Gifford recorded that the root is white inside.",
+       "Ethnographers Samuel Barrett and Edward Gifford noted that the root is white inside.",
        "bulbs"
       ]
      ]
@@ -809,13 +809,13 @@ export const PLANTS = {
      "s": "Bistorta bistortoides",
      "t": "K",
      "st": "Native.",
-     "where": "Wet meadows, middle to high elevation.",
-     "know": "A short white to pale pink bottlebrush on a slender stem.",
+     "where": "Wet meadows from middle to high elevations.",
+     "know": "Short white to pale pink bottlebrush flower spike atop a slender stem.",
      "general": true,
      "facts": [
       [
-       "Western bistort was found in more of Yosemite’s monitored wetlands than any other flowering plant.",
-       "It grew in 14 of 16 (our count, preliminary).",
+       "Western bistort appeared in more of Yosemite’s monitored wetlands than any other flowering plant.",
+       "It grew in 14 of 16 monitored wetlands (our count, preliminary).",
        "sienwet"
       ]
      ]
@@ -826,12 +826,12 @@ export const PLANTS = {
      "t": "K",
      "st": "Native.",
      "where": "Wet meadows and fens.",
-     "know": "Tinker’s penny is a low mat with small salmon-yellow flowers; Macloskey’s violet is small and white; alpine aster carries one purple head; primrose monkeyflower is a tiny yellow flower on a hair-thin stalk.",
+     "know": "Tinker’s penny forms a low mat with salmon-yellow flowers, Macloskey’s violet is tiny and white, alpine aster bears a single purple head, and primrose monkeyflower lifts a small yellow blossom on a thread-thin stalk.",
      "general": true,
      "facts": [
       [
-       "Tinker’s penny, Macloskey’s violet, alpine aster and primrose monkeyflower are common in Yosemite’s wetlands.",
-       "Each turned up in 11 or more of 16 (our count, preliminary).",
+       "Tinker’s penny, Macloskey’s violet, alpine aster, and primrose monkeyflower are staples of Yosemite’s wetlands.",
+       "Each occurred in 11 or more of 16 monitored wetlands (our count, preliminary).",
        "sienwet"
       ]
      ]
@@ -841,16 +841,16 @@ export const PLANTS = {
      "s": "Primula jeffreyi",
      "t": "KV",
      "st": "Native.",
-     "where": "Wet meadows, middle elevation to subalpine.",
-     "know": "Nodding magenta flowers with petals swept back and a dark point below.",
+     "where": "Wet meadows from middle elevations to the subalpine zone.",
+     "know": "Nodding magenta blossoms with swept-back petals and a dark pointed tip below.",
      "facts": [
       [
-       "Bees shake pollen out of shooting stars by buzzing.",
-       "The buzz shakes the pollen loose.",
+       "Bumble bees release pollen from shooting stars through buzz pollination.",
+       "High-frequency wing vibrations shake the pollen loose from the flower.",
        "commonfl cebrshoot"
       ],
       [
-       "Jeffrey’s shooting star is the most common shooting star in Yosemite.",
+       "Jeffrey’s shooting star is Yosemite’s most common shooting star.",
        "It grew in 8 of 16 monitored wetlands (our count, preliminary).",
        "commonfl sienwet"
       ]
@@ -860,18 +860,18 @@ export const PLANTS = {
      "n": "Corn lily",
      "s": "Veratrum californicum",
      "t": "KHV",
-     "st": "Native, poisonous.",
+     "st": "Native; poisonous.",
      "where": "Damp meadows and seeps.",
-     "know": "Tall thick stalk with broad ribbed leaves like a young corn plant; cream-white flowers at the top.",
+     "know": "Stout, tall stalk wrapped in broad ribbed leaves resembling young corn, topped with cream-white flowers.",
      "facts": [
       [
-       "Corn lily roots are 5 to 10 times as poisonous as its leaves.",
+       "Corn lily roots are 5 to 10 times more poisonous than its leaves.",
        "The plant stands about 5 to 6.5 feet tall in damp meadows and seeps.",
        "arsveratrum"
       ],
       [
-       "A chemical from corn lily helped open a new way to treat cancer.",
-       "Sheep that ate it in Idaho in the 1950s bore lambs with one eye; the cause, cyclopamine, blocks a growth signal that two cancer drugs now target.",
+       "A chemical isolated from corn lily opened a new avenue in cancer treatment.",
+       "Sheep that grazed the plant in Idaho in the 1950s bore one-eyed lambs; the active compound, cyclopamine, blocks a growth pathway now targeted by two cancer drugs.",
        "cyclopamine"
       ]
      ]
@@ -880,19 +880,19 @@ export const PLANTS = {
      "n": "Larkspurs and monkshood",
      "s": "Delphinium, Aconitum columbianum",
      "t": "V",
-     "st": "Native, poisonous.",
-     "where": "Wet meadows and streambanks; some larkspurs on drier ground.",
-     "know": "Spikes of blue to purple spurred flowers above deeply cut leaves.",
+     "st": "Native; poisonous.",
+     "where": "Wet meadows and streambanks, with some larkspurs on drier slopes.",
+     "know": "Spikes of blue to purple spurred flowers rising above deeply divided leaves.",
      "general": true,
      "facts": [
       [
-       "Larkspurs are poisonous from root to flower.",
-       "They have killed many grazing cattle.",
+       "Larkspurs are toxic from root to blossom.",
+       "They have poisoned large numbers of grazing cattle.",
        "arslarkspur"
       ],
       [
-       "Larkspur flowers carry a spur, while monkshood flowers wear a hood.",
-       "Both are tall, with blue to purple flowers.",
+       "Larkspur blossoms feature a backward spur, whereas monkshood flowers form a rounded hood.",
+       "Both stand tall with rich blue to purple blooms.",
        "arslarkspur"
       ]
      ]
@@ -902,17 +902,17 @@ export const PLANTS = {
      "s": "Pedicularis groenlandica, Pedicularis attollens",
      "t": "V",
      "st": "Native.",
-     "where": "Wet meadows, subalpine.",
-     "know": "A spike of small pink-purple flowers, each shaped like an elephant’s head.",
+     "where": "Subalpine wet meadows.",
+     "know": "Dense spike of small pink-purple flowers, each shaped unmistakably like an elephant’s head.",
      "facts": [
       [
-       "Each tiny flower of elephant’s head looks like an elephant’s head.",
-       "You can see the broad forehead, two floppy ears and a raised trunk.",
+       "Each tiny blossom of elephant’s head resembles a miniature elephant.",
+       "Look closely to spot the broad forehead, two floppy ears, and upturned trunk.",
        "trailsub"
       ],
       [
-       "Little elephant’s head takes some of its food from the roots of other plants.",
-       "The park’s flower guide calls it a root parasite.",
+       "Little elephant’s head draws part of its nutrition from the roots of neighboring plants.",
+       "Yosemite’s wildflower guide describes it as a root parasite.",
        "commonfl"
       ]
      ]
@@ -923,12 +923,12 @@ export const PLANTS = {
      "t": "V",
      "st": "Native.",
      "where": "From dry slopes to wet subalpine meadows.",
-     "know": "Brushes of red or orange; most of the color is in leaf-like bracts, not petals.",
+     "know": "Red or orange flower brushes whose color comes mainly from leaf-like bracts rather than petals.",
      "general": true,
      "facts": [
       [
-       "Paintbrushes are partial parasites that tap the roots of other plants.",
-       "They still make some of their own food.",
+       "Paintbrushes are partial root parasites that tap neighboring plants for water and nutrients.",
+       "Their green leaves still produce part of their own food through photosynthesis.",
        "commonfl"
       ]
      ]
@@ -937,40 +937,40 @@ export const PLANTS = {
      "n": "Monkeyflowers",
      "s": "Erythranthe guttata",
      "t": "HV",
-     "st": "Native. Two rare kinds are under rare plants.",
-     "where": "Seeps, streambanks and moist gravel, foothills to high country.",
-     "why": "Yosemite is where classic experiments on how new species arise were run.",
-     "know": "Two-lipped flowers, yellow, pink or red; the lips look a bit like a face.",
+     "st": "Native. Two rare species appear under rare plants.",
+     "where": "Seeps, streambanks, and moist gravel from foothills to high country.",
+     "why": "Yosemite hosted landmark field experiments showing how pollinators drive new species.",
+     "know": "Two-lipped yellow, pink, or red flowers resembling a tiny face.",
      "general": true,
      "facts": [
       [
-       "Yosemite has 28 species of monkeyflower.",
-       "Researchers there have studied how wet or dry a spot each kind can take.",
+       "Yosemite supports 28 monkeyflower species.",
+       "Researchers here have studied how wet or dry a habitat each species can tolerate.",
        "monkeyblog"
       ],
       [
-       "A monkeyflower’s two-lipped stigma closes when something touches it.",
-       "The stigma is the part that catches pollen.",
+       "A monkeyflower’s two-lipped stigma snaps shut when touched.",
+       "The stigma is the pollen-receiving part of the flower.",
        "commonfl"
       ],
       [
-       "Near Wawona, bees and hummingbirds chose different monkeyflowers.",
-       "In a test with hybrid plants, bees favored large, pale flowers, and hummingbirds favored red ones rich in nectar.",
+       "Near Wawona, bees and hummingbirds favored different monkeyflower traits.",
+       "In hybrid flower experiments, bees chose large pale blooms while hummingbirds sought nectar-rich red flowers.",
        "schemske99"
       ],
       [
-       "Changing one color gene changed which animals came to a monkeyflower.",
-       "At Mather, the swap gave the red species 74 times as many bee visits, and the pink species 68 times as many hummingbird visits.",
+       "Swapping a single color gene dramatically shifted which pollinators visited a monkeyflower.",
+       "At Mather, the gene swap brought the red species 74 times as many bee visits and the pink species 68 times as many hummingbird visits.",
        "bradshaw03"
       ],
       [
-       "The pink Lewis’ monkeyflower and the scarlet monkeyflower rarely cross, partly because each draws its own visitors.",
-       "A 2003 study found that natural barriers stop about 99.9% of gene flow between them.",
+       "Pink Lewis’ monkeyflower and scarlet monkeyflower rarely interbreed, largely because each attracts different pollinators.",
+       "A 2003 study calculated that natural barriers block about 99.9% of gene flow between them.",
        "ramsey03"
       ],
       [
-       "The pink Lewis’ monkeyflower mostly grows higher than the scarlet one.",
-       "In herbarium records it averages about 7,400 feet, against about 3,700 feet for the scarlet.",
+       "Pink Lewis’ monkeyflower generally grows higher in elevation than scarlet monkeyflower.",
+       "In herbarium records, Lewis’ monkeyflower averages about 7,400 feet compared with about 3,700 feet for scarlet monkeyflower.",
        "ramsey03"
       ]
      ]
@@ -980,17 +980,17 @@ export const PLANTS = {
      "s": "Aquilegia formosa, Aquilegia pubescens",
      "t": "HV",
      "st": "Native.",
-     "where": "Crimson in moist forest and streamsides; alpine columbine in high rocky places.",
-     "know": "Five long spurs. Red and yellow below, pale and upright up high.",
+     "where": "Crimson columbine favors moist forests and streamsides; alpine columbine inhabits high rocky slopes.",
+     "know": "Five long nectar spurs; nodding red-and-yellow blooms at lower elevations, pale upright blossoms high up.",
      "facts": [
       [
-       "Crimson columbine is built for hummingbirds, and alpine columbine for hawk moths.",
-       "The red one has long spurs; the alpine one holds pale flowers upright.",
+       "Crimson columbine attracts hummingbirds, whereas alpine columbine attracts hawk moths.",
+       "Crimson columbine nods with red spurs, while alpine columbine holds pale blossoms upright.",
        "commonfl"
       ],
       [
-       "Crimson and alpine columbine stay apart partly because each suits a different place and a different pollinator.",
-       "A study along a slope from lower crimson to higher alpine columbines found their genetic markers followed the habitat.",
+       "Crimson and alpine columbines stay distinct partly because each fits a different habitat and pollinator.",
+       "A study spanning the elevation gradient between them found genetic markers tracking the habitat transition.",
        "hodges94"
       ]
      ]
@@ -1000,17 +1000,17 @@ export const PLANTS = {
      "s": "Chamaenerion angustifolium",
      "t": "KV",
      "st": "Native.",
-     "where": "Burned and disturbed ground, moist places.",
-     "know": "Tall spikes of rose-pink flowers, narrow leaves whose veins do not reach the edge.",
+     "where": "Burned, disturbed, and moist ground.",
+     "know": "Tall spikes of rose-pink flowers above narrow leaves whose side veins loop before reaching the edge.",
      "facts": [
       [
-       "Fireweed is quick to colonize burned ground.",
-       "One plant can produce 80,000 seeds, each with a tuft of silk.",
+       "Fireweed rapidly colonizes freshly burned ground.",
+       "A single plant can release 80,000 windborne seeds, each equipped with a tuft of silk.",
        "fsfireweed"
       ],
       [
-       "Fireweed leaf veins stop short of the leaf edge.",
-       "Its pink spikes bloom from June to September.",
+       "Fireweed leaf veins curve inward before reaching the leaf margin.",
+       "Its rose-pink flower spikes bloom from June to September.",
        "fsfireweed"
       ]
      ]
@@ -1020,13 +1020,13 @@ export const PLANTS = {
      "s": "Lessingia leptoclada",
      "t": "H",
      "st": "Native.",
-     "where": "Roadsides and dry flats.",
-     "know": "Small lavender flower heads on wiry gray stems.",
+     "where": "Roadsides and dry open flats.",
+     "know": "Small lavender flower heads perched on wiry gray stems.",
      "general": true,
      "facts": [
       [
-       "Sierra lessingia was first discovered in Yosemite Valley.",
-       "It grows along roadsides and in dry flats.",
+       "Botanists first discovered Sierra lessingia in Yosemite Valley.",
+       "It favors roadsides and dry sandy flats.",
        "commonfl"
       ]
      ]
@@ -1036,19 +1036,19 @@ export const PLANTS = {
      "s": "Achillea millefolium",
      "t": "H",
      "st": "Native.",
-     "where": "Nearly everywhere, low to high.",
-     "why": "The plant in a famous field experiment.",
-     "know": "Feathery leaves, flat white flower heads.",
+     "where": "Nearly every elevation zone, from foothills to alpine slopes.",
+     "why": "Central to one of ecology’s classic field experiments.",
+     "know": "Finely divided feathery leaves and flat-topped white flower clusters.",
      "general": true,
      "facts": [
       [
-       "Yarrow helped show that plants are fitted to the places they live.",
-       "Scientists grew yarrow from the coast to the Sierra side by side in gardens near sea level, at Mather (4,500 feet) and at 10,000 feet near the park’s eastern edge.",
+       "Yarrow helped prove that plants evolve genetic adaptations to local climates.",
+       "Researchers grew yarrow collected from the coast to the Sierra Nevada side by side near sea level, at Mather (4,500 feet), and at 10,000 feet near Yosemite’s eastern edge.",
        "clausen dirzo"
       ],
       [
-       "Scientists are re-running a famous yarrow study about 90 years later.",
-       "They want to see how the plants’ fit to their places holds up as the climate changes.",
+       "Scientists are repeating that landmark yarrow experiment about 90 years later.",
+       "They aim to measure how local plant adaptations hold up under a changing climate.",
        "dirzo"
       ]
      ]
@@ -1063,12 +1063,12 @@ export const PLANTS = {
      "s": "Penstemon newberryi",
      "t": "V",
      "st": "Native.",
-     "where": "Rocky places and granite gravel.",
-     "know": "Low mats with deep pink, two-lipped tubes.",
+     "where": "Rocky crevices and granite gravel.",
+     "know": "Low leafy mats topped with deep pink, two-lipped tubular flowers.",
      "facts": [
       [
-       "Mountain pride splashes deep pink across rocky places in summer.",
-       "It grows about a foot tall, blooms from June to August and draws bees.",
+       "Mountain pride brightens rocky granite slopes with deep pink blooms in summer.",
+       "Growing about a foot tall, it flowers from June to August and attracts bees.",
        "mtnpride"
       ]
      ]
@@ -1078,12 +1078,12 @@ export const PLANTS = {
      "s": "Calyptridium umbellatum",
      "t": "V",
      "st": "Native.",
-     "where": "Open sandy and gravelly flats, up to tree line.",
-     "know": "A flat rosette with soft round heads of pink to white flowers at the ends of leaning stems.",
+     "where": "Open sandy and gravelly flats up to tree line.",
+     "know": "Flat rosette of leaves with soft, rounded pink-to-white flower cushions at the tips of radiating stems.",
      "facts": [
       [
-       "Pussy paws stand up in the warmth of day and lie down in the cool of evening.",
-       "The soft pink and white heads look like a kitten’s paw, and the plant grows up to tree line.",
+       "Pussy paws lift their stems during daytime warmth and lay them flat in cool evening air.",
+       "Their soft pink-and-white flower heads resemble kitten paws and range up to tree line.",
        "trailvalley"
       ]
      ]
@@ -1093,13 +1093,13 @@ export const PLANTS = {
      "s": "Phlox diffusa, Eriogonum umbellatum",
      "t": "V",
      "st": "Native.",
-     "where": "Gravelly slopes.",
-     "know": "Phlox in low white or lilac mats; buckwheat in round yellow heads.",
+     "where": "Gravelly open slopes.",
+     "know": "Spreading phlox forms low white or lilac cushions; sulfur buckwheat lifts round yellow flower heads.",
      "general": true,
      "facts": [
       [
-       "Spreading phlox makes low mats of white to lilac flowers on gravel slopes.",
-       "Each mat is about 3 to 10 inches across.",
+       "Spreading phlox forms low cushions of white to lilac blooms on gravelly slopes.",
+       "Each cushion measures about 3 to 10 inches across.",
        "hubbard"
       ]
      ]
@@ -1108,12 +1108,12 @@ export const PLANTS = {
      "n": "Sierra primrose",
      "s": "Primula suffrutescens",
      "t": "V",
-     "st": "Native. An old park account calls it rare here, so no places are given.",
-     "know": "Creeping woody stems, spoon-shaped toothed leaves, rose-purple to crimson flowers.",
+     "st": "Native. An old park account calls it rare here, so no locations are given.",
+     "know": "Creeping woody stems, spoon-shaped toothed leaves, and rose-purple to crimson flowers.",
      "facts": [
       [
-       "Sierra primrose is a small, shrubby plant with crimson to purple flowers that smell sweet.",
-       "Helen Sharsmith called it one of the rarest and most beautiful of the park’s small alpine plants (1934).",
+       "Sierra primrose is a small, shrubby alpine plant with fragrant crimson to purple blossoms.",
+       "Botanist Helen Sharsmith called it one of the rarest and most beautiful small alpine plants in the park (1934).",
        "ynn"
       ]
      ]
@@ -1123,13 +1123,13 @@ export const PLANTS = {
      "s": "Polemonium eximium",
      "t": "SV",
      "st": "Native. Endemic to the Sierra Nevada.",
-     "where": "The highest peaks only.",
-     "know": "Dense blue-lavender heads, tiny crowded leaflets, sticky, with a musky smell.",
+     "where": "The highest alpine peaks only.",
+     "know": "Dense blue-lavender globes of flowers, tiny crowded leaflets, sticky foliage, and a musky scent.",
      "general": true,
      "facts": [
       [
-       "Sky pilot grows only on or near the tops of the highest peaks.",
-       "Its blue-lavender heads smell musky and sweet, and it can hang on in cracks with almost no soil.",
+       "Sky pilot grows only on or near Yosemite’s highest alpine peaks.",
+       "Its musky-sweet blue-lavender flower heads cling to granite cracks with almost no soil.",
        "trailalp"
       ]
      ]
@@ -1139,12 +1139,12 @@ export const PLANTS = {
      "s": "Hulsea algida",
      "t": "SV",
      "st": "Native.",
-     "where": "Rocky peaks above tree line.",
-     "know": "Like a large yellow dandelion with long toothed leaves, and sticky.",
+     "where": "Rocky alpine peaks above tree line.",
+     "know": "Resembles a large, sticky yellow dandelion with long toothed leaves.",
      "facts": [
       [
-       "Alpine gold looks like a giant dandelion on the high peaks.",
-       "It grows from about 10,000 to 13,000 feet, smells of balsam, and was first collected on Mount Dana in 1865.",
+       "Alpine gold resembles an oversized dandelion blooming among high granite peaks.",
+       "Growing from about 10,000 to 13,000 feet, it smells of balsam and was first collected on Mount Dana in 1865.",
        "trailalp"
       ]
      ]
@@ -1154,18 +1154,18 @@ export const PLANTS = {
      "s": "Ranunculus eschscholtzii, Dicentra uniflora",
      "t": "V",
      "st": "Native.",
-     "where": "High gravel, streamlets and snowbank edges.",
-     "know": "Steer’s head is a single tiny pink flower shaped like a cow skull on a leafless stem.",
+     "where": "High gravel, snowmelt streamlets, and melting snowbank edges.",
+     "know": "Steer’s head bears a single tiny pink flower shaped like a longhorn skull on a leafless stem.",
      "general": true,
      "facts": [
       [
-       "Alpine buttercup can bloom right beside melting snowbanks.",
-       "Its flowers, up to three quarters of an inch wide, also line gravelly streamlets in July and August.",
+       "Alpine buttercup blooms right beside melting snowbanks.",
+       "Its glossy yellow flowers, up to three quarters of an inch wide, also line gravelly streamlets in July and August.",
        "commonfl hubbard"
       ],
       [
-       "Steer’s head is a tiny flower that is easy to walk past.",
-       "Its leafless stems stand only 1 to 3 inches high, and it is among the first flowers of the high country.",
+       "Steer’s head is a tiny early-season bloom easy to overlook.",
+       "Standing only 1 to 3 inches high on leafless stems, it ranks among the first wildflowers of the high country.",
        "bloom hubbard"
       ]
      ]
@@ -1173,16 +1173,16 @@ export const PLANTS = {
    ]
   },
   {
-   "g": "Forest plants, and plants that live off others",
+   "g": "Forest plants and plants that live off others",
    "cards": [
     {
      "n": "Snow plant",
      "s": "Sarcodes sanguinea",
      "t": "V",
      "st": "Native.",
-     "where": "Conifer forest, seen most often from 4,000 to 7,700 feet.",
-     "why": "It makes no food from light. A fungus brings it sugar from living trees.",
-     "know": "Bright red all over, with no green leaves. Look in May.",
+     "where": "Conifer forests, most often seen from 4,000 to 7,700 feet.",
+     "why": "Produces no food from sunlight; instead, root fungi shuttle sugars to it from living conifers.",
+     "know": "Crimson-red fleshy stalk with no green leaves; watch for it in May.",
      "page": "snowplant",
      "facts": []
     },
@@ -1191,12 +1191,12 @@ export const PLANTS = {
      "s": "Pterospora andromedea",
      "t": "V",
      "st": "Native.",
-     "where": "Conifer forest.",
-     "know": "Tall, unbranched, sticky reddish stalks with hanging urn-shaped flowers. Dry brown stalks mark the spot later.",
+     "where": "Conifer forests.",
+     "know": "Tall, unbranched, sticky reddish stalks lined with hanging urn-shaped flowers; dried brown stalks persist through winter.",
      "facts": [
       [
-       "Pinedrops send up tall, sticky, reddish stalks hung with small urn-shaped flowers.",
-       "The dried stalks stay standing long after flowering.",
+       "Pinedrops send up tall, sticky reddish stalks hung with tiny urn-shaped blooms.",
+       "Their stiff dried stalks remain standing long after flowering ends.",
        "fspinedrops"
       ]
      ]
@@ -1207,13 +1207,13 @@ export const PLANTS = {
      "t": "V",
      "st": "Native.",
      "where": "Conifer forest floor.",
-     "why": "An orchid.",
-     "know": "Leafless reddish-brown stems with small spotted orchid flowers.",
+     "why": "A leafless native forest orchid.",
+     "know": "Leafless reddish-brown stems carrying small spotted orchid blossoms.",
      "general": true,
      "facts": [
       [
-       "Coralroot orchids mostly do not make their own food.",
-       "Most have no working green and live off fungi in their roots.",
+       "Coralroot orchids draw almost all their nourishment from soil fungi rather than sunlight.",
+       "Most lack functioning chlorophyll and rely on fungi connected to their roots.",
        "fscoralroot"
       ]
      ]
@@ -1222,8 +1222,8 @@ export const PLANTS = {
      "n": "Sugar stick",
      "s": "Allotropa virgata",
      "t": "V",
-     "st": "Native, and rare on the park’s species list.",
-     "know": "Stems striped red and white like a candy stick.",
+     "st": "Native; listed as rare on the park species list.",
+     "know": "Red-and-white striped stalks resembling peppermint candy sticks.",
      "general": true,
      "facts": []
     },
@@ -1232,18 +1232,18 @@ export const PLANTS = {
      "s": "Arceuthobium",
      "t": "K",
      "st": "Native parasites of conifers.",
-     "where": "Forest.",
-     "know": "Small yellow-green jointed shoots on branches; thick tangles of twigs called brooms. Oak mistletoe is a different plant.",
+     "where": "Conifer forests.",
+     "know": "Small yellow-green jointed shoots on conifer branches and dense tangles of twigs called brooms. Oak mistletoe is an unrelated plant.",
      "general": true,
      "facts": [
       [
-       "Fishers in the southern Sierra often rest in big trees full of mistletoe.",
-       "In one study the rest trees were large and often infested.",
+       "Pacific fishers in the southern Sierra Nevada frequently rest in large conifers draped with mistletoe.",
+       "In one study, fisher rest trees were predominantly large and heavily infested.",
        "purcell09"
       ],
       [
-       "California spotted owls sometimes nest on mistletoe brooms.",
-       "A broom is a thick tangle of branches that the mistletoe causes.",
+       "California spotted owls sometimes nest atop dwarf mistletoe brooms.",
+       "A broom is a dense platform of tangled branches triggered by mistletoe infection.",
        "spotowl"
       ]
      ]
@@ -1251,29 +1251,29 @@ export const PLANTS = {
    ]
   },
   {
-   "g": "Rare and protected plants (no places are given)",
+   "g": "Rare and protected plants (no locations are given)",
    "cards": [
     {
      "n": "Yosemite bog-orchid",
      "s": "Platanthera yosemitensis",
      "t": "PS",
-     "st": "Rare; nine known sites when named (2007).",
-     "know": "A thin wand of very small yellowish-green flowers.",
+     "st": "Rare; only nine sites were known when it was named in 2007.",
+     "know": "Slender wand of tiny yellowish-green flowers.",
      "general": true,
      "facts": [
       [
-       "The Yosemite bog-orchid is the only orchid found only in the Sierra Nevada.",
-       "Botanists Peggy Moore, Alison Colwell and Charles Sheviak named it as a new species in 2007.",
+       "The Yosemite bog-orchid is the only orchid endemic to the Sierra Nevada.",
+       "Botanists Peggy Moore, Alison Colwell, and Charles Sheviak named it as a new species in 2007.",
        "yborchid"
       ],
       [
-       "The Yosemite bog-orchid was collected in 1923 and then went unnoticed for seventy years.",
-       "George Henry Grinnell collected it, and botanists found it again in 1993.",
+       "Collected in 1923, the Yosemite bog-orchid went unnoticed for seventy years.",
+       "George Henry Grinnell made the first collection before botanists rediscovered it in 1993.",
        "yborchid"
       ],
       [
-       "The Yosemite bog-orchid smells so strong that people compare it to horse corrals or strong cheese.",
-       "The smell may draw mosquitoes or flies to pollinate it.",
+       "The Yosemite bog-orchid emits a pungent odor compared to horse corrals or strong cheese.",
+       "Its scent likely attracts mosquitoes or flies as pollinators.",
        "yborchid"
       ]
      ]
@@ -1282,18 +1282,18 @@ export const PLANTS = {
      "n": "Yosemite woolly sunflower",
      "s": "Eriophyllum nubigenum",
      "t": "PS",
-     "st": "California Native Plant Society rank 1B, Forest Service sensitive.",
-     "know": "A tiny woolly-white annual with small yellow heads.",
+     "st": "California Native Plant Society rank 1B; US Forest Service sensitive.",
+     "know": "Tiny woolly-white annual topped with small yellow flower heads.",
      "general": true,
      "facts": [
       [
-       "The Yosemite woolly sunflower was believed extinct until a botanist found it again in 1980.",
-       "Katherine Brandegee first collected it in 1883.",
+       "Botanists feared the Yosemite woolly sunflower was extinct until its rediscovery in 1980.",
+       "Katherine Brandegee first collected the species in 1883.",
        "rare2010"
       ],
       [
-       "The Yosemite woolly sunflower is a tiny annual of granite gravel.",
-       "It lives only in the central Sierra, in fewer than twenty known places, often in the shelter of shrubs or boulders.",
+       "The Yosemite woolly sunflower is a miniature annual of granite gravel.",
+       "Endemic to the central Sierra Nevada, it survives in fewer than twenty known places, often sheltered by shrubs or boulders.",
        "rare2010"
       ]
      ]
@@ -1302,13 +1302,13 @@ export const PLANTS = {
      "n": "Congdon’s woolly sunflower",
      "s": "Eriophyllum congdonii",
      "t": "PS",
-     "st": "State rare, California Native Plant Society rank 1B, Forest Service sensitive.",
-     "know": "A small annual with woolly stems and yellow daisy heads.",
+     "st": "California state rare; California Native Plant Society rank 1B; US Forest Service sensitive.",
+     "know": "Small annual with woolly stems and yellow daisy-like heads.",
      "general": true,
      "facts": [
       [
-       "Congdon’s woolly sunflower lives only in a small part of the Sierra foothills.",
-       "California listed it as rare in 1982, and a weed, yellow star-thistle, is its main threat.",
+       "Congdon’s woolly sunflower inhabits only a narrow corner of the Sierra Nevada foothills.",
+       "California listed it as rare in 1982, and invasive yellow star-thistle poses its greatest threat.",
        "rare2010"
       ]
      ]
@@ -1317,13 +1317,13 @@ export const PLANTS = {
      "n": "Yosemite onion",
      "s": "Allium yosemitense",
      "t": "PS",
-     "st": "State rare, California Native Plant Society rank 1B, Forest Service sensitive.",
-     "know": "An onion, with a round cluster of pale flowers on a leafless stalk.",
+     "st": "California state rare; California Native Plant Society rank 1B; US Forest Service sensitive.",
+     "know": "Wild onion bearing a rounded cluster of pale flowers on a leafless stalk.",
      "general": true,
      "facts": [
       [
-       "Enid Michael first collected the Yosemite onion in 1922.",
-       "California lists it as rare, and it grows on rocky outcrops and scree.",
+       "Yosemite naturalist Enid Michael first collected the Yosemite onion in 1922.",
+       "Listed as rare by California, it grows on rocky outcrops and scree.",
        "rare2010"
       ]
      ]
@@ -1332,28 +1332,28 @@ export const PLANTS = {
      "n": "Congdon’s lewisia",
      "s": "Lewisia congdonii",
      "t": "PS",
-     "know": "A tuft of long narrow leaves and sprays of small pink flowers.",
+     "know": "Tuft of long narrow leaves sending up sprays of small pink flowers.",
      "general": true,
      "facts": [
       [
-       "Congdon’s lewisia sends its roots deep into cracks in rock.",
-       "It flowers by early spring and dies back for the summer.",
+       "Congdon’s lewisia anchors its roots deep inside rock crevices.",
+       "It blooms by early spring and goes dormant through the dry summer.",
        "rare2010"
       ]
      ],
-     "st": "State rare, and Forest Service sensitive."
+     "st": "California state rare; US Forest Service sensitive."
     },
     {
      "n": "Yosemite lewisia",
      "s": "Lewisia disepala",
      "t": "PS",
-     "st": "California Native Plant Society rank 1B, Forest Service sensitive.",
-     "know": "A tiny tuft of fleshy leaves with pale flowers close to the gravel.",
+     "st": "California Native Plant Society rank 1B; US Forest Service sensitive.",
+     "know": "Tiny rosette of fleshy leaves with pale flowers hugging the gravel.",
      "general": true,
      "facts": [
       [
-       "Yosemite lewisia blooms very early, on thin granite gravel.",
-       "Trampling and camping on flat gravel pans can crush its tiny plants.",
+       "Yosemite lewisia blooms very early on thin pans of granite gravel.",
+       "Foot traffic and camping on flat gravel pans can easily crush its tiny rosettes.",
        "rare2010"
       ]
      ]
@@ -1362,13 +1362,13 @@ export const PLANTS = {
      "n": "Short-leaved hulsea",
      "s": "Hulsea brevifolia",
      "t": "PS",
-     "st": "California Native Plant Society rank 1B, Forest Service sensitive.",
-     "know": "A sticky plant with yellow daisy heads.",
+     "st": "California Native Plant Society rank 1B; US Forest Service sensitive.",
+     "know": "Sticky perennial bearing yellow daisy-like flower heads.",
      "general": true,
      "facts": [
       [
-       "Short-leaved hulsea lives only in the Sierra Nevada, in openings in the mountain forest.",
-       "In the park, road work and perhaps a lack of fire threaten it.",
+       "Short-leaved hulsea grows only in openings of Sierra Nevada mountain forests.",
+       "Inside Yosemite, road work and perhaps fire exclusion threaten its populations.",
        "rare2010"
       ]
      ]
@@ -1377,13 +1377,13 @@ export const PLANTS = {
      "n": "Mountain lady’s slipper",
      "s": "Cypripedium montanum",
      "t": "PV",
-     "st": "California Native Plant Society rank 4, Forest Service sensitive.",
-     "know": "A white pouch-shaped lip and twisted brown side petals.",
+     "st": "California Native Plant Society rank 4; US Forest Service sensitive.",
+     "know": "White pouch-shaped lip flanked by twisted brown side petals.",
      "general": true,
      "facts": [
       [
-       "Collecting is the main direct threat to the mountain lady’s slipper orchid in the park.",
-       "Some plants may also not come up every year.",
+       "Illegal collecting is the leading direct threat to mountain lady’s slipper orchids in Yosemite.",
+       "Individual plants may also stay dormant underground during some years.",
        "rare2010"
       ]
      ]
@@ -1392,18 +1392,18 @@ export const PLANTS = {
      "n": "Round-leaved sundew",
      "s": "Drosera rotundifolia",
      "t": "PV",
-     "st": "Rare on the park’s species list; give no places.",
-     "know": "Tiny round leaves covered with red sticky hairs.",
+     "st": "Rare on the park species list; no locations are given.",
+     "know": "Tiny round leaves glistening with sticky red glandular hairs.",
      "general": true,
      "facts": [
       [
-       "The round-leaved sundew eats insects caught on the sticky hairs of its leaves.",
-       "The meals make up for nutrients missing from the wet soil.",
+       "The round-leaved sundew traps and digests insects on sticky leaf hairs.",
+       "Digested prey supplies nutrients scarce in waterlogged wetland soils.",
        "feissundew"
       ],
       [
        "The round-leaved sundew is rare in Yosemite’s wet meadows.",
-       "Changes in water, and perhaps in acidity, can harm it.",
+       "Shifts in hydrology and perhaps water acidity can harm its habitat.",
        "rare2010"
       ]
      ]
@@ -1412,16 +1412,16 @@ export const PLANTS = {
      "n": "Pansy and slender-stemmed monkeyflowers",
      "s": "Erythranthe pulchella, Erythranthe filicaulis",
      "t": "PS",
-     "st": "Both California Native Plant Society rank 1B, Forest Service sensitive.",
-     "know": "Very small annuals; the colors are given in the facts.",
+     "st": "Both are California Native Plant Society rank 1B and US Forest Service sensitive.",
+     "know": "Tiny annual wildflowers whose blossom colors appear in the facts below.",
      "facts": [
       [
-       "The pansy monkeyflower wears two colors: purple above and yellow below.",
-       "It is rare and known from only three Sierra counties.",
+       "The pansy monkeyflower displays two distinct colors: purple above and yellow below.",
+       "Rare across its range, it is known from only three Sierra Nevada counties.",
        "rare2010"
       ],
       [
-       "The slender-stemmed monkeyflower is a tiny reddish-purple annual on long, thin stalks.",
+       "The slender-stemmed monkeyflower is a tiny reddish-purple annual perched on long, thin stalks.",
        "It is listed as rare and threatened.",
        "rare2010"
       ]
@@ -1434,13 +1434,13 @@ export const PLANTS = {
      "st": "California Native Plant Society rank 1B.",
      "facts": [
       [
-       "Slender lupine lives only in a small part of the high Sierra.",
-       "It grows in wet gaps in lodgepole pine forest.",
+       "Slender lupine inhabits only a small section of the high Sierra Nevada.",
+       "It grows in wet openings within lodgepole pine forest.",
        "rare2010"
       ],
       [
-       "Bolander’s clover grows only in the central Sierra Nevada.",
-       "It is listed as rare in California and elsewhere.",
+       "Bolander’s clover grows exclusively in the central Sierra Nevada.",
+       "Conservation lists designate it as rare in California and elsewhere.",
        "rare2010"
       ]
      ]
@@ -1449,11 +1449,11 @@ export const PLANTS = {
      "n": "Tompkins’ sedge",
      "s": "Carex tompkinsii",
      "t": "PS",
-     "st": "State rare, California Native Plant Society rank 4.",
+     "st": "California state rare; California Native Plant Society rank 4.",
      "facts": [
       [
-       "Tompkins’ sedge is a rare sedge found only in the Sierra Nevada.",
-       "It lives on river terraces and shady low slopes, where weeds, building and fuel work threaten it.",
+       "Tompkins’ sedge is a rare sedge endemic to the Sierra Nevada.",
+       "It grows on river terraces and shady low slopes, where invasive weeds, construction, and fuel reduction threaten it.",
        "rare2010"
       ]
      ]
@@ -1462,12 +1462,12 @@ export const PLANTS = {
      "n": "Mountain bent grass",
      "s": "Agrostis humilis",
      "t": "P",
-     "st": "California Native Plant Society rank 2, Forest Service watch list.",
-     "know": "Very small and fine. From a distance, stunted shorthair reedgrass can pass for it.",
+     "st": "California Native Plant Society rank 2; US Forest Service watch list.",
+     "know": "Very small and fine-bladed; from a distance, stunted shorthair reedgrass can resemble it.",
      "facts": [
       [
-       "Mountain bent grass is a tiny grass of wet edges around high lakes and ponds.",
-       "It is rare in California but more common elsewhere.",
+       "Mountain bent grass is a diminutive grass lining wet shores around high lakes and ponds.",
+       "Although rare in California, it is more common elsewhere in its range.",
        "rare2010"
       ]
      ]
@@ -1475,7 +1475,7 @@ export const PLANTS = {
    ]
   },
   {
-   "g": "Grasses, sedges and rushes",
+   "g": "Grasses, sedges, and rushes",
    "cards": [
     {
      "n": "Shorthair sedge",
@@ -1483,12 +1483,12 @@ export const PLANTS = {
      "t": "K",
      "st": "Native.",
      "where": "Dry subalpine and alpine meadows.",
-     "know": "Short, wiry tufts with a single small spike.",
+     "know": "Short, wiry tufts topped by a single small flower spike.",
      "general": true,
      "facts": [
       [
-       "Shorthair sedge is the main plant of many dry high-country meadows.",
-       "It is a small sedge of well-drained sandy soils on slopes, ridges and meadow edges.",
+       "Shorthair sedge dominates many dry high-country meadows.",
+       "This compact sedge thrives on well-drained sandy soils along slopes, ridges, and meadow edges.",
        "nvcsedge"
       ]
      ]
@@ -1498,13 +1498,13 @@ export const PLANTS = {
      "s": "Calamagrostis breweri",
      "t": "K",
      "st": "Native.",
-     "where": "Moist subalpine meadows. It shares a nickname with shorthair sedge but is a different plant.",
-     "know": "A short, dense sod of fine leaves.",
+     "where": "Moist subalpine meadows; shares a nickname with shorthair sedge yet is a distinct species.",
+     "know": "Short, dense sod of fine grass blades.",
      "general": true,
      "facts": [
       [
-       "Shorthair reedgrass forms the sod of many wetter high-country meadows.",
-       "It dominates moist Sierra meadows that flood for part of the year.",
+       "Shorthair reedgrass builds the dense sod of many wetter high-country meadows.",
+       "It dominates moist Sierra Nevada meadows that flood seasonally.",
        "nvcreed"
       ]
      ]
@@ -1513,14 +1513,14 @@ export const PLANTS = {
      "n": "Wetland sedges, rushes and grasses",
      "s": "Eleocharis quinqueflora",
      "t": "K",
-     "st": "Native. Among them are few-flowered spikerush, Holm’s Rocky Mountain sedge, Donner woodrush and bluejoint.",
+     "st": "Native. Key species include few-flowered spikerush, Holm’s Rocky Mountain sedge, Donner woodrush, and bluejoint.",
      "where": "Wet meadows and fens.",
-     "know": "Sedges have edges, rushes are round and grasses have joints. That is true of many, not all.",
+     "know": "Sedges have edges, rushes are round, and grasses have joints, a handy rule that fits many though not all species.",
      "general": true,
      "facts": [
       [
-       "Spikerush and Holm’s sedge are among the most common grass-like plants in Yosemite’s wetlands.",
-       "Each turned up in 10 of 16; Donner woodrush and bluejoint grass in 9, tufted hairgrass in 5 (our count, preliminary).",
+       "Spikerush and Holm’s sedge rank among the most common grass-like plants in Yosemite’s wetlands.",
+       "Each occurred in 10 of 16 monitored wetlands, while Donner woodrush and bluejoint grass grew in 9 and tufted hairgrass in 5 (our count, preliminary).",
        "sienwet"
       ]
      ]
@@ -1531,12 +1531,12 @@ export const PLANTS = {
      "t": "H",
      "st": "Native.",
      "where": "Foothill meadows and streamsides.",
-     "know": "Large fountain-shaped bunches with long thin flower stalks.",
+     "know": "Large fountain-shaped bunches sending up long, slender flower stalks.",
      "general": true,
      "facts": [
       [
-       "Deergrass was a main foundation material of Miwok coiled baskets.",
-       "Barrett and Gifford found it second only to willow, and one basket can take thousands of flower stalks.",
+       "Deergrass formed a primary foundation material in Miwok coiled baskets.",
+       "Ethnographers Barrett and Gifford found it second only to willow, and a single basket can require thousands of flower stalks.",
        "coiled deergrass"
       ]
      ]
@@ -1545,14 +1545,14 @@ export const PLANTS = {
      "n": "Santa Barbara sedge (white root)",
      "s": "Carex barbarae",
      "t": "H",
-     "st": "Native to California but not on the park’s species list. It is here for its place in Miwok basketry.",
+     "st": "Native to California, though not on the park species list. Included here for its role in Miwok basketry.",
      "where": "Foothill streamsides.",
-     "know": "A tall sedge that spreads in large patches.",
+     "know": "Tall sedge spreading into broad patches.",
      "general": true,
      "facts": [
       [
-       "Miwok weavers wrapped some coiled baskets with the root of a sedge.",
-       "Barrett and Gifford found root of Carex barbarae in 21 baskets, after redbud sapwood in 73.",
+       "Miwok basket weavers wrapped coiled baskets with the pale root of a native sedge.",
+       "Barrett and Gifford documented Carex barbarae root in 21 baskets, second only to redbud sapwood in 73.",
        "coiled"
       ]
      ]
@@ -1567,17 +1567,17 @@ export const PLANTS = {
      "s": "Pteridium aquilinum",
      "t": "KHV",
      "st": "Native.",
-     "where": "Open forest and meadow edges.",
-     "know": "One stout stalk holding a broad triangular frond.",
+     "where": "Open forests and meadow margins.",
+     "know": "Single stout stalk supporting a broad triangular frond.",
      "facts": [
       [
-       "Bracken’s long black underground stems gave Miwok weavers their dark patterns.",
-       "Barrett and Gifford found bracken root the material most used for brown and black designs.",
+       "Bracken’s long black underground stems gave Miwok weavers their dark basket patterns.",
+       "Barrett and Gifford found bracken root to be the leading material for brown and black designs.",
        "coiled"
       ],
       [
-       "Bracken fronds are triangles 2 to 4 feet tall.",
-       "The spore cases line the rolled edges of the leaflets.",
+       "Bracken fronds form broad triangles 2 to 4 feet tall.",
+       "Spore cases line the rolled underside edges of each leaflet.",
        "sierraferns"
       ]
      ]
@@ -1587,17 +1587,17 @@ export const PLANTS = {
      "s": "Woodwardia fimbriata",
      "t": "HV",
      "st": "Native.",
-     "where": "Places where water seeps all year.",
-     "know": "Very long arching fronds with chain-like rows of spore cases underneath.",
+     "where": "Year-round seeps and permanently wet banks.",
+     "know": "Long, arching fronds marked with chain-like rows of spore cases underneath.",
      "facts": [
       [
-       "The giant chain fern is the largest native fern of the Sierra.",
-       "Its fronds grow 3 to 8 feet long, where water seeps all year.",
+       "The giant chain fern is the largest native fern in the Sierra Nevada.",
+       "Its arching fronds grow 3 to 8 feet long wherever water seeps year-round.",
        "sierraferns"
       ],
       [
-       "The giant chain fern is named for its chains of spore cases beside each midvein.",
-       "Some California weavers dyed its fibers red with alder for baskets.",
+       "The giant chain fern takes its name from chain-like rows of spore cases beside each midvein.",
+       "Some California basket weavers dyed its fibers red using alder bark.",
        "sierraferns"
       ]
      ]
@@ -1607,17 +1607,17 @@ export const PLANTS = {
      "s": "Pentagramma triangularis",
      "t": "HV",
      "st": "Native.",
-     "where": "Foothill slopes, to about 4,500 feet.",
-     "know": "A small triangular frond, 3 to 12 inches, golden underneath.",
+     "where": "Foothill slopes up to about 4,500 feet.",
+     "know": "Small triangular frond, 3 to 12 inches long, dusted with golden powder underneath.",
      "facts": [
       [
-       "The back of a goldback fern frond is coated in golden powder.",
-       "In dry weather the fronds curl up and the plant goes dormant.",
+       "The underside of a goldback fern frond is coated in golden powder.",
+       "During dry spells, fronds curl tightly inward as the plant enters dormancy.",
        "sierraferns"
       ],
       [
-       "A goldback fern frond leaves a gold print on dark cloth.",
-       "California Indian people also chewed the fern for toothache.",
+       "Pressing a goldback fern frond against dark cloth leaves a golden imprint.",
+       "Native American peoples of California also chewed the fern to relieve toothaches.",
        "sierraferns"
       ]
      ]
@@ -1627,21 +1627,21 @@ export const PLANTS = {
      "s": "Pellaea andromedifolia, Pellaea mucronata, Pellaea breweri",
      "t": "HV",
      "st": "Native.",
-     "where": "Dry rocky slopes and granite.",
-     "know": "Wiry stalks and small leaflets.",
+     "where": "Dry rocky slopes and granite crevices.",
+     "know": "Wiry dark stalks carrying small, tough leaflets.",
      "facts": [
       [
-       "Coffee fern curls its leaflets into shapes like coffee berries.",
-       "It turns bronze-purple in dry summers on rocky foothill slopes.",
+       "Coffee fern curls its oval leaflets into shapes resembling coffee beans.",
+       "It turns bronze-purple during dry summers on rocky foothill slopes.",
        "sierraferns"
       ],
       [
-       "Bird’s-foot fern carries its leaflets in threes, like a bird’s foot.",
-       "Miwok people dug its long underground stems for brown basket color, as Barrett and Gifford recorded.",
+       "Bird’s-foot fern groups its leaflets in threes, like a bird’s foot.",
+       "As Barrett and Gifford recorded, Miwok people dug its long underground stems for brown basketry accents.",
        "sierraferns"
       ],
       [
-       "Brewer’s cliff brake is a brittle little fern tucked among high granite rocks.",
+       "Brewer’s cliff brake is a brittle little fern tucked into high granite crevices.",
        "It grows from about 7,000 to 11,000 feet.",
        "sierraferns"
       ]
@@ -1652,12 +1652,12 @@ export const PLANTS = {
      "s": "Equisetum",
      "t": "HV",
      "st": "Native.",
-     "where": "Wet sandy ground and streambanks.",
-     "know": "Hollow, jointed green stems with a toothed sheath at each joint.",
+     "where": "Wet sandy banks and streamsides.",
+     "know": "Hollow, jointed green stems ringed by a toothed sheath at every joint.",
      "facts": [
       [
-       "Horsetail stems are hollow, jointed and gritty with silica.",
-       "California Indians polished arrows with them, and some kinds are called scouring rush.",
+       "Horsetail stems are hollow, jointed, and gritty with natural silica.",
+       "Native American peoples of California polished arrow shafts with them, and several species are called scouring rush.",
        "sierraferns"
       ]
      ]
@@ -1666,13 +1666,13 @@ export const PLANTS = {
      "n": "Moonworts (grape ferns)",
      "s": "Botrychium",
      "t": "PV",
-     "st": "Native, and some are treated as rare.",
-     "know": "A tiny stalk with one leafy blade and a spike of bead-like spore cases.",
+     "st": "Native; several species are treated as rare.",
+     "know": "Tiny stalk bearing one leafy blade and a cluster of bead-like spore cases.",
      "general": true,
      "facts": [
       [
-       "Moonworts are tiny ferns only 2 to 5 inches tall.",
-       "They hide among meadow sedges and are easy to step on.",
+       "Moonworts are miniature ferns standing only 2 to 5 inches tall.",
+       "Hidden among meadow sedges, they are easily trampled.",
        "sierraferns"
       ]
      ]
@@ -1687,18 +1687,18 @@ export const PLANTS = {
      "s": "Philonotis, Aulacomnium, Sphagnum",
      "t": "K",
      "st": "Native.",
-     "where": "Wet meadows, seeps and fens.",
-     "know": "Peat moss forms soft cushions with a tuft of branches on top; the others need a hand lens.",
+     "where": "Wet meadows, seeps, and fens.",
+     "know": "Peat moss forms soft cushions crowned with a tuft of branches; identifying most other mosses requires a hand lens.",
      "general": true,
      "facts": [
       [
-       "Philonotis and Aulacomnium are common mosses of Yosemite’s wetlands.",
-       "Philonotis turned up in 14 of 16 monitored wetlands and Aulacomnium in 12 (our count, preliminary).",
+       "Philonotis and Aulacomnium are among the most common mosses in Yosemite’s wetlands.",
+       "Philonotis appeared in 14 of 16 monitored wetlands and Aulacomnium in 12 (our count, preliminary).",
        "sienwet"
       ],
       [
        "Peat moss grows in half of Yosemite’s monitored wetlands.",
-       "It turned up in 8 of 16 (our count, preliminary).",
+       "It appeared in 8 of 16 monitored sites (our count, preliminary).",
        "sienwet"
       ]
      ]
@@ -1706,18 +1706,18 @@ export const PLANTS = {
     {
      "n": "Fens and the peat they build",
      "t": "K",
-     "where": "Slopes and meadows where water seeps all year.",
-     "know": "Spongy, peaty ground.",
+     "where": "Slopes and meadows fed by year-round groundwater seepage.",
+     "know": "Spongy, saturated, peat-rich ground.",
      "general": true,
      "facts": [
       [
        "Mountain fens in Yosemite have stored about 850 pounds of carbon per acre each year.",
-       "That is the average over the last 50 years; over 100 years it was about 670 pounds.",
+       "That average spans the last 50 years; over 100 years, the rate averaged about 670 pounds per acre annually.",
        "usgsfens"
       ],
       [
-       "A fen takes thousands of years to build its peat.",
-       "Peat builds where soil stays soaked, and California’s dry summers do not allow true bogs.",
+       "A mountain fen takes thousands of years to build its peat layer.",
+       "Peat accumulates only where soil remains saturated, and California’s dry summers prevent true rainwater-fed bogs from forming.",
        "fsfens"
       ]
      ]
@@ -1725,19 +1725,19 @@ export const PLANTS = {
     {
      "n": "What moss experts have found",
      "t": "HP",
-     "where": "From the sequoia groves to the high country.",
-     "know": "Most species need a hand lens or a microscope.",
+     "where": "From giant sequoia groves to alpine peaks.",
+     "know": "Identifying most moss species requires a hand lens or microscope.",
      "general": true,
      "topic": true,
      "facts": [
       [
-       "Henry Bolander was collecting mosses in the Mariposa Grove in 1864.",
-       "A project formalized in 2004 has since gathered more than 3,000 moss and liverwort specimens from the park.",
+       "Botanist Henry Bolander collected mosses in the Mariposa Grove as early as 1864.",
+       "A survey formalized in 2004 has since gathered more than 3,000 moss and liverwort specimens across Yosemite.",
        "ucdmoss"
       ],
       [
-       "One moss new to science was described from Yosemite.",
-       "It is called Pseudoleskea tribulosa and is known from only a very special high-country habitat.",
+       "Researchers described a moss species new to science from Yosemite.",
+       "Named Pseudoleskea tribulosa, it is known only from a specialized high-country habitat.",
        "ucdmoss"
       ]
      ]
@@ -1745,7 +1745,7 @@ export const PLANTS = {
    ]
   },
   {
-   "g": "Weeds",
+   "g": "Invasive and non-native plants",
    "cards": [
     {
      "n": "The whole picture",
@@ -1753,8 +1753,8 @@ export const PLANTS = {
      "topic": true,
      "facts": [
       [
-       "Yosemite has 275 kinds of plants that came from elsewhere, beside more than 1,450 native kinds.",
-       "Twenty-eight of the newcomers have turned up since 2012.",
+       "Yosemite hosts 275 non-native plant species alongside more than 1,450 native species.",
+       "Twenty-eight of those non-native plants have arrived since 2012.",
        "invplants"
       ]
      ]
@@ -1765,21 +1765,21 @@ export const PLANTS = {
      "t": "KV",
      "st": "Invasive.",
      "where": "Dry, low, disturbed ground.",
-     "know": "Yellow heads ringed by long sharp spines.",
+     "know": "Yellow flower heads ringed by long, needle-sharp spines.",
      "facts": [
       [
-       "Yellow star-thistle causes a disease in horses that has no treatment.",
-       "It is called chewing disease.",
+       "Yellow star-thistle causes an incurable neurological disease in horses.",
+       "Veterinarians call the condition chewing disease.",
        "ucipm"
       ],
       [
-       "Yellow star-thistle came from the Mediterranean and reached California around 1850.",
-       "It arrived by way of South America, and a deep root lets it reach water underground.",
+       "Native to the Mediterranean, yellow star-thistle reached California around 1850.",
+       "It arrived via South America, and a deep taproot lets it draw moisture far underground.",
        "ucipm feisthistle"
       ],
       [
-       "The park released insects at El Portal in 1994 and 1995 to fight yellow star-thistle.",
-       "They are living controls that attack the weed.",
+       "Yosemite released biological control insects at El Portal in 1994 and 1995 to combat yellow star-thistle.",
+       "These specialized insects attack the invasive weed directly.",
        "invtreat"
       ]
      ]
@@ -1789,33 +1789,33 @@ export const PLANTS = {
      "s": "Rubus armeniacus, Rubus laciniatus",
      "t": "KV",
      "st": "Invasive.",
-     "where": "The Valley and other low, disturbed places.",
-     "know": "Thorny arching canes with leaves of several leaflets; on cut-leaved blackberry the leaflets are deeply slashed.",
+     "where": "Yosemite Valley and other low, disturbed sites.",
+     "know": "Thorny arching canes with compound leaves; cut-leaved blackberry bears deeply slashed leaflets.",
      "general": true,
      "facts": [
       [
-       "Blackberry weeds draw bears into busy parts of Yosemite.",
-       "The park’s weed program treats Himalayan blackberry as a priority.",
+       "Invasive blackberry thickets draw black bears into busy developed areas of Yosemite.",
+       "The park’s invasive plant program manages Himalayan blackberry as a top priority.",
        "invplants"
       ],
       [
-       "Work crews cut Yosemite’s blackberry cover by 93% in ten years.",
-       "It had peaked at 130 acres of canopy.",
+       "Park crews reduced Yosemite’s invasive blackberry cover by 93% over ten years.",
+       "Canopy cover had peaked at 130 acres.",
        "invplan24"
       ],
       [
-       "In Yosemite you may eat as many Himalayan blackberries as you like.",
-       "Other berries are limited to one pint a day, to eat right away.",
+       "In Yosemite, visitors may eat as many invasive Himalayan blackberries as they wish.",
+       "Harvesting other edible berries is limited to one pint per day for immediate consumption.",
        "rules"
       ],
       [
-       "Himalayan blackberry once covered about 80 acres of Yosemite Valley.",
-       "It grew mostly near developed areas. Bears and birds spread its seeds.",
+       "Himalayan blackberry once blanketed about 80 acres of Yosemite Valley.",
+       "It spread mainly around developed areas, with bears and birds dispersing its seeds.",
        "invplants"
       ],
       [
-       "At its worst, Himalayan blackberry covered 130 acres of the park.",
-       "About 100 of those acres were along the Merced River. Crews have been cutting it back.",
+       "At its peak, Himalayan blackberry covered 130 acres across Yosemite.",
+       "About 100 of those acres lined the Merced River before crews began removing it.",
        "ipmp24"
       ]
      ]
@@ -1825,23 +1825,23 @@ export const PLANTS = {
      "s": "Holcus lanatus, Cirsium vulgare, Bromus tectorum",
      "t": "K",
      "st": "Invasive.",
-     "where": "Velvet grass in wet meadows; bull thistle in meadows and disturbed ground; cheatgrass on dry disturbed ground.",
-     "know": "Velvet grass is soft and gray-green in dense wet patches; bull thistle has rough leaves and spiny wings down the stem; cheatgrass has drooping heads that turn from green to reddish to tan.",
+     "where": "Velvet grass invades wet meadows, bull thistle spreads in meadows and disturbed ground, and cheatgrass colonizes dry disturbed slopes.",
+     "know": "Velvet grass forms dense soft gray-green patches, bull thistle has rough leaves and spiny winged stems, and cheatgrass bears drooping heads shifting from green to reddish to tan.",
      "general": true,
      "facts": [
       [
-       "Velvet grass was first recorded in Yosemite in 1919.",
-       "The park had ranked it a high-priority weed by 2006.",
+       "Botanists first recorded invasive velvet grass in Yosemite in 1919.",
+       "By 2006, the park ranked it as a high-priority weed.",
        "invmgmt"
       ],
       [
-       "Bull thistle is Yosemite’s most widespread high-priority weed.",
-       "Volunteers remove most of it by hand.",
+       "Bull thistle is Yosemite’s most widespread high-priority invasive weed.",
+       "Volunteers remove most infestations by hand.",
        "invplan24"
       ],
       [
-       "Cheatgrass can change how often land burns.",
-       "It came from Eurasia in the 1800s, and its barbed seeds hitch rides on socks and fur.",
+       "Invasive cheatgrass can alter how frequently landscapes burn.",
+       "Introduced from Eurasia in the 1800s, its barbed seeds hitch rides on socks and animal fur.",
        "invplants lavocheat"
       ]
      ]
@@ -1852,17 +1852,17 @@ export const PLANTS = {
      "t": "K",
      "st": "Invasive.",
      "where": "Roadsides and disturbed ground.",
-     "know": "Rush skeletonweed has stiff, nearly bare stems with small yellow flowers. Spotted knapweed has purple heads over black-tipped scales. Italian thistle has small heads and winged, spiny stems. Medusahead has long twisted bristles. Jointed goatgrass has a thin spike that breaks into joints.",
+     "know": "Rush skeletonweed has stiff, nearly leafless stems with small yellow flowers; spotted knapweed bears purple heads over black-tipped scales; Italian thistle has small heads on spiny winged stems; medusahead carries long twisted bristles; jointed goatgrass has thin spikes that break into segments.",
      "general": true,
      "facts": [
       [
-       "Rush skeletonweed was found along El Portal Road in 2013.",
-       "The park treats it as a priority weed, with Italian thistle, spotted knapweed, medusahead and jointed goatgrass.",
+       "Crews discovered invasive rush skeletonweed along El Portal Road in 2013.",
+       "The park tracks it as a priority weed alongside Italian thistle, spotted knapweed, medusahead, and jointed goatgrass.",
        "invplan24 invplants"
       ],
       [
-       "The park’s goal for spotted knapweed is to get rid of it altogether.",
-       "The 2024 work plan lists it for eradication.",
+       "Yosemite aims to eliminate spotted knapweed completely from the park.",
+       "The park’s 2024 work plan designates it for full eradication.",
        "invplan24"
       ]
      ]
@@ -1872,23 +1872,23 @@ export const PLANTS = {
      "s": "Verbascum thapsus, Poa pratensis, Phalaris arundinacea",
      "t": "K",
      "st": "Introduced.",
-     "where": "Mullein on disturbed and burned ground; the two grasses in meadows.",
-     "know": "Mullein has a woolly rosette, then a tall yellow spike; reed canary grass is tall and broad-leaved.",
+     "where": "Mullein colonizes disturbed and burned ground; both grasses invade meadows.",
+     "know": "Mullein grows a woolly rosette its first year and a tall yellow flower spike its second; reed canary grass is tall and broad-leaved.",
      "general": true,
      "facts": [
       [
-       "A mullein seed can wait in the soil for decades.",
-       "The first year brings a woolly rosette and the second a yellow spike that can pass 8 feet.",
+       "Mullein seeds can lie dormant in soil for decades.",
+       "Plants form a woolly rosette in year one and send up a yellow flower spike exceeding 8 feet in year two.",
        "lavomullein"
       ],
       [
-       "Kentucky bluegrass, a common lawn grass, invades wet meadows in the Sierra.",
-       "A U.S. Geological Survey study of Yosemite’s weeds lists it.",
+       "Kentucky bluegrass, a familiar lawn grass, invades wet meadows across the Sierra Nevada.",
+       "A US Geological Survey assessment of Yosemite’s non-native plants documents its presence.",
        "gerlach"
       ],
       [
-       "The park watches for reed canary grass in Yosemite Valley.",
-       "It is on the list of weeds to catch early.",
+       "Park botanists watch closely for reed canary grass in Yosemite Valley.",
+       "It appears on Yosemite’s early-detection watch list.",
        "invplan24"
       ]
      ]
@@ -1904,8 +1904,8 @@ export const PLANTS = {
      "topic": true,
      "facts": [
       [
-       "Yosemite may hold thousands of kinds of fungi.",
-       "The first park-wide survey, led by Tom Bruns and Dennis Desjardin, had more than 500 specimens when it was described.",
+       "Yosemite may harbor thousands of fungal species.",
+       "The park’s first parkwide survey, led by Tom Bruns and Dennis Desjardin, had already collected more than 500 specimens when first reported.",
        "fungsurvey"
       ]
      ]
@@ -1915,18 +1915,18 @@ export const PLANTS = {
      "s": "Morchella",
      "t": "KV",
      "st": "Native.",
-     "where": "Burned conifer forest, the spring after fire.",
-     "know": "A honeycombed cap on a hollow stem. False morels are poisonous.",
+     "where": "Burned conifer forests during the spring following fire.",
+     "know": "Honeycombed cap atop a completely hollow stem; false morels are poisonous.",
      "general": true,
      "facts": [
       [
-       "Morels can come up thickly the spring after a Yosemite fire.",
-       "After the 2013 Rim Fire, scientists counted about 685 per acre in an old forest, mostly in clumps and most often on completely burned ground.",
+       "Morels can fruit densely during the spring after a Yosemite wildfire.",
+       "Following the 2013 Rim Fire, scientists counted about 685 morels per acre in an old-growth forest, mostly clustered on completely burned ground.",
        "larson16 sefsmorel"
       ],
       [
-       "In Yosemite you may pick up to one pint of edible mushrooms per person per day.",
-       "The park’s rules say they must be cut, not pulled.",
+       "In Yosemite, visitors may collect up to one pint of edible mushrooms per person per day.",
+       "Park regulations require cutting mushrooms rather than pulling them from the soil.",
        "rules"
       ]
      ]
@@ -1935,19 +1935,19 @@ export const PLANTS = {
      "n": "Death cap",
      "s": "Amanita phalloides",
      "t": "V",
-     "st": "Deadly, and introduced to California.",
+     "st": "Deadly; introduced to California.",
      "where": "Near oaks, including developed areas.",
-     "know": "Pale greenish cap, white gills, a ring on the stalk and a cup at the base. Never use these marks to decide that a mushroom is safe.",
+     "know": "Pale greenish cap, white gills, a ring on the stalk, and a cup at the base. Never rely on field marks alone to judge whether a mushroom is safe.",
      "general": true,
      "facts": [
       [
-       "A death cap, one of the deadliest mushrooms, has been found in a Yosemite Valley picnic area.",
-       "A volunteer fungus survey reported it in 2011.",
+       "A death cap, one of the world’s deadliest mushrooms, was found in a Yosemite Valley picnic area.",
+       "A volunteer fungal survey documented the find in 2011.",
        "fungsurvey11"
       ],
       [
-       "Death cap poisoning can start more than six hours after the meal and cause liver failure.",
-       "If you are not sure what a mushroom is, don’t eat it.",
+       "Death cap poisoning can begin more than six hours after eating and cause fatal liver failure.",
+       "If you are not certain of a mushroom’s identity, do not eat it.",
        "ucdmush"
       ]
      ]
@@ -1957,13 +1957,13 @@ export const PLANTS = {
      "s": "Pleurotus",
      "t": "V",
      "st": "Native.",
-     "where": "Dead hardwood.",
-     "know": "Pale fan-shaped caps in tiers, with gills running down the stalk.",
+     "where": "Dead hardwood trunks and logs.",
+     "know": "Pale fan-shaped caps stacked in shelves, with gills running down the stem.",
      "general": true,
      "facts": [
       [
-       "Oyster mushrooms catch and digest tiny roundworms.",
-       "Threads of the fungus lure and paralyze them, and some other fungi snare worms with loops.",
+       "Oyster mushrooms capture and digest microscopic roundworms.",
+       "Fungal threads lure and paralyze the worms, while other predatory fungi snare them with microscopic loops.",
        "shrooms"
       ]
      ]
@@ -1972,24 +1972,24 @@ export const PLANTS = {
      "n": "Truffles and root partner fungi",
      "s": "Rhizopogon",
      "t": "K",
-     "where": "In forest soil, under the trees they partner with.",
-     "why": "Most trees depend on root fungi, and truffles feed wildlife.",
-     "know": "Lumpy, potato-like fungi below the surface.",
+     "where": "Forest soils beneath partner trees.",
+     "why": "Most forest trees depend on root fungi for nutrients, and truffles feed woodland mammals.",
+     "know": "Lumpy, potato-like fruiting bodies hidden beneath soil and duff.",
      "general": true,
      "facts": [
       [
-       "Northern flying squirrels eat underground truffles and spread their spores.",
-       "In a Sierra forest south of Yosemite, fungal spores turned up in 99% of their droppings.",
+       "Northern flying squirrels dig up underground truffles and disperse their spores.",
+       "In a Sierra Nevada forest south of Yosemite, fungal spores appeared in 99% of flying squirrel droppings.",
        "meyer05 ucdsquirrel"
       ],
       [
-       "In a Yosemite forest, burned and unburned areas held about the same weight and variety of truffles.",
-       "But truffles turned up more often where it had not burned.",
+       "In a Yosemite forest study, burned and unburned areas held similar weights and varieties of truffles.",
+       "However, truffles turned up more frequently in unburned patches.",
        "meyer08"
       ],
       [
-       "Spores of root fungi survived the Rim Fire in the soil next to Yosemite.",
-       "A truffle-like fungus, Rhizopogon, became more common, while the number of kinds fell from about 32 to 20.",
+       "Root-fungus spores survived the Rim Fire in soils bordering Yosemite.",
+       "A truffle-like genus, Rhizopogon, grew more abundant while overall species richness fell from about 32 to 20.",
        "glassman16"
       ]
      ]
@@ -1998,18 +1998,18 @@ export const PLANTS = {
      "n": "Root fungi of giant sequoias",
      "t": "K",
      "st": "Native.",
-     "where": "The sequoia groves.",
-     "know": "Not visible to visitors; they live in and on the roots.",
+     "where": "Giant sequoia groves.",
+     "know": "Microscopic partners hidden in and on tree roots.",
      "general": true,
      "facts": [
       [
-       "Giant sequoias partner with a different kind of root fungus than sugar pines do.",
-       "Under Yosemite’s sequoias scientists found more arbuscular fungi, and under sugar pines more of the other main kind, called ectomycorrhizal.",
+       "Giant sequoias partner with a different type of root fungus than sugar pines do.",
+       "Beneath Yosemite’s sequoias, scientists found more arbuscular fungi, whereas sugar pines favored ectomycorrhizal fungi.",
        "carey20 seqfs"
       ],
       [
-       "Rotten roots are behind many fallen giant sequoias.",
-       "In one study of 33 toppled trees, decayed roots played a part in two of every three.",
+       "Root decay contributes to many fallen giant sequoias.",
+       "In a study of 33 toppled trees, decayed roots played a role in two of every three falls.",
        "seqfs"
       ]
      ]
@@ -2019,24 +2019,24 @@ export const PLANTS = {
      "s": "Heterobasidion",
      "t": "KV",
      "st": "Native pathogen.",
-     "where": "Conifer forest, including Yosemite Valley.",
-     "why": "A native fungus that history made worse in the Valley.",
-     "know": "A widening patch of dead and dying trees, with shelf-like growths at old stumps.",
+     "where": "Conifer forests, including Yosemite Valley.",
+     "why": "A native root fungus amplified by past logging and fire suppression in Yosemite Valley.",
+     "know": "Expanding gaps of dead and dying conifers accompanied by woody shelf-like fruiting bodies on old stumps.",
      "general": true,
      "facts": [
       [
-       "A root fungus in Yosemite Valley spreads about 2 feet a year from tree to tree.",
-       "A 1989 study mapped 158 infected patches.",
+       "Annosus root disease spreads about 2 feet per year from tree to tree in Yosemite Valley.",
+       "A 1989 survey mapped 158 infected disease centers.",
        "marosy89"
       ],
       [
-       "Trees with annosus root disease can fall without warning.",
-       "To protect people, one Yosemite project cut 249 trees over three years, nearly 90% of the tall trees around the infected spots.",
+       "Conifers weakened by annosus root disease can topple without warning.",
+       "To protect visitors, one Yosemite project removed 249 trees over three years, nearly 90% of the tall trees surrounding infected centers.",
        "west89"
       ],
       [
-       "Fire suppression and drained meadows helped annosus root disease spread in Yosemite Valley.",
-       "Dense young conifers and thousands of cut stumps gave the fungus new places to start.",
+       "Fire suppression and drained meadows fueled the spread of annosus root disease in Yosemite Valley.",
+       "Crowded young conifers and thousands of cut stumps gave the fungus fresh entry points.",
        "slaughter99"
       ]
      ]
@@ -2045,20 +2045,20 @@ export const PLANTS = {
      "n": "White pine blister rust",
      "s": "Cronartium ribicola",
      "t": "KP",
-     "st": "Introduced disease.",
+     "st": "Introduced fungal disease.",
      "where": "Wherever sugar pine and whitebark pine grow.",
-     "why": "Kills sugar pine and whitebark pine.",
-     "know": "Orange blisters on the bark in spring and dead red-brown branches.",
+     "why": "Kills Yosemite’s five-needle pines, including sugar pine and threatened whitebark pine.",
+     "know": "Bright orange bark blisters in spring and dead red-brown branches.",
      "general": true,
      "facts": [
       [
-       "White pine blister rust, a fungus from Asia, infects many of Yosemite’s sugar pines.",
-       "In one study it was found in about two of every three unburned study plots and one in four burned plots.",
+       "White pine blister rust, an introduced fungus from Asia, infects many of Yosemite’s sugar pines.",
+       "One study detected the disease in about two of every three unburned plots and one in four burned plots.",
        "sugarnps fsblister"
       ],
       [
-       "White pine blister rust cannot finish its life cycle without a second plant, such as a currant or gooseberry.",
-       "It reached North America around 1900 and was seen in the West in 1921.",
+       "White pine blister rust requires a second host plant, such as a currant or gooseberry, to complete its life cycle.",
+       "It arrived in North America around 1900 and reached the West by 1921.",
        "fsblister"
       ]
      ]
@@ -2068,26 +2068,26 @@ export const PLANTS = {
      "s": "Armillaria",
      "t": "KV",
      "st": "Native.",
-     "where": "Forest trees, logs and stumps; snowbank fungi at the edges of melting snow.",
+     "where": "Living trees, fallen logs, and stumps; snowbank fungi appear along retreating snow edges.",
      "facts": [
       [
-       "Honey mushrooms can mark a root disease that kills trees.",
-       "Look for honey-colored caps with a ring, white fans under the bark and black cord-like strands.",
+       "Honey mushrooms can signal a root disease capable of killing trees.",
+       "Watch for honey-colored ringed caps, white mycelial fans beneath the bark, and black cord-like strands.",
        "fidlarm"
       ],
       [
-       "The red belt conk is a shelf fungus with a dark top and a red rim.",
-       "It decays wood.",
+       "The red belt conk is a woody shelf fungus with a dark top and a bright red rim.",
+       "It breaks down dead and decaying wood.",
        "fidldecay"
       ],
       [
-       "Sulfur shelf fungus is orange on top and sulfur-yellow below.",
-       "It is common on red fir.",
+       "Sulfur shelf fungus glows bright orange above and sulfur-yellow underneath.",
+       "It grows commonly on red fir.",
        "fidldecay"
       ],
       [
-       "Some mountain fungi fruit under the snow and melt little caves around themselves.",
-       "In western mountains they appear from about 4,900 to 12,500 feet; in the Sierra, look as the snow pulls back.",
+       "Some mountain fungi fruit beneath snowpacks and melt tiny chambers around themselves.",
+       "Across western mountains they appear from about 4,900 to 12,500 feet; in the Sierra Nevada, watch for them as snow retreats.",
        "snowfungi ffsc"
       ]
      ]
@@ -2100,24 +2100,24 @@ export const PLANTS = {
     {
      "n": "Lichens as a group",
      "t": "K",
-     "where": "Rock, bark and soil, up to the highest summits.",
-     "know": "Crusts, leafy rosettes and hanging tufts.",
+     "where": "Rock, bark, and soil, all the way to the highest summits.",
+     "know": "Clinging crusts, leafy rosettes, and hanging tufts.",
      "general": true,
      "topic": true,
      "facts": [
       [
-       "A 2013 inventory recorded 562 kinds of lichens in Yosemite.",
-       "That was 461 more than the park’s database had listed, including five never before recorded in North America.",
+       "A 2013 inventory documented 562 lichen species in Yosemite.",
+       "That total added 461 species to the park’s previous database, including five never before recorded in North America.",
        "hutten13"
       ],
       [
-       "Climbers helped lichen experts sample Yosemite’s cliffs.",
-       "In September 2009 ten leading lichen specialists met in the park for its first Lichen Blitz.",
+       "Rock climbers helped lichen specialists sample Yosemite’s vertical granite walls.",
+       "In September 2009, ten leading lichenologists gathered in Yosemite for its first Lichen Blitz.",
        "lichen"
       ],
       [
-       "One rare lichen found in Yosemite, Solorina spongiosa, had been known from only one other California site.",
-       "It turned up during the survey of the park’s lichens.",
+       "A rare lichen discovered in Yosemite, Solorina spongiosa, had previously been known from only one other site in California.",
+       "Specialists found it during the parkwide lichen survey.",
        "lichen"
       ]
      ]
@@ -2127,12 +2127,12 @@ export const PLANTS = {
      "s": "Letharia vulpina",
      "t": "V",
      "st": "Native.",
-     "where": "Bark and dead wood of conifers.",
+     "where": "Conifer bark and dead wood.",
      "know": "Bright chartreuse, bushy tufts.",
      "facts": [
       [
-       "Wolf lichen gets its chartreuse color from a poisonous pigment called vulpinic acid.",
-       "Northwest Coast peoples used the lichen as a yellow dye.",
+       "Wolf lichen owes its vivid chartreuse color to a toxic pigment called vulpinic acid.",
+       "Indigenous peoples of the Northwest Coast used the lichen as a yellow dye.",
        "cameo"
       ]
      ]
@@ -2142,12 +2142,12 @@ export const PLANTS = {
      "s": "Umbilicaria",
      "t": "V",
      "st": "Native.",
-     "where": "Rock faces.",
-     "know": "Leathery leaf-like discs held to the rock at one point.",
+     "where": "Exposed granite rock faces.",
+     "know": "Leathery leaf-like discs anchored to stone at a single central point.",
      "facts": [
       [
-       "Rock tripe is a leafy lichen that holds onto rock by one central point.",
-       "It is gray-brown, sometimes greenish.",
+       "Rock tripe is a leafy lichen anchored to stone by a single central holdfast.",
+       "Its leathery discs range from gray-brown to greenish.",
        "rocktripe"
       ]
      ]
@@ -2157,12 +2157,12 @@ export const PLANTS = {
      "s": "Xanthoria",
      "t": "V",
      "st": "Native.",
-     "where": "Sunny rock.",
-     "know": "Bright orange crusts and rosettes on rock.",
+     "where": "Sunlit rock.",
+     "know": "Bright orange crusts and rosettes clinging to boulders and ledges.",
      "facts": [
       [
-       "Bright orange lichens often mark the perches of birds.",
-       "Some love the nitrogen in droppings; an Alaska park finds them where birds of prey hang out.",
+       "Bright orange lichens frequently mark favorite bird perches.",
+       "Many thrive on nitrogen-rich droppings; an Alaska park notes them wherever raptors routinely perch.",
        "bela"
       ]
      ]
@@ -2173,13 +2173,13 @@ export const PLANTS = {
      "t": "K",
      "st": "Native.",
      "where": "Bare granite and glacial boulders.",
-     "why": "They are used to date rocks.",
-     "know": "Map lichen is a yellow-green crust cut by black lines, like a map.",
+     "why": "Scientists use their slow growth to estimate how long rock surfaces have been exposed.",
+     "know": "Map lichen forms a yellow-green crust netted with black lines like a map.",
      "general": true,
      "facts": [
       [
-       "Lichens on old Sierra glacial rubble can read thousands of years younger than the rubble is.",
-       "On one set of moraines the lichens read 2,000 to 3,000 years old, though the rubble is at least 10,000 years older; the researchers say forest shade had killed the first crusts.",
+       "Lichens on old Sierra Nevada glacial rubble can indicate ages thousands of years younger than the deposits themselves.",
+       "On one set of moraines, lichens measured 2,000 to 3,000 years old even though the boulders were at least 10,000 years older; researchers concluded forest shade had killed the original crusts.",
        "scuderi13"
       ]
      ]
@@ -2189,19 +2189,19 @@ export const PLANTS = {
      "s": "Bryoria, Usnea, Alectoria",
      "t": "K",
      "st": "Native.",
-     "where": "Hanging from conifers.",
-     "why": "They feed wildlife and show air pollution.",
-     "know": "Horsehair lichen is dark and stringy; beard lichen is pale green and stringy.",
+     "where": "Draped from conifer branches.",
+     "why": "Provide winter food for wildlife and act as sensitive indicators of air pollution.",
+     "know": "Horsehair lichen is dark and thread-like; beard lichen is pale green and stringy.",
      "general": true,
      "facts": [
       [
-       "Flying squirrels eat the dark horsehair lichen that hangs from conifers.",
-       "In a southern Sierra study it was part of their diet.",
+       "Northern flying squirrels eat the dark horsehair lichen hanging from conifers.",
+       "A southern Sierra Nevada study documented it in their diet.",
        "meyer05"
       ],
       [
-       "Beard and horsehair lichens are sensitive to dirty air.",
-       "Lichens have no roots or outer skin, so they soak up what the air carries.",
+       "Beard and horsehair lichens are highly sensitive to air pollution.",
+       "Lacking roots or a protective outer skin, lichens absorb pollutants directly from the air.",
        "lichen"
       ]
      ]
@@ -2210,18 +2210,18 @@ export const PLANTS = {
      "n": "Watermelon snow",
      "s": "Chlamydomonas nivalis",
      "t": "V",
-     "where": "Old snow in the high country in summer.",
-     "why": "Visitors ask why the snow is pink.",
-     "know": "Pink or red patches on old snow. It is living algae, so do not eat it.",
+     "where": "Lingering summer snowfields in the high country.",
+     "why": "Answers a classic backcountry question: why is the snow pink?",
+     "know": "Pink or reddish patches staining old snow; because it is living algae, do not eat it.",
      "facts": [
       [
-       "Pink “watermelon snow” is colored by living algae.",
-       "In Sierra tests, ultraviolet light slowed the red algae’s photosynthesis by about a quarter, against 85% for green snow algae from shady woods.",
+       "Pink “watermelon snow” gets its color from living cold-adapted algae.",
+       "In Sierra Nevada tests, ultraviolet light slowed red snow algae photosynthesis by about a quarter, compared with 85% for green snow algae from shaded woods.",
        "thomasduval95"
       ],
       [
-       "Red algae did not make Sierra snowfields noticeably darker on average in one study.",
-       "Dirt on the snow did lower how much light it reflected.",
+       "Red snow algae did not make Sierra Nevada snowfields noticeably darker on average in one study.",
+       "Windblown dirt on the snow, however, measurably lowered how much sunlight the snow reflected.",
        "thomasduval95"
       ]
      ]

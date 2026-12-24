@@ -1,227 +1,395 @@
 // The bear page: introduction, facts, questions, corrections and sources. Made for the handbook on 2026-12-23.
 export const BEAR = {
-    what: 'The American black bear is the only kind of bear in Yosemite, and most of them are brown. Between 300 and 500 live here. They eat grass, berries, insects and acorns, and our food when they can get it.',
-    glance: [
-      ['300 to 500', 'bears in the park'],
-      ['250 pounds', 'a grown male. A female weighs about 150'],
-      ['Half a pound', 'a newborn cub'],
-      ['20,000', 'calories a day in fall'],
-      ['1,600 to 34', 'break-ins and other incidents, 1998 and 2025'],
-      ['28', 'bears hit by cars in 2025'],
-    ],
-    scenes: [
-      'Look closely at a black bear',
-      'Build a bear’s meal for one October day',
-      'Where bear food grows, season by season',
-      'Incidents and cars, year by year',
-    ],
-    intro: [
-      "The only bear in Yosemite is the American black bear, and most of the ones here are not black. They are brown, cinnamon or blond. About 300 to 500 live in the park. Grizzlies lived here too, but they were hunted out: the last one known to be killed in the park was shot in about 1895, and by the early 1920s none were left in the region. A grown male black bear weighs about 250 pounds and a female about 150. A newborn cub weighs about half a pound.",
-      "A bear’s year is built around food. In spring it grazes meadow grasses and tears open logs for ants. Summer brings berries. In fall it can eat 20,000 calories in a day, much of it acorns, to store fat for winter. In late November or December it goes into a den, often a fire hollow in a big tree or a space among boulders. It does not eat or pass waste there and can lose a third of its weight. Cubs are born in the den in midwinter and stay with their mother into their second year. Bears that find enough food may stay out all winter.",
-      "For half a century people fed Yosemite’s bears, on purpose at the garbage pits and lit feeding platforms, and by accident from cars, camps and trash. Bears learned that people meant dinner. The shows ended in 1940 and the last open dumps closed around 1970, but the habit stayed. In 1998 bears broke into cars, tents and cabins about 1,600 times. The answer was to change what people did: steel lockers, hard canisters, bear-proof trash bins, firm rules, patrols and, later, GPS collars. Incidents fell by about 98%, and the hair of the bears shows that they went back toward natural food.",
-      "The work is never finished. Incidents rose again in 2026, and cars now hit nearly as many bears in a year as there are incidents. That gives every visitor two jobs: keep every scented thing away from bears, and drive slowly. Keep 50 yards away from a bear in wild places. If one comes into a camp or parking lot, or walks toward you, yell until it leaves. Do not carry bear spray, which is not allowed here. The park says that nobody has been killed or badly hurt by a black bear in Yosemite. The one most often hurt in these meetings is the bear.",
-    ],
-    facts: [
+  what: 'The American black bear is the only bear species living in Yosemite, and most individuals here wear brown, cinnamon, or blond coats rather than black. Between 300 and 500 black bears inhabit the park, foraging on meadow grass, berries, insects, and acorns, unless unsecured human food draws them off their natural diet.',
+  glance: [
+    ['300 to 500', 'American black bears living in Yosemite'],
+    ['250 pounds', 'typical adult male weight; adult females average about 150 pounds'],
+    ['Half a pound', 'weight of a newborn cub in winter'],
+    ['20,000', 'calories a bear can consume in a single autumn day'],
+    ['1,600 to 34', 'drop in human-bear incidents from 1998 to 2025'],
+    ['28', 'bears struck by vehicles in 2025'],
+  ],
+  scenes: [
+    'Look closely at an American black bear',
+    'Build a bear’s meal for one October day',
+    'Where bear food grows, season by season',
+    'Bear incidents and vehicle collisions, year by year',
+  ],
+  intro: [
+    'The American black bear is the only bear species in Yosemite, yet most bears here are brown, cinnamon, or blond rather than black. About 300 to 500 live in the park. Grizzly bears once roamed these valleys too, until hunting eradicated them: the last grizzly known to be killed in Yosemite was shot around 1895, and by the early 1920s none survived in the region. An adult male black bear weighs about 250 pounds, an adult female about 150 pounds, and a newborn cub just half a pound.',
+    'Food shapes every season of a bear’s year. In spring, bears graze fresh meadow grasses and rip open rotting logs for ants. Summer brings ripening berries. By autumn, a single bear can consume 20,000 calories a day, mostly acorns, to build fat reserves for winter. In late November or December, bears enter dens inside fire-hollowed tree trunks or cavities beneath boulders. There they neither eat nor pass waste and may lose up to one-third of their body weight. Cubs are born inside the den in midwinter and stay with their mother into their second year. Bears that keep finding food may stay active all winter.',
+    'For half a century, people fed Yosemite’s bears intentionally at open garbage pits and illuminated feeding platforms, and accidentally from cars, camps, and trash cans. Bears quickly learned to associate people with easy calories. Nightly feeding shows ended in 1940 and the last open dumps closed around 1970, yet the learned habit persisted. In 1998, bears broke into cars, tents, and cabins about 1,600 times. Changing human behavior turned the tide: steel food lockers, bear-resistant canisters, bear-proof trash bins, strict enforcement, patrols, and later GPS collars cut incidents by about 98%, and hair chemistry confirms that bears returned toward natural foods.',
+    'Keeping bears wild requires constant care. Incidents rose again in 2026, and vehicles now strike nearly as many bears each year as there are food incidents. Every visitor shares two essential responsibilities: store every scented item properly and drive slowly on park roads. Give bears at least 50 yards of space in wild areas. If a bear enters a campground or parking lot, or walks toward you, yell loudly until it leaves. Leave bear spray at home, as it is prohibited in Yosemite. According to the park, no black bear has ever killed or seriously injured a person in Yosemite; when human-bear encounters go wrong, the bear almost always pays the price.',
+  ],
+  facts: [
+    [
+      'The animal',
       [
-        "The animal",
         [
-          [
-            'Most black bears here are not black.',
-            'They are brown, blond or cinnamon. “Black bear” is the name of the species.',
-            'bears',
-          ],
-          [
-            'The largest bear measured here weighed 690 pounds.',
-            'That is more than twice the usual weight of a male.',
-            'bears',
-          ],
-          [
-            'The oldest known bear in the park was a female of 32.',
-            'She was first caught at Tuolumne Meadows in the 1980s.',
-            'bears',
-          ],
-          ['A bear stands up to see and smell better.', 'It is trying to work out what you are.', 'fsbear'],
-          [
-            'Nobody has measured how far a bear can smell.',
-            'The park’s own estimate is more than a mile, and a few miles would be no surprise. The skin that smells inside its nose has 100 times the area of ours.',
-            'bearnose',
-          ],
-          ['No black bear has ever killed or badly hurt a person in Yosemite.', '', 'bears'],
-          [
-            'Grizzlies are gone.',
-            'The last one known to be killed in the park was shot in about 1895. By the early 1920s there were none left in this region.',
-            'bears grinnell',
-          ],
-          [
-            'A bear’s teeth show about how old it is.',
-            'Biologists look at how far they are worn down. A bear of 16 is already old.',
-            'bearage',
-          ],
-          [
-            'The oldest bear that is known to be alive here is a female of 24.',
-            'She was one of the first to wear a GPS collar, in 2014. Six bears wore one in 2025.',
-            'ys26',
-          ],
-          ["California has about 60,000 black bears, and about 40% of them live in the Sierra Nevada.", "The state estimates 19 to 38 bears on every 100 square kilometers of Sierra bear country.", "cdfwbear"],
-          ["A bear’s age group tells you a lot about how it behaves.", "Park biologists use cub (under 1), yearling (1), sub-adult (2 to 3), new adult (4 to 7), middle-aged (8 to 15) and old (16 and up).", "bearage"],
-          ["Bears leave marks you can find.", "They scratch and bite trees. Here the marked trees were mostly quaking aspen, with some incense cedar and ponderosa pine.", "beattybear"],
+          'Most black bears here are not black.',
+          'Most Yosemite individuals have brown, blond, or cinnamon coats. “Black bear” is the name of the species, not its color.',
+          'bears',
         ],
-      ],
-      [
-        "What it eats",
         [
-          [
-            'In fall one bear can eat 20,000 calories in a day.',
-            'That is about 11 pounds of acorns.',
-            'bears bearacorn',
-          ],
-          [
-            'In spring it eats grass.',
-            'Fresh meadow grass comes first, and then ants, termites and other insects.',
-            'bears',
-          ],
-          [
-            'Its hair keeps a record of its meals.',
-            'Among bears that used human food, it made up 13% of the diet around 1915 and 35% from 1975 to 1985. By 2007 it was down to 13% again.',
-            'hopkins',
-          ],
-          [
-            'People once fed the bears on purpose.',
-            'In the 1930s garbage was put on a platform every night for a show, and more than 40 bears came. The last show was in September 1940.',
-            'beatty',
-          ],
-          ["A Yosemite bear is mostly a plant eater.", "In a five-year study that began in 1974, plants made up 75% of the diet and human food 15%. Ants and deer were the main animal foods.", "graber"],
-          ["In Yosemite Valley, apples became a big bear food.", "Scat collected in 2001 and 2002 showed apples at about 60% of the summer diet and 39% of the fall diet in the Valley. The trees are not native. In spring, more than 85% was grasses, sedges and rushes.", "horno"],
-          ["Human food in Valley bear scat fell from 21% to 6% between 1978 and 2002.", "Two studies 25 years apart compared what was in the droppings.", "greenleaf"],
-          ["You can read the season in a bear’s droppings.", "Spring scat is often green and tube-shaped with grass in it. In late summer and fall it is loose, with berries or bits of apple.", "bearscat"],
+          'The largest black bear ever measured in Yosemite weighed 690 pounds.',
+          'That weight is more than double the average size of an adult male.',
+          'bears',
         ],
-      ],
-      [
-        "Winter",
         [
-          [
-            'Bears go into dens in late November or December.',
-            'Pregnant females go first. The den is often a hollow burned into a big tree or a cave between boulders.',
-            'bearden',
-          ],
-          [
-            'A bear sleeps lightly and can wake up.',
-            'It does not pass any waste in the den, and it may lose a third of its weight by spring.',
-            'bears bearden',
-          ],
-          [
-            'Cubs are born in the den in late January.',
-            'There are one to three of them. They stay with their mother until they are about 16 months old.',
-            'bears bearden',
-          ],
-          [
-            'Some bears stay awake all winter.',
-            'If a bear keeps finding food it may go in late or not at all.',
-            'bearden',
-          ],
-          ["Bears come out of their dens in March or April.", "Grown males usually come out first, then lone females and young bears, and mothers with new cubs last.", "bearwake bearden"],
-          ["A fertilized bear egg waits until fall before it starts to grow.", "Bears mate in late spring or early summer. This delayed start means a thin mother may have one cub or none.", "bearbees bearwake"],
-          ["A well-fed mother has more cubs.", "Two is an average litter, three or more is possible after a rich fall.", "bearbees"],
-          ["About a quarter of black bear cubs die in their first year.", "That is a general figure for the species, given by the park’s bear team.", "bearorphan"],
-          ["A young bear is sent off on its own in its second spring or summer.", "It weighs roughly 40 to 80 pounds and has to find its own food. In one summer month the park reported that most bear reports were about these yearlings.", "bearteen bearbees"],
+          'The oldest recorded bear in Yosemite was a 32-year-old female.',
+          'Biologists first captured and identified her at Tuolumne Meadows in the 1980s.',
+          'bears',
         ],
-      ],
-      [
-        "Bears and people",
         [
-          [
-            'In 1998 bears got into cars, tents and cabins about 1,600 times.',
-            'The damage came to about $660,000. In 2015 it was less than $5,000.',
-            'bearlow',
-          ],
-          [
-            'Lockers and rules fixed it.',
-            'The park put in steel food lockers, asked hikers to carry hard canisters, and enforced the rules about food. In 2025 there were 34 incidents, 98% fewer than in 1998.',
-            'bearlow stats',
-          ],
-          [
-            'Cars hit 28 bears in 2025.',
-            'In 2015 it was 39. Bears that are hit and never reported are not in the count.',
-            'stats',
-          ],
-          [
-            'If a bear comes into a camp or a parking lot, yell at it.',
-            'Keep yelling until it leaves. Anywhere else, stay at least 50 yards away and let it be. To report a bear, call 209-372-0322.',
-            'scare safety',
-          ],
-          [
-            'In 2025 the bear team talked with more than 13,000 visitors.',
-            'It also put right 3,500 cases of food left where a bear could get it.',
-            'ys26',
-          ],
-          ["The number of incidents rose again in 2026.", "The park counted 34 by early July, 26% more than at the same time in 2025. A news report counted 50 by mid-September, up 52%. The year’s total is not out yet.", "kbw0704 norcalinc"],
-          ["Once a bear gets human food, it is very hard to undo.", "It may stop fearing people, break into cars or buildings, and in the end may have to be killed. That is why the park works so hard on the first meal.", "bearstore bearteen"],
-          ["Bear spray is not allowed in Yosemite.", "Do not carry it or use it. Your voice is the tool here.", "wildregs"],
-          ["To a bear, sunscreen and an empty cooler count as food.", "Anything with a scent counts: drinks, soap, toothpaste, cosmetics, trash and unwashed pots.", "bearstore"],
-          ["Never leave food in a car after dark.", "By day it may stay in a closed car, out of sight. At night use a metal food locker. Breaking the storage rules can cost up to $5,000.", "bearstore"],
-          ["Backpackers must carry a bear-resistant canister.", "Hanging food is not legal in Yosemite, even the two-bag hang.", "wildregs"],
-          ["Bears broke into minivans far more often than chance would predict.", "In 2004 and 2005 minivans were 7% of the vehicles and 29% of the break-ins. The study did not settle why.", "minivan"],
-          ["A bear that bluffs a charge stops before it touches you.", "Do not run. Make yourself big, yell and back away slowly. Contact is very rare. If it happens and the bear keeps attacking, fight back.", "kbwmeet"],
+          'A bear stands up on its hind legs to see and smell better.',
+          'Standing upright is a posture of curiosity, not aggression; the bear is trying to identify what you are.',
+          'fsbear',
         ],
-      ],
-      [
-        "Cars and roads",
         [
-          ["Vehicles are one of the leading causes of death for Yosemite bears.", "More than 400 collisions have been recorded since 1995.", "kbwroad"],
-          ["A “Speeding Kills Bears” sign with a red bear marks a place where a bear was hit.", "The park began its Red Bear, Dead Bear signs in 2007.", "kbwroad bearmgmt"],
-          ["2026 was on course to be a bad year for bears on the road.", "A news report counted 33 bears struck by late October, more than the 28 in all of 2025.", "norcalcars"],
+          'No study has measured the exact maximum distance a black bear can smell.',
+          'Yosemite National Park estimates more than a mile, and several miles would not be surprising. The scent-detecting membrane inside a bear’s nose has 100 times the surface area of a human’s.',
+          'bearnose',
         ],
-      ],
-      [
-        "How bears are managed",
+        ['No black bear has ever killed or seriously injured a person in Yosemite.', '', 'bears'],
         [
-          ["The park’s bear program dates from 1975.", "Its aim is a wild bear population that lives on natural food. Work today includes lockers, patrols, hazing, tags and GPS collars.", "kbwmgmt"],
-          ["Food lockers that bears cannot open were invented in Yosemite in 1977.", "The first ones were tried at White Wolf, on the Tioga Road.", "kbwlocker"],
-          ["Hazing means chasing a bear away so that it stays wary.", "Rangers use noise and, when needed, bean bags or rubber rounds that are not meant to injure.", "kbwmgmt"],
-          ["Moving a problem bear rarely works.", "One bear moved in 2015 was back in nearly the same spot in Yosemite Valley within a week. Yosemite bears are not taken out of the park.", "bearmove beartrap"],
-          ["An ear tag does not mean a bad bear.", "Tags let staff tell bears apart. Each captured bear gets a large one to read from far off and a small numbered one for life.", "bearmgmt beartrap"],
-          ["Fewer than one Yosemite bear in ten wears a collar.", "Most are never captured. A collar saves a location about once an hour.", "beartrap"],
-          ["GPS collars helped bring incidents down to 22 in 2018.", "They let staff meet a bear before it reaches a campground. The park used up to 14 a year from 2014 to 2018.", "mazur18"],
-          ["Hidden receivers tell rangers when a collared bear walks into a campground.", "Since 2005 they logged more than 200,000 detections in developed areas. The busiest hours were midnight to 6 a.m.", "bearmonitor"],
-          ["You can follow collared bears on the Bear Tracker at keepbearswild.org.", "The map shows where bears have been, with a delay. Tracks are not shown in winter, so that dens stay private.", "kbwtracker bearden"],
+          'Grizzly bears no longer live in Yosemite.',
+          'The last grizzly known to be killed in the park was shot around 1895, and by the early 1920s none remained in this region.',
+          'bears grinnell',
         ],
-      ],
-      [
-        "What scientists have learned",
         [
-          ["About 1 bear in 8 sampled from 2005 to 2007 had been living partly on human food.", "Hair from 145 bears showed 19 of them, or 13%. The same study found that dealing with a bear after trouble started did not change its diet. Keeping food away did.", "hopkins12"],
-          ["Bears do not learn to raid only from their mothers.", "A genetic study of bears in Yosemite and at Lake Tahoe found that 5 of 9 cubs did not share their mother’s habit.", "breck08"],
-          ["People change when and where bears move.", "Tracking in 2001 and 2002 found that human presence still shaped bear activity and movement around Yosemite Valley.", "matthews06"],
-          ["Telling visitors once was not enough.", "From 1989 to 2002, about 65% of Valley incidents came from human error, and in 93% of cases the person said they had been given bear information.", "horno"],
-          ["Scaring a bear works best early.", "In a study next door in Sequoia National Park, 17 of 36 bears that had learned human food stopped coming into developed areas. Yearlings were the hardest to change.", "mazur10"],
+          'Tooth wear helps biologists estimate a bear’s age.',
+          'Researchers inspect how far the teeth have worn down. By age 16, a wild black bear is already considered old.',
+          'bearage',
         ],
-      ],
-      [
-        "Then and now",
         [
-          ["Watching bears at the garbage pits was a Yosemite attraction by the early 1920s.", "Later came lit platforms and a nightly talk, which by 1931 could draw 700 people.", "harwell37 harwell31"],
-          ["In November 1933, 28 bears were trucked from Yosemite to southern California.", "They were released in the Angeles National Forest. The state says black bears in the San Bernardino Mountains trace back to Yosemite bears moved in the 1930s.", "harwell37 cdfwbear"],
-          ["In four years, 1937 to 1940, the Valley hospital treated 139 people for bear injuries.", "The count was 67 in 1937 and 2 in 1940, the year the bear show ended.", "nn206"],
-          ["Rangers once marked released bears with a dab of white paint.", "It showed which ones came back. Ear tags do that job now.", "runtebear"],
+          'The oldest bear currently known to be alive in Yosemite is a 24-year-old female.',
+          'She was among the first park bears fitted with a GPS collar in 2014. Six bears wore GPS collars in 2025.',
+          'ys26',
+        ],
+        [
+          'California supports about 60,000 American black bears, and roughly 40% live in the Sierra Nevada.',
+          'State wildlife biologists estimate 19 to 38 bears per 100 square kilometers of Sierra bear habitat.',
+          'cdfwbear',
+        ],
+        [
+          'A bear’s age class offers strong clues to its behavior.',
+          'Park biologists group bears as cub (under 1), yearling (1), sub-adult (2 to 3), new adult (4 to 7), middle-aged (8 to 15), and old (16 and older).',
+          'bearage',
+        ],
+        [
+          'Bears leave territorial scratch and bite marks on Yosemite trees.',
+          'Observers in Yosemite found bear marks most often on quaking aspen, along with some incense-cedar and ponderosa pine.',
+          'beattybear',
         ],
       ],
     ],
-    tips: {
-      fact: 'In fall one bear can eat 20,000 calories in a day. That is about 11 pounds of acorns.',
-      where:
-        'The edge of any meadow, and under black oaks in October. A parking lot with food lockers works very well too.',
-      care: 'Do not send people looking for a bear. Talk about the 50 yards first. If somebody has seen one, leave the place out of it.',
-      tricks: [
-        'Have everyone yell “Go away, bear!” together once. It is loud, it is fun, and they will remember the rule.',
+    [
+      'What bears eat',
+      [
+        [
+          'In fall one bear can eat up to 20,000 calories in a single day.',
+          'That intake equals roughly 11 pounds of acorns.',
+          'bears bearacorn',
+        ],
+        [
+          'In spring, Yosemite black bears graze on fresh meadow grass.',
+          'Tender green shoots come first, followed by ants, termites, and other insects torn from dead wood.',
+          'bears',
+        ],
+        [
+          'A bear’s hair preserves a chemical record of its diet.',
+          'Among bears that ate human food, human calories made up 13% of the diet around 1915, peaked at 35% from 1975 to 1985, and dropped back to 13% by 2007.',
+          'hopkins',
+        ],
+        [
+          'Park managers once fed Yosemite’s bears on purpose as nightly entertainment.',
+          'During the 1930s, staff dumped garbage onto a lit platform each evening, drawing more than 40 bears at a time. The final bear show took place in September 1940.',
+          'beatty',
+        ],
+        [
+          'Yosemite black bears eat a predominantly plant-based diet.',
+          'In a five-year study starting in 1974, native plants provided 75% of the diet and human food 15%, while ants and mule deer supplied most animal protein.',
+          'graber',
+        ],
+        [
+          'Historic nonnative apple orchards became a major food source for bears in Yosemite Valley.',
+          'Scat analyzed in 2001 and 2002 showed apples making up about 60% of the valley’s summer bear diet and 39% in fall, whereas spring scat contained more than 85% grasses, sedges, and rushes.',
+          'horno',
+        ],
+        [
+          'Human food in Yosemite Valley bear scat declined from 21% to 6% between 1978 and 2002.',
+          'Two field studies conducted 25 years apart compared bear droppings across the valley.',
+          'greenleaf',
+        ],
+        [
+          'You can read the changing seasons in a bear’s droppings.',
+          'Spring scat is often green and tube-shaped from grazed grass, while late-summer and fall scat turns loose and full of berry seeds or bits of apple.',
+          'bearscat',
+        ],
       ],
-      school: [
-        ['Kindergarten', 'K-LS1-1', 'Draw everything a bear needs to live here. Then draw what you need.'],
-        ['Grade 1', '1-LS1-2', 'A cub stays with its mother for more than a year. What does it learn from her?'],
-        ['Grade 5', '5-ESS3-1', 'Find out how food lockers changed what bears eat. What could your school change?'],
+    ],
+    [
+      'Winter',
+      [
+        [
+          'Yosemite black bears enter winter dens in late November or December.',
+          'Pregnant females den earliest. Most dens sit inside fire-hollowed bases of large trees or cavities between boulders.',
+          'bearden',
+        ],
+        [
+          'A hibernating black bear sleeps lightly and can wake if disturbed.',
+          'It passes no waste while denning and may lose up to one-third of its body weight before spring.',
+          'bears bearden',
+        ],
+        [
+          'Cubs are born inside the winter den in late January.',
+          'Litters range from one to three cubs, which stay with their mother until they are about 16 months old.',
+          'bears bearden',
+        ],
+        [
+          'Some Yosemite bears remain active through the winter.',
+          'When natural or human food stays available, a bear may den late or skip hibernation altogether.',
+          'bearden',
+        ],
+        [
+          'Black bears emerge from winter dens in March or April.',
+          'Adult males usually emerge first, followed by solitary females and sub-adults, with mothers and newborn cubs appearing last.',
+          'bearwake bearden',
+        ],
+        [
+          'A fertilized bear egg pauses development until fall.',
+          'Bears mate in late spring or early summer, and delayed implantation ensures that an undernourished female produces only one cub or none at all.',
+          'bearbees bearwake',
+        ],
+        [
+          'A well-fed mother bear raises larger litters.',
+          'Two cubs form an average litter, while three or more are possible after an abundant autumn.',
+          'bearbees',
+        ],
+        [
+          'About one-quarter of black bear cubs do not survive their first year.',
+          'That general survival figure for the species is reported by Yosemite’s bear management team.',
+          'bearorphan',
+        ],
+        [
+          'A young bear leaves its mother in its second spring or summer.',
+          'Weighing roughly 40 to 80 pounds, the newly independent yearling must find its own food. During one summer month, the park reported that yearlings accounted for most bear sightings and reports.',
+          'bearteen bearbees',
+        ],
       ],
-      epc: 'II',
-    },
-  };
+    ],
+    [
+      'Bears and people',
+      [
+        [
+          'In 1998, bears broke into cars, tents, and cabins in Yosemite about 1,600 times.',
+          'Property damage totaled roughly $660,000 that year, falling to less than $5,000 by 2015.',
+          'bearlow',
+        ],
+        [
+          'Lockers and rules cut Yosemite bear incidents by 98%.',
+          'Yosemite National Park installed steel food lockers, required backpackers to carry hard-sided canisters, and strictly enforced storage regulations. Incidents fell to 34 in 2025.',
+          'bearlow stats',
+        ],
+        [
+          'Vehicles struck 28 bears in Yosemite in 2025.',
+          'That compares with 39 collisions in 2015, and the official tally excludes unreported strikes.',
+          'stats',
+        ],
+        [
+          'If a bear comes into a camp or parking lot, yell loudly until it leaves.',
+          'Keep shouting to reinforce a healthy fear of people. In wild areas, stay at least 50 yards away and let the bear pass undisturbed. Report sightings or problems to 209-372-0322.',
+          'scare safety',
+        ],
+        [
+          'In 2025, Yosemite’s bear management team spoke with more than 13,000 visitors.',
+          'Staff also corrected 3,500 cases of food left accessible to bears.',
+          'ys26',
+        ],
+        [
+          'Human-bear incidents climbed again in 2026.',
+          'The park recorded 34 incidents by early July, 26% higher than the same point in 2025, and a news report counted 50 by mid-September, up 52%. The final annual total is not yet published.',
+          'kbw0704 norcalinc',
+        ],
+        [
+          'Once a bear obtains human food, reversing the habit is extremely difficult.',
+          'Food-conditioned bears lose their wariness of people, break into vehicles or buildings, and can eventually require lethal removal. Preventing that first human meal protects the bear’s life.',
+          'bearstore bearteen',
+        ],
+        [
+          'Bear spray is prohibited in Yosemite National Park.',
+          'Do not carry or deploy bear spray in the park. Proper food storage and your voice are the primary tools for staying safe.',
+          'wildregs',
+        ],
+        [
+          'To a bear’s nose, sunscreen and an empty cooler smell like food.',
+          'Store every scented item securely, including beverages, soap, toothpaste, cosmetics, trash, and unwashed cookware.',
+          'bearstore',
+        ],
+        [
+          'Store all food and scented items in metal lockers after dark to protect bears and vehicles.',
+          'During daylight hours, food may remain inside a closed vehicle strictly out of sight, but at night it must move into a bear-resistant food locker. Violations carry fines up to $5,000.',
+          'bearstore',
+        ],
+        [
+          'Backpackers must carry an approved bear-resistant food canister.',
+          'Hanging food from trees is illegal throughout Yosemite, including the two-bag counterbalance method.',
+          'wildregs',
+        ],
+        [
+          'Bears broke into minivans far more often than chance would predict.',
+          'In 2004 and 2005, minivans made up 7% of parked vehicles in Yosemite yet suffered 29% of bear break-ins. Researchers did not determine why.',
+          'minivan',
+        ],
+        [
+          'A bear that bluff-charges stops short without making contact.',
+          'Stand your ground and never run: make yourself look large, yell firmly, and back away slowly. Physical contact is exceedingly rare, but if a bear keeps attacking, fight back aggressively.',
+          'kbwmeet',
+        ],
+      ],
+    ],
+    [
+      'Cars and roads',
+      [
+        [
+          'Vehicle collisions rank among the leading causes of death for Yosemite bears.',
+          'Park records document more than 400 bear-vehicle collisions since 1995.',
+          'kbwroad',
+        ],
+        [
+          'A “Speeding Kills Bears” sign bearing a red bear marks a spot where a vehicle hit a bear.',
+          'Yosemite introduced its Red Bear, Dead Bear roadside signs in 2007 to encourage slower driving.',
+          'kbwroad bearmgmt',
+        ],
+        [
+          '2026 tracked toward an unusually deadly year for bears on Yosemite roads.',
+          'A news report tallied 33 bears struck by vehicles by late October, already surpassing the 28 collisions recorded in all of 2025.',
+          'norcalcars',
+        ],
+      ],
+    ],
+    [
+      'How bears are managed',
+      [
+        [
+          'Yosemite’s formal bear management program began in 1975.',
+          'Its mission is to maintain a wild bear population sustained by natural foods through food lockers, patrols, hazing, ear tagging, and GPS tracking.',
+          'kbwmgmt',
+        ],
+        [
+          'Bear-resistant steel food lockers were invented in Yosemite in 1977.',
+          'Park staff tested the first prototypes at White Wolf along the Tioga Road.',
+          'kbwlocker',
+        ],
+        [
+          'Hazing drives a bear out of developed areas so it stays wary of people.',
+          'Rangers use loud noise and, when necessary, non-lethal deterrents such as bean-bag rounds or rubber projectiles designed not to cause injury.',
+          'kbwmgmt',
+        ],
+        [
+          'Relocating a food-conditioned bear rarely solves the problem.',
+          'One bear relocated in 2015 walked back to nearly the same spot in Yosemite Valley within a single week. Park policy prohibits moving Yosemite bears outside the park.',
+          'bearmove beartrap',
+        ],
+        [
+          'An ear tag does not label a bear as a troublemaker.',
+          'Tags help biologists identify individual bears. Every captured bear receives one large visible tag for distant reading and one small permanent numbered tag.',
+          'bearmgmt beartrap',
+        ],
+        [
+          'Fewer than one in ten Yosemite bears wears a GPS collar.',
+          'Most park bears are never captured. Active collars log a location roughly once every hour.',
+          'beartrap',
+        ],
+        [
+          'GPS collars helped drive Yosemite bear incidents down to 22 in 2018.',
+          'Real-time alerts allowed rangers to intercept collared bears before they entered campgrounds. Yosemite deployed up to 14 collars per year from 2014 to 2018.',
+          'mazur18',
+        ],
+        [
+          'Hidden receivers alert rangers when a collared bear enters a campground.',
+          'Since 2005, automated receivers logged more than 200,000 detections in developed areas, peaking between midnight and 6 am.',
+          'bearmonitor',
+        ],
+        [
+          'You can follow collared Yosemite bears online through the Bear Tracker at keepbearswild.org.',
+          'The map displays recent movements on a time delay to protect wildlife and pauses during winter so den sites remain private.',
+          'kbwtracker bearden',
+        ],
+      ],
+    ],
+    [
+      'What scientists have learned',
+      [
+        [
+          'About 1 in 8 Yosemite bears sampled from 2005 to 2007 relied partly on human food.',
+          'Hair samples from 145 bears identified 19 individuals, or 13%. The study also showed that managing a bear after conflicts began did not alter its diet, whereas securing human food did.',
+          'hopkins12',
+        ],
+        [
+          'Bears do not learn to raid human food solely from their mothers.',
+          'A genetic study at Yosemite and Lake Tahoe revealed that 5 of 9 cubs did not share their mother’s foraging habit.',
+          'breck08',
+        ],
+        [
+          'Human activity shifts when and where Yosemite bears move.',
+          'Radio-tracking in 2001 and 2002 showed that human presence strongly shaped bear movement patterns and timing around Yosemite Valley.',
+          'matthews06',
+        ],
+        [
+          'Warning visitors once about bear safety proved insufficient on its own.',
+          'From 1989 to 2002, human error caused about 65% of Yosemite Valley incidents, even though 93% of those visitors reported receiving bear-safety information.',
+          'horno',
+        ],
+        [
+          'Hazing works best before a bear’s habit becomes entrenched.',
+          'In neighboring Sequoia National Park, 17 of 36 food-conditioned bears stopped entering developed areas after consistent hazing, with yearlings proving hardest to redirect.',
+          'mazur10',
+        ],
+      ],
+    ],
+    [
+      'Then and now',
+      [
+        [
+          'Watching bears feed at garbage pits became a Yosemite spectacle by the early 1920s.',
+          'Illuminated feeding platforms and nightly ranger talks followed, drawing crowds of up to 700 visitors by 1931.',
+          'harwell37 harwell31',
+        ],
+        [
+          'In November 1933, park staff trucked 28 bears from Yosemite to southern California.',
+          'Workers released them in the Angeles National Forest, and California wildlife officials note that black bears in the San Bernardino Mountains descend from Yosemite bears relocated during the 1930s.',
+          'harwell37 cdfwbear',
+        ],
+        [
+          'Between 1937 and 1940, the Yosemite Valley hospital treated 139 visitors for bear injuries.',
+          'Injuries dropped from 67 in 1937 to just 2 in 1940, the year the nightly bear shows ended.',
+          'nn206',
+        ],
+        [
+          'Early rangers marked captured bears with a dab of white paint before release.',
+          'Paint spots revealed which bears returned to campgrounds, a tracking role now filled by numbered ear tags.',
+          'runtebear',
+        ],
+      ],
+    ],
+  ],
+  tips: {
+    fact: 'In autumn, a single Yosemite black bear can consume 20,000 calories in one day, equal to about 11 pounds of acorns.',
+    where:
+      'Along any meadow margin, beneath California black oaks in October, or beside a parking-area food locker where stewardship happens firsthand.',
+    care: 'Never direct visitors to search for bears. Lead with the 50-yard viewing distance, and keep specific sighting locations private when someone reports seeing a bear.',
+    tricks: [
+      'Practice yelling “Go away, bear!” together as a group. It gets everyone laughing and makes the safety habit memorable.',
+    ],
+    school: [
+      ['Kindergarten', 'K-LS1-1', 'Draw everything a black bear needs to survive in Yosemite. Then draw what you need.'],
+      ['Grade 1', '1-LS1-2', 'A cub stays with its mother for more than a year. What survival skills does it learn from her?'],
+      ['Grade 5', '5-ESS3-1', 'Investigate how steel food lockers changed Yosemite bear diets. What human habit could your school change to protect wildlife?'],
+    ],
+    epc: 'II',
+  },
+};
 
 export const BEAR_SOURCES = {
   cdfwbear: ["California Department of Fish and Wildlife 2025, Black Bear Conservation and Management Plan", "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=231227"],
@@ -263,9 +431,9 @@ export const BEAR_SOURCES = {
 export const BEAR_QA = [
   [
     "Will a bear attack me?",
-    "It is very unlikely. No black bear has ever killed or badly hurt a person in Yosemite. Give it 50 yards, and if it comes toward you, stand your ground and yell.",
-    "What do you think the bear is worried about?",
-    "Deer have hurt more people here than bears have.",
+    "An attack is exceedingly unlikely. No black bear has ever killed or seriously injured a person in Yosemite. Keep at least 50 yards away, and if a bear approaches you, stand your ground and yell loudly.",
+    "What do you think the bear is watching for when it sees people?",
+    "Mule deer have injured more visitors in Yosemite than black bears have.",
     "animals",
     "bear",
     "NPS: Black bears",
@@ -273,79 +441,79 @@ export const BEAR_QA = [
   ],
   [
     "Can I carry bear spray?",
-    "No. Bear spray is not allowed in Yosemite. Your voice and your food storage are what keep you safe.",
-    "What is the loudest thing you can shout at a bear?",
-    "The black bears here are usually scared off by loud yelling.",
+    "No. Bear spray is prohibited in Yosemite National Park. Proper food storage and your voice are your best safety tools here.",
+    "What is the boldest, loudest phrase you can shout to haze a bear?",
+    "Yosemite’s black bears almost always retreat when visitors shout firmly and stand tall.",
     "animals",
     "bear",
     "NPS: Wilderness regulations",
     "https://www.nps.gov/yose/planyourvisit/wildregs.htm"
   ],
   [
-    "Why can’t I just hang my food in a tree?",
-    "Because bears here learned to get hung food. Hanging is not legal now. Overnight hikers carry a bear-resistant canister.",
-    "How would you open a locked can with no hands?",
-    "Food lockers are at every campsite and most trailheads.",
+    "Why can’t I hang my food in a tree?",
+    "Yosemite bears learned how to defeat hanging food bags long ago, so tree-hanging is illegal across the park. Overnight backpackers must carry an approved bear-resistant canister.",
+    "If you had no hands, how would you try to open a sealed canister?",
+    "Bear-resistant steel food lockers are available at every campground and most major trailheads.",
     "animals",
     "bear",
     "NPS: Wilderness regulations",
     "https://www.nps.gov/yose/planyourvisit/wildregs.htm"
   ],
   [
-    "What does the tag on that bear’s ear mean?",
-    "It lets the bear team tell one bear from another. It does not mean the bear is in trouble.",
-    "If you studied one bear for years, what would you want to know?",
-    "Some bears also wear GPS collars, so staff can reach them before they reach a campground.",
+    "What does the ear tag on that bear mean?",
+    "Ear tags help Yosemite’s bear management team identify individual bears. Seeing a tag does not mean the bear is in trouble.",
+    "If you could follow one individual bear for years, what would you want to learn?",
+    "Some bears also wear GPS collars so rangers can intercept them before they reach campgrounds.",
     "animals",
     "bear",
     "NPS: Bear management",
     "https://www.nps.gov/yose/learn/nature/bear-management.htm"
   ],
   [
-    "Why don’t you just move the problem bears?",
-    "Moving them rarely works. They walk home. One was back in Yosemite Valley within a week.",
-    "What would bring you back to a place?",
-    "The better fix is for the bear never to get human food at all.",
+    "Why don’t rangers simply relocate problem bears?",
+    "Relocation rarely works because bears navigate straight back to their home range. One bear relocated in 2015 returned to Yosemite Valley within a single week.",
+    "What draws you back to a place you know well?",
+    "Preventing a bear from ever tasting human food is far more effective than moving it afterward.",
     "animals",
     "bear",
     "NPS: So where are you taking that bear?",
     "https://www.nps.gov/yose/blogs/so-where-are-you-taking-that-bear.htm"
   ],
   [
-    "Do bears hibernate here?",
-    "Most do, from late November or December until March or April. Some that keep finding food stay up.",
-    "What would you need to get through four months without eating?",
-    "Pregnant females go into dens first. Cubs are born there.",
+    "Do Yosemite bears hibernate?",
+    "Most hibernate from late November or December until March or April. Bears that continue finding natural or human food may remain active all winter.",
+    "What would your body need to survive four months without a single meal?",
+    "Pregnant females enter winter dens earliest, and cubs are born inside the den during winter.",
     "animals",
     "bear",
     "NPS: Black bears",
     "https://www.nps.gov/yose/learn/nature/bears.htm"
   ],
   [
-    "Is that a grizzly? It’s brown.",
-    "No. It is a black bear. Black is the name of the species, and most black bears here are brown, blond or cinnamon.",
-    "What else has a name that does not match what you see?",
-    "There have been no grizzlies here since about a century ago.",
+    "Is that a grizzly bear? Its fur is brown.",
+    "No, it is an American black bear. “Black bear” is the species name, and most bears in Yosemite have brown, blond, or cinnamon coats.",
+    "What other animals have common names that do not match their appearance?",
+    "Grizzly bears have been absent from the Yosemite region for roughly a century.",
     "animals",
     "bear",
     "NPS: Black bears",
     "https://www.nps.gov/yose/learn/nature/bears.htm"
   ],
   [
-    "Where can I watch bears online?",
-    "The website keepbearswild.org has a map of where collared bears have been. The locations are delayed to protect the bears.",
-    "Why would a bear map need to be late?",
-    "The map is taken down in late fall and winter so that dens stay private.",
+    "Where can I follow Yosemite bears online?",
+    "Visit keepbearswild.org to view an interactive map of collared bears’ recent movements. Locations are shown on a time delay to protect wildlife from disturbance.",
+    "Why does delaying bear locations help keep them wild?",
+    "Managers take the tracker offline in late fall and winter so den locations remain private.",
     "animals",
     "bear",
     "Keep Bears Wild: bear tracker",
     "https://www.keepbearswild.org/bear-tracker"
   ],
   [
-    "What do I do if I see a bear hurt, or food left out?",
-    "Call the Save-A-Bear hotline at 209-372-0322, or tell any ranger. In an emergency call 911.",
-    "Who else in your group should save this number?",
-    "Sightings and overflowing trash count too.",
+    "What should I do if I see an injured bear or unsecured food?",
+    "Call the Save-A-Bear hotline at 209-372-0322, or notify any park ranger. In an emergency, dial 911.",
+    "Who else in your group should save the hotline number before heading out?",
+    "Report bear sightings near camps and overflowing trash bins to the same hotline.",
     "animals",
     "bear",
     "Keep Bears Wild: bear encounters",
@@ -355,18 +523,18 @@ export const BEAR_QA = [
 
 export const BEAR_MYTHS = [
   [
-    "“Bears that raid cars learned it from their mothers.”",
+    "“Bears that break into cars learned the habit from their mothers.”",
     "Sometimes, not always",
-    "A genetic study in Yosemite and at Lake Tahoe found that 5 of 9 cubs did not share their mother’s habit. Another study, of Yosemite and Sequoia bears, found that mothers do pass foraging habits on.",
-    "“Some learn it from mom, and some find it on their own. Either way, we are the source.”",
+    "A genetic study at Yosemite and Lake Tahoe found that 5 of 9 cubs did not share their mother’s foraging habit, whereas another study in Yosemite and Sequoia showed mothers do pass some foraging behaviors to cubs.",
+    "“Some bears learn from their mothers, while others discover unsecured food on their own. Either way, human food is the source.”",
     "Moderate",
     "bear"
   ],
   [
-    "“A bear’s nose is 2,100 times better than ours.”",
-    "No study behind the number",
-    "The park says smell is hard to measure and that more than a mile is a careful estimate.",
-    "“A bear can smell food from more than a mile away.”",
+    "“A bear’s sense of smell is 2,100 times stronger than a human’s.”",
+    "No study supports that figure",
+    "Yosemite National Park notes that smelling distance is difficult to measure precisely and uses more than a mile as a careful estimate.",
+    "“A black bear can detect food from more than a mile away.”",
     "Moderate",
     "bear"
   ]
@@ -375,7 +543,7 @@ export const BEAR_MYTHS = [
 export const BEAR_SAFE = [
   [
     "“You should yell at a bear.”",
-    "In a campground, parking lot or picnic area, or if it approaches, yelling is what the park asks you to do.",
+    "Yes. In a campground, parking lot, or picnic area, or whenever a bear approaches you, shouting firmly is what Yosemite National Park asks visitors to do.",
     "bear"
   ]
 ];
@@ -383,8 +551,8 @@ export const BEAR_SAFE = [
 export const BEAR_NEWS = [
   [
     "2026",
-    "Bear incidents are at record lows.",
-    "They reached lows of about 22 to 38 a year from 2016 to 2025, apart from 54 in 2021. In 2026 they rose: 50 by mid-September, according to a news report.",
+    "Yosemite bear incidents remain at record lows.",
+    "Incidents held at historic lows of roughly 22 to 38 per year from 2016 to 2025, aside from 54 in 2021. In 2026 they climbed again, reaching 50 by mid-September according to a news report.",
     "bear",
     "NPS, Park statistics",
     "https://www.nps.gov/yose/learn/management/statistics.htm"

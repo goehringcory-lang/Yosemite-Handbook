@@ -10,24 +10,24 @@ const AU = 107.47, // the distance from the Sun to Earth in widths of the Sun
 const BODIES = [
   ['The Sun', 0, SUN, '#ffd34d', ''],
   ['Mercury', 0.387, 4879, '#b9aea2', 'A year there lasts 88 days.'],
-  ['Venus', 0.723, 12104, '#f0dfb4', 'The brightest planet in our sky, and hot enough to melt lead.'],
+  ['Venus', 0.723, 12104, '#f0dfb4', 'The brightest planet in Earth’s sky, and hot enough to melt lead.'],
   ['Earth', 1, 12742, '#5aa2e0', 'Everyone you have ever heard of lived on this speck.'],
-  ['Mars', 1.524, 6779, '#dd7a4a', 'The planet where our robots drive around.'],
-  ['Jupiter', 5.203, 139820, '#dcb48a', 'It is more than twice as heavy as all other planets together.'],
-  ['Saturn', 9.55, 116460, '#ecd59b', 'Its rings would reach from Earth more than halfway to the Moon.'],
+  ['Mars', 1.524, 6779, '#dd7a4a', 'The planet explored by robotic rovers.'],
+  ['Jupiter', 5.203, 139820, '#dcb48a', 'More than twice as massive as all the other planets combined.'],
+  ['Saturn', 9.55, 116460, '#ecd59b', 'Its rings span more than halfway from Earth to the Moon.'],
   [
     'Uranus',
     19.2,
     50724,
     '#a5dde0',
-    'It was found with a telescope in 1781. Nobody had known that there were more planets.',
+    'Discovered by telescope in 1781; until then, no one knew additional planets existed.',
   ],
   [
     'Neptune',
     30.07,
     49244,
     '#5f86e6',
-    'Once around the Sun takes 165 years. It has gone around once since it was found in 1846.',
+    'One orbit around the Sun takes 165 years. Neptune has completed just one orbit since its discovery in 1846.',
   ],
 ];
 // the Sun as a thing that fits in a hand: key, inches, words
@@ -231,22 +231,22 @@ export function walk() {
     if (near && near.f === 0)
       A.read(
         `The Sun is ${size[2]}`,
-        `Now walk. Earth stands ${feet(feetPer)} away. The next star would be ${fmt(Math.round((268550 * feetPer) / 5280 / 10) * 10)} miles away.`,
+        `Start walking. Earth stands ${feet(feetPer)} away, while the next nearest star would be ${fmt(Math.round((268550 * feetPer) / 5280 / 10) * 10)} miles away.`,
       );
     else if (near)
       A.read(
         `${near.name}: ${feet(near.f)}, about ${fmt(Math.max(1, Math.round(near.f / 2.5)))} steps`,
-        `As big as ${like(near.mm)}. ${near.name === 'Earth' ? `The Moon is ${near.mm * 30.17 > 25 ? feet((near.mm * 30.17) / 304.8) : 'a tenth of an inch'} away. That is as far as people have ever traveled. ` : ''}${near.text} Sunlight needs ${near.light} to get here.`,
+        `About the size of ${like(near.mm)}. ${near.name === 'Earth' ? `The Moon sits ${near.mm * 30.17 > 25 ? feet((near.mm * 30.17) / 304.8) : 'one-tenth of an inch'} away, the farthest humans have ever traveled. ` : ''}${near.text} Sunlight takes ${near.light} to reach it.`,
       );
     else if (next)
       A.read(
-        `${fmt(paces)} steps: nothing here`,
-        `${next.name} is ${feet(next.f - at)} farther on. Light would move along this path at ${size[1] < 1 ? 'less than a tenth of an inch' : (feetPer * 12) / LIGHT < 3 ? ((feetPer * 12) / LIGHT).toFixed(1) + ' inches' : ((feetPer * 12) / LIGHT).toFixed(0) + ' inches'} a second.`,
+        `${fmt(paces)} steps: empty space`,
+        `${next.name} lies ${feet(next.f - at)} farther ahead. At this scale, light travels at ${size[1] < 1 ? 'less than one-tenth of an inch' : (feetPer * 12) / LIGHT < 3 ? ((feetPer * 12) / LIGHT).toFixed(1) + ' inches' : ((feetPer * 12) / LIGHT).toFixed(0) + ' inches'} per second.`,
       );
     else
       A.read(
         'The planets end here',
-        `The nearest star after the Sun is ${fmt(Math.round((268550 * feetPer) / 5280 / 10) * 10)} miles farther on.`,
+        `The next nearest star beyond the Sun lies ${fmt(Math.round((268550 * feetPer) / 5280 / 10) * 10)} miles farther ahead.`,
       );
     g.redraw();
   }
@@ -298,7 +298,7 @@ export function walk() {
       'the distances',
     );
   A.note(
-    'Distances and sizes have the same scale. Only the glasses on the posts make the planets larger. In reality the planets never stand in one line. A step is counted as 2½ feet.',
+    'Distances and planet sizes share the same scale; only the magnified circles on the posts enlarge the planets for visibility. In reality, the planets never align in one row. One step equals 2½ feet.',
   );
   open('ball');
   table();

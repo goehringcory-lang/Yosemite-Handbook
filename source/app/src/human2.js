@@ -115,26 +115,30 @@ const OVER = along([
   [61.6, 38.8],
 ]);
 const GOODS = {
-  acorn: ['Acorns', 1, 'Going east. Oaks are few beyond the mountains, so a load of acorns was worth the climb.'],
+  acorn: [
+    'Acorns',
+    1,
+    'Going east. Because oaks are scarce east of the Sierra Nevada crest, a load of acorns was well worth the climb.',
+  ],
   obsidian: [
     'Obsidian',
     0,
-    'Coming west. This volcanic glass breaks into edges sharper than a razor. None of it forms on this side, so every piece found here was carried over by somebody.',
+    'Coming west. This volcanic glass fractures into edges sharper than a razor. None forms on the western slope, so every piece found in Yosemite was carried across the mountains.',
   ],
   salt: [
     'Salt and pine nuts',
     0,
-    'Coming west. Salt from the desert basins, and rich, oily nuts from the pines of the dry side.',
+    'Coming west. Salt came from desert basins, along with rich, oily pine nuts from the dry eastern slope.',
   ],
   fly: [
     'Fly pupae',
     0,
-    'Coming west. In summer the shore of Mono Lake is black with alkali flies. Their pupae, dried and cleaned, are a rich food. The Kootzaduka’a people take their name from it.',
+    'Coming west. In summer, alkali flies blanket the shore of Mono Lake. Dried and cleaned, their pupae provide a rich food source that gave the Kootzaduka’a people their name.',
   ],
   shell: [
     'Shell beads',
     1,
-    'Going east. Clamshell beads and dried fish came from the coast and the big valley, passed from one people to the next.',
+    'Going east. Clamshell beads and dried fish traveled inland from the coast and the broad valley to the west, passing from one community to the next.',
   ],
 };
 // ---- how five travelers cover sixty miles. at(h): part of the way after h hours
@@ -144,7 +148,7 @@ const TRIP = [
     k: 'coach',
     y: '1890',
     l: 'By stagecoach',
-    n: 'Ten hours, a bed at Wawona, six more hours',
+    n: 'Ten hours on the road, an overnight stay at Wawona, and six more hours',
     end: 30,
     at: h => (h < 10 ? (h / 10) * 0.6875 : h < 24 ? 0.6875 : 0.6875 + ((h - 24) / 6) * 0.3125),
   },
@@ -152,7 +156,7 @@ const TRIP = [
     k: 'train',
     y: '1907',
     l: 'By train, then horses',
-    n: 'The last 14 miles take four hours',
+    n: 'The final 14 miles take four hours',
     end: 6.4,
     at: h => (h < 2.4 ? ((h / 2.4) * 46) / 60 : 46 / 60 + (((h - 2.4) / 4) * 14) / 60),
   },
@@ -160,18 +164,18 @@ const TRIP = [
     k: 'bus',
     y: '1913',
     l: 'By train, then motor stage',
-    n: 'The first cars that carried passengers',
+    n: 'The first motor vehicles carrying passengers',
     end: 4,
     at: h => (h < 2.4 ? ((h / 2.4) * 46) / 60 : 46 / 60 + (((h - 2.4) / 1.6) * 14) / 60),
   },
-  { k: 'car', y: 'Now', l: 'By car', n: 'If the gate is quiet', end: 1.7, at: h => h / 1.7 },
+  { k: 'car', y: 'Now', l: 'By car', n: 'When entrance gates are clear', end: 1.7, at: h => h / 1.7 },
 ];
 const clock = h => {
   const t = (6 + h) % 24,
     m = Math.round(t * 60) % 1440,
     a = Math.floor(m / 60),
     b = m % 60;
-  return `${((a + 11) % 12) + 1}:${String(b).padStart(2, '0')} ${a < 12 ? 'a.m.' : 'p.m.'}`;
+  return `${((a + 11) % 12) + 1}:${String(b).padStart(2, '0')} ${a < 12 ? 'am' : 'pm'}`;
 };
 const wheelR = (x, a, b, r, c) => {
   x.strokeStyle = c;
@@ -342,7 +346,7 @@ export const HS = {
   first_year() {
     wheel({
       c: 'One year',
-      c2: 'in the Valley',
+      c2: 'in the valley',
       at: Math.floor(((new Date().getMonth() + 1) % 12) / 3),
       seg: [
         [
@@ -350,8 +354,8 @@ export const HS = {
           14,
           'Winter',
           [
-            'Stores of acorns, seeds and dried food carry people through. Some families move lower, below the snow.',
-            'Mushrooms are shredded and dried. The red winter shoots of creek dogwood are cut for baskets.',
+            'Stored acorns, seeds, and dried foods carry families through winter. Some families move to lower elevations below the snow.',
+            'People shred and dry mushrooms, and cut the red winter shoots of creek dogwood for basketry.',
           ],
           '#3f6f93',
           'Winter',
@@ -361,8 +365,8 @@ export const HS = {
           5,
           'Spring',
           [
-            'Fresh greens end a winter of stored food. Creeks run high and the deer move back uphill.',
-            'Basket makers watch their plants. New shoots are what a good basket is made of.',
+            'Fresh greens end a winter of stored foods. Creeks run high, and deer move back upslope.',
+            'Basket weavers tend their plants closely; straight new shoots make strong baskets.',
           ],
           '#4d7f3e',
           'Spring',
@@ -372,8 +376,8 @@ export const HS = {
           8,
           'Summer',
           [
-            'Women gather seeds, berries and basket plants. A basket is a tool here: it carries seeds and water, and food is cooked in it.',
-            'Dried manzanita berries become a cool cider. At the end of the season people set small fires, to clear the ground under the oaks and help the useful plants.',
+            'Women gather seeds, berries, and basketry plants. Baskets serve as essential tools for carrying seeds and water and for cooking food.',
+            'Dried manzanita berries make a cool cider. Late in the season, people set low-intensity fires to clear brush beneath oaks and encourage useful plants.',
           ],
           '#b0660f',
           'Summer',
@@ -383,8 +387,8 @@ export const HS = {
           11,
           'Autumn',
           [
-            'Acorns fall, and black oak is the favorite. They go into tall granaries called chuckahs, lined with strong-smelling plants. One chuckah holds several hundred pounds.',
-            'The flour is rinsed until the bitter taste is gone. Then it is cooked in a watertight basket with hot stones, in about twenty minutes.',
+            'Acorns fall, with California black oak the favorite. People store them in tall granaries called chuckahs, lined with aromatic plants; one chuckah holds several hundred pounds.',
+            'After leaching acorn flour until the bitterness is gone, cooks boil it in watertight baskets with heated stones in about 20 minutes.',
           ],
           '#8f3f22',
           'Autumn',
@@ -392,7 +396,7 @@ export const HS = {
       ],
     });
     A.note(
-      'From the park’s pages on Native plant use, which describe Miwok and Paiute ways of living here. Families differed. Tribal members still burn, prune, plant and gather black oak in the park today.',
+      'Adapted from National Park Service accounts of Native American plant use describing Miwok and Paiute lifeways. Practices varied by family. Today, Tribal members continue to burn, prune, plant, and gather California black oak in Yosemite.',
     );
   },
   first_trade() {
@@ -409,7 +413,7 @@ export const HS = {
         ['Yosemite Valley', 29.5, 50.6],
         ['Tuolumne Meadows', 48.4, 36.4],
         ['To Mono Lake', 60.4, 38.7],
-        ['The foothills', 5, 56.6],
+        ['Foothills', 5, 56.6],
       ],
     });
     T.view([33, 46.5, 63, 196, 42]);
@@ -455,7 +459,7 @@ export const HS = {
         T.move();
       }, 45);
     A.note(
-      'The band shows a direction, not a route. Trails and camps are left off this map on purpose. From the park’s page on tools and trade.',
+      'This band shows a general direction rather than a specific route; trails and campsites are intentionally omitted. Source: National Park Service accounts of Native American tools and trade.',
     );
   },
   first_now() {
@@ -473,33 +477,33 @@ export const HS = {
             quote(
               s,
               '… we have been present in the region for over ten thousand years.',
-              'North Fork Rancheria of Mono Indians, in the park’s report “Voices of the People,” 2019',
+              'North Fork Rancheria of Mono Indians, in the National Park Service report “Voices of the People,” 2019',
             ),
           () =>
             num(
               s,
               'Thousands',
-              'of Miwok people were killed or starved during the gold rush, by the park’s own account',
+              'of Miwok people were killed or starved during the gold rush, according to National Park Service accounts',
             ),
           () =>
             num(
               s,
               '400 to 600',
-              'bushels of acorns found and burned in the Valley, as Lafayette Bunnell of the battalion guessed',
+              'bushels of acorns found and burned in Yosemite Valley, as estimated by Lafayette Bunnell of the Mariposa Battalion',
             ),
-          () => num(s, '6 of 7', 'of today’s associated tribes had ancestors who signed'),
+          () => num(s, '6 of 7', 'of Yosemite’s traditionally associated Tribes had ancestors who signed'),
           () => fig(s, 'council'),
           () =>
             quote(
               s,
               'This valley was not given to us by our fathers for a day, or a year, but for all time.',
-              'From the petition of Native residents to the president and Congress, about 1891',
+              'Petition of Native American residents to the president and Congress, about 1891',
             ),
-          () => quote(s, 'Too dirty; too much bushy.', 'To-tu-ya, looking over the meadow in July 1929'),
-          () => num(s, '39 years', 'is how long this last village stood'),
+          () => quote(s, 'Too dirty; too much bushy.', 'To-tu-ya, overlooking the meadow in July 1929'),
+          () => num(s, '39 years', 'was how long this last valley village stood'),
           () =>
             quote(s, 'The Park Service came and burned the cabins out.', 'Deborah Tucker, in National Parks magazine'),
-          () => num(s, '44 years', 'and still waiting for an answer in 2026'),
+          () => num(s, '44 years', 'and still awaiting a final answer in 2026'),
           () =>
             quote(
               s,
@@ -519,79 +523,79 @@ export const HS = {
           0,
           'Before',
           'Home',
-          'Families move with the seasons between the Valley, the high country and the foothills. Seven tribes trace their ancestors to this land.',
+          'Families move with the seasons among Yosemite Valley, the high country, and the foothills. Seven traditionally associated Tribes trace their ancestors to this land.',
         ],
-        [1, '1849', 'The gold rush', 'Miners pour into the foothills. They take the rivers, the game and the land.'],
+        [1, '1849', 'The California Gold Rush', 'Miners pour into the foothills, seizing the rivers, game, and land.'],
         [
           2,
           'March 1851',
-          'Soldiers in the Valley',
-          'A state militia called the Mariposa Battalion comes to remove the people. It burns their homes and their food for the winter.',
+          'Militia in Yosemite Valley',
+          'The Mariposa Battalion, a California state militia, enters the valley to forcibly remove Native residents, burning their homes and winter food stores.',
         ],
         [
           3,
           '1851',
-          'Promises on paper',
-          'Tribes in California sign treaties that promise them land. The Senate never ratifies them.',
+          'Unratified treaties',
+          'Tribes across California sign treaties promising reserved lands. The US Senate never ratifies them.',
         ],
         [
           4,
           '1850s on',
-          'Coming home',
-          'Families return. They live and work in a valley that is filling with hotels and tourists.',
+          'Returning home',
+          'Families return, living and working in a valley rapidly filling with hotels and tourists.',
         ],
         [
           5,
           'About 1891',
-          'A letter to Washington',
-          'Native residents ask the president and Congress for a fair hearing. The petition describes a valley fenced, plowed and grazed until their food plants are gone.',
+          'A petition to Washington',
+          'Native American residents petition the president and Congress for a fair hearing, describing a valley fenced, plowed, and grazed until their food plants disappeared.',
         ],
         [
           6,
           '1929',
-          'To-tu-ya comes back',
-          'She was driven out as a girl in 1851. She returned 78 years later, when she was known as Maria Lebrado. She noticed at once that the open meadows were filling with brush. Writers called her “the last survivor.” Her people had not vanished.',
+          'To-tu-ya returns',
+          'Driven out as a girl in 1851, To-tu-ya, known as Maria Lebrado, returns 78 years later. She immediately notices brush overtaking the once-open meadows. Writers called her “the last survivor,” yet her people never vanished.',
         ],
         [
           7,
           '1930',
           'A new village',
-          'The government moves Native families into small cabins at Wahhoga. People had lived on that spot more than two thousand years before.',
+          'The federal government moves Native families into small cabins at Wahhoga, a site where people had lived more than 2,000 years earlier.',
         ],
         [
           8,
           '1969',
-          'The last houses burn',
-          'Families had to leave as their park jobs ended. In 1969 the last ones were gone, and the empty houses were burned.',
+          'The last cabins burn',
+          'Families had to leave as their park jobs ended. By 1969 the last residents had left, and the National Park Service burned the remaining cabins.',
         ],
         [
           9,
           '1982',
-          'Asking to be recognized',
-          'The Southern Sierra Miwuk Nation petitions the federal government. In 2018 the government proposes to say no. The nation answers with more evidence.',
+          'Petitioning for federal recognition',
+          'The Southern Sierra Miwuk Nation petitions the federal government for recognition. After the government proposes denial in 2018, the Nation submits additional evidence.',
         ],
         [
           10,
           '2018',
-          'Wahhoga again',
-          'The park and the nation sign a 30-year agreement to bring the village back. In 2025 the first ceremony is held in the new roundhouse.',
+          'Wahhoga rebuilt',
+          'The National Park Service and the Southern Sierra Miwuk Nation sign a 30-year agreement to reestablish the village. In 2025 the community holds the first ceremony in the new roundhouse.',
         ],
         [
           11,
           'December 2025',
           'Land and fire',
-          'About 900 acres at Henness Ridge, beside the park, are returned to the Southern Sierra Miwuk Nation. In the same month a cultural burning program called Little Fires lights its first fire in the park.',
+          'About 900 acres at Henness Ridge, bordering the park, return to the Southern Sierra Miwuk Nation. That same month, the Little Fires cultural burning program lights its first burn in Yosemite.',
         ],
       ],
     });
-    A.note('The dots are evenly spaced so that you can choose them. The years between them are not equal.');
+    A.note('Points are evenly spaced for easy selection; the intervals between dates are not equal.');
   },
 
   pic_stereo: () => stereo(['studio', 'nevada', 'cav']),
   pic_gallery: () => gallery(),
   pic_law() {
     steps({
-      label: 'Follow the pictures east',
+      label: 'Follow the photographs east',
       from: 0,
       to: 6,
       fl: '1855',
@@ -599,23 +603,23 @@ export const HS = {
       play: 5200,
       side(s, i) {
         [
-          () => num(s, '1857', 'Ayres’s drawings of Yosemite are shown in New York'),
-          () => fig(s, 'mirror', 'Mirror Lake, made by Charles Weed on a later trip, in 1865'),
-          () => fig(s, 'grizzly', 'The Grizzly Giant, Carleton Watkins, 1861'),
+          () => num(s, '1857', 'Thomas Ayres’s Yosemite drawings are exhibited in New York'),
+          () => fig(s, 'mirror', 'Mirror Lake, photographed by Charles Weed on a later trip in 1865'),
+          () => fig(s, 'grizzly', 'The Grizzly Giant, photographed by Carleton Watkins, 1861'),
           () =>
             quote(
               s,
               'As specimens of the photographic art they are unequaled.',
-              'The New York Times, 1862, on Watkins’s Yosemite pictures',
+              'The New York Times, 1862, on Watkins’s Yosemite photographs',
             ),
-          () => fig(s, 'gates', 'Gates of the Yosemite, painted by Bierstadt about 1882'),
+          () => fig(s, 'gates', 'Gates of the Yosemite, painted by Albert Bierstadt about 1882'),
           () =>
             quote(
               s,
               '… for public use, resort, and recreation … inalienable for all time.',
               'The Yosemite Grant, signed June 30, 1864',
             ),
-          () => num(s, '87 years', 'before Olmsted’s report was printed'),
+          () => num(s, '87 years', 'passed before Frederick Law Olmsted’s report was published'),
         ][i]();
       },
       ev: [
@@ -623,43 +627,43 @@ export const HS = {
           0,
           '1855',
           'A tourist brings an artist',
-          'James Hutchings leads the first party of tourists into the Valley. He brings Thomas Ayres to draw it. One of the drawings is printed and sold across California.',
+          'James Hutchings leads the first tourist party into Yosemite Valley, bringing artist Thomas Ayres to draw it. One drawing is printed and sold across California.',
         ],
         [
           1,
           '1859',
           'The first photographs',
-          'Charles Weed carries a camera into the Valley in June. The first photograph of Yosemite comes only twenty years after photography was announced to the world.',
+          'In June, Charles Weed carries a camera into the valley, capturing Yosemite’s first photographs just 20 years after photography was announced to the world.',
         ],
         [
           2,
           '1861',
-          'Mules and glass',
-          'Carleton Watkins has a cabinetmaker build him a giant camera. He comes back with thirty huge plates and a hundred stereo views.',
+          'Mules and glass plates',
+          'Carleton Watkins has a cabinetmaker build a giant camera and returns with 30 huge glass plates and 100 stereo views.',
         ],
         [
           3,
           '1862',
-          'New York is amazed',
-          'Watkins’s pictures go on show at the Goupil gallery. The painter Albert Bierstadt sees them there and decides to go west.',
+          'New York takes notice',
+          'Watkins’s photographs go on view at Goupil’s gallery in New York. Painter Albert Bierstadt sees them there and decides to travel west.',
         ],
         [
           4,
           '1863',
           'The painter arrives',
-          'Bierstadt camps in the Valley in August and sketches for weeks. Then he goes home to New York and paints canvases as big as walls.',
+          'Bierstadt camps in Yosemite Valley in August and sketches for weeks, then returns to New York to paint wall-sized canvases.',
         ],
         [
           5,
           '1864',
-          'A law',
-          'Israel Raymond, of a steamship company, sends a letter and a set of Watkins’s pictures to Senator John Conness. The bill passes in three months. Lincoln signs it during the Civil War.',
+          'A landmark law',
+          'Israel Raymond, a steamship company representative, sends a letter and a set of Watkins’s photographs to Senator John Conness. The bill passes in three months, and President Lincoln signs it during the Civil War.',
         ],
         [
           6,
           '1865',
-          'The artists are asked',
-          'Frederick Law Olmsted, head of the new commission, writes to Watkins and two painters. He asks them what would spoil the scenery and what would help people enjoy it. His report was set aside for most of a century.',
+          'Consulting the artists',
+          'Frederick Law Olmsted, chair of the new commission, writes to Watkins and two painters to ask what would harm the scenery and what would help visitors enjoy it. Officials set his report aside for nearly a century.',
         ],
       ],
     });
@@ -675,18 +679,18 @@ export const HS = {
       A.read(
         day + clock(h),
         h < 0.05
-          ? 'Five travelers, sixty miles from the Valley. Press Play.'
+          ? 'Five travelers, 60 miles from Yosemite Valley. Press Play.'
           : h >= 30
-            ? 'The stagecoach pulls in. Everyone is here.'
+            ? 'The stagecoach arrives. Everyone has reached the valley.'
             : a.length === 4
-              ? 'Greeley is lifted off his mule and put to bed without supper. The stagecoach passengers are asleep at Wawona.'
+              ? 'Horace Greeley is lifted off his mule and put to bed without supper. The stagecoach passengers sleep at Wawona.'
               : h >= 10 && h < 24
-                ? 'The stagecoach has stopped for the night at Wawona. Greeley is still riding.'
+                ? 'The stagecoach has stopped overnight at Wawona. Greeley keeps riding.'
                 : a.length >= 3
-                  ? 'Three have arrived. Two are on the road.'
+                  ? 'Three travelers have arrived; two remain on the road.'
                   : a.length
-                    ? `${a.length === 1 ? 'One has' : 'Two have'} arrived.`
-                    : 'All five are on the road.',
+                    ? `${a.length === 1 ? 'One traveler has' : 'Two travelers have'} arrived.`
+                    : 'All five travelers are on the road.',
       );
     };
     A.pane(q => {
@@ -798,7 +802,7 @@ export const HS = {
               words(x, 'asleep at Wawona', px + s * 1.8, y - s * 0.4, { s: 15, w: 500, c: mut });
           });
         },
-        { 'aria-label': 'Five travelers racing sixty miles to Yosemite Valley' },
+        { 'aria-label': 'Five travelers racing 60 miles to Yosemite Valley' },
       );
     }, 'game');
     A.slider({
@@ -816,10 +820,10 @@ export const HS = {
       },
     });
     A.note(
-      'Sources: Greeley’s letters (1859), S. Sargent, Wawona’s Yesterdays (1961), park reports, and our own estimate for a car. The distances are evened out to 60 miles. Real routes ran from 54 to 92 miles.',
+      'Sources: Horace Greeley’s letters (1859), S. Sargent, Wawona’s Yesterdays (1961), park reports, and this project’s estimate for a car. Distances are standardized to 60 miles; actual routes ranged from 54 to 92 miles.',
     );
     A.table(
-      ['Year', 'How', 'Arrives', 'Hours'],
+      ['Year', 'Mode of travel', 'Arrives', 'Hours'],
       TRIP.map(t => [t.y, t.l + '. ' + t.n, clock(t.end) + (t.end >= 24 ? ' (next day)' : ''), t.end]),
     );
   },
@@ -882,10 +886,10 @@ export const HS = {
       A.read(
         v ? `${mi < 56 ? mi.toFixed(0) : '56½'} miles of road` : 'April 27, 1883',
         v >= 130
-          ? 'Done on September 4. It cost about $62,000. The mine closed in the summer of 1884.'
+          ? 'Completed on September 4 at a cost of about $62,000. The mine closed in the summer of 1884.'
           : v
-            ? `${d.toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}, day ${v}. The road must grow by about 765 yards every day.`
-            : 'About 340 workers begin. Each dot is ten people.',
+            ? `${d.toLocaleDateString('en-US', { month: 'long', day: 'numeric' })}, day ${v}. Crews must build about 765 yards of road each day.`
+            : 'About 340 workers begin construction. Each dot represents 10 people.',
       );
       ins && ins();
     };
@@ -901,12 +905,12 @@ export const HS = {
           Hh = h.clientHeight - 20,
           s = S(
             'svg',
-            { width: W, height: Hh, class: 'cht', role: 'img', 'aria-label': 'How high the road climbs' },
+            { width: W, height: Hh, class: 'cht', role: 'img', 'aria-label': 'Elevation profile of the road' },
             h,
           ),
           Y = v => Hh - 24 - ((v - 3500) / 7000) * (Hh - 60),
           X = i => 4 + (i / 119) * (W - 8);
-        S('text', { x: 2, y: 14, class: 'dl' }, s, 'How high the road climbs');
+        S('text', { x: 2, y: 14, class: 'dl' }, s, 'Road elevation');
         S(
           'path',
           {
@@ -926,12 +930,12 @@ export const HS = {
           s,
         );
         S('text', { x: 2, y: Hh - 6 }, s, 'Foothills');
-        S('text', { x: W - 2, y: Hh - 6, 'text-anchor': 'end' }, s, `Pass, 9,943 feet`);
+        S('text', { x: W - 2, y: Hh - 6, 'text-anchor': 'end' }, s, `Tioga Pass, 9,943 feet`);
       };
       ins();
     });
     A.note(
-      'Dates from the road engineer’s report. A steady pace is assumed. The line follows today’s road, which differs from the 1883 road in places.',
+      'Dates come from the road engineer’s report and assume a steady pace. The line follows today’s Tioga Road, which differs from the 1883 route in places.',
     );
   },
   road_who() {
@@ -950,72 +954,77 @@ export const HS = {
               'He had names for all his horses, and they all knew their name.',
               'Ben C. Truman on George Monroe, Overland Monthly, 1903',
             ),
-          () => crowd(s, [[300, '--c2', 'workers at the peak, in two camps']]),
+          () => crowd(s, [[300, '--c2', 'workers at peak construction, in two camps']]),
           () => num(s, '1882', 'Congress bars Chinese workers from entering the United States'),
           () =>
             crowd(s, [
               [250, '--c2', 'Chinese workers'],
               [90, '--c1', 'European American workers'],
             ]),
-          () => num(s, '47 years', 'in the kitchen of one hotel'),
+          () => num(s, '47 years', 'leading the kitchen of one hotel'),
           () =>
             quote(
               s,
               'I shall not forget that dinner; … soup, trout, chops, fried potatoes, string beans, fresh bread, hot apple pie, cheese and coffee.',
               'Robert Sterling Yard, on a meal by Tie Sing, 1916',
             ),
-          () => num(s, 'All', 'Chinese employees of the hotel dismissed at once'),
-          () => num(s, '10,552 feet', 'is the height of Sing Peak, on the park’s southern edge'),
+          () => num(s, 'All', 'Chinese employees at the hotel dismissed at once'),
+          () => num(s, '10,552 feet', 'elevation of Sing Peak on the park’s southern boundary'),
         ][i]();
       },
       ev: [
         [
           0,
           '1869',
-          'The best driver on the road',
-          'George Monroe was born to free Black parents in Georgia and came west as a boy. He drove stagecoaches to Yosemite until 1886 and never had an accident. Three presidents rode behind him: Grant, Hayes and Garfield.',
+          'Master of the mountain road',
+          'Born to free Black parents in Georgia, George Monroe came west as a boy. He drove Yosemite stagecoaches until 1886 without an accident. Three US presidents rode with him: Grant, Hayes, and Garfield.',
         ],
         [
           1,
           '1874–75',
           'The Wawona Road',
-          'Crews of mostly Chinese workers cut 23 miles of mountain road in four and a half months, with hand tools and blasting powder. The first stage came through before they had finished.',
+          'Crews of mostly Chinese workers cut 23 miles of mountain road in four and a half months using hand tools and blasting powder. The first stagecoach rolled through before construction finished.',
         ],
-        [2, '1882', 'A law against them', 'The men already here go on working, with fewer and fewer rights.'],
+        [
+          2,
+          '1882',
+          'A law barring Chinese workers',
+          'Workers already in the United States continue building and serving the park while facing shrinking legal rights.',
+        ],
         [
           3,
           '1883',
           'The Tioga Road',
-          'They build 56½ miles across the top of the Sierra in 130 days. Today it is one of the most loved drives in the country.',
+          'Crews build 56½ miles across the high Sierra in 130 days. Today it is one of the nation’s most celebrated scenic drives.',
         ],
         [
           4,
           '1886',
-          'Ah You takes the kitchen',
-          'He becomes head chef at the Wawona Hotel. He cooks for Presidents Harrison and Theodore Roosevelt and is famous for his pies.',
+          'Ah You leads the kitchen',
+          'Ah You becomes head chef at the Wawona Hotel, cooking for Presidents Harrison and Theodore Roosevelt and earning renown for his pies.',
         ],
         [
           5,
           '1915',
-          'The dinner that sold the parks',
-          'Tie Sing, chef for the government’s mapmakers, cooks for a party of powerful guests in the high Sierra. Stephen Mather wants them to support a National Park Service. The next year they get one.',
+          'A dinner that shaped the parks',
+          'Tie Sing, chef for federal mapping crews, cooks for a party of influential guests in the high Sierra. Stephen Mather brings them together to build support for a National Park Service, created the following year.',
         ],
         [
           6,
           '1933',
-          'Sent away',
-          'A new owner takes over the Wawona Hotel and dismisses every Chinese employee, Ah You among them.',
+          'Dismissed',
+          'A new owner takes over the Wawona Hotel and dismisses every Chinese employee, including Ah You.',
         ],
         [
           7,
           '2019',
-          'Told at last',
-          'The Chinese laundry building in Wawona, built in 1917, is restored to tell this story. Every summer people walk to the peak that carries Tie Sing’s name.',
+          'Remembered at last',
+          'The 1917 Chinese laundry building in Wawona is restored to share this history. Each summer, hikers climb to the peak carrying Tie Sing’s name.',
         ],
       ],
     });
     A.note(
-      'Evenly spaced so that you can choose a dot. From the park’s pages on Chinese history and on George Monroe, and from S. Sargent, Wawona’s Yesterdays (1961).',
+      'Points are evenly spaced for easy selection. Sources: National Park Service histories of Chinese Americans in Yosemite and George Monroe, and S. Sargent, Wawona’s Yesterdays (1961).',
     );
   },
 
@@ -1102,23 +1111,23 @@ export const HS = {
       v < 2
         ? w(
             'A flock in the high meadows',
-            'About 2,400 sheep and one herder, far from any road. Each white dot is 20 sheep.',
+            'About 2,400 sheep and one herder graze far from any road. Each white dot represents 20 sheep.',
           )
         : p1 < 1
-          ? w('The patrol rides in', 'Six soldiers have followed the dust and the droppings for days.')
+          ? w('The patrol arrives', 'Six US Army soldiers have tracked the dust and droppings for days.')
           : p2 < 1
             ? w(
                 'Two directions',
-                'Three soldiers push the flock out over the nearest line. Three more walk the herder to the far side of the park.',
+                'Three soldiers drive the flock across the nearest park boundary while three escort the herder to the opposite side of the park.',
               )
             : p3 < 0.5
               ? w(
-                  'Now go and find them',
-                  'The herder is about forty miles from the sheep, on foot. The flock begins to scatter.',
+                  'Miles apart',
+                  'The herder is about 40 miles from the sheep on foot as the flock begins to scatter.',
                 )
               : w(
-                  'A very long week',
-                  'It was legal, nobody was hurt, and it cost the owner a summer’s profit. Herders began to stay away.',
+                  'A costly lesson',
+                  'The tactic was legal, harmed no one, and cost the owner a season’s profit. Herders gradually stayed out of the park.',
                 );
     };
     A.slider({ min: 0, max: 100, v: 0, label: 'Follow the patrol', play: 70, f: () => '', on: go });
@@ -1129,7 +1138,7 @@ export const HS = {
     ]);
     A.hover(p => [p.n]);
     A.note(
-      'This patrol is invented to show how the trick worked. The practice is described in Army reports and park histories. The line is today’s boundary. The park of the 1890s was larger.',
+      'This patrol is simulated to show how the US Army’s tactic worked; the practice is documented in Army reports and park histories. The boundary shown is today’s park line. Yosemite was larger in the 1890s.',
     );
   },
   army_names: () => nameMap({ only: 'a' }),

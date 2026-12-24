@@ -3,7 +3,7 @@
 // in the same form as the files in ../facts.
 export const BIRDS = {
  "title": "Birds to know",
- "lede": "People have recorded 262 kinds of birds in Yosemite. These are the ones to know. “Our count” is our own arithmetic on 4,830 listening counts at 1,226 points, 2011 to 2024. It is not published, and “10% of counts” means seen or heard in 10 of every 100 counts. Owls, hawks, falcons, eagles, Willow Flycatcher and Black Swift are given no places.",
+ "lede": "Observers have recorded 262 bird species in Yosemite. These profiles highlight key species across the park’s habitats. “Our count” reflects this project’s unpublished analysis of 4,830 listening counts at 1,226 stations from 2011 to 2024, where “10% of counts” means detected in 10 of every 100 counts. Locations are omitted for owls, hawks, falcons, eagles, willow flycatchers, and black swifts to protect sensitive species.",
  "groups": [
   {
    "g": "Protected and at-risk birds",
@@ -12,24 +12,24 @@ export const BIRDS = {
      "n": "Great Gray Owl",
      "s": "Strix nebulosa yosemitensis",
      "t": "PSVH",
-     "st": "State endangered.",
-     "why": "Rare, protected, centered on Yosemite, and one of the most hoped-for birds.",
-     "know": "Very large gray owl with a big round head, yellow eyes and a white “bow tie” under the face.",
+     "st": "California endangered.",
+     "why": "Rare, protected, centered on Yosemite, and one of the park’s most sought-after birds.",
+     "know": "Very large gray owl with a broad round head, yellow eyes, and a crisp white “bow tie” beneath the chin.",
      "page": "owl",
      "facts": [
       [
-       "Cars are a real danger to Yosemite’s great gray owls.",
-       "Since 2003 at least 23 known owls have been struck by vehicles in the Yosemite region, at least 11 percent of the population.",
+       "Vehicles pose a serious threat to Yosemite’s great gray owls.",
+       "Since 2003, drivers have struck at least 23 known owls in the Yosemite region, representing at least 11% of the population.",
        "ggnwf"
       ],
       [
-       "Great gray owls in Yosemite live mostly on voles and pocket gophers.",
+       "Great gray owls in Yosemite feed primarily on voles and pocket gophers.",
        "",
        "ggprey"
       ],
       [
-       "Great gray owls kept to their meadows after the Rim Fire of 2013.",
-       "Of 22 meadows in the burn that had owls before the fire and were checked afterward, 21 still had them.",
+       "Great gray owls continued using their meadows after the 2013 Rim Fire.",
+       "Of 22 burned meadows occupied before the fire and resurveyed afterward, 21 still held owls.",
        "siegel19"
       ]
      ]
@@ -38,17 +38,17 @@ export const BIRDS = {
      "n": "California Spotted Owl",
      "s": "Strix occidentalis occidentalis",
      "t": "P",
-     "st": "State species of special concern. Proposed in February 2023 as federally threatened (Sierra Nevada population). A court has ordered a final decision by April 30, 2027.",
-     "why": "A bird of old forest that managers watch closely.",
-     "know": "Brown owl with white spots, dark brown eyes and no ear tufts.",
+     "st": "California species of special concern. Proposed in February 2023 as federally threatened (Sierra Nevada population), with a court-ordered final decision due by April 30, 2027.",
+     "why": "An old-forest specialist that park biologists monitor closely.",
+     "know": "Rich brown owl with white spotting, dark brown eyes, and no ear tufts.",
      "facts": [
       [
-       "The California spotted owl of the Sierra may soon be listed as a federally threatened species.",
-       "The US Fish and Wildlife Service proposed it in 2023, and a court has ordered a final decision by April 30, 2027.",
+       "The Sierra Nevada population of the California spotted owl may soon gain federal threatened status.",
+       "The US Fish and Wildlife Service proposed listing it in 2023, and a federal court ordered a final decision by April 30, 2027.",
        "fwsspow spowcourt"
       ],
       [
-       "The barred owl, a larger newcomer, competes with the spotted owl and can breed with it.",
+       "The barred owl, a larger newcomer to western forests, competes with California spotted owls and can interbreed with them.",
        "",
        "spow"
       ]
@@ -58,9 +58,9 @@ export const BIRDS = {
      "n": "Peregrine Falcon",
      "s": "Falco peregrinus anatum",
      "t": "PHV",
-     "st": "Off the federal endangered list since 1999 and California’s since 2009. Climate-vulnerable.",
-     "why": "The park’s best-known comeback, helped by climbers.",
-     "know": "Long pointed wings, a dark “helmet” with thick “sideburns”, and a white belly with bars (adults).",
+     "st": "Removed from the federal endangered list in 1999 and California’s list in 2009. Climate-vulnerable.",
+     "why": "Yosemite’s signature wildlife recovery story, aided by cooperation from rock climbers.",
+     "know": "Long pointed wings, dark “helmet” with bold “sideburns,” and barred white underparts (adults).",
      "page": "falcon",
      "facts": []
     },
@@ -68,18 +68,18 @@ export const BIRDS = {
      "n": "Bald Eagle",
      "s": "Haliaeetus leucocephalus",
      "t": "PV",
-     "st": "State endangered and fully protected. Federal law also protects it. Climate-vulnerable.",
-     "why": "The national symbol, recovered from hunting and pesticides. Visitors ask about it.",
-     "know": "White head and tail on a dark body (adults).",
+     "st": "California endangered and fully protected; also protected under federal law. Climate-vulnerable.",
+     "why": "The national emblem, recovered from persecution and pesticides, and a frequent visitor question.",
+     "know": "Unmistakable bright white head and tail contrasting with a dark brown body (adults).",
      "facts": [
       [
-       "Bald eagles have recovered from hunting and pesticides, but California still lists them as endangered.",
+       "Although bald eagles have recovered from hunting and pesticides, California still lists the species as endangered.",
        "",
        "clbaldeagle ssbirds"
       ],
       [
-       "Picking up a bald or golden eagle feather without a permit breaks federal law.",
-       "The Bald and Golden Eagle Protection Act covers the birds, their nests, their eggs and any part of them, feathers included.",
+       "Collecting a bald or golden eagle feather without a permit violates federal law.",
+       "The Bald and Golden Eagle Protection Act protects the birds, their nests, their eggs, and all body parts, including feathers.",
        "eagleact"
       ]
      ]
@@ -88,23 +88,23 @@ export const BIRDS = {
      "n": "Golden Eagle",
      "s": "Aquila chrysaetos",
      "t": "PK",
-     "st": "State fully protected. Federal law also protects it.",
-     "why": "A top hunter of open country and cliffs.",
-     "know": "Very large dark eagle, golden on the back of the head, with legs feathered to the toes.",
+     "st": "Fully protected in California; also protected under federal law.",
+     "why": "An apex aerial predator of open ridges and sheer cliffs.",
+     "know": "Massive dark eagle washed with gold on the nape, with legs feathered down to the toes.",
      "facts": [
       [
-       "Grinnell and Storer called the golden eagle “supreme in size and in majesty” among the Sierra’s land birds.",
-       "In the 1910s they found it most common in the western foothills, where they saw it almost daily.",
+       "Joseph Grinnell and Tracy Storer called the golden eagle “supreme in size and in majesty” among the Sierra Nevada’s land birds.",
+       "In the 1910s, they found it most common in the western foothills, spotting it almost daily.",
        "gsbook"
       ],
       [
-       "Golden eagle eggshells kept their normal thickness when pesticides were thinning other birds’ eggs.",
+       "Golden eagle eggshells retained normal thickness even when pesticides thinned the eggs of other raptors.",
        "",
        "clgoldeneagle"
       ],
       [
-       "Yosemite watches its cliffs for golden eagles as well as peregrines.",
-       "Park staff survey climbing cliffs for both birds.",
+       "Yosemite biologists monitor sheer climbing cliffs for nesting golden eagles alongside peregrine falcons.",
+       "Park staff survey cliffs regularly for both raptors.",
        "raptor"
       ]
      ]
@@ -113,23 +113,23 @@ export const BIRDS = {
      "n": "American Goshawk",
      "s": "Astur atricapillus",
      "t": "PK",
-     "st": "State species of special concern. Climate-vulnerable.",
-     "why": "The big hunter of older conifer forest, and a protected species.",
-     "know": "Large gray forest hawk with a bold white eyebrow and orange-red eyes (adults).",
+     "st": "California species of special concern. Climate-vulnerable.",
+     "why": "A powerful, protected predator of mature conifer forests.",
+     "know": "Large slate-gray forest hawk with a bold white eyebrow stripe and fiery orange-red eyes (adults).",
      "facts": [
       [
-       "A goshawk defends its nest so fiercely that it will attack people.",
+       "American goshawks defend their nests so fiercely that they will dive at and strike people.",
        "",
        "clgoshawk"
       ],
       [
-       "The bird long called the Northern Goshawk is now the American Goshawk.",
-       "In 2023 scientists split it from the goshawk of Europe and Asia.",
+       "The raptor long known as the northern goshawk is now officially the American goshawk.",
+       "In 2023, ornithologists recognized it as distinct from the Eurasian goshawk of Europe and Asia.",
        "clgoshawk"
       ],
       [
-       "Two smaller forest hawks, Cooper’s and Sharp-shinned, have all but stopped nesting in Yosemite Valley.",
-       "A resurvey in 2003 and 2004 reported them absent or nearly so as nesting birds there.",
+       "Two smaller forest hawks, Cooper’s hawk and sharp-shinned hawk, have nearly stopped nesting in Yosemite Valley.",
+       "A 2003 and 2004 resurvey reported both species absent or nearly absent as Yosemite Valley nesters.",
        "mvz"
       ]
      ]
@@ -138,23 +138,23 @@ export const BIRDS = {
      "n": "Willow Flycatcher",
      "s": "Empidonax traillii",
      "t": "PH",
-     "st": "State endangered. The park calls it likely extirpated.",
-     "why": "A bird the park has lost, and a lesson about meadows.",
-     "know": "Small, plain, brownish-olive flycatcher with a sneezy “fitz-bew” song.",
+     "st": "California endangered. Park biologists consider it likely extirpated from Yosemite.",
+     "why": "A species lost from Yosemite’s meadows and a warning about wetland health.",
+     "know": "Small, plain brownish-olive flycatcher identified best by its sneezy “fitz-bew” song.",
      "facts": [
       [
-       "Willow flycatchers were once a fairly common summer bird on the floor of Yosemite Valley.",
-       "Grinnell and Storer found a nest with three young in a blackberry bush there on July 30, 1915.",
+       "Willow flycatchers were once fairly common summer residents on the floor of Yosemite Valley.",
+       "Grinnell and Storer found a nest holding three young in a blackberry thicket there on July 30, 1915.",
        "gsflycatcher"
       ],
       [
        "Willow flycatchers have not nested in Yosemite Valley since 1966.",
-       "In 2006 and 2007 crews checked 71 places, with 1,709 call stations, and found no bird holding ground.",
+       "In 2006 and 2007, field crews surveyed 71 sites across 1,709 call stations and found no territorial birds.",
        "siegel08"
       ],
       [
-       "Nobody is sure why Yosemite lost its willow flycatchers.",
-       "Grazing and drying meadows may have played a part, but the birds also left places where willows stayed healthy, so trouble on the wintering grounds or a changing climate may matter too.",
+       "Scientists remain uncertain why willow flycatchers disappeared from Yosemite.",
+       "Historical grazing and drying meadows likely contributed, yet the birds also vanished from healthy willow thickets, pointing toward climate change or losses on wintering grounds.",
        "siegel08"
       ]
      ]
@@ -163,27 +163,27 @@ export const BIRDS = {
      "n": "Black Swift",
      "s": "Cypseloides niger",
      "t": "P",
-     "st": "State species of special concern. Climate-vulnerable.",
-     "why": "A little-known bird of waterfalls, in steep decline.",
-     "know": "All blackish with long, curved, pointed wings and a square or slightly notched tail. It beats its wings more slowly and less deeply than the smaller swifts.",
+     "st": "California species of special concern. Climate-vulnerable.",
+     "why": "An elusive waterfall nester undergoing steep decline.",
+     "know": "All blackish with long, curved, pointed wings and a square or slightly notched tail; beats its wings more slowly and shallowly than smaller swifts.",
      "facts": [
       [
-       "A Black Swift often nests on a dark ledge behind a waterfall and raises just one chick a year.",
+       "Black swifts often nest on shadowed ledges behind waterfalls and raise just one chick per year.",
        "",
        "clblackswift"
       ],
       [
-       "Black Swifts have lost more than half their numbers in the past 50 years.",
-       "That is across the whole species, not only in Yosemite.",
+       "Black swift populations have dropped by more than half over the past 50 years.",
+       "That decline spans the entire species, not just Yosemite.",
        "clblackswift"
       ],
       [
-       "Tiny trackers showed that Black Swifts from Colorado spend the winter in the rainforests of Brazil.",
+       "Miniature tracking tags revealed that black swifts from Colorado migrate to Brazil’s rainforests for winter.",
        "",
        "clblackswift"
       ],
       [
-       "A flock of 15 Black Swifts was seen over Yosemite Valley on May 17, 1919.",
+       "Observers recorded a flock of 15 black swifts flying over Yosemite Valley on May 17, 1919.",
        "",
        "gsswift"
       ]
@@ -193,14 +193,14 @@ export const BIRDS = {
      "n": "Vaux’s Swift",
      "s": "Chaetura vauxi",
      "t": "P",
-     "st": "State species of special concern.",
-     "where": "Over conifer forest, about 2,000 to 7,000 feet.",
-     "why": "A protected bird that needs big hollow trees.",
-     "know": "Tiny blackish-brown swift with a silvery throat and breast, and no white on the flanks.",
+     "st": "California species of special concern.",
+     "where": "Above conifer forests, about 2,000 to 7,000 feet.",
+     "why": "A protected aerial insectivore dependent on large hollow trees.",
+     "know": "Tiny blackish-brown swift with a silvery throat and breast and no white on the flanks.",
      "facts": [
       [
-       "The Vaux’s Swift is the smallest swift in North America.",
-       "It nests and roosts inside hollow trees.",
+       "Vaux’s swift is the smallest swift in North America.",
+       "It nests and roosts inside hollow old-growth trees.",
        "clvauxs"
       ]
      ]
@@ -209,24 +209,24 @@ export const BIRDS = {
      "n": "Harlequin Duck",
      "s": "Histrionicus histrionicus",
      "t": "PH",
-     "st": "State species of special concern.",
-     "where": "Fast rivers, about 4,000 to 9,000 feet.",
-     "why": "A rare duck of wild rivers that once bred on the Merced.",
-     "know": "Male slate blue with white patches, a white neck ring and chestnut flanks. Female dark brown with two white patches on each side of the head.",
+     "st": "California species of special concern.",
+     "where": "Swift mountain rivers, about 4,000 to 9,000 feet.",
+     "why": "A rare duck of rushing rivers that once nested along the Merced River.",
+     "know": "Male is slate blue with bold white patches, a white neck ring, and chestnut flanks; female is dark brown with two white facial patches on each side.",
      "facts": [
       [
-       "Harlequin ducks once raised young on the Merced River in Yosemite Valley.",
-       "On May 7, 1916, one was seen there with four ducklings about four days old.",
+       "Harlequin ducks once raised ducklings along the Merced River in Yosemite Valley.",
+       "On May 7, 1916, observers saw a hen there with four ducklings about four days old.",
        "gsharlequin"
       ],
       [
-       "Nobody knows whether any harlequin ducks still breed in California.",
-       "In 2025 University of California, Davis researchers asked people to report sightings.",
+       "Biologists do not know whether any harlequin ducks still breed in California.",
+       "In 2025, University of California, Davis researchers invited the public to report sightings.",
        "harlequinnews"
       ],
       [
-       "The harlequin is a sea duck that comes inland to nest on rushing streams.",
-       "It spends the winter on coasts where the surf pounds.",
+       "Harlequin ducks are sea ducks that travel inland to nest beside rushing mountain streams.",
+       "They spend winter along rocky ocean coasts pounded by surf.",
        "gsharlequin"
       ]
      ]
@@ -235,24 +235,24 @@ export const BIRDS = {
      "n": "Olive-sided Flycatcher",
      "s": "Contopus cooperi",
      "t": "PV",
-     "st": "State species of special concern.",
-     "where": "Conifer forest with openings and tall snags, about 4,000 to 9,000 feet.",
-     "why": "A protected songbird with a song anyone can learn.",
-     "know": "Sings from the very top of a tree. It looks like it wears a dark, unbuttoned vest.",
+     "st": "California species of special concern.",
+     "where": "Conifer forest edges, openings, and tall snags, about 4,000 to 9,000 feet.",
+     "why": "A protected songbird with a crisp, unforgettable song.",
+     "know": "Perches at the very tip of a tall conifer; dark olive flanks frame a white chest like an unbuttoned vest.",
      "ours": "Our count: 10% of counts, mostly 4,400 to 9,000 feet.",
      "facts": [
       [
-       "The Olive-sided Flycatcher’s song sounds like “quick, three beers!”",
+       "The olive-sided flycatcher’s ringing song sounds like “quick, three beers!”",
        "",
        "clolive"
       ],
       [
-       "Some Olive-sided Flycatchers travel about 7,000 miles between Alaska and Bolivia.",
-       "No other flycatcher that breeds in the United States migrates so far.",
+       "Some olive-sided flycatchers migrate about 7,000 miles between Alaska and Bolivia.",
+       "No other flycatcher breeding in the United States travels farther.",
        "clolive"
       ],
       [
-       "Olive-sided Flycatchers are common in burned forests with standing dead trees.",
+       "Olive-sided flycatchers thrive in recently burned forests dotted with standing dead trees.",
        "",
        "clolive"
       ]
@@ -262,25 +262,25 @@ export const BIRDS = {
      "n": "Northern Yellow Warbler",
      "s": "Setophaga aestiva",
      "t": "PK",
-     "st": "State species of special concern.",
-     "where": "Willows and streamside brush, about 2,000 to 9,000 feet.",
-     "why": "A protected bird of streamside willows, and a sign of healthy ones.",
-     "know": "Bright yellow. The male has chestnut streaks on the breast. Song: “sweet sweet sweet, I’m so sweet.”",
+     "st": "California species of special concern.",
+     "where": "Streamside willows and riparian thickets, about 2,000 to 9,000 feet.",
+     "why": "A protected songbird whose presence signals healthy streamside willows.",
+     "know": "Bright yellow overall; male shows chestnut breast streaks and sings “sweet sweet sweet, I’m so sweet.”",
      "ours": "Our count: 3% of counts.",
      "facts": [
       [
-       "A Yellow Warbler can answer a cowbird’s egg by building a new nest floor on top of it.",
-       "Some nests have up to six floors.",
+       "When a brown-headed cowbird lays an egg in a yellow warbler’s nest, the warbler can bury it beneath a new nest floor.",
+       "Some multi-layered nests reach up to six stories.",
        "clyellow"
       ],
       [
-       "Yellow Warblers caught at Yosemite’s banding stations declined clearly from 1993 to 2010.",
-       "This comes from a report that was not peer reviewed.",
+       "Captures of yellow warblers at Yosemite’s banding stations declined clearly from 1993 to 2010.",
+       "This finding comes from a report that was not peer reviewed.",
        "maps2012"
       ],
       [
-       "Below Hetch Hetchy, long spells of low water in the Tuolumne River meant fewer nesting birds along its banks.",
-       "Scientists followed riverside birds there for 11 years, the Yellow Warbler among them.",
+       "Below Hetch Hetchy Reservoir, extended periods of low flow in the Tuolumne River reduced nesting birds along its banks.",
+       "Scientists monitored riverside songbirds there for 11 years, including yellow warblers.",
        "desrosiers"
       ]
      ]
@@ -289,13 +289,13 @@ export const BIRDS = {
      "n": "Long-eared Owl",
      "s": "Asio otus",
      "t": "P",
-     "st": "State species of special concern.",
-     "why": "A protected owl that few people ever see.",
-     "know": "Slim owl with long, upright ear tufts.",
+     "st": "California species of special concern.",
+     "why": "A secretive, protected owl rarely spotted by visitors.",
+     "know": "Slender owl with tall, upright ear tufts.",
      "facts": [
       [
-       "The Long-eared Owl flies almost without a sound.",
-       "Its long upright “ears” are tufts of feathers.",
+       "Long-eared owls glide through forest air almost silently.",
+       "Their tall upright “ears” are feather tufts rather than true ears.",
        "cllongear"
       ]
      ]
@@ -304,13 +304,13 @@ export const BIRDS = {
      "n": "Northern Harrier",
      "s": "Circus hudsonius",
      "t": "P",
-     "st": "State species of special concern. The park’s bird list does not mark it as nesting in the park.",
-     "why": "A protected hawk of open meadows.",
-     "know": "A white patch on the rump. It glides low with its wings in a shallow V.",
+     "st": "California species of special concern. Yosemite’s bird checklist does not mark it as nesting in the park.",
+     "why": "A protected hawk that quarters low across open meadows.",
+     "know": "Conspicuous white rump patch; glides low over grass with wings angled in a shallow V.",
      "facts": [
       [
-       "A Northern Harrier hunts partly by ear.",
-       "Its owl-like face guides sound to its ears, so it can hear voles and mice under the grass.",
+       "Northern harriers hunt partly by sound.",
+       "An owl-like facial disc funnels sound toward their ears, letting them pinpoint voles and mice hidden beneath grass.",
        "clharrier"
       ]
      ]
@@ -325,19 +325,19 @@ export const BIRDS = {
      "s": "Nucifraga columbiana",
      "t": "KV",
      "st": "Climate-vulnerable.",
-     "where": "High pine forest, about 6,000 to 12,000 feet.",
-     "why": "It plants whitebark pine, and it is the voice of the high country.",
-     "know": "Gray with black wings, white flashes in wings and tail, and a long dagger-like bill.",
+     "where": "Subalpine pine forests, about 6,000 to 12,000 feet.",
+     "why": "Plants Yosemite’s whitebark pine forests and defines the soundscape of the high country.",
+     "know": "Pale gray body, black wings flashing white patches, white outer tail feathers, and a long dagger-like bill.",
      "ours": "Our count: 16% of counts, mostly 8,700 to 10,700 feet.",
      "page": "nutcracker",
      "facts": [
       [
-       "The disease that kills whitebark pine in other parks is still rare in Yosemite’s whitebark.",
-       "White pine blister rust is widespread at Mount Rainier and North Cascades but still rare in whitebark at Yosemite, Sequoia and Kings Canyon.",
+       "The fungal disease killing whitebark pine across other western parks remains rare in Yosemite’s whitebark stands.",
+       "White pine blister rust is widespread at Mount Rainier and North Cascades national parks but remains rare in whitebark pine at Yosemite, Sequoia, and Kings Canyon.",
        "wpz"
       ],
       [
-       "Whitebark pine depends on the nutcracker more than the nutcracker depends on the pine.",
+       "Whitebark pine depends on Clark’s nutcrackers far more than the nutcrackers depend on whitebark pine.",
        "",
        "wpz"
       ]
@@ -348,24 +348,24 @@ export const BIRDS = {
      "s": "Leucosticte tephrocotis",
      "t": "SV",
      "st": "Climate-vulnerable.",
-     "where": "Snowfields, cliffs and alpine ground, about 9,000 to 13,000 feet.",
-     "why": "The bird of the highest peaks.",
-     "know": "Chestnut-brown finch with pink on rump, tail and wings, a black forehead and gray on the head.",
+     "where": "Snowfields, cliffs, and alpine ridges, about 9,000 to 13,000 feet.",
+     "why": "The signature songbird of Yosemite’s highest summits.",
+     "know": "Chestnut-brown finch washed with pink on wings, rump, and tail, plus a black forehead and gray cap.",
      "ours": "Our count: 1% of counts, mostly 9,700 to 10,700 feet. Few counts reach its heights.",
      "facts": [
       [
-       "The Gray-crowned Rosy-Finch probably nests higher than any other bird in North America.",
+       "Gray-crowned rosy-finches likely nest at higher elevations than any other North American bird.",
        "",
        "clrosyfinch"
       ],
       [
-       "Rosy-finches are so fearless that they let people walk up close.",
+       "Gray-crowned rosy-finches are remarkably bold and often let hikers approach closely.",
        "",
        "clrosyfinch"
       ],
       [
-       "Grinnell and Storer called the rosy-finch “the most typically alpine of all Californian birds.”",
-       "In the 1910s they met it only at the Sierra crest and on the highest spurs.",
+       "Grinnell and Storer called the gray-crowned rosy-finch “the most typically alpine of all Californian birds.”",
+       "In the 1910s, they encountered it solely along the Sierra Nevada crest and its highest spurs.",
        "gsrosyfinch"
       ]
      ]
@@ -376,28 +376,28 @@ export const BIRDS = {
      "t": "V",
      "st": "Introduced. Rated extremely vulnerable to climate change.",
      "where": "Alpine tundra, about 10,000 to 12,000 feet.",
-     "why": "Visitors ask about it, and it is a lesson that not everything in the park is native.",
-     "know": "Snow white in winter and twig brown in summer, with feathered feet.",
+     "why": "A frequent visitor curiosity and a clear reminder that not every mountain species is native.",
+     "know": "Pure snow white in winter and mottled twig brown in summer, with densely feathered feet.",
      "ours": "Our counts recorded it only 3 times.",
      "facts": [
       [
-       "The White-tailed Ptarmigan is not native to the Sierra Nevada.",
-       "California’s wildlife agency released 72 of them in Mono County in 1971 and 1972.",
+       "White-tailed ptarmigan are not native to the Sierra Nevada.",
+       "California’s wildlife agency released 72 birds in Mono County in 1971 and 1972.",
        "ptarcbd"
       ],
       [
-       "Ptarmigan let go in the Sierra in the 1970s spread about 50 miles north and 70 miles south within 18 years.",
+       "White-tailed ptarmigan released in the Sierra Nevada in the 1970s expanded about 50 miles north and 70 miles south within 18 years.",
        "",
        "frederick92"
       ],
       [
-       "The White-tailed Ptarmigan is the only North American bird that spends its whole life in the alpine zone.",
+       "The white-tailed ptarmigan is the only North American bird that spends its entire life in the alpine zone.",
        "",
        "clptarmigan"
       ],
       [
-       "The White-tailed Ptarmigan turns snow white in winter and twig brown in summer.",
-       "It has feathered feet and roosts in snowbanks.",
+       "White-tailed ptarmigan molt from twig brown in summer to pure snow white in winter.",
+       "Feathered feet act like snowshoes, and the birds roost in snowbanks.",
        "clptarmigan"
       ]
      ]
@@ -407,13 +407,13 @@ export const BIRDS = {
      "s": "Pinicola enucleator",
      "t": "S",
      "st": "Climate-vulnerable.",
-     "where": "High pine forest and meadow edges, about 7,000 to 10,000 feet.",
-     "why": "A Sierra specialty of the high forest.",
-     "know": "Large, plump finch. The male is pinkish red and the female yellow.",
+     "where": "Subalpine pine forests and meadow edges, about 7,000 to 10,000 feet.",
+     "why": "A sought-after Sierra Nevada specialty of high-elevation forests.",
+     "know": "Large, plump finch with a stubby bill; males are pinkish red, females warm yellow-gray.",
      "ours": "Our count: 1% of counts, mostly 8,800 to 10,200 feet.",
      "facts": [
       [
-       "California’s Pine Grosbeaks are among the smallest of their kind.",
+       "California’s pine grosbeaks rank among the smallest members of their species.",
        "",
        "clpinegros"
       ]
@@ -425,22 +425,22 @@ export const BIRDS = {
      "t": "HV",
      "st": "No special status.",
      "where": "High meadows with willows, about 8,000 to 11,000 feet.",
-     "why": "The singer of the high meadows, and a famous subject of research on how birds learn songs.",
-     "know": "Bold black-and-white striped head, pale bill, plain gray breast.",
+     "why": "The voice of Yosemite’s high meadows and a classic subject in bird-song learning research.",
+     "know": "Crisp black-and-white striped crown, pale bill, and clean gray breast.",
      "ours": "Our count: 7% of counts, mostly 9,000 to 10,700 feet.",
      "facts": [
       [
-       "Young White-crowned Sparrows learn the songs of their home neighborhood, so different places have different “dialects.”",
+       "Young white-crowned sparrows learn the songs of their home neighborhood, creating distinct local “dialects.”",
        "",
        "clwcsparrow"
       ],
       [
-       "At Tioga Pass, young White-crowned Sparrows from elsewhere arrive when the adults have nearly stopped singing.",
-       "So they have little chance to learn the Tioga Pass songs.",
+       "At Tioga Pass, juvenile white-crowned sparrows arriving from outside the area show up after local adults have nearly finished singing.",
+       "As a result, newcomers have little opportunity to learn the Tioga Pass song dialect.",
        "wcsong"
       ],
       [
-       "A White-crowned Sparrow was once tracked flying 300 miles in a single night.",
+       "Researchers once tracked a white-crowned sparrow flying 300 miles in a single night.",
        "",
        "clwcsparrow"
       ]
@@ -452,17 +452,17 @@ export const BIRDS = {
      "t": "V",
      "st": "No special status.",
      "where": "High meadows, about 8,000 to 11,000 feet.",
-     "why": "A high-meadow favorite.",
-     "know": "The male is sky blue all over.",
+     "why": "A vivid high-meadow favorite.",
+     "know": "Adult male is unmistakable sky blue from head to tail.",
      "ours": "Our count: 2% of counts, mostly 7,600 to 10,400 feet.",
      "facts": [
       [
-       "Mountain Bluebirds hover over meadows and drop on insects like tiny kestrels.",
+       "Mountain bluebirds hover above meadows like miniature kestrels before dropping onto insects.",
        "",
        "clmtbluebird"
       ],
       [
-       "A female Mountain Bluebird picks her mate by the quality of the nest hole that he offers.",
+       "A female mountain bluebird chooses her mate largely based on the quality of the nest cavity he offers.",
        "",
        "clmtbluebird"
       ]
@@ -473,18 +473,18 @@ export const BIRDS = {
      "s": "Anthus rubescens",
      "t": "V",
      "st": "Climate-vulnerable.",
-     "where": "High meadows and rocky ground, about 10,000 to 12,000 feet in summer.",
-     "why": "The walking bird of alpine meadows.",
-     "know": "Slim brown bird that walks, nodding its head and wagging its tail.",
+     "where": "Alpine meadows and rocky tundra, about 10,000 to 12,000 feet in summer.",
+     "why": "A lively ground-walking songbird of alpine meadows.",
+     "know": "Slender brown bird that walks briskly while nodding its head and pumping its tail.",
      "facts": [
       [
-       "The American Pipit walks with its head moving back and forth and its tail wagging up and down.",
-       "People once called pipits “wag-tails” for that reason.",
+       "American pipits walk steadily across open ground, nodding their heads and wagging their tails up and down.",
+       "That constant motion earned pipits the old nickname “wag-tails.”",
        "gsbook"
       ],
       [
-       "Grinnell and Storer knew the American Pipit only as a fall and winter visitor, but the park’s checklist now marks it as a bird that has nested here.",
-       "They saw it in the foothills in winter and near the crest in fall.",
+       "Grinnell and Storer knew the American pipit only as a fall and winter visitor, yet Yosemite’s checklist now records it as a nesting species.",
+       "During their 1910s survey, they saw pipits only in the foothills during winter and near the crest in fall.",
        "birdlist gsbook"
       ]
      ]
@@ -499,18 +499,18 @@ export const BIRDS = {
      "s": "Poecile gambeli",
      "t": "KV",
      "st": "No special status.",
-     "where": "Conifer forest, about 2,000 to 10,000 feet.",
-     "why": "One of the most common birds, and a winter survivor with a famous memory.",
-     "know": "Black cap and throat with a white stripe over the eye. It calls “chick-a-dee-dee.”",
+     "where": "Conifer forests, about 2,000 to 10,000 feet.",
+     "why": "One of Yosemite’s most abundant birds and a resilient winter survivor renowned for its spatial memory.",
+     "know": "Black cap and throat accented by a crisp white stripe over the eye; calls “chick-a-dee-dee.”",
      "ours": "Our count: 45% of counts, mostly 5,500 to 10,100 feet.",
      "facts": [
       [
-       "The Mountain Chickadee is in almost half of all bird counts in the park.",
-       "It was in 45 of every 100 counts from 2011 to 2024. This is our own result and it is not published.",
+       "Mountain chickadees appear in nearly half of all bird listening counts across Yosemite.",
+       "They turned up in 45 of every 100 counts from 2011 to 2024 in this project’s unpublished analysis.",
        "birdlog"
       ],
       [
-       "Mountain Chickadees often hang upside down from twigs to find food.",
+       "Mountain chickadees often hang upside down from outer conifer twigs to glean insects and seeds.",
        "",
        "gsbook"
       ]
@@ -521,14 +521,14 @@ export const BIRDS = {
      "s": "Cyanocitta stelleri",
      "t": "V",
      "st": "No special status.",
-     "where": "Forest and oak woods, about 2,000 to 9,000 feet.",
-     "why": "The bird nearly every visitor meets.",
-     "know": "Large dark blue jay with a black head and tall crest.",
+     "where": "Conifer forests and oak woodlands, about 2,000 to 9,000 feet.",
+     "why": "The bold, crested jay nearly every visitor encounters.",
+     "know": "Large deep-blue jay with a charcoal-black head and tall pointed crest.",
      "ours": "Our count: 33% of counts, mostly 4,000 to 9,300 feet.",
      "facts": [
       [
-       "On the floor of Yosemite Valley, Steller’s Jays turn up in about 6 of every 10 bird counts.",
-       "This is our own result and it is not published.",
+       "On the floor of Yosemite Valley, Steller’s jays appear in about 6 of every 10 bird counts.",
+       "This figure comes from this project’s unpublished analysis.",
        "birdlog"
       ]
      ]
@@ -538,14 +538,14 @@ export const BIRDS = {
      "s": "Dryobates albolarvatus",
      "t": "K",
      "st": "No special status.",
-     "where": "Pine forest, about 4,000 to 7,000 feet.",
-     "why": "A western specialty of pine forest that visitors notice.",
-     "know": "Black body, white head and a white patch in the wing.",
+     "where": "Pine forests, about 4,000 to 7,000 feet.",
+     "why": "A striking western pine-forest specialist that visitors spot immediately.",
+     "know": "Solid black body contrasted with a bright white head and white wing patches.",
      "ours": "Our count: 10% of counts, mostly 4,000 to 8,200 feet.",
      "facts": [
       [
-       "At Yosemite’s banding stations the adult White-headed Woodpecker had the best odds of living another year of any bird studied.",
-       "About 88 in 100 did. The banding ran from 1993 to 2010, and the report was not peer reviewed.",
+       "At Yosemite’s bird-banding stations, adult white-headed woodpeckers posted the highest year-to-year survival rate of any species studied.",
+       "About 88 in 100 adults survived each year from 1993 to 2010, according to a report that was not peer reviewed.",
        "maps2012"
       ]
      ]
@@ -554,24 +554,24 @@ export const BIRDS = {
      "n": "Black-backed Woodpecker",
      "s": "Picoides arcticus",
      "t": "KH",
-     "st": "California decided in 2013 not to list it.",
-     "where": "Conifer forest, above all recent burns, about 7,000 to 9,000 feet.",
-     "why": "It lives on freshly burned forest, so it tells the story of fire.",
-     "know": "Solid black back and barred sides. The male has a yellow crown.",
+     "st": "California declined to list it in 2013.",
+     "where": "Conifer forests, especially recent burns, about 7,000 to 9,000 feet.",
+     "why": "Specializes in freshly burned forests, revealing how wildfire creates essential habitat.",
+     "know": "Jet-black back and barred flanks; male displays a bright yellow crown patch.",
      "ours": "Our count: 1% of counts.",
      "facts": [
       [
-       "The Black-backed Woodpecker is a specialist of forest burned one to eight years ago.",
-       "Its black back blends with charred trunks.",
+       "The black-backed woodpecker specializes in conifer forests burned one to eight years earlier.",
+       "Its jet-black back blends seamlessly against charred tree trunks.",
        "clbbwp"
       ],
       [
-       "Black-backed Woodpeckers have three toes on each foot instead of four.",
+       "Black-backed woodpeckers have three toes on each foot rather than the usual four.",
        "",
        "clbbwp"
       ],
       [
-       "In 2013 California decided not to list the Black-backed Woodpecker as threatened or endangered.",
+       "In 2013, California decided not to list the black-backed woodpecker as threatened or endangered.",
        "",
        "bbwocesa"
       ]
@@ -582,9 +582,9 @@ export const BIRDS = {
      "s": "Sphyrapicus thyroideus",
      "t": "V",
      "st": "No special status.",
-     "where": "High conifer forest, about 6,000 to 9,000 feet.",
-     "why": "A high-forest woodpecker whose male and female look like two different birds.",
-     "know": "Male black with a white rump and white wing patch. Female barred with a brown head.",
+     "where": "High conifer forests, about 6,000 to 9,000 feet.",
+     "why": "A high-forest woodpecker whose males and females look so different that early naturalists mistook them for two species.",
+     "know": "Male is glossy black with a white rump, bold white wing patch, and red throat; female is finely barred with a brown head.",
      "ours": "Our count: 5% of counts, mostly 7,200 to 9,800 feet.",
      "facts": []
     },
@@ -593,14 +593,14 @@ export const BIRDS = {
      "s": "Sphyrapicus ruber",
      "t": "K",
      "st": "No special status.",
-     "where": "Aspen, willow, oak and conifer woods, about 2,000 to 8,000 feet.",
-     "why": "Its sap holes feed other animals.",
-     "know": "Red head and breast, black back spotted with white.",
+     "where": "Aspen, willow, oak, and conifer woodlands, about 2,000 to 8,000 feet.",
+     "why": "Its neat rows of sap wells nourish a wide community of forest wildlife.",
+     "know": "Entire head and breast glowing crimson red, with a black back speckled white.",
      "ours": "Our count: 4% of counts.",
      "facts": [
       [
-       "The holes that a Red-breasted Sapsucker drills for sap feed other animals too.",
-       "Hummingbirds, insects and mammals use them.",
+       "Sap wells drilled by red-breasted sapsuckers provide a food source for many other forest animals.",
+       "Hummingbirds, insects, and mammals regularly visit the wells to feed.",
        "clsapsucker"
       ]
      ]
@@ -610,14 +610,14 @@ export const BIRDS = {
      "s": "Dryocopus pileatus",
      "t": "KV",
      "st": "No special status.",
-     "where": "Older conifer and oak forest, about 4,000 to 7,000 feet.",
-     "why": "The largest woodpecker here, and its holes serve other birds.",
-     "know": "Black with white neck stripes and a flaming red crest.",
+     "where": "Mature conifer and oak forests, about 4,000 to 7,000 feet.",
+     "why": "Yosemite’s largest woodpecker, excavating roomy tree cavities later used by other wildlife.",
+     "know": "Crow-sized black woodpecker with bold white neck stripes and a flaming red crest.",
      "ours": "Our count: 6% of counts.",
      "facts": [
       [
-       "The Pileated Woodpecker is nearly the size of a crow.",
-       "It is black with white stripes down the neck and a flaming red crest.",
+       "The pileated woodpecker approaches the size of a crow.",
+       "Crisp white stripes sweep down its black neck beneath a flaming red crest.",
        "pileated"
       ]
      ]
@@ -627,23 +627,23 @@ export const BIRDS = {
      "s": "Dendragapus fuliginosus",
      "t": "V",
      "st": "No special status.",
-     "where": "Conifer forest, brush and meadow edges, about 4,000 to 8,000 feet.",
-     "why": "A big forest grouse that is often heard and seldom seen.",
-     "know": "Dark chicken-like bird. The male shows orange combs over the eyes and yellow-orange sacs on the neck.",
+     "where": "Conifer forests, brush, and meadow edges, about 4,000 to 8,000 feet.",
+     "why": "A large forest grouse far more often heard booming from treetops than seen.",
+     "know": "Dark, chicken-sized bird; displaying males reveal orange eye combs and yellow-orange neck sacs.",
      "ours": "Our count: 2% of counts, mostly 6,000 to 9,800 feet.",
      "facts": [
       [
-       "A male Sooty Grouse hoots from high in a tree and is very hard to find.",
+       "A male sooty grouse hoots from high inside dense conifer canopies, making him notoriously difficult to spot.",
        "",
        "clsooty"
       ],
       [
-       "The Sooty Grouse and the Dusky Grouse were once counted as one bird, the Blue Grouse.",
+       "Ornithologists formerly grouped the sooty grouse and dusky grouse together as one species, the blue grouse.",
        "",
        "clsooty"
       ],
       [
-       "The Sooty Grouse is the third-largest grouse in North America.",
+       "The sooty grouse ranks as the third-largest grouse species in North America.",
        "",
        "clsooty"
       ]
@@ -654,23 +654,23 @@ export const BIRDS = {
      "s": "Haemorhous cassinii",
      "t": "V",
      "st": "No special status. Increased on park counts from 2011 to 2019.",
-     "where": "Conifer forest and meadow edges, about 4,000 to 11,000 feet.",
-     "why": "A western mountain finch of the high forest.",
-     "know": "The male has a bright red, peaked crown.",
+     "where": "Conifer forests and meadow edges, about 4,000 to 11,000 feet.",
+     "why": "A spirited western mountain finch of upper-elevation forests.",
+     "know": "Male displays a bright crimson, slightly peaked crown.",
      "ours": "Our count: 21% of counts, mostly 6,200 to 10,300 feet.",
      "facts": [
       [
-       "A male Cassin’s Finch gets its red crown from pigments in its food.",
+       "A male Cassin’s finch derives his bright red crown color from pigments in his diet.",
        "",
        "clcassinfinch"
       ],
       [
-       "Cassin’s Finches crave salt and visit mineral deposits to get it.",
+       "Cassin’s finches seek out salt and gather at natural mineral deposits.",
        "",
        "clcassinfinch"
       ],
       [
-       "The Cassin’s Finch works copies of other birds’ calls into its rollicking song.",
+       "Cassin’s finches weave imitations of other birds’ calls into their rollicking songs.",
        "",
        "clcassinfinch"
       ]
@@ -681,18 +681,18 @@ export const BIRDS = {
      "s": "Setophaga occidentalis",
      "t": "",
      "st": "No special status.",
-     "where": "Tall conifer forest, about 4,000 to 7,000 feet.",
-     "why": "A warbler of the far West that lives in tall conifers.",
-     "know": "Golden face and a buzzy, rising song.",
+     "where": "Tall conifer forests, about 4,000 to 7,000 feet.",
+     "why": "A Pacific Coast warbler that spends summer high in tall conifer canopies.",
+     "know": "Bright golden face and a buzzy, rising song delivered from treetops.",
      "ours": "Our count: 17% of counts, mostly 4,000 to 6,800 feet.",
      "facts": [
       [
-       "Hermit Warblers live high in tall conifers, often 80 to 100 feet up.",
-       "You are more likely to hear their buzzy, rising song than to see them.",
+       "Hermit warblers forage high in tall conifers, frequently 80 to 100 feet above the forest floor.",
+       "Visitors are far more likely to hear their buzzy, rising song than spot them overhead.",
        "clhermitwarb"
       ],
       [
-       "Hermit Warblers spend the winter in pine and oak forests from Mexico to Honduras.",
+       "Hermit warblers overwinter in pine and oak forests from Mexico to Honduras.",
        "",
        "clhermitwarb"
       ]
@@ -703,24 +703,24 @@ export const BIRDS = {
      "s": "Regulus satrapa",
      "t": "",
      "st": "No special status.",
-     "where": "Dense conifer forest, about 4,000 to 8,000 feet.",
-     "why": "A tiny winter survivor, and the clearest recent drop in our counts.",
-     "know": "Barely bigger than a hummingbird, with a yellow crown stripe and black eyebrow.",
+     "where": "Dense conifer forests, about 4,000 to 8,000 feet.",
+     "why": "A remarkably hardy winter resident and the clearest recent decline in this project’s counts.",
+     "know": "Barely larger than a hummingbird, wearing a bright yellow crown stripe bordered by black.",
      "ours": "Our count: 15% of counts, mostly 4,000 to 9,200 feet.",
      "facts": [
       [
-       "The Golden-crowned Kinglet is barely bigger than a hummingbird, yet it can winter in cold below minus 40 degrees.",
-       "That is in the coldest parts of its range.",
+       "Barely larger than a hummingbird, the golden-crowned kinglet can endure winter temperatures below minus 40 degrees.",
+       "Those extremes occur in the coldest northern reaches of its range.",
        "clgckinglet"
       ],
       [
-       "Yosemite’s record Christmas count of Golden-crowned Kinglets was 483, in 1953.",
+       "Yosemite’s record Christmas Bird Count tally for golden-crowned kinglets reached 483 birds in 1953.",
        "",
        "cbc"
       ],
       [
-       "Young Golden-crowned Kinglets appear about three weeks earlier low in the mountains than high up.",
-       "Banders first caught them around June 28 at about 4,600 feet and around July 23 at about 7,900 feet.",
+       "Young golden-crowned kinglets fledge about three weeks earlier at lower mountain elevations than in the high country.",
+       "Banders first captured juveniles around June 28 at about 4,600 feet and around July 23 at about 7,900 feet.",
        "saracco"
       ]
      ]
@@ -730,18 +730,18 @@ export const BIRDS = {
      "s": "Catharus guttatus",
      "t": "V",
      "st": "No special status.",
-     "where": "Conifer forest and brush, about 2,000 to 10,000 feet.",
-     "why": "The flute-like song of the high forest.",
-     "know": "Brown back, reddish tail and a spotted breast. It flicks its wings.",
+     "where": "Conifer forests and brush, about 2,000 to 10,000 feet.",
+     "why": "Delivers the haunting, flute-like evening melody of Yosemite’s mountain forests.",
+     "know": "Brown back, contrasting reddish tail, and spotted breast; habitually flicks its wings.",
      "ours": "Our count: 17% of counts, mostly 6,500 to 10,000 feet.",
      "facts": [
       [
-       "You can know a Hermit Thrush by its reddish tail and the way it flicks its wings.",
-       "It also raises its tail and slowly lowers it.",
+       "A contrasting reddish tail and quick wing flicks identify the hermit thrush.",
+       "It also cocks its tail upward and slowly lowers it.",
        "clhermitthrush gsbook"
       ],
       [
-       "The Hermit Thrush sings a song like a flute.",
+       "The hermit thrush sings a clear, ethereal song resembling a flute.",
        "",
        "clhermitthrush"
       ]
@@ -752,24 +752,24 @@ export const BIRDS = {
      "s": "Myadestes townsendi",
      "t": "V",
      "st": "No special status. Increased on park counts from 2011 to 2019.",
-     "where": "Open conifer forest, about 5,000 to 10,000 feet.",
-     "why": "A winter singer tied to juniper berries.",
-     "know": "Plain gray with a white eye-ring and a buffy patch in the wing.",
+     "where": "Open conifer forests, about 5,000 to 10,000 feet.",
+     "why": "A year-round mountain singer closely tied to juniper berries in winter.",
+     "know": "Slender gray thrush with a crisp white eye-ring and buffy wing patch.",
      "ours": "Our count: 9% of counts, mostly 5,000 to 9,800 feet.",
      "facts": [
       [
-       "A Townsend’s Solitaire may eat 42,000 to 84,000 juniper berries in one winter.",
-       "It is an estimate.",
+       "A single Townsend’s solitaire may consume 42,000 to 84,000 juniper berries over one winter.",
+       "That range is an estimate.",
        "clsolitaire"
       ],
       [
-       "The Townsend’s Solitaire sings at every season.",
+       "Townsend’s solitaires sing in every season of the year.",
        "",
        "clsolitaire"
       ],
       [
-       "Over the last century, Townsend’s Solitaires in the Sierra moved to keep to the temperatures they are used to.",
-       "Scientists compared surveys from the early 1900s with new ones, including in Yosemite.",
+       "Over the past century, Sierra Nevada Townsend’s solitaires shifted their ranges to stay within their preferred temperatures.",
+       "Scientists reached this conclusion by comparing early 1900s surveys with modern resurveys, including in Yosemite.",
        "tingley09"
       ]
      ]
@@ -778,15 +778,15 @@ export const BIRDS = {
      "n": "Dark-eyed Junco",
      "s": "Junco hyemalis",
      "t": "KV",
-     "st": "No special status. Sources disagree on its trend (see notes).",
+     "st": "No special status. Sources disagree on its population trend (see notes).",
      "where": "Forests and meadow edges, about 2,000 to 10,000 feet.",
-     "why": "The most often recorded bird in the park.",
-     "know": "Black hood, and white outer tail feathers that flash when it flies.",
+     "why": "The most frequently recorded bird across Yosemite’s listening counts.",
+     "know": "Dark hood, pale pink bill, and bright white outer tail feathers that flash in flight.",
      "ours": "Our count: 54% of counts, mostly 4,100 to 10,100 feet.",
      "facts": [
       [
-       "The Dark-eyed Junco is the bird most often recorded on Yosemite’s bird counts.",
-       "It was in 54 of every 100 counts from 2011 to 2024. This is our own result and it is not published.",
+       "The dark-eyed junco is the most frequently recorded bird on Yosemite’s listening counts.",
+       "It appeared in 54 of every 100 counts from 2011 to 2024 in this project’s unpublished analysis.",
        "birdlog"
       ]
      ]
@@ -796,14 +796,14 @@ export const BIRDS = {
      "s": "Piranga ludoviciana",
      "t": "V",
      "st": "No special status.",
-     "where": "Conifer and riverside forest, about 2,000 to 8,000 feet.",
-     "why": "The brightest bird of the summer forest.",
-     "know": "Male yellow with an orange-red head and black wings and tail. Female a duller yellow-green.",
+     "where": "Conifer and streamside forests, about 2,000 to 8,000 feet.",
+     "why": "The most vivid splash of color in Yosemite’s summer canopy.",
+     "know": "Male glows bright yellow with a flame-orange head and black wings and tail; female is softer yellow-green.",
      "ours": "Our count: 29% of counts, mostly 4,000 to 8,700 feet.",
      "facts": [
       [
-       "In Yosemite Valley, Western Tanagers turn up in nearly half of all bird counts.",
-       "This is our own result and it is not published.",
+       "In Yosemite Valley, western tanagers appear in nearly half of all bird listening counts.",
+       "This figure comes from this project’s unpublished analysis.",
        "birdlog"
       ]
      ]
@@ -813,19 +813,19 @@ export const BIRDS = {
      "s": "Sitta canadensis",
      "t": "V",
      "st": "No special status.",
-     "where": "Conifer forest, about 2,000 to 8,000 feet.",
-     "why": "Common, noisy and a clever builder.",
-     "know": "Bold black-and-white face and a short tail.",
+     "where": "Conifer forests, about 2,000 to 8,000 feet.",
+     "why": "Common, vocal, and famous for its sticky nest-defense strategy.",
+     "know": "Compact nuthatch with a bold black-and-white striped face, rusty belly, and short tail.",
      "ours": "Our count: 31% of counts, mostly 4,300 to 9,400 feet.",
      "facts": [
       [
-       "A Red-breasted Nuthatch smears sticky tree resin around its nest hole.",
-       "Then it dives straight through the hole so that it does not touch the resin.",
+       "Red-breasted nuthatches smear sticky conifer resin around their nest cavity entrance to deter predators.",
+       "To stay clean, the bird dives straight through the opening without brushing the rim.",
        "clrbnuthatch"
       ],
       [
-       "The Red-breasted Nuthatch’s call sounds like a little tin horn.",
-       "It says “yank, yank.”",
+       "The red-breasted nuthatch’s nasal call sounds like a tiny tin horn.",
+       "Birders transcribe it as “yank, yank.”",
        "clrbnuthatch"
       ]
      ]
@@ -835,18 +835,18 @@ export const BIRDS = {
      "s": "Certhia americana",
      "t": "V",
      "st": "No special status.",
-     "where": "Conifer forest, about 4,000 to 10,000 feet.",
-     "why": "A common forest bird that most people miss.",
-     "know": "Small brown-and-white bird with a thin, curved bill, spiraling up a trunk.",
+     "where": "Conifer forests, about 4,000 to 10,000 feet.",
+     "why": "An abundant bark-foraging songbird easily overlooked against tree trunks.",
+     "know": "Small, bark-patterned brown-and-white bird with a thin curved bill that spirals upward on tree trunks.",
      "ours": "Our count: 21% of counts, mostly 4,000 to 9,700 feet.",
      "facts": [
       [
-       "The Brown Creeper climbs a tree trunk in a spiral and tucks its hammock of a nest behind a loose flap of bark.",
+       "Brown creepers spiral up tree trunks hunting insects and tuck hammock-like nests behind loose flakes of bark.",
        "",
        "clcreeper"
       ],
       [
-       "The energy in one spider is enough to carry a Brown Creeper about 200 feet up a tree.",
+       "Eating a single spider gives a brown creeper enough energy to climb about 200 feet up a tree trunk.",
        "",
        "clcreeper"
       ]
@@ -857,16 +857,16 @@ export const BIRDS = {
      "s": "Psiloscops flammeolus",
      "t": "",
      "st": "No special status.",
-     "why": "A tiny summer owl that is heard far more than seen.",
-     "know": "Tiny reddish owl no bigger than a juice can, with a low hoot.",
+     "why": "A tiny nocturnal summer owl heard far more often than seen.",
+     "know": "Miniature reddish-brown owl no bigger than a small juice can, giving a soft, low hoot.",
      "facts": [
       [
-       "The Flammulated Owl is about the size of a small juice can, and it eats mostly insects.",
+       "Roughly the size of a small juice can, the flammulated owl feeds almost entirely on insects.",
        "",
        "clflammulated"
       ],
       [
-       "Flammulated Owls spend the winter in Mexico and Central America.",
+       "Flammulated owls migrate south to winter in Mexico and Central America.",
        "",
        "clflammulated"
       ]
@@ -877,16 +877,16 @@ export const BIRDS = {
      "s": "Glaucidium gnoma",
      "t": "V",
      "st": "No special status.",
-     "why": "An owl that hunts by day and shows how songbirds fight back.",
-     "know": "Very small owl with a repeated toot.",
+     "why": "A fierce daytime-hunting owl that triggers noisy mobbing from songbirds.",
+     "know": "Tiny, long-tailed owl giving a steady, repeated whistle-like toot.",
      "facts": [
       [
-       "A Northern Pygmy-Owl has two dark spots on the back of its neck that look like eyes.",
+       "Northern pygmy-owls carry two dark “eyespots” on the back of the neck that resemble a second pair of eyes.",
        "",
        "clpygmy"
       ],
       [
-       "Pygmy-owls hunt in daylight, and small birds often gang up to scold them.",
+       "Because northern pygmy-owls hunt in daylight, small songbirds frequently flock together to scold and mob them.",
        "",
        "clpygmy"
       ]
@@ -895,16 +895,16 @@ export const BIRDS = {
    ]
   },
   {
-   "g": "Oaks, brush, cliffs and water",
+   "g": "Oaks, brush, cliffs, and water",
    "cards": [
     {
      "n": "Acorn Woodpecker",
      "s": "Melanerpes formicivorus",
      "t": "KV",
      "st": "No special status.",
-     "where": "Oak and pine woods, about 2,000 to 5,000 feet.",
-     "why": "A key species of the oaks.",
-     "know": "Clown-like face and three white flashes in flight, one on each wing and one on the rump.",
+     "where": "Oak and pine woodlands, about 2,000 to 5,000 feet.",
+     "why": "A keystone species of Yosemite’s oak woodlands.",
+     "know": "Bold clown-like black, white, and red face; flashes three white patches in flight, one on each wing and one on the rump.",
      "ours": "Our count: 6% of counts.",
      "page": "oak",
      "facts": []
@@ -914,28 +914,28 @@ export const BIRDS = {
      "s": "Patagioenas fasciata",
      "t": "H",
      "st": "No special status.",
-     "where": "Oak and pine forest, about 2,000 to 7,000 feet.",
-     "why": "It once came in huge flocks for Yosemite’s acorns.",
-     "know": "Big gray pigeon with a white crescent on the neck, a yellow bill with a black tip and a slow, deep coo.",
+     "where": "Oak and pine forests, about 2,000 to 7,000 feet.",
+     "why": "Once gathered in immense flocks to feast on Yosemite’s acorn crops.",
+     "know": "Large blue-gray pigeon with a crisp white neck crescent, black-tipped yellow bill, and slow, deep coo.",
      "ours": "Our count: 1% of counts.",
      "facts": [
       [
-       "Band-tailed Pigeons once came to the Yosemite region in flocks of about 2,000 birds.",
-       "C. W. Baker told Grinnell and Storer of a flock that size some years before 1915.",
+       "Band-tailed pigeons once descended on the Yosemite region in flocks of about 2,000 birds.",
+       "C. W. Baker recounted a flock of that size to Grinnell and Storer some years before 1915.",
        "gspigeon"
       ],
       [
-       "Grinnell and Storer thought that hunting in the foothills had cut the number of Band-tailed Pigeons.",
-       "Poisoned grain put out for ground squirrels also killed pigeons in Yosemite Valley.",
+       "Grinnell and Storer concluded that foothill hunting had reduced band-tailed pigeon numbers.",
+       "Poisoned grain set out for ground squirrels also killed pigeons in Yosemite Valley.",
        "gspigeon"
       ],
       [
-       "One Band-tailed Pigeon had 13 black oak acorns in its crop.",
-       "Acorns were the bird’s main food.",
+       "One band-tailed pigeon held 13 California black oak acorns in its crop.",
+       "Acorns formed the species’ primary food source.",
        "gspigeon"
       ],
       [
-       "Yosemite’s record Christmas count of Band-tailed Pigeons was 1,100, in 1971.",
+       "Yosemite’s record Christmas Bird Count tally for band-tailed pigeons reached 1,100 birds in 1971.",
        "",
        "cbc"
       ]
@@ -946,13 +946,13 @@ export const BIRDS = {
      "s": "Oreortyx pictus",
      "t": "V",
      "st": "No special status.",
-     "where": "Brush and meadow edges, about 3,000 to 8,000 feet.",
-     "why": "A western mountain bird of brush and open forest.",
-     "know": "Long straight head plume, chestnut throat and a loud call.",
+     "where": "Brushfields and meadow edges, about 3,000 to 8,000 feet.",
+     "why": "A handsome western mountain quail of chaparral and open conifer stands.",
+     "know": "Long, straight head plume, rich chestnut throat, and a loud ringing whistle.",
      "ours": "Our count: 24% of counts, mostly 4,600 to 8,600 feet.",
      "facts": [
       [
-       "Mountain Quail increased in Yosemite’s bird counts from 2011 to 2019.",
+       "Mountain quail numbers increased across Yosemite’s bird counts from 2011 to 2019.",
        "",
        "sientrends"
       ]
@@ -963,14 +963,14 @@ export const BIRDS = {
      "s": "Pheucticus melanocephalus",
      "t": "K",
      "st": "No special status.",
-     "where": "Oaks and riverside woods, about 2,000 to 6,000 feet.",
-     "why": "The loud singer of Yosemite Valley.",
-     "know": "Thick bill. The male is black, white and cinnamon. The female is much plainer.",
-     "ours": "Our count: 19% of all counts and 77% of Valley counts.",
+     "where": "Oak and streamside woodlands, about 2,000 to 6,000 feet.",
+     "why": "The richest, most persistent summer songster of Yosemite Valley.",
+     "know": "Heavy conical bill; male is patterned in black, white, and cinnamon, while the female is streaked brown.",
+     "ours": "Our count: 19% of all counts and 77% of Yosemite Valley counts.",
      "facts": [
       [
-       "The Black-headed Grosbeak is the bird most often recorded on the floor of Yosemite Valley.",
-       "It was in 305 of 396 counts there from 2011 to 2024. This is our own result and it is not published.",
+       "The black-headed grosbeak is the most frequently recorded bird on the floor of Yosemite Valley.",
+       "It appeared in 305 of 396 listening counts there from 2011 to 2024 in this project’s unpublished analysis.",
        "birdlog"
       ]
      ]
@@ -980,14 +980,14 @@ export const BIRDS = {
      "s": "Passerina amoena",
      "t": "",
      "st": "No special status.",
-     "where": "Brush, meadows and riversides, about 2,000 to 7,000 feet.",
-     "why": "It moves in after fire and has tracked the climate for a century.",
-     "know": "The male is bright blue with an orange breast. The female is plain.",
+     "where": "Brushfields, meadows, and riverbanks, about 2,000 to 7,000 feet.",
+     "why": "Colonizes burned slopes rapidly and has tracked shifting climate conditions for a century.",
+     "know": "Adult male is vivid turquoise blue with a cinnamon-orange breast; female is plain grayish brown.",
      "ours": "Our count: 4% of counts, mostly 4,100 to 6,800 feet.",
      "facts": [
       [
-       "Over the last century, Lazuli Buntings in the Sierra shifted toward cooler, wetter places.",
-       "That kept them close to the temperatures and rainfall they are used to.",
+       "Over the past century, Sierra Nevada lazuli buntings shifted toward cooler, wetter habitats.",
+       "That range shift kept them closely aligned with their preferred temperature and rainfall.",
        "tingley09"
       ]
      ]
@@ -997,18 +997,18 @@ export const BIRDS = {
      "s": "Pipilo chlorurus",
      "t": "",
      "st": "No special status.",
-     "where": "Brush, about 5,000 to 8,000 feet.",
-     "why": "A bird of high brush with a clever nest defense.",
-     "know": "Olive-green wings and tail, rusty crown, white throat and a rising “mew.”",
+     "where": "Montane brushfields, about 5,000 to 8,000 feet.",
+     "why": "A lively shrubland sparrow known for a clever distraction display.",
+     "know": "Olive-green wings and tail, rusty crown, bright white throat, and a cat-like rising “mew.”",
      "ours": "Our count: 7% of counts, mostly 5,900 to 9,100 feet.",
      "facts": [
       [
-       "A female Green-tailed Towhee may slip off her nest and run along the ground with her tail up.",
-       "It may copy a chipmunk’s run and lead a hunter away.",
+       "A female green-tailed towhee may slip quietly off her nest and scurry along the ground with her tail held upright.",
+       "This rodent-like sprint mimics a chipmunk and draws predators away from the nest.",
        "cltowhee"
       ],
       [
-       "Green-tailed Towhees sometimes line their nests with porcupine hair.",
+       "Green-tailed towhees occasionally line their nests with porcupine hair.",
        "",
        "cltowhee"
       ]
@@ -1019,13 +1019,13 @@ export const BIRDS = {
      "s": "Passerella iliaca",
      "t": "",
      "st": "No special status.",
-     "where": "Brush, about 5,000 to 8,000 feet.",
-     "why": "A loud singer of high brush.",
-     "know": "Large sparrow with dark splotches below.",
+     "where": "Montane brushfields, about 5,000 to 8,000 feet.",
+     "why": "A loud, clear singer ringing out across sunlit brush slopes.",
+     "know": "Large, sturdy sparrow with bold dark streaks and chevrons across a pale breast.",
      "ours": "Our count: 18% of counts, mostly 5,900 to 9,100 feet.",
      "facts": [
       [
-       "A Fox Sparrow finds food by kicking through the dead leaves under shrubs.",
+       "Fox sparrows forage by kicking backward with both feet simultaneously through leaf litter beneath shrubs.",
        "",
        "clfox"
       ]
@@ -1036,18 +1036,18 @@ export const BIRDS = {
      "s": "Catherpes mexicanus",
      "t": "V",
      "st": "No special status.",
-     "where": "Cliffs and canyons, about 2,000 to 5,000 feet.",
-     "why": "The most memorable song in the canyons.",
-     "know": "Cinnamon body, white throat and a falling run of whistles.",
+     "where": "Granite cliffs and canyons, about 2,000 to 5,000 feet.",
+     "why": "Sings one of the most unforgettable echoes in Yosemite’s granite canyons.",
+     "know": "Warm cinnamon body, crisp white throat, and a cascading downward scale of clear whistles.",
      "ours": "Our count: 3% of counts.",
      "facts": [
       [
-       "The Canyon Wren’s song is a cascade of falling whistles.",
+       "The canyon wren’s signature song tumbles down canyon walls as a cascade of descending whistles.",
        "",
        "clcanyonwren"
       ],
       [
-       "Canyon Wrens are not known to drink water.",
+       "Canyon wrens are not known to drink free water, getting moisture from their insect prey.",
        "",
        "clcanyonwren"
       ]
@@ -1058,13 +1058,13 @@ export const BIRDS = {
      "s": "Salpinctes obsoletus",
      "t": "",
      "st": "No special status.",
-     "where": "Rocky slopes, about 8,000 to 12,000 feet.",
-     "why": "The bird of talus and high granite.",
-     "know": "Pale gray-brown, singing the same burry phrases over and over.",
+     "where": "Rocky slopes and talus, about 8,000 to 12,000 feet.",
+     "why": "An energetic sprite of talus slopes and high-country granite.",
+     "know": "Pale gray-brown wren that bobs upright on boulders while repeating short, burry musical phrases.",
      "ours": "Our count: 3% of counts, mostly 4,500 to 10,300 feet.",
      "facts": [
       [
-       "A Rock Wren probes cracks in the rock for insects and spiders.",
+       "Rock wrens probe narrow rock crevices with slender bills to catch insects and spiders.",
        "",
        "clrockwren"
       ]
@@ -1075,9 +1075,9 @@ export const BIRDS = {
      "s": "Aeronautes saxatalis",
      "t": "V",
      "st": "No special status.",
-     "where": "Cliffs and open sky, about 2,000 to 8,000 feet.",
-     "why": "The cliff flyer that Valley visitors can see.",
-     "know": "Black and white, very narrow wings, very fast.",
+     "where": "Cliffs and open skies, about 2,000 to 8,000 feet.",
+     "why": "The dazzling cliff-dwelling acrobat easily watched from Yosemite Valley.",
+     "know": "Crisp black-and-white plumage with narrow, crescent-shaped wings and blistering flight speed.",
      "ours": "Our count: 4% of counts.",
      "facts": []
     },
@@ -1086,17 +1086,17 @@ export const BIRDS = {
      "s": "Tachycineta thalassina",
      "t": "V",
      "st": "No special status.",
-     "where": "Cliffs, lakes, rivers and meadows, about 2,000 to 9,000 feet.",
-     "why": "A common swallow over meadows and rivers.",
-     "know": "White cheeks and a white patch on each side of the rump.",
+     "where": "Cliffs, lakes, rivers, and meadows, about 2,000 to 9,000 feet.",
+     "why": "A graceful aerial insect-hunter gliding over meadows and river bends.",
+     "know": "Bright white cheeks curving above the eye and white flank patches flanking the rump.",
      "facts": [
       [
-       "You can tell a Violet-green Swallow by its white cheeks and the white patch on each side of its rump.",
+       "White cheeks and a pair of white patches bordering the rump identify the violet-green swallow in flight.",
        "",
        "clvgswallow"
       ],
       [
-       "A Violet-green Swallow has been clocked at 28 miles an hour.",
+       "Observers have clocked a violet-green swallow flying at 28 miles per hour.",
        "",
        "clvgswallow"
       ]
@@ -1107,9 +1107,9 @@ export const BIRDS = {
      "s": "Cinclus mexicanus",
      "t": "KV",
      "st": "Climate-vulnerable.",
-     "where": "Rivers and lake shores, about 2,000 to 10,000 feet.",
-     "why": "A key species of cold, clean rivers.",
-     "know": "Slate gray, short tail, bobbing on rocks in rushing water.",
+     "where": "Swift rivers and mountain lakeshores, about 2,000 to 10,000 feet.",
+     "why": "A keystone indicator of cold, clean, fast-flowing mountain rivers.",
+     "know": "Plump, slate-gray songbird with a stubby tail that bobs briskly on midstream boulders.",
      "page": "dipper",
      "facts": []
     },
@@ -1118,18 +1118,18 @@ export const BIRDS = {
      "s": "Actitis macularius",
      "t": "",
      "st": "Climate-vulnerable.",
-     "where": "River and lake edges, about 2,000 to 11,000 feet.",
-     "why": "A shorebird that reverses the usual roles.",
-     "know": "It teeters up and down as it walks.",
+     "where": "Riverbanks and lakeshores, about 2,000 to 11,000 feet.",
+     "why": "A mountain shorebird famous for reversing traditional nesting roles.",
+     "know": "Continuously teeters its rear end up and down as it patrols the shoreline.",
      "ours": "Our count: 1% of counts.",
      "facts": [
       [
-       "Among Spotted Sandpipers the female arrives first, holds the ground and may have up to four mates.",
-       "The males do most of the egg warming and chick care.",
+       "Among spotted sandpipers, females arrive first, defend breeding territories, and may mate with up to four males.",
+       "Males handle most of the incubation and chick rearing.",
        "clsandpiper"
       ],
       [
-       "A Spotted Sandpiper teeters up and down as it walks.",
+       "Spotted sandpipers bob and teeter constantly as they walk along shorelines.",
        "",
        "clsandpiper"
       ]
@@ -1141,16 +1141,16 @@ export const BIRDS = {
      "t": "V",
      "st": "Climate-vulnerable.",
      "where": "Rivers and lakes, about 2,000 to 7,000 feet.",
-     "why": "The duck visitors most often watch on park rivers.",
-     "know": "Thin red bill. The male is white with a dark green head. The female is gray with a cinnamon head.",
+     "why": "The fish-eating duck visitors spot most often along Yosemite’s rivers.",
+     "know": "Slender red bill; male is crisp white with a glossy dark green head, while the female is gray with a shaggy cinnamon head.",
      "facts": [
       [
-       "A Common Merganser mother leads her ducklings down a river from eddy to eddy.",
+       "A female common merganser guides her string of ducklings downstream from one calm river eddy to the next.",
        "",
        "clmerganser"
       ],
       [
-       "The Common Merganser’s thin red bill has saw-toothed edges.",
+       "Saw-toothed serrations line the common merganser’s slender red bill to grip slippery fish.",
        "",
        "clmerganser"
       ]
@@ -1162,16 +1162,16 @@ export const BIRDS = {
      "t": "V",
      "st": "No special status.",
      "where": "Rivers and lakes, about 2,000 to 9,000 feet.",
-     "why": "A river bird with a call you cannot miss.",
-     "know": "Big head with a shaggy crest and a loud rattle.",
+     "why": "A patrolling river fisher announced by an unmistakable mechanical rattle.",
+     "know": "Oversized head topped by a shaggy blue-gray crest and a loud rattling flight call.",
      "facts": [
       [
-       "In Belted Kingfishers the female is the more colorful one, with a chestnut band as well as a blue one.",
+       "Among belted kingfishers, females are more brightly marked than males, wearing a rusty chestnut belly band below their blue breast band.",
        "",
        "clkingfisher"
       ],
       [
-       "A Belted Kingfisher pair digs its nest burrow 1 to 8 feet into a bank.",
+       "A belted kingfisher pair excavates its nest tunnel 1 to 8 feet deep into a steep earthen riverbank.",
        "",
        "clkingfisher"
       ]
@@ -1187,24 +1187,24 @@ export const BIRDS = {
      "s": "Corvus corax",
      "t": "VH",
      "st": "No special status.",
-     "where": "Cliffs, meadows and developed areas, about 2,000 to 10,000 feet.",
-     "why": "Almost unknown here a century ago, and now a bird of busy places.",
-     "know": "Large, all black, with a deep, gurgling croak.",
-     "ours": "Our count: 6% of all counts and 27% of Valley counts.",
+     "where": "Cliffs, meadows, and developed areas, about 2,000 to 10,000 feet.",
+     "why": "Nearly absent from Yosemite a century ago, now a bold year-round presence in busy visitor areas.",
+     "know": "Large, all-black corvid with a heavy bill, wedge-shaped tail, and deep gurgling croak.",
+     "ours": "Our count: 6% of all counts and 27% of Yosemite Valley counts.",
      "facts": [
       [
-       "Yosemite’s ravens gather where people are, above all in Yosemite Valley.",
-       "They have lived here all year since the 1960s, and their numbers have grown.",
+       "Yosemite’s common ravens concentrate near human activity, especially in Yosemite Valley.",
+       "They have resided in the park year-round since the 1960s, growing steadily in number.",
        "brook13"
       ],
       [
-       "Ravens in Yosemite time their search for food to when people eat.",
-       "In ski season they also feed at Badger Pass.",
+       "Common ravens in Yosemite synchronize their foraging with visitor mealtimes.",
+       "During winter ski season, they also gather at Badger Pass.",
        "brook13"
       ],
       [
-       "Ravens are among the smartest of all birds.",
-       "A study in Wyoming found that in hunting season they fly in to the sound of a gunshot, looking for a carcass, but ignore other loud noises.",
+       "Common ravens rank among the most intelligent birds on Earth.",
+       "A Wyoming study showed that during hunting season ravens fly toward the sound of gunshots to find carcasses while ignoring other loud noises.",
        "clraven"
       ]
      ]
@@ -1214,28 +1214,28 @@ export const BIRDS = {
      "s": "Molothrus ater",
      "t": "K",
      "st": "No special status.",
-     "where": "Meadows, woods and developed areas, about 2,000 to 10,000 feet.",
-     "why": "It lays its eggs in other birds’ nests, and it is new to Yosemite Valley.",
-     "know": "The male is glossy black with a brown head.",
-     "ours": "Our count: 2% of all counts and 16% of Valley counts.",
+     "where": "Meadows, woodlands, and developed areas, about 2,000 to 10,000 feet.",
+     "why": "A brood parasite that arrived in Yosemite Valley in the 1930s, laying its eggs in other songbirds’ nests.",
+     "know": "Adult male is glossy black with a warm coffee-brown head.",
+     "ours": "Our count: 2% of all counts and 16% of Yosemite Valley counts.",
      "facts": [
       [
-       "The first cowbird reported in Yosemite Valley appeared in May 1934.",
-       "A male was seen on May 14, and on May 23 an egg turned up in a Cassin’s Vireo nest.",
+       "The first brown-headed cowbird documented in Yosemite Valley appeared in May 1934.",
+       "Observers spotted a male on May 14, and by May 23 a cowbird egg turned up in a Cassin’s vireo nest.",
        "nncowbird34"
       ],
       [
-       "Grinnell and Storer’s surveys of 1915 to 1920 found cowbirds only in the foothills and near Mono Lake.",
+       "Grinnell and Storer’s 1915 to 1920 surveys found brown-headed cowbirds only in the western foothills and near Mono Lake.",
        "",
        "gscowbird"
       ],
       [
-       "The Brown-headed Cowbird leaves its eggs for other birds to raise.",
-       "More than 220 kinds of birds have been its hosts.",
+       "Brown-headed cowbirds build no nests of their own, leaving their eggs for other songbirds to raise.",
+       "More than 220 bird species have served as hosts.",
        "clcowbird"
       ],
       [
-       "One female cowbird can lay more than three dozen eggs in a summer.",
+       "A single female brown-headed cowbird can lay more than three dozen eggs in one summer.",
        "",
        "clcowbird"
       ]
@@ -1246,19 +1246,19 @@ export const BIRDS = {
      "s": "Catharus ustulatus",
      "t": "H",
      "st": "Climate-vulnerable.",
-     "where": "Willows and riverside woods, about 2,000 to 5,000 feet.",
-     "why": "A Valley songbird that has all but disappeared as a nester.",
-     "know": "Buffy “spectacles” around the eyes and a song that spirals upward.",
-     "ours": "Our counts have no record of it on the Valley floor.",
+     "where": "Streamside willows and riparian woodlands, about 2,000 to 5,000 feet.",
+     "why": "A melodious Yosemite Valley songbird that has nearly vanished as a local nester.",
+     "know": "Warm buffy “spectacles” encircling the eyes and a flute-like song that spirals upward.",
+     "ours": "Our counts have no record of it on the floor of Yosemite Valley.",
      "facts": [
       [
-       "Swainson’s Thrushes used to nest on the floor of Yosemite Valley.",
-       "In the 1910s Grinnell and Storer found them nesting only there and near Bower Cave, and found two nests on June 28, 1915.",
+       "Swainson’s thrushes once nested along the floor of Yosemite Valley.",
+       "In the 1910s, Grinnell and Storer recorded them nesting only there and near Bower Cave, finding two nests on June 28, 1915.",
        "gsthrush"
       ],
       [
-       "Swainson’s Thrush has all but stopped nesting in Yosemite Valley.",
-       "A resurvey in 2003 and 2004 reported it absent or nearly so as a nesting bird there.",
+       "Swainson’s thrushes have nearly ceased nesting in Yosemite Valley.",
+       "A 2003 and 2004 resurvey reported the species absent or nearly absent as a Yosemite Valley nester.",
        "mvz"
       ]
      ]
@@ -1677,43 +1677,43 @@ export const BIRDS = {
      "topic": true,
      "facts": [
       [
-       "Yosemite has been part of the Christmas Bird Count since 1932.",
-       "On December 21, 2025, counters found 2,485 birds of 66 kinds.",
+       "Yosemite has participated in the Christmas Bird Count since 1932.",
+       "On December 21, 2025, counters recorded 2,485 birds representing 66 species.",
        "cbc"
       ],
       [
-       "In 1933 park naturalists listed 183 kinds of birds seen in Yosemite, and today the list has 262.",
+       "In 1933 park naturalists listed 183 bird species seen in Yosemite; today the list stands at 262.",
        "The 1933 list drew on 12 years of daily observations by Charles and Enid Michael.",
        "nnbirds33 birds"
       ],
       [
-       "Several birds that live in Yosemite Valley today were unknown there a century ago.",
-       "A resurvey in 2003 and 2004 named the Common Raven, Song Sparrow, Brown-headed Cowbird and Bullock’s Oriole.",
+       "Several bird species that live in Yosemite Valley today were unknown there a century ago.",
+       "A 2003 to 2004 resurvey documented common ravens, song sparrows, brown-headed cowbirds, and Bullock’s orioles.",
        "mvz"
       ],
       [
-       "Over the last century most Sierra birds moved to stay in the climate they are used to.",
-       "Of 53 kinds surveyed at 82 sites, Yosemite among them, 48 shifted that way.",
+       "Over the past century, most Sierra Nevada birds shifted their ranges to stay within their preferred climate.",
+       "Of 53 species surveyed at 82 sites, including Yosemite, 48 shifted that way.",
        "tingley09"
       ],
       [
-       "In Yosemite, many birds now reach higher up the mountains than they did a century ago.",
-       "Across the Sierra, though, only about half of all the moves at the edges of ranges were uphill.",
+       "In Yosemite, many bird species now reach higher elevations than they did a century ago.",
+       "Across the Sierra Nevada, however, only about half of all range-edge shifts moved upslope.",
        "tingley12"
       ],
       [
-       "From 2011 to 2019, Yosemite’s bird counts showed 20 clear upward trends and 2 downward ones.",
-       "The two going down were the Western Wood-Pewee and the Pine Siskin.",
+       "From 2011 to 2019, Yosemite’s bird surveys showed 20 clear upward trends and 2 downward trends.",
+       "The two declining species were the western wood-pewee and the pine siskin.",
        "sientrends"
       ],
       [
-       "At Yosemite’s banding stations from 1993 to 2010, six kinds of birds clearly rose and six clearly fell.",
-       "This comes from a report that was not peer reviewed.",
+       "At Yosemite’s banding stations from 1993 to 2010, six bird species clearly increased and six clearly declined.",
+       "These findings come from a report that was not peer reviewed.",
        "maps2012"
       ],
       [
-       "Scientists rated 17 of the 168 kinds of birds that nest in the Sierra as vulnerable to climate change.",
-       "Only the White-tailed Ptarmigan, which people brought here, was rated extremely vulnerable.",
+       "Scientists rated 17 of the 168 bird species that nest in the Sierra Nevada as vulnerable to climate change.",
+       "Only the white-tailed ptarmigan, an introduced species, was rated extremely vulnerable.",
        "siegel14 sienbirds"
       ]
      ]

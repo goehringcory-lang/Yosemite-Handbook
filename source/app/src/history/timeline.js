@@ -30,7 +30,7 @@ function stage(host, first) {
     text = H('div', { class: 'tl-text' }, root),
     vis = H('div', { class: 'tl-vis' }, root),
     side = H('div', { class: 'tl-map' }, root),
-    strip = H('div', { class: 'tl-strip', role: 'group', 'aria-label': 'Dates as pictures' }, root),
+    strip = H('div', { class: 'tl-strip', role: 'group', 'aria-label': 'Timeline filmstrip' }, root),
     rib = H('div', { class: 'tl-rib' }, root);
   let at = Math.max(
       0,
@@ -57,7 +57,7 @@ function stage(host, first) {
 
   // ---------- the small map
   let ground = null; // the relief picture, once it is there
-  const map = board((x, W, Hh) => ground && drawMap(x, W, Hh), 'Map: the protected land at this date');
+  const map = board((x, W, Hh) => ground && drawMap(x, W, Hh), 'Map: protected land at this date');
   side.append(map.el);
   const land = H('p', {}, side);
   relief().then(im => {
@@ -112,7 +112,7 @@ function stage(host, first) {
   const names = H('div', { class: 'tl-names' }, rib),
     line = H('div', { class: 'tl-line' }, rib);
   H('div', { class: 'tl-band home' }, line).append(
-    H('span', {}, null, 'Home of Native people, from long before the first date until today'),
+    H('span', {}, null, 'Homeland of Native American peoples, from long before the first date to today'),
   );
   const keepers = H('div', { class: 'tl-keep' }, line);
   KEEPERS.forEach(([a, b, name], i) => {
@@ -142,7 +142,7 @@ function stage(host, first) {
   // for the keyboard and for screen readers
   const range = H(
     'input',
-    { type: 'range', min: 0, max: EVENTS.length - 1, step: 1, 'aria-label': 'Move through the dates' },
+    { type: 'range', min: 0, max: EVENTS.length - 1, step: 1, 'aria-label': 'Move through the timeline' },
     line,
   );
   range.addEventListener('input', () => {
@@ -371,7 +371,7 @@ export const TIMELINE = {
   full: true,
   nav: 'Timeline',
   title: 'Timeline of Yosemite',
-  short: `${EVENTS.length} dates with pictures, from the first people to this year.`,
+  short: `${EVENTS.length} illustrated dates, from the first peoples to today.`,
   words: 'history dates years when chronology',
   list: `All ${EVENTS.length} dates`,
   wide: stage,

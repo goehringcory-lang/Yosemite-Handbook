@@ -20,7 +20,7 @@ const LETTERS = [
     'sanfrancisco',
     true,
     'February 1910',
-    'There is no other clean and safe water for the city, the women wrote. Should people go without it so that every tree can be saved?',
+    'There is no other clean, safe water for the city, the women wrote. Should people go without it so every tree can be saved?',
     'hypatia',
   ],
   [
@@ -29,7 +29,7 @@ const LETTERS = [
     'portsmouth',
     false,
     'February 4, 1910',
-    'The valley “belonged to all people as a public playground,” the letter said. The national federation of women’s clubs had written the text. Dozens of clubs sent it to Congress.',
+    'The valley “belonged to all people as a public playground,” the letter said. The national federation of women’s clubs had drafted the text, and dozens of clubs sent it to Congress.',
     'graffort',
   ],
   [
@@ -38,7 +38,7 @@ const LETTERS = [
     'merced',
     false,
     'May 30, 1913',
-    'These people lived downstream. They did not write about waterfalls. They needed the water of the river for their fields.',
+    'These residents lived downstream. They did not write about waterfalls; they needed the river’s water for their fields.',
     'merced',
   ],
   [
@@ -47,7 +47,7 @@ const LETTERS = [
     'newyork',
     false,
     'June 25, 1913',
-    'Keep all of Yosemite “as a natural monument,” the society wrote. San Francisco already had plenty of water. It wanted the valley for electric power.',
+    'Keep all of Yosemite “as a natural monument,” the society urged. San Francisco already had plenty of water, they argued, and wanted the valley for electric power.',
     'scenic',
   ],
   [
@@ -56,7 +56,7 @@ const LETTERS = [
     'sanfrancisco',
     false,
     'June 27, 1913',
-    'The whole nation should be able to come here for its health, for joy and for rest. Wonders like this must stay as they are.',
+    'The whole nation should be able to visit for its health, for joy, and for rest. Wonders like this must remain intact.',
     'preservation',
   ],
   [
@@ -65,7 +65,7 @@ const LETTERS = [
     'sanfrancisco',
     true,
     'November 24, 1913',
-    'Families of firefighters asked for the dam. Seven years before, most of their city had burned.',
+    'Firefighters’ families requested the dam. Seven years earlier, most of their city had burned.',
     'widows',
   ],
   [
@@ -74,7 +74,7 @@ const LETTERS = [
     'boston',
     false,
     'November 25, 1913',
-    'The state federation asked Congress to defeat the bill.',
+    'The state federation urged Congress to defeat the bill.',
     'massachusetts',
   ],
   [
@@ -83,7 +83,7 @@ const LETTERS = [
     'sanfrancisco',
     true,
     'December 2, 1913',
-    'A telegram, four days before the Senate voted. Women had to live with the lack of water every day, it said.',
+    'A telegram sent four days before the Senate voted. Women had to live with the water shortage every day, it stated.',
     'executive',
   ],
   [
@@ -92,7 +92,7 @@ const LETTERS = [
     'sanfrancisco',
     true,
     'December 2, 1913',
-    'Pure mountain water would keep the city healthy. A lake would make the whole region grander, the telegram said.',
+    'Pure mountain water would keep the city healthy, and a lake would make the whole region grander, the telegram argued.',
     'knights',
   ],
   [
@@ -101,16 +101,16 @@ const LETTERS = [
     'norman',
     false,
     'December 1913',
-    'The president of the university signed first, and more than a dozen professors and deans after that. Think of the interests of the whole country, they asked.',
+    'The university president signed first, followed by more than a dozen professors and deans. Consider the interests of the whole country, they urged.',
     'oklahoma',
   ],
   [
     'A labor union in three small towns',
-    'Augusta, Hallowell and Gardiner, Maine',
+    'Augusta, Hallowell, and Gardiner, Maine',
     'augusta',
     true,
     'December 1913',
-    'A reservoir would bring water and make the valley more beautiful, the workers wrote. Dozens of other unions sent the same text.',
+    'A reservoir would bring water and make the valley more scenic, the workers wrote. Dozens of other unions sent the same text.',
     'labor',
   ],
   [
@@ -119,7 +119,7 @@ const LETTERS = [
     'sanfrancisco',
     true,
     'December 1913',
-    'Every other river would cost too much for a city that was still rebuilding after 1906.',
+    'Every other river would cost too much for a city still rebuilding after 1906.',
     'swedish',
   ],
   [
@@ -128,7 +128,7 @@ const LETTERS = [
     'sanfrancisco',
     true,
     'December 1913',
-    'The newspaper printed the petition, and hundreds of people signed it. This was the only water that no private company controlled, it said.',
+    'The newspaper printed the petition, and hundreds of readers signed it. This was the only water source no private company controlled, it stated.',
     'examiner',
   ],
 ];
@@ -263,7 +263,7 @@ export function letters() {
     on = A.btn('Next letter', () => set(at + 1), true);
   on.after(say);
   A.note(
-    'Thirteen letters and petitions that the National Archives has put online. They are a selection. Nobody has counted all of them. “Yes” is for the dam, “No” is against it.',
+    'Thirteen letters and petitions published online by the National Archives. They are a selection; no one has counted the full total. “Yes” supports the dam, and “No” opposes it.',
   );
   A.keys(e => {
     const by = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
@@ -299,7 +299,7 @@ export function letters() {
         rel: 'noopener',
       },
       H('p', {}, words),
-      'See the paper itself (National Archives)',
+      'View the original document (National Archives)',
     );
     say.textContent = `${i + 1} of ${LETTERS.length}`;
     back.disabled = !i;
@@ -381,7 +381,7 @@ export function clubVote() {
   A.slider({ min: 0, max: ALL, v: guess, label: 'Your guess', f: v => `${v} against the dam`, on: v => (guess = v) });
   const button = A.btn('Count the votes', turn, true);
   A.note(
-    'Each dot is one member who answered, in January 1910. The numbers are from the Sierra Club. A timeline of the Park Service has 581 instead of 589.',
+    'Each dot represents one member who responded in January 1910. The numbers come from the Sierra Club; a National Park Service timeline lists 581 instead of 589.',
   );
   function turn() {
     from = moved();
@@ -398,8 +398,8 @@ export function clubVote() {
   }
   function say() {
     head.textContent = counted
-      ? `You guessed ${guess}. Almost four out of five were against the dam. One who was for it had helped to found the club: Warren Olney, who had been mayor of Oakland. He left after this vote.`
-      : `${ALL} members answered. How many of them were against the dam?`;
+      ? `You guessed ${guess}. Almost four out of five opposed the dam. One supporter had helped found the club: Warren Olney, former mayor of Oakland. He left after this vote.`
+      : `${ALL} members responded. How many opposed the dam?`;
   }
   say();
 }
@@ -411,45 +411,45 @@ const YEARS = ['1864', '1890', '1905', '1906', 'Today'],
     [
       'Yosemite Valley',
       's s s p p',
-      'California held it for 42 years, in the middle of the national park. It came into the park on June 11, 1906.',
+      'California managed it for 42 years, inside the surrounding national park. It joined the park on June 11, 1906.',
     ],
     [
       'Mariposa Grove',
       's s s p p',
-      'It belonged to the grant of 1864, like the Valley. In 1890 it lay just outside the south edge of the new park.',
+      'It belonged to the 1864 grant, like Yosemite Valley. In 1890, it lay just outside the south boundary of the new park.',
     ],
-    ['Tuolumne Meadows', 'o p p p p', 'The first plan for the park left it out. John Muir asked for it.'],
+    ['Tuolumne Meadows', 'o p p p p', 'The first proposal for the park left it out. John Muir advocated for its inclusion.'],
     [
       'Hetch Hetchy',
       'o p p p p',
-      'It has been inside since 1890. Congress allowed the dam in 1913, and the land still belongs to the park.',
+      'Inside the park since 1890. Congress authorized the dam in 1913, and the land still belongs to Yosemite National Park.',
     ],
-    ['Tioga Pass', 'o o p p p', 'The park grew to the crest here in 1905. Today the pass is an entrance to the park.'],
+    ['Tioga Pass', 'o o p p p', 'The park expanded to the crest here in 1905. Today the pass serves as an entrance to the park.'],
     [
       'Wawona',
       'o p o o p',
-      'Cut out in 1905. The land around the hotel came back in 1932: 8,785 acres, half paid for with gifts and half by Congress.',
+      'Removed in 1905. The land around the hotel returned in 1932: 8,785 acres, paid for half by private gifts and half by Congress.',
     ],
     [
       'Sugar pine forest at Carl Inn',
       'o p o o p',
-      'Cut out in 1905 so that it could be logged. In 1937 Congress voted to buy back 7,200 acres before the last big trees were gone.',
+      'Removed in 1905 so it could be logged. In 1937, Congress voted to buy back 7,200 acres before the last big trees were cut.',
     ],
-    ['Ackerson Meadow', 'o p o o p', 'Cut out in 1905. It came back in 2016, and wetlands are being restored there.'],
+    ['Ackerson Meadow', 'o p o o p', 'Removed in 1905. It returned in 2016, and crews are restoring its wetlands.'],
     [
       'El Portal',
       'o p o o o',
-      'Cut out in 1905. Since 1958 the park has owned land here for offices and homes, just outside the border.',
+      'Removed in 1905. Since 1958, the park has owned land here for offices and housing, just outside the boundary.',
     ],
     [
       'Devils Postpile',
       'o p o o o',
-      'Cut out in 1905. In 1910 there was a plan to blast part of it for a dam. President Taft made it a national monument in 1911.',
+      'Removed in 1905. In 1910, a proposal called for blasting part of it for a dam. President Taft designated it a national monument in 1911.',
     ],
     [
       'Mount Ritter and the Minarets',
       'o p o o o',
-      'Cut out in 1905 for mines, timber and grazing. Today they are wilderness in a national forest.',
+      'Removed in 1905 for mines, timber, and grazing. Today they are wilderness in a national forest.',
     ],
   ],
   STATE = { s: ['State', COLOR.state], p: ['Park', COLOR.park], o: ['Out', null] };
@@ -475,7 +475,7 @@ export function insideOut() {
     });
     words = H('div', { class: 't al-t' }, host);
   }, 'duo');
-  A.note('Read from the maps of the borders on this page. A place counts as inside when its center was inside.');
+  A.note('Compiled from the boundary maps on this page. A place counts as inside when its center lay within the boundary.');
   function set(i) {
     rows.forEach((r, j) => r.classList.toggle('on', j === i));
     words.textContent = '';
@@ -486,7 +486,7 @@ export function insideOut() {
       'p',
       {},
       words,
-      'Green: in the national park. Yellow: held by the state of California. Choose a place to see what happened to it.',
+      'Green: inside the national park. Yellow: managed by the State of California. Select a place to see its history.',
     );
   }
   set(5);
@@ -496,10 +496,10 @@ export function insideOut() {
 const SIGNS = [
   // year, words, how high they stand (visits), which side of the line, words for a narrow screen
   [1907, 'Railroad to El Portal', 120e3, 'start', 'Railroad'],
-  [1913, 'Cars are let in', 190e3, 'end', 'Cars'],
-  [1915, 'World’s fairs in California. Mather comes to Washington', 262e3, 'end', 'Mather starts'],
+  [1913, 'Cars allowed in', 190e3, 'end', 'Cars'],
+  [1915, 'World’s fairs in California. Mather arrives in Washington', 262e3, 'end', 'Mather starts'],
   [1920, 'First nature guides', 335e3, 'end', 'Nature guides'],
-  [1926, 'A road open all year', 410e3, 'end', 'Open all year'],
+  [1926, 'All-year road opens', 410e3, 'end', 'Open all year'],
 ];
 export function matherVisits() {
   const v = env.D.people.v,
@@ -510,7 +510,7 @@ export function matherVisits() {
         x: [1905.3, 1930.7],
         y: [0, 520e3],
         xt: [1906, 1910, 1915, 1920, 1925, 1930],
-        yl: 'Visits to Yosemite in each year',
+        yl: 'Annual visits to Yosemite',
       }),
       step = f.X(1907) - f.X(1906),
       w = step - Math.max(2, step * 0.18);
@@ -553,7 +553,7 @@ export function matherVisits() {
       );
     });
   });
-  A.read('5,414 to 458,566', 'visits a year, from 1906 to 1930');
+  A.read('5,414 to 458,566', 'annual visits, from 1906 to 1930');
   A.legend([
     { c: 'var(--c1)', l: 'Stephen Mather’s years, 1915 to 1929' },
     { c: 'var(--mut)', l: 'Before and after' },
@@ -562,5 +562,5 @@ export function matherVisits() {
     ['Year', 'Visits'],
     years.map(y => [y, v[y]]),
   );
-  A.note('Counts of the National Park Service. Before 1916 the superintendents counted.');
+  A.note('National Park Service counts. Before 1916, superintendents kept the tallies.');
 }

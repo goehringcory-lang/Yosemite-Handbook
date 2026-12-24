@@ -44,7 +44,7 @@ const ANIMALS = {
   today: {
     name: 'Today',
     title: 'Today: trout in 245 lakes and ponds',
-    say: 'People put them there. Yellow-legged frogs live in 282 of 2,655 waters, and only 5 hold both.',
+    say: 'People stocked them there. Sierra Nevada yellow-legged frogs occupy 282 of 2,655 waters, and only 5 hold both.',
     icon: 'fish',
     reach: NATIVE,
     dots: ['brook', 'rainbow', 'brown', 'golden', 'cutthroat'],
@@ -52,7 +52,7 @@ const ANIMALS = {
 
   treefrog: {
     name: 'Sierran treefrog',
-    say: 'At almost every height, near almost any water. Each dot is a place where people have recorded it.',
+    say: 'At almost every elevation, near almost any water. Dots mark recorded observations.',
     icon: 'frog',
     dots: ['treefrog'],
   },
@@ -61,27 +61,27 @@ const ANIMALS = {
     'frog',
     [4500, 12000],
     [LAKE, RESERVOIR],
-    'Lakes and ponds at those heights',
-    'High lakes, ponds and streams, about 4,500 to 12,000 feet. A range only: no frog site is shown.',
+    'Lakes and ponds at those elevations',
+    'High lakes, ponds, and streams from about 4,500 to 12,000 feet. Range only: no frog site is shown.',
   ),
   ytoad: range(
     'Yosemite toad',
     'frog',
     [6500, 11200],
     [MEADOW],
-    'Meadows at those heights',
-    'Wet meadows and snowmelt pools, about 6,500 to 11,200 feet. A range only: no toad site is shown.',
+    'Meadows at those elevations',
+    'Wet meadows and snowmelt pools from about 6,500 to 11,200 feet. Range only: no toad site is shown.',
   ),
   catoad: {
     name: 'California toad',
-    say: 'The toad of the lower country, Yosemite Valley included. Dots are places where people have recorded it.',
+    say: 'The toad of lower elevations, including Yosemite Valley. Dots mark recorded observations.',
     icon: 'frog',
     dots: ['catoad'],
   },
   redleg: {
     name: 'Red-legged frog',
     title: 'California red-legged frog',
-    say: 'Yosemite Valley, where 10,000 had been released by May 2026. No site is shown.',
+    say: 'Yosemite Valley, where biologists had released 10,000 frogs by May 2026. No site is shown.',
     icon: 'frog',
     valley: 'lives',
     view: 'valley',
@@ -89,13 +89,13 @@ const ANIMALS = {
   },
   fylf: {
     name: 'Foothill yellow-legged frog',
-    say: 'Gone from the park. It lived in low, rocky foothill streams. Eggs were collected in 2025 to raise frogs for release.',
+    say: 'Extirpated from the park; once lived in low, rocky foothill streams. Biologists collected eggs in 2025 to rear frogs for reintroduction.',
     icon: 'frog',
   },
   bullfrog: {
     name: 'Bullfrog',
     title: 'American bullfrog',
-    say: 'Brought in, and now removed from Yosemite Valley. The last adult there was taken in 2019.',
+    say: 'Introduced and now eradicated from Yosemite Valley; crews removed the last adult there in 2019.',
     icon: 'frog',
     valley: 'gone',
     view: 'valley',
@@ -103,7 +103,7 @@ const ANIMALS = {
 
   newt: {
     name: 'Sierra newt',
-    say: 'Foothill streams, ponds and woods up to about 6,500 feet. It is poisonous: do not pick it up.',
+    say: 'Foothill streams, ponds, and woodlands up to about 6,500 feet. Toxic skin secretions: do not pick it up.',
     icon: 'salamander',
     heights: [2000, 6500],
     band: true,
@@ -115,17 +115,17 @@ const ANIMALS = {
     [4000, 12000],
     null,
     null,
-    'Wet rock by melting snow and seeps, about 4,000 to 12,000 feet. A range, not a map of sightings.',
+    'Wet rock beside melting snow and seeps, from about 4,000 to 12,000 feet. Range only, not a map of sightings.',
   ),
   ensatina: {
     name: 'Ensatina',
-    say: 'Under logs and bark in damp forest. Recorded here mostly below 6,600 feet.',
+    say: 'Under logs and bark in damp forest; recorded here mostly below 6,600 feet.',
     icon: 'salamander',
     dots: ['ensatina'],
   },
   arboreal: {
     name: 'Arboreal salamander',
-    say: 'Foothill oak woods, up to about 5,000 feet. It climbs trees. Few places are recorded.',
+    say: 'Foothill oak woodlands up to about 5,000 feet. Climbs trees; few park records exist.',
     icon: 'salamander',
     heights: [2000, 5000],
     band: true,
@@ -134,7 +134,7 @@ const ANIMALS = {
   hellhollow: {
     name: 'Hell Hollow salamander',
     title: 'Hell Hollow slender salamander',
-    say: 'Low western foothills, about 650 to 2,100 feet, so only the park’s lowest corner.',
+    say: 'Low western foothills, about 650 to 2,100 feet, reaching only the park’s lowest corner.',
     icon: 'salamander',
     heights: [650, 2100],
     band: true,
@@ -144,7 +144,7 @@ const ANIMALS = {
   gregarious: {
     name: 'Gregarious salamander',
     title: 'Gregarious slender salamander',
-    say: 'Western foothills and lower forest, up to about 5,900 feet. Few places are recorded.',
+    say: 'Western foothills and lower montane forest up to about 5,900 feet; few park records exist.',
     icon: 'salamander',
     heights: [2000, 5900],
     band: true,
@@ -155,20 +155,20 @@ const ANIMALS = {
     'turtle',
     [2000, 6500],
     [LAKE, MEADOW, RIVER],
-    'Ponds, meadows and rivers at those heights',
-    'Ponds, streams and meadows below about 6,500 feet. A range only: no turtle site is shown.',
+    'Ponds, meadows, and rivers at those elevations',
+    'Ponds, streams, and meadows below about 6,500 feet. Range only: no turtle site is shown.',
   ),
 
   rainbow: {
     name: 'Rainbow trout',
-    say: 'The one native trout. It lived below the falls, and people carried it to high lakes and streams.',
+    say: 'Yosemite’s only native trout. Historically confined below waterfalls, people later stocked it into high lakes and streams.',
     icon: 'fish',
     reach: NATIVE,
     dots: ['rainbow'],
   },
   sucker: {
     name: 'Sacramento sucker',
-    say: 'A native of the Merced, common in Yosemite Valley. In Tenaya Lake it probably came in with trout.',
+    say: 'Native to the Merced River and common in Yosemite Valley; likely introduced to Tenaya Lake alongside trout.',
     icon: 'fish',
     reach: NATIVE,
     dots: ['sucker'],
@@ -176,28 +176,28 @@ const ANIMALS = {
   pikeminnow: {
     name: 'Pikeminnow',
     title: 'Sacramento pikeminnow',
-    say: 'A big native hunter of the lower Merced, up to about El Portal.',
+    say: 'A large native predator of the lower Merced River, up to about El Portal.',
     icon: 'fish',
     reach: PORTAL,
     view: 'canyon',
   },
   hardhead: {
     name: 'Hardhead',
-    say: 'A native minnow of concern, rare here: the lower Merced at the park’s western edge.',
+    say: 'A rare native minnow of conservation concern, found in the lower Merced River at the park’s western edge.',
     icon: 'fish',
     reach: PORTAL,
     view: 'canyon',
   },
   roach: {
     name: 'California roach',
-    say: 'A finger-length native minnow of the lower Merced. It is also in Hetch Hetchy Reservoir.',
+    say: 'A finger-length native minnow of the lower Merced River, also present in Hetch Hetchy Reservoir.',
     icon: 'fish',
     reach: PORTAL,
     reservoir: true,
   },
   sculpin: {
     name: 'Riffle sculpin',
-    say: 'A small native fish of fast, rocky water in the lower Merced.',
+    say: 'A small native fish of fast, rocky riffles in the lower Merced River.',
     icon: 'fish',
     reach: CANYON,
     view: 'canyon',
@@ -205,53 +205,53 @@ const ANIMALS = {
 
   brook: {
     name: 'Brook trout',
-    say: 'From eastern North America. It is now the most abundant fish in the park, mostly high up.',
+    say: 'Introduced from eastern North America; now the most abundant fish in Yosemite, mainly in high-elevation waters.',
     icon: 'fish',
     dots: ['brook'],
   },
   brown: {
     name: 'Brown trout',
-    say: 'From Europe, planted from 1897. It lives in the Merced, Yosemite Valley too, and in lower lakes and streams.',
+    say: 'Introduced from Europe starting in 1897; inhabits the Merced River (including Yosemite Valley) and lower lakes and streams.',
     icon: 'fish',
     dots: ['brown'],
   },
   golden: {
     name: 'Golden trout',
-    say: 'From the Kern River country. Planted in very high lakes from 1919.',
+    say: 'Native to the Kern River basin; stocked into very high Yosemite lakes starting in 1919.',
     icon: 'fish',
     dots: ['golden'],
   },
   cutthroat: {
     name: 'Cutthroat trout',
-    say: 'Planted from 1892, and it never took hold. Most of these records are old.',
+    say: 'Stocked beginning in 1892, but never established; most park records are historic.',
     icon: 'fish',
     dots: ['cutthroat'],
   },
   smallmouth: {
     name: 'Smallmouth bass',
-    say: 'From eastern North America. It lives in the Merced River by El Portal.',
+    say: 'Introduced from eastern North America; inhabits the Merced River near El Portal.',
     icon: 'fish',
     reach: PORTAL,
     view: 'canyon',
   },
   kokanee: {
     name: 'Kokanee',
-    say: 'A salmon that lives all its life in fresh water. We could not confirm where it lives in the park now.',
+    say: 'A salmon that spends its entire life in fresh water. Current park locations could not be confirmed.',
     icon: 'fish',
   },
   bluegill: {
     name: 'Bluegill',
-    say: 'A sunfish that people brought in. We could not confirm where it lives in the park now.',
+    say: 'An introduced sunfish. Current park locations could not be confirmed.',
     icon: 'fish',
   },
   grayling: {
     name: 'Arctic grayling',
-    say: 'Gone. Planted in a high lake in 1930, and none reported since 1942.',
+    say: 'No longer present. Stocked in a high lake in 1930, with none reported since 1942.',
     icon: 'fish',
   },
   dolly: {
     name: 'Dolly Varden',
-    say: 'Gone. Probably planted very early, and no longer reported by 1949.',
+    say: 'No longer present. Likely stocked very early, with no reports after 1949.',
     icon: 'fish',
   },
 };
@@ -261,7 +261,7 @@ const GROUPS = [
   ['Salamanders and turtle', ['newt', 'lyell', 'ensatina', 'arboreal', 'hellhollow', 'gregarious', 'turtle']],
   ['Native fish', ['rainbow', 'sucker', 'pikeminnow', 'hardhead', 'roach', 'sculpin']],
   [
-    'Fish brought in',
+    'Nonnative fish',
     ['brook', 'brown', 'golden', 'cutthroat', 'smallmouth', 'kokanee', 'bluegill', 'grayling', 'dolly'],
   ],
 ];
@@ -454,12 +454,12 @@ export function fishFrogMap(first) {
   }
   const notes = a =>
     !(a.habitat || a.band || a.valley || a.dots || a.reach)
-      ? 'Nothing is marked on the map for this one. Click the map to ask who could live there.'
+      ? 'Nothing is mapped for this species. Click the map to see which species could live at that elevation.'
       : a.habitat || a.band || a.valley
-      ? 'A range, not a map of sightings. Click the map to ask who could live there.'
+      ? 'Range only, not a map of sightings. Click the map to see which species could live at that elevation.'
       : a.dots
-        ? 'Dots are places people recorded it, to about 1 km (GBIF). Click the map to ask who could live there.'
-        : 'Click the map to ask who could live there.';
+        ? 'Dots show recorded observations rounded to about 1 km (GBIF). Click the map to see which species could live at that elevation.'
+        : 'Click the map to see which species could live at that elevation.';
 
   function labels(a) {
     let L = PLACES;
@@ -535,7 +535,7 @@ export function fishFrogMap(first) {
     );
     A.read(
       `${lake ? lake.name : 'This spot'}, about ${fmt(Math.round(h / 100) * 100)} feet`,
-      `Could live at this height: ${who.map(k => ANIMALS[k].name).join(', ')}. ` +
+      `Species whose elevation range includes this spot: ${who.map(k => ANIMALS[k].name).join(', ')}. ` +
         (native
           ? 'The river here had native fish.'
           : trout
@@ -571,13 +571,13 @@ export function fishFrogMap(first) {
     const what = [
       (a.band || a.habitat) && 'Range',
       a.reach && 'River stretch',
-      a.valley && (a.valley === 'lives' ? 'Yosemite Valley' : 'Removed from the Valley'),
+      a.valley && (a.valley === 'lives' ? 'Yosemite Valley' : 'Removed from Yosemite Valley'),
       a.dots && 'Records',
     ].filter(Boolean);
     return what.join(' and ') || 'Nothing';
   };
   A.table(
-    ['Animal', 'Kind', 'What the map shows', 'Can live (feet)', 'Recorded in the park (feet)', 'Squares of 1 km recorded'],
+    ['Species', 'Group', 'What the map shows', 'Elevation range (feet)', 'Recorded in the park (feet)', '1 km squares recorded'],
     GROUPS.slice(1).flatMap(([group, keys]) =>
       keys.map(k => {
         const a = ANIMALS[k];

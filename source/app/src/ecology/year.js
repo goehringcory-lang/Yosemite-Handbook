@@ -19,10 +19,10 @@ const SEASONS = [
     when: 'October and November',
     months: [0, 1],
     strands: [
-      ['Water', 'The Merced is at its lowest in September and October. Then the first storms arrive.', 'gauge weather'],
-      ['Fire', 'In the Sierra Nevada, tree rings show that most old fires burned in late summer or after the trees had stopped growing for the year.', 'sekiscar'],
-      ['Animals', 'Acorns drop and black bears feed hard before winter, on up to 20,000 calories a day, or about eleven pounds of acorns.', 'bearacorn'],
-      ['People', 'This is the acorn harvest. The park says a family might gather and store about 2,000 pounds, to last several years.', 'trade'],
+      ['Water', 'Merced River flow drops to its lowest point in September and October before the first autumn storms arrive.', 'gauge weather'],
+      ['Fire', 'Tree-ring records across the Sierra Nevada show that most historic fires burned in late summer or after trees stopped growing for the year.', 'sekiscar'],
+      ['Animals', 'Acorns drop, and American black bears forage intensively before winter, consuming up to 20,000 calories a day, or about 11 pounds of acorns.', 'bearacorn'],
+      ['People', 'Autumn brings the acorn harvest. Park records note that a family could gather and store about 2,000 pounds to last several years.', 'trade'],
     ],
   },
   {
@@ -30,11 +30,11 @@ const SEASONS = [
     when: 'December to March',
     months: [2, 3, 4, 5],
     strands: [
-      ['Water', 'More than three quarters of the year’s rain and snow falls from November to March. Above about 6,000 feet most of it piles up as snow.', 'weather hydro'],
-      ['Meadows', 'Most of the park lies under snow from about November through May, high meadows included.', 'weather'],
-      ['Fire', 'In December 2025, tribal crews of the Little Fires program burned 80 piles of branches in the Valley.', 'ys26'],
-      ['Animals', 'Black bears den, though they may leave the den now and then. Great gray owls move down to ground without snow, where they can reach rodents.', 'bears owl'],
-      ['People', 'Snow surveyors measure how deep the snowpack is and how much water it holds, usually four to five times a year.', 'snowsurvey'],
+      ['Water', 'More than three-quarters of Yosemite’s annual precipitation falls from November to March. Above about 6,000 feet, most accumulates as snow.', 'weather hydro'],
+      ['Meadows', 'Snow blankets most of the park, including high-elevation meadows, from about November through May.', 'weather'],
+      ['Fire', 'In December 2025, Tribal crews with the Little Fires program burned 80 brush piles in Yosemite Valley.', 'ys26'],
+      ['Animals', 'Black bears enter winter dens, though some emerge occasionally. Great gray owls move down to snow-free ground where they can hunt rodents.', 'bears owl'],
+      ['People', 'Snow surveyors measure snowpack depth and water content, typically four to five times each winter.', 'snowsurvey'],
     ],
   },
   {
@@ -42,10 +42,10 @@ const SEASONS = [
     when: 'April to June',
     months: [6, 7, 8],
     strands: [
-      ['Water', 'The snow melts and the creeks fill. Runoff typically peaks in May or June, in the river and at the waterfalls.', 'falls gauge'],
-      ['Meadows', 'Meadows soak up the melt and hold it like a sponge.', 'meadows'],
-      ['Fire', 'Fire season starts as the land dries. In 2025 the park declared it on June 6.', 'firestart'],
-      ['Animals', 'Black bears leave their dens and feed largely on meadow grasses. Yosemite toads, animals of wet meadows, mate in spring.', 'bears amphib'],
+      ['Water', 'Melting snow fills creeks and rivers. Runoff typically peaks in May or June in the Merced River and at Yosemite’s waterfalls.', 'falls gauge'],
+      ['Meadows', 'Meadows absorb spring snowmelt and store water like a sponge.', 'meadows'],
+      ['Fire', 'Fire season begins as fuels dry; in 2025, the park declared fire season on June 6.', 'firestart'],
+      ['Animals', 'Black bears emerge from dens to graze largely on meadow grasses. Yosemite toads breed in wet mountain meadows during spring.', 'bears amphib'],
     ],
   },
   {
@@ -53,11 +53,11 @@ const SEASONS = [
     when: 'July to September',
     months: [9, 10, 11],
     strands: [
-      ['Water', 'Very little rain falls. By August, Yosemite Falls is often only a trickle or dry.', 'weather falls'],
-      ['Meadows', 'Water stored in meadow ground keeps them green and helps keep streams running after the snow is gone.', 'meadows pope'],
-      ['Fire', 'Lightning starts fires in plants dried out by long, hot summers.', 'fireeco'],
-      ['Animals', 'Clark’s Nutcrackers bury tens of thousands of pine seeds each summer to eat in winter. Sierra Nevada yellow-legged frog tadpoles can take up to 4 years to become frogs, so their water has to last.', 'nut snylfrog'],
-      ['Air', 'Wildfire smoke often affects the air in summer and fall, and the park’s worst air days are due to smoke.', 'air'],
+      ['Water', 'Very little rain falls. By August, Yosemite Falls often slows to a trickle or runs dry.', 'weather falls'],
+      ['Meadows', 'Water stored in meadow soils keeps vegetation green and sustains streamflows long after the snowpack melts.', 'meadows pope'],
+      ['Fire', 'Lightning ignites fires in vegetation dried by long, hot summers.', 'fireeco'],
+      ['Animals', 'Clark’s nutcrackers cache tens of thousands of pine seeds each summer to survive winter. Sierra Nevada yellow-legged frog tadpoles can take up to 4 years to metamorphose, requiring lakes that hold water year-round.', 'nut snylfrog'],
+      ['Air', 'Wildfire smoke frequently degrades air quality in summer and fall, causing the park’s worst air-quality days.', 'air'],
     ],
   },
 ];
@@ -102,8 +102,8 @@ export function year() {
       });
     lines(yA, hA > 130 ? [0, 2, 4, 6, 8] : [0, 4, 8], v => String(v));
     lines(yB, hB > 130 ? [0, 250, 500, 750, 1000, 1250] : [0, 500, 1000], v => v.toLocaleString('en-US'));
-    S('text', { x: 4, y: a0 - 14, class: 'yl halo' }, s, narrow ? 'Rain and snow, inches' : 'Rain and snow in the Valley, inches a month');
-    S('text', { x: 4, y: b0 - 11, class: 'yl halo' }, s, narrow ? 'Merced River, cubic feet a second' : 'Merced River at Happy Isles, cubic feet a second');
+    S('text', { x: 4, y: a0 - 14, class: 'yl halo' }, s, narrow ? 'Rain and snow, inches' : 'Yosemite Valley precipitation, inches per month');
+    S('text', { x: 4, y: b0 - 11, class: 'yl halo' }, s, narrow ? 'Merced River, cubic feet per second' : 'Merced River at Happy Isles, cubic feet per second');
 
     // rain and snow: one bar a month
     const bw = Math.min(col * 0.64, 30);
@@ -136,7 +136,7 @@ export function year() {
     MONTHS.forEach((m, i) => {
       const hit = S('rect', { x: X(i), y: 32, width: col, height: Hh - 34, fill: 'transparent', class: 'nd' }, s);
       hit.addEventListener('pointermove', e =>
-        tip(e, [LONG[i], ['Rain and snow', `${WET[i].toFixed(1)} in`], ['River', `${fmt(RIVER[i])} cubic feet a second`], ['High and low', `${HIGH[i]}° and ${LOW[i]}°F`]]),
+        tip(e, [LONG[i], ['Rain and snow', `${WET[i].toFixed(1)} in`], ['River', `${fmt(RIVER[i])} cubic feet per second`], ['High and low', `${HIGH[i]}° and ${LOW[i]}°F`]]),
       );
       hit.addEventListener('pointerleave', () => tip(null));
       hit.addEventListener('click', () => pick(season(i)));
@@ -176,9 +176,9 @@ export function year() {
     panel(side);
     if (size !== 'wide') grow(h);
   });
-  A.note('Averages for Yosemite Valley, 1991 to 2020, from the National Park Service. River: the middle year of 1991 to 2020, our count from the USGS daily record.');
+  A.note('Climate averages for Yosemite Valley, 1991 to 2020, from the National Park Service. River flow shows the median year from 1991 to 2020, calculated from the USGS daily record.');
   A.table(
-    ['Month', 'Rain and melted snow, inches', 'Merced at Happy Isles, cubic feet a second', 'Afternoon high, °F', 'Night low, °F'],
+    ['Month', 'Rain and melted snow (inches)', 'Merced River at Happy Isles (cubic feet per second)', 'Afternoon high (°F)', 'Night low (°F)'],
     LONG.map((m, i) => [m, WET[i].toFixed(1), RIVER[i], HIGH[i], LOW[i]]),
     'the numbers',
   );

@@ -7,11 +7,11 @@ import { get } from './guide.js';
 const A = new Proxy({}, { get: (_, k) => env.A[k] });
 // ---- names on the map
 const GP = {
-  n: ['Native words, written down by outsiders', '#d9791a'],
+  n: ['Native words recorded by outsiders', '#d9791a'],
   a: ['Soldiers', '#2f86d6'],
   s: ['Scientists', '#9a74e0'],
   w: ['Working people', '#35a873'],
-  o: ['Everyone else', '#e4e8e2'],
+  o: ['Others', '#e4e8e2'],
 };
 export function nameMap({ only } = {}) {
   const T = env.TR,
@@ -41,7 +41,7 @@ export function nameMap({ only } = {}) {
     const o = document.querySelector('#ctl .sel');
     o && o.remove();
     sel = A.select(
-      'Pick a name',
+      'Select a name',
       [['', 'Choose…'], ...L.map(n => [N.indexOf(n), n[0]]).sort((a, b) => (a[1] < b[1] ? -1 : 1))],
       k < 0 ? '' : k,
       v => v !== '' && show(+v, true),
@@ -64,7 +64,7 @@ export function nameMap({ only } = {}) {
         list();
         draw();
         T.view([31.5, 41, 86, 180, 54]);
-        A.read(`${L.length} names`, 'Choose a point.');
+        A.read(`${L.length} names`, 'Select a point.');
       },
     );
   A.btn(
@@ -98,66 +98,66 @@ export function nameMap({ only } = {}) {
     A.read(
       `${L.length} names`,
       only
-        ? 'All given by Army patrols, 1891 to 1914. Choose a point.'
-        : 'Choose a point, or let the button take you from west to east.',
+        ? 'All named by US Army patrols, 1891 to 1914. Select a point.'
+        : 'Select a point, or use Next name to move from west to east.',
     );
   }
   A.table(
-    ['Name', 'Where it came from', 'Story', 'Source'],
+    ['Name', 'Origin', 'Story', 'Source'],
     L.map(n => [n[0], GP[n[3]][0], n[4], n[5]]),
   );
 }
 // two invented stories for each name. The true one comes from the names list
 const FAKE = {
   'Dog Lake': [
-    'From above, the lake has the shape of a sitting dog.',
-    'Soldiers trained their dogs on this shore.',
+    'From above, the lake resembles a sitting dog.',
+    'Soldiers trained their dogs along this shore.',
     'A mapmaker found a lost sheepdog here with her puppies.',
   ],
   'Clouds Rest': [
-    'A poet wrote it in a hotel guest book.',
-    'A climber slept on top and woke above the clouds.',
+    'A poet wrote the name in a hotel guest book.',
+    'A climber slept on the summit and woke above the clouds.',
     'A party hurried back to camp because clouds had settled on the summit.',
   ],
   'Tioga Pass': [
-    'It was the name of a mule that died there.',
-    'It was made from the first letters of five miners’ names.',
+    'It was named for a mule that died there.',
+    'It was formed from the first letters of five miners’ names.',
     'Miners brought the word with them from New York.',
   ],
   'May Lake': [
-    'The ice melts there in May.',
-    'It was first mapped in the month of May.',
+    'Ice melts on the lake in May.',
+    'Surveyors first mapped it in May.',
     'A mapmaker named it for the woman he married.',
   ],
   'Royal Arches': [
     'A British prince painted them in 1860.',
-    'They were compared to a church in London.',
+    'Early travelers compared them to a church in London.',
     'A soldier who was a Freemason named them for a rank in his lodge.',
   ],
   'Sing Peak': [
-    'The wind sings in the notch at the top.',
+    'Wind sings through the notch at the summit.',
     'Soldiers sang there at the end of a long patrol.',
     'It carries the name of the man who cooked for the mapmakers.',
   ],
   'Liberty Cap': [
-    'It was named on the country’s hundredth birthday.',
-    'A soldier lost his cap at the top.',
+    'It was named for the nation’s hundredth birthday.',
+    'A soldier lost his cap on the summit.',
     'The governor compared it with the cap on a half-dollar.',
   ],
   'Young Lakes': [
-    'They were the last lakes that the ice left behind.',
+    'They were the last lakes left behind by retreating ice.',
     'Three young rangers stocked them with trout.',
-    'An officer named Young started as a private and ended as the Army’s chief of staff.',
+    'An officer named Young started as a private and rose to US Army chief of staff.',
   ],
   'Glen Aulin': [
     'Two surveyors, Glen and Aulin, camped there.',
-    'It was a hotel owner’s home town.',
+    'It was a hotel owner’s hometown.',
     'It is Gaelic for a beautiful valley.',
   ],
   'Regulation Peak': [
-    'It has the exact height that the Army required for a signal station.',
-    'Troops drilled on its flat top.',
-    'A soldier tacked a copy of the park rules to a tree on the next summit.',
+    'It matched the exact elevation the Army required for a signal station.',
+    'Troops drilled on its flat summit.',
+    'A soldier tacked a copy of the park rules to a tree on the neighboring summit.',
   ],
 };
 // ---- Muir's stakes. pos: part of the way across from the east bank, part of the way down; inches in 46 days
@@ -172,65 +172,65 @@ const STK = {
       [0.47, 0.16, 40],
     ],
     w: 1,
-    r: 'Measured by John Muir and Galen Clark, August 21 to October 6, 1872.',
+    r: 'Measured by John Muir and Galen Clark from August 21 to October 6, 1872.',
   },
   b: {
     n: '2012, Maclure',
     s: [[0.5, 0.4, 46]],
     w: 0.62,
-    r: 'Measured by Greg Stock and Robert Anderson in the same weeks of the melt season. About one inch a day.',
+    r: 'Measured by Greg Stock and Robert Anderson during the same weeks of the melt season, averaging about one inch per day.',
   },
   c: {
     n: '2012, Lyell',
     s: [[0.5, 0.4, 0]],
     w: 0.74,
-    r: 'Stakes in the neighboring Lyell Glacier did not move at all in four years. It had become too thin to flow.',
+    r: 'Stakes in the neighboring Lyell Glacier did not move at all in four years; the ice had grown too thin to flow.',
   },
 };
 // ---- three ideas about how the Valley was made
 const IDEA = ['The floor dropped', 'Ice carved it', 'Rivers cut it first'];
 const CASE = [
   [
-    'The walls stand straight up, and the floor is flat.',
-    'No river in the state had made a valley like this.',
+    'The walls rise sheer from a flat valley floor.',
+    'No river in California had carved a valley like this.',
     1,
-    'This was Whitney’s best evidence. It looks like a block of rock that has dropped. But the flat floor is only a lid. Under it lie up to about 2,000 feet of sand, gravel and lake mud, in a basin that ice dug out.',
+    'This was Josiah Whitney’s strongest evidence; it looks like a dropped block of rock. Yet the flat floor is only a surface lid covering up to about 2,000 feet of sand, gravel, and lake mud in a basin excavated by glacial ice.',
   ],
   [
-    'High on the granite there are patches that shine like glass.',
-    'Fine scratches on them all run the same way, down the canyon.',
+    'High on the granite, broad patches shine like glass.',
+    'Fine scratches across them all run the same way, down the canyon.',
     1,
-    'Ice full of grit did this. Rivers do not polish in long straight lines. Muir crawled over these surfaces with a lens and knew what he was looking at.',
+    'Grit-laden ice created this glacial polish; rivers do not polish rock in long, parallel lines. Muir examined these surfaces with a lens and recognized what he saw.',
   ],
   [
-    'Side streams end in midair and fall over the edge.',
-    'Yosemite Creek and Bridalveil Creek both arrive high above the river.',
+    'Side streams end in midair and plunge over the edge.',
+    'Both Yosemite Creek and Bridalveil Creek arrive high above the Merced River.',
     [1, 2],
-    'The main valley was cut deeper than its side valleys, and they were left hanging. The river began it, and the glacier made it far bigger. Either answer is good.',
+    'The main valley was carved far deeper than its side valleys, leaving them hanging. Rivers began the cutting, and glaciers greatly enlarged it. Either answer fits the evidence.',
   ],
   [
-    'Near the rim the rock is rough, split and deeply weathered.',
-    'There is no polish up there at all.',
+    'Near the rim, the granite is rough, split, and deeply weathered.',
+    'No glacial polish appears up there.',
     2,
-    'The last glacier never reached the rim. Most of the depth was already there before it came. This is what Muir did not want to see.',
+    'The last glacier never reached the rim; most of the canyon’s depth already existed before it arrived. This was evidence Muir did not want to see.',
   ],
   [
-    'Low ridges of mixed boulders cross the floor near El Capitan and Bridalveil.',
-    'Some of the boulders came from high in the park.',
+    'Low ridges of mixed boulders cross the valley floor near El Capitan and Bridalveil.',
+    'Some of those boulders originated high in the park.',
     1,
-    'A glacier drops this kind of rubble at its melting end. These ridges are moraines. The last glacier stopped about here. Where exactly is still debated.',
+    'A glacier drops mixed rubble along its melting edge as moraines. The last glacier ended roughly here, though its exact terminus remains debated.',
   ],
   [
-    'Below the Valley the canyon keeps going, deep, narrow and shaped like a V.',
-    'That is the gorge you drive through on the way to El Portal.',
+    'Below Yosemite Valley, the canyon continues as a deep, narrow V-shaped gorge.',
+    'You drive through this gorge on the way to El Portal.',
     2,
-    'The last glacier never went that far, and the canyon is still thousands of feet deep. A river can do a great deal on its own, if it has a few million years.',
+    'The last glacier never reached that far, yet the canyon is still thousands of feet deep. Given a few million years, a river can carve deeply on its own.',
   ],
   [
-    'Stakes set in a glacier in 1872 moved up to 47 inches in 46 days.',
-    'The glacier is high in the park, below Mount Maclure.',
+    'Stakes driven into a glacier in 1872 moved up to 47 inches in 46 days.',
+    'That glacier lies high in the park, below Mount Maclure.',
     1,
-    'This was Muir’s finest piece of work. It proved that living glaciers exist here. Be careful, though. It does not prove that ice carved this valley. It shows that ice can move.',
+    'This was Muir’s finest piece of fieldwork, proving that living glaciers exist here. Even so, proving that ice moves does not by itself prove that glaciers carved Yosemite Valley.',
   ],
 ];
 // ---- Hetch Hetchy: what people said in 1912 and 1913
@@ -238,7 +238,7 @@ const SAY = {
   yes: [
     [
       'As we all know, there is no use of water that is higher than the domestic use.',
-      'Gifford Pinchot, former chief of the Forest Service',
+      'Gifford Pinchot, former chief of the US Forest Service',
     ],
     ['The needs of San Francisco are pressing and urgent.', 'James Phelan, former mayor of San Francisco'],
     [
@@ -253,7 +253,7 @@ const SAY = {
     ],
     [
       'There will not be any reason to go in there, except for people who want to go in and look at the lake.',
-      'Edmund Whitman, lawyer for the defenders of the park',
+      'Edmund Whitman, attorney for park defenders',
     ],
     ['No holier temple has ever been consecrated by the heart of man.', 'John Muir'],
   ],
@@ -262,86 +262,86 @@ const SAY = {
 const DEC = [
   [
     '1865',
-    'People here have always set fires at the end of summer. Will you allow it?',
-    'You were taught that fire destroys forests. A report written this year lists fires set by “Indians and others” among the damage done to the Valley. The people who light them keep the oaks open and the meadows clear.',
+    'People here have always set fires in late summer. Will you allow it?',
+    'You were taught that fire destroys forests. A report written this year lists fires set by “Indians and others” among damage done to Yosemite Valley. Yet the people lighting them keep the oaks open and the meadows clear.',
     ['Forbid the fires', 'Let them burn'],
     0,
-    'Burning was stopped. Later, crews tried to put out every fire of any kind.',
-    'The forest filled in, and fuel piled up for about a century. Since 1970 crews have lit fires here on purpose. In December 2025 tribal crews lit the first burn of a new program called Little Fires.',
+    'Officials stopped cultural burning, and crews later tried to extinguish every fire of any kind.',
+    'Forests thickened and fuels built up for about a century. Since 1970, crews have lit prescribed fires in Yosemite. In December 2025, Tribal crews lit the first burn of a new cultural burning program called Little Fires.',
   ],
   [
     '1881',
-    'A stage company wants to cut a tunnel through a living sequoia.',
-    'The road to the big trees needs customers. A coach that drives through a tree will be in every newspaper. The tree is already ancient, and it will probably go on living.',
+    'A stagecoach company wants to cut a tunnel through a living giant sequoia.',
+    'The road to the big trees needs paying customers, and a stagecoach driving through a tree will make every newspaper. The tree is already ancient and will probably survive.',
     ['Let them cut it', 'Leave the tree whole'],
     0,
-    'They cut it. For 88 years people drove through the Wawona Tree, first in coaches and then in cars.',
-    'It fell in the winter of 1968 to 1969. It was about 2,100 years old. Some sequoias live past 3,000.',
+    'Workers cut the tunnel. For 88 years visitors drove through the Wawona Tree, first in stagecoaches and later in cars.',
+    'It fell in the winter of 1968 to 1969 at about 2,100 years old. Some giant sequoias live past 3,000 years.',
   ],
   [
     '1924',
-    'A cattle disease has reached the deer in the forest beside the park.',
-    'It could ruin ranchers across the state. The only known way to stop it is to kill every deer in the area.',
+    'A cattle disease has reached deer in the forest bordering the park.',
+    'It could devastate ranchers across California. The only known way to stop it is to kill every deer in the area.',
     ['Kill the deer', 'Wait and watch'],
     0,
-    'More than 20,000 deer were killed along the west side of the park in 1924 and 1925.',
-    'The disease was stopped. For years afterward deer were scarce in the north of the park. By the 1950s they were back to normal numbers.',
+    'Crews killed more than 20,000 deer along the park’s west side in 1924 and 1925.',
+    'The disease was stopped. Deer remained scarce in northern Yosemite for years before returning to typical numbers by the 1950s.',
   ],
   [
     '1932',
-    'Hundreds of people come every night to watch bears eat garbage under electric lights.',
-    'It is one of the summer’s main attractions, and rangers give talks there. About sixty bears now live where three or four could feed themselves. The hospital is busy with scratches and bites.',
+    'Hundreds of people gather nightly to watch bears eat garbage under electric lights.',
+    'It is one of summer’s top attractions, and rangers give talks there. About 60 bears now live where three or four could feed themselves naturally, and the hospital treats frequent scratches and bites.',
     ['Keep the show', 'End it'],
     0,
-    'The show went on for eight more years. It ended in the autumn of 1940, and rangers trapped 45 bears and moved them away.',
-    'The habit outlived the show. In 1998 there were about 1,600 incidents with bears. Then came steel food lockers and patient teaching. In 2025 there were 34.',
+    'The show continued for eight more years before ending in autumn 1940, when rangers trapped and relocated 45 bears.',
+    'The habit outlasted the show. In 1998, Yosemite recorded about 1,600 bear incidents. Steel food lockers and steady visitor education brought that number down to 34 in 2025.',
   ],
   [
     '1949',
     'A small moth has turned miles of lodgepole pine gray.',
-    'The trees are dying all around Tuolumne Meadows. A powerful new insect killer called DDT is on the market.',
+    'Trees are dying across the Tuolumne Meadows area, and a powerful new insecticide called DDT is on the market.',
     ['Spray it', 'Leave the forest alone'],
     0,
-    'They sprayed 20 acres with DDT and it did not work. In 1953 airplanes spread it over 11,000 acres, with little success. Other chemicals did kill the moth, and spraying went on into the 1980s.',
-    'The moth is native. It has always come in waves. Today it is left alone, and the gray trunks are part of the story of that forest.',
+    'Crews sprayed 20 acres with DDT without success. In 1953, airplanes spread it over 11,000 acres with little effect. Other chemicals killed the moth, and spraying continued into the 1980s.',
+    'The moth is native and has always surged in cycles. Today managers leave it alone, and the gray trunks remain part of that forest’s story.',
   ],
   [
     '1955',
-    'Anglers want trout in the high lakes, which never had any fish.',
-    'People have carried fish up there since 1877. It makes thousands of visitors happy. In 1924 two scientists wrote that fish in a lake “sooner or later nearly or quite eliminates the frogs.” Few people noticed.',
+    'Anglers want trout in high-country lakes that naturally have no fish.',
+    'People have carried fish into high lakes since 1877, pleasing thousands of visitors. In 1924 two scientists wrote that fish in a lake “sooner or later nearly or quite eliminates the frogs,” yet few people noticed.',
     ['Keep stocking', 'Stop'],
     0,
     'Stocking continued until 1990.',
-    'Trout ate the tadpoles and most of the insects. Frogs once lived in lake after lake, and most of those lakes fell silent. Crews now take trout out of some lakes so that the frogs can come back.',
+    'Trout ate tadpoles and most aquatic insects, silencing lake after lake where frogs once lived. Crews now remove trout from select lakes so native frogs can return.',
   ],
   [
     '1968',
-    'Every summer night at nine, a bonfire is pushed off Glacier Point, and thousands of people come to watch.',
-    'They love it. They also jam the roads, trample the meadows and leave when it is over. It is nearly a hundred years old, and it is not nature.',
+    'Every summer night at 9 pm, a bonfire is pushed off Glacier Point as thousands watch.',
+    'Visitors love it, yet crowds jam roads, trample meadows, and leave as soon as it ends. The spectacle is nearly a century old, and it is not natural.',
     ['End it', 'Keep it'],
     0,
-    'The last Firefall was on January 25, 1968. The director said it was as fitting here as “horns on a rabbit.”',
-    'People still want to see fire on a cliff. Each February the setting sun lights up Horsetail Fall. In 2022 more than 2,400 people came on a single evening. In 2017 part of the riverbank had collapsed under the crowd.',
+    'The final Firefall took place on January 25, 1968. The National Park Service director said it was as fitting here as “horns on a rabbit.”',
+    'People still gather to see firelight on a cliff. Each February, the setting sun illuminates Horsetail Fall. In 2022 more than 2,400 people came on a single evening; in 2017 part of the riverbank collapsed under the crowd.',
   ],
   [
     'Now',
-    'Severe fires have killed whole groves of giant sequoias, and in some places few seedlings are growing. Do you plant new ones in the wilderness?',
-    'The law says that wilderness is to be left untrammeled. Without help, some groves may not come back. With help, they become partly a garden.',
+    'Severe wildfires have killed entire groves of giant sequoias, leaving few seedlings in some places. Should managers plant new trees in wilderness?',
+    'Federal law directs that wilderness remain untrammeled. Without help, some groves may not recover; with planting, wilderness becomes partly a garden.',
     ['Plant them', 'Leave it to nature'],
     null,
-    'This is happening in Sequoia and Kings Canyon National Parks, to the south. Crews began planting in 2023. Several groups sued to stop it.',
-    'Nobody knows yet. Somebody will look back at us and shake their head, whatever we do.',
+    'This is happening to the south in Sequoia and Kings Canyon National Parks, where crews began planting in 2023 and several groups sued to stop it.',
+    'No one knows yet how it will turn out. Future generations will question our choices, whatever we do.',
   ],
 ];
 const BARS = [
   ['Pushing a bonfire off Glacier Point', 1872, 1968, 'About 1872 to 1968, with breaks'],
-  ['Putting fish in lakes that had none', 1877, 1990, '1877 to 1990'],
-  ['Driving through a living sequoia', 1881, 1969, '1881 until it fell, in the winter of 1968 to 1969'],
-  ['Keeping Mirror Lake from filling in', 1889, 1971, 'A dam in 1889, then digging until 1971'],
-  ['Putting out every fire', 1890, 1970, 'About 1890 to 1970'],
-  ['Paying for dead mountain lions', 1907, 1963, 'A state bounty, 1907 to 1963'],
-  ['Keeping elk in a pen', 1921, 1933, 'About 1921 to 1933'],
-  ['Feeding garbage to bears as a show', 1923, 1940, 'A lighted platform, 1923 to 1940'],
+  ['Stocking fish in fishless lakes', 1877, 1990, '1877 to 1990'],
+  ['Driving through a living sequoia', 1881, 1969, '1881 until it fell in the winter of 1968 to 1969'],
+  ['Dredging Mirror Lake', 1889, 1971, 'A low dam in 1889, then dredging until 1971'],
+  ['Suppressing every wildfire', 1890, 1970, 'About 1890 to 1970'],
+  ['Paying bounties for mountain lions', 1907, 1963, 'State bounty, 1907 to 1963'],
+  ['Keeping elk in a fenced pen', 1921, 1933, 'About 1921 to 1933'],
+  ['Feeding garbage to bears as a show', 1923, 1940, 'Lighted feeding platform, 1923 to 1940'],
   ['Spraying the lodgepole forest', 1949, 1985, '1949 into the 1980s'],
 ];
 // ---- visits before the park kept count, from Hutchings
@@ -375,8 +375,8 @@ export const HS3 = {
             };
           }),
           {
-            yes: 'Yes, that is the true one.',
-            no: 'We made that one up.',
+            yes: 'Yes, that is the true story.',
+            no: 'We invented that one.',
             end(m, n, t) {
               H('strong', { class: 'qz-k' }, m, `${n} of ${t}`);
               H('h3', {}, m, n > 7 ? 'You could lead the names walk.' : n > 4 ? 'Good ear.' : 'They fool most people.');
@@ -384,7 +384,7 @@ export const HS3 = {
                 'p',
                 {},
                 m,
-                'The false stories sound right, and that is worth remembering. Before you pass on a good story about a name, ask who wrote it down first.',
+                'The false stories sound plausible, which is worth remembering. Before passing on a memorable story about a place name, ask who recorded it first.',
               );
             },
           },
@@ -407,12 +407,12 @@ export const HS3 = {
           ? q.r
           : d >= 46
             ? k === 'a'
-              ? 'The middle moved farthest. That is about the height of a seven-year-old child. The line has bent, so the ice is flowing.'
+              ? 'The center moved farthest, about the height of a seven-year-old child. Because the straight line curved, the ice must be flowing.'
               : q.r
             : d
               ? `Day ${d}. The stakes ride along on the ice.`
               : k === 'a'
-                ? 'Four stakes in a straight line, and one farther up the glacier. Press Play.'
+                ? 'Four stakes in a straight line, plus one farther up the glacier. Press Play.'
                 : 'One stake near the middle of the ice, 140 years later. Press Play.',
       );
     };
@@ -629,10 +629,10 @@ export const HS3 = {
       },
     });
     A.note(
-      'The movement is drawn far larger than the glacier, or you could not see it. The curve between the stakes, and a steady speed, are our guess. Only the first and last days were measured.',
+      'Movement is exaggerated relative to the glacier’s width so you can see it clearly. The curve between stakes and steady pace are estimates; only the first and last days were measured.',
     );
     A.table(
-      ['Stake', 'Where', 'Inches in 46 days, 1872'],
+      ['Stake', 'Location', 'Inches in 46 days, 1872'],
       [
         ['1', 'Near the east bank', 11],
         ['2', '', 18],
@@ -648,7 +648,7 @@ export const HS3 = {
         quiz(
           h,
           CASE.map(c => ({
-            k: 'Which idea does this help?',
+            k: 'Which idea does this support?',
             t: c[0],
             p: c[1],
             o: IDEA,
@@ -657,8 +657,8 @@ export const HS3 = {
           })),
           {
             keep: true,
-            yes: 'Today’s scientists would agree.',
-            no: 'That is not how we read it today.',
+            yes: 'Today’s geologists would agree.',
+            no: 'Geologists interpret this differently today.',
             last: 'The verdict',
             end(m, n, t) {
               H('strong', { class: 'qz-k' }, m, 'Rivers first, then ice');
@@ -666,13 +666,13 @@ export const HS3 = {
                 'p',
                 {},
                 m,
-                `You read ${n} of ${t} pieces of evidence as scientists do now. Whitney was wrong about the falling floor. Muir was right about the ice, but he gave it too much of the credit.`,
+                `You interpreted ${n} of ${t} pieces of evidence as geologists do today. Whitney was wrong about a collapsed floor. Muir was right about glacial ice, though he gave it too much of the credit.`,
               );
               H(
                 'p',
                 {},
                 m,
-                'Fast cutting began about 5 million years ago. Glaciers joined about 2.5 million years ago. In 1930 François Matthes had already put it in that order. The dates come from a study published in 2022.',
+                'Rapid river cutting began about 5 million years ago, and glaciers joined about 2.5 million years ago. François Matthes put those events in order in 1930; the dates come from a 2022 study.',
               );
             },
           },
@@ -696,12 +696,12 @@ export const HS3 = {
       A.wipeAt(w);
       T.dirty = true;
       A.read(
-        w > 0.8 ? 'The 1890s' : w < 0.2 ? 'Today' : 'Two maps of one place',
+        w > 0.8 ? 'The 1890s' : w < 0.2 ? 'Today' : 'Two views of one valley',
         w > 0.8
-          ? 'A flat meadow, a winding river, and a trail that crosses it.'
+          ? 'A flat meadow, a winding river, and a trail crossing the floor.'
           : w < 0.2
-            ? 'The reservoir is about eight miles long.'
-            : 'Left: the survey of the 1890s. Right: satellite pictures from recent summers.',
+            ? 'The reservoir stretches about eight miles long.'
+            : 'Left: US Geological Survey map from the 1890s. Right: recent summer satellite imagery.',
       );
     };
     const L = LZ('old'),
@@ -722,7 +722,7 @@ export const HS3 = {
     });
     A.wipe('1890s', 'Today');
     A.slider({ min: 0, max: 100, v: 50, label: 'Lift the water off', play: 60, on: go });
-    A.note('Map: U.S. Geological Survey, surveyed in the 1890s. The old map does not line up perfectly with the land.');
+    A.note('Map: US Geological Survey, surveyed in the 1890s. The historical survey does not align exactly with modern terrain.');
   },
   hetch_vote() {
     let v = null;
@@ -731,7 +731,7 @@ export const HS3 = {
         h.textContent = '';
         const b = H('div', { class: 'vote' }, h);
         if (!v) {
-          H('h3', { class: 'vq' }, b, 'December 1913. Shall San Francisco build a dam in Hetch Hetchy Valley?');
+          H('h3', { class: 'vq' }, b, 'December 1913. Should San Francisco build a dam in Hetch Hetchy Valley?');
           const g = H('div', { class: 'v2' }, b);
           [
             ['yes', 'Build the dam'],
@@ -765,7 +765,7 @@ export const HS3 = {
             v === 'yes'
               ? 'You voted with the majority.'
               : v === 'no'
-                ? 'You voted with the losing side.'
+                ? 'You voted with the minority.'
                 : 'Congress had to decide.',
           );
           [
@@ -797,11 +797,11 @@ export const HS3 = {
           const u = H('ul', {}, b);
           [
             'President Wilson signed the bill on December 19, 1913. John Muir died a year later.',
-            'In 1916 Congress created the National Park Service. Many historians see this loss as one of the reasons.',
-            'The dam was finished in 1923. Sixty-eight people died building it. The first water reached San Francisco in 1934.',
-            'About 2.7 million people drink that water today. Some people want the valley emptied and restored.',
+            'In 1916 Congress established the National Park Service. Many historians see the loss of Hetch Hetchy as a turning point.',
+            'Construction finished in 1923; 68 people died building the dam and its early water system. The first water reached San Francisco in 1934.',
+            'About 2.7 million people drink that water today, while some advocates still call for draining and restoring the valley.',
           ].forEach(t => H('li', {}, u, t));
-          H('p', {}, b, 'Now read the six quotations again. Who is missing from the argument?');
+          H('p', {}, b, 'Now read the six quotations again. Whose voices are missing from this debate?');
           const f = H('div', { class: 'vb' }, b),
             e = H('button', { type: 'button', class: 'btn main' }, f, 'Read them again');
           e.addEventListener('click', () => {
@@ -814,13 +814,13 @@ export const HS3 = {
       draw();
     }, 'votep');
     A.note(
-      'From the hearings and debates of 1913, except John Muir, from his book The Yosemite (1912). Farmers in two counties downstream also protested. They were afraid for their own water.',
+      'Source: 1913 congressional hearings and debates, except John Muir, from The Yosemite (1912). Downstream farmers in two counties also protested, fearing for their own water.',
     );
   },
 
   rang_line() {
     steps({
-      label: 'Step through the firsts',
+      label: 'Step through the milestones',
       from: 0,
       to: 10,
       fl: '1866',
@@ -832,21 +832,21 @@ export const HS3 = {
             quote(
               s,
               '… the young trees spring up as thick as grain in a field …',
-              'Galen Clark, on sequoia seedlings after fire, 1907',
+              'Galen Clark, on giant sequoia seedlings after fire, 1907',
             ),
           () => num(s, '$50', 'a month'),
-          () => num(s, '23 summers', 'of Army patrols come to an end'),
-          () => num(s, '$900', 'a year was the rate of her pay'),
-          () => num(s, 'Free', 'and open to anyone who wanted to come along'),
-          () => num(s, '537', 'articles by one ranger'),
+          () => num(s, '23 summers', 'of US Army patrols come to an end'),
+          () => num(s, '$900', 'per year was her rate of pay'),
+          () => num(s, 'Free', 'and open to anyone who wanted to join'),
+          () => num(s, '537', 'articles written by one ranger-naturalist'),
           () =>
             quote(
               s,
               'Many visitors see water ouzel’s nest.',
-              'The first headline in the first issue, July 10, 1922. A water ouzel is a dipper.',
+              'The first headline in the first issue, July 10, 1922. A water ouzel is an American dipper.',
             ),
-          () => num(s, 'About 20', 'students each summer, until the early 1950s, with five years off for the war'),
-          () => num(s, '1929–1942', 'are the years she worked at the museum'),
+          () => num(s, 'About 20', 'students each summer until the early 1950s, with a five-year wartime pause'),
+          () => num(s, '1929–1942', 'the years she worked at the museum'),
           () =>
             quote(
               s,
@@ -862,71 +862,71 @@ export const HS3 = {
           0,
           '1866',
           'The first guardian',
-          'Galen Clark is put in charge of Yosemite Valley and the Mariposa Grove. There are no park rangers anywhere yet. He keeps the job for more than twenty years, on and off.',
+          'California places Galen Clark in charge of Yosemite Valley and the Mariposa Grove before park rangers exist anywhere. He holds the post on and off for more than 20 years.',
         ],
         [
           1,
           '1898',
           'The first rangers',
-          'The soldiers have gone to war, and the sheep are back. Archie Leonard and Charlie Leidig are hired in September. Leidig was born in the Valley.',
+          'When US Army troops leave for war and sheep return to the high country, officials hire Archie Leonard and Charlie Leidig in September. Leidig was born in Yosemite Valley.',
         ],
         [
           2,
           '1914',
-          'The Army goes home',
-          'Civilian rangers take over for good. They keep the soldiers’ patrol routes and the shape of the soldiers’ hat.',
+          'The Army departs',
+          'Civilian rangers assume full responsibility for the park, carrying forward both the soldiers’ patrol routes and the iconic shape of their campaign hat.',
         ],
         [
           3,
           '1918',
           'Clare Marie Hodges',
-          'Men have left for the war. A schoolteacher asks for a ranger’s job and gets it. She patrols on horseback, and carries the gate money from Tuolumne Meadows on an overnight ride.',
+          'With men away at war, a schoolteacher applies for a ranger’s job and becomes Yosemite’s first woman ranger. She patrols on horseback and carries entrance-gate receipts from Tuolumne Meadows on an overnight ride.',
         ],
         [
           4,
           '1920',
-          'A free walk with a naturalist',
-          'Harold Bryant and Loye Miller lead the first official nature walks and evening talks. This is the start of the job that rangers do in front of a group today.',
+          'Free walks with naturalists',
+          'Harold Bryant and Loye Miller lead the first official nature walks and evening talks, launching the interpretive programs rangers still present today.',
         ],
         [
           5,
           '1921',
           'Enid Michael',
-          'She works as a ranger-naturalist for about twenty summers. She knows the birds by ear, and collects a thousand plant specimens.',
+          'Working as a ranger-naturalist for about 20 summers, she identifies birds by ear and collects a thousand plant specimens.',
         ],
         [
           6,
           'July 1922',
           'Nature Notes',
-          'The naturalists start a small magazine. They print what they see. More than a century later it is one of the best records of ordinary days in this park.',
+          'Park naturalists launch a small magazine to publish their field observations. More than a century later, it remains one of the finest records of everyday life in Yosemite.',
         ],
         [
           7,
           '1925',
           'A school for naturalists',
-          'The Yosemite Field School opens. Its students learn to read the land outdoors, and many go on to work in parks across the country.',
+          'The Yosemite Field School opens to train students to read the landscape outdoors; many graduates go on to serve in national parks across the country.',
         ],
         [
           8,
           '1929',
           'Maggie Howard, Ta-bu-ce',
-          'A Paiute woman born at Mono Lake goes to work at the museum. She shows visitors how acorns are pounded, rinsed and cooked, and how a basket is made.',
+          'A Paiute woman born at Mono Lake begins demonstrating traditional lifeways at the museum, showing visitors how acorns are pounded, rinsed, and cooked, and how baskets are woven.',
         ],
         [
           9,
           '1960',
           'Julia Parker',
-          'The park asks her to help bring the basket demonstrations back. She learned from elders in her husband’s family, and she has taught for decades.',
+          'Yosemite asks her to help revive cultural basketry demonstrations. Trained by elders in her husband’s family, she shares Tribal traditions with visitors for decades.',
         ],
         [
           10,
           'Today',
           'You',
-          'The badge has changed hands for more than a century. The job has not changed much. Notice something true, and find a way to hand it to someone else.',
+          'The badge has passed through many hands over more than a century, yet the core work remains unchanged: notice something true, and find a meaningful way to share it.',
         ],
       ],
     });
-    A.note('The dots are evenly spaced so that you can choose them.');
+    A.note('Points are evenly spaced for easy selection.');
   },
   rang_notes() {
     const N = [...env.D.notes.n].sort((a, b) => a[2] - b[2] || a[0] - b[0]),
@@ -991,7 +991,7 @@ export const HS3 = {
         L = N.map((n, i) => (n[0] === m ? i : -1)).filter(i => i >= 0);
       L.length && show(L[(L.indexOf(k) + 1) % L.length]);
     });
-    A.note('Most are from Yosemite Nature Notes. The full magazine is free to read online.');
+    A.note('Most entries come from Yosemite Nature Notes. The full magazine is free to read online.');
     A.table(
       ['Month', 'Day', 'Year', 'Title', 'Note', 'Source'],
       N.map(n => [MO[n[0] - 1], n[1] || '', n[2], n[3], n[4], n[5]]),
@@ -1026,14 +1026,14 @@ export const HS3 = {
             end(m, n, t, got) {
               const s = DEC.filter((d, i) => d[4] != null && got[i] === 'pick' + d[4]).length;
               H('strong', { class: 'qz-k' }, m, `${s} of 7`);
-              H('h3', {}, m, 'times you chose what was done at the time.');
+              H('h3', {}, m, 'times you chose what managers did at the time.');
               H(
                 'p',
                 {},
                 m,
-                'There is no winning score. You had something that they did not: a good idea of how it ends. The people in that chair were careful, they cared about this place, and they were working with what they knew.',
+                'There is no winning score. You had an advantage those leaders lacked: hindsight. The people in that chair cared deeply about Yosemite and acted on the best knowledge available to them.',
               );
-              H('p', {}, m, 'So what do we know now, and who are we not listening to?');
+              H('p', {}, m, 'What do we know today, and whose voices are we still not hearing?');
             },
           },
         ),
@@ -1082,8 +1082,8 @@ export const HS3 = {
       );
       S('text', { x: q - 6, y: 16, 'text-anchor': 'end', class: 'dl' }, s, 'Now');
     });
-    A.note('Some starting years are approximate. Hold the pointer over a bar for the details.');
-    A.table(['What', 'From', 'To', 'Details'], BARS);
+    A.note('Some starting years are approximate. Hover over a bar for details.');
+    A.table(['Practice', 'From', 'To', 'Details'], BARS);
   },
 
   visit_dots() {
@@ -1115,18 +1115,18 @@ export const HS3 = {
       A.read(
         `${y}: ${y === 1886 ? 'over 4,000' : fmt(v)} visits`,
         {
-          1864: 'The Yosemite Grant. Almost everyone here has come by mule.',
-          1874: 'The first wagon roads reach the Valley.',
-          1886: 'After this we have no counts for twenty years.',
-          1906: 'The first year of the park’s own counts.',
-          1927: 'A new road stays open all year.',
-          1943: 'War. The Ahwahnee Hotel is a Navy hospital.',
-          1954: 'The first year above one million.',
-          1965: 'A century after Olmsted wrote that visitors would be counted by millions.',
-          1996: 'The first year above four million.',
-          2016: 'The busiest year so far.',
+          1864: 'The Yosemite Grant. Almost every visitor arrives by mule.',
+          1874: 'The first wagon roads reach Yosemite Valley.',
+          1886: 'After this year, no visitor counts survive for 20 years.',
+          1906: 'The park begins keeping its own visitor counts.',
+          1927: 'A new all-year highway opens.',
+          1943: 'World War II. The Ahwahnee Hotel serves as a US Navy hospital.',
+          1954: 'Visitation tops one million for the first time.',
+          1965: 'One century after Olmsted wrote that visitors would be counted in the millions.',
+          1996: 'Visitation exceeds four million for the first time.',
+          2016: 'Yosemite’s busiest year on record.',
           2020: 'The pandemic closes the park for weeks.',
-          2025: 'About 11,700 on an average day.',
+          2025: 'An average of about 11,700 visits per day.',
         }[y] || '',
       );
     };
@@ -1182,7 +1182,7 @@ export const HS3 = {
       { c: 'var(--c2)', l: '100 visitors, 1855 to 1864' },
     ]);
     A.note(
-      'Before 1887: counts by James Hutchings, who ran a hotel here. From 1906: park counts. A visit is not a person, because some people come more than once.',
+      'Before 1887: counts kept by hotel operator James Hutchings. From 1906 on: National Park Service counts. A visit is not a unique person, because some people enter more than once.',
     );
     A.table(['Year', 'Visits'], ys);
   },

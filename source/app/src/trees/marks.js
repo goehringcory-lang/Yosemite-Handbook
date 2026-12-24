@@ -44,7 +44,7 @@ export const MARKS = {
   },
   kno: {
     needles: 3,
-    look: 'Knobby cones sit in rings around the trunk and branches, shut tight, and stay for years.',
+    look: 'Knobby cones cluster tightly closed along the trunk and branches for years.',
     tall: '15 to 65 feet',
     leaf: '3 in a bundle, 3 to 5 inches',
     cone: '3 to 6 inches, lopsided',
@@ -67,7 +67,7 @@ export const MARKS = {
   },
   ald: {
     needles: 'b',
-    look: 'Straight, smooth gray trunks, with their feet by running water.',
+    look: 'Straight, smooth gray trunks growing along running water.',
     tall: '30 to 50 feet',
     leaf: 'Falls in autumn, 2 to 3 inches, toothed',
     cone: '¼ to ½ inch, woody, like tiny pine cones',
@@ -111,7 +111,7 @@ export const MARKS = {
   },
   dog: {
     needles: 'b',
-    look: 'White “flowers” as big as your palm in spring. The white parts are leaves, and the real flowers are the button.',
+    look: 'White “flowers” as large as your palm in spring. The showy white petals are modified leaves (bracts); the true flowers form the central button.',
     tall: '20 to 50 feet',
     leaf: 'Falls in autumn, 3 to 5 inches, red or pink first',
     cone: 'A tight cluster of 25 to 40 red seeds',
@@ -120,7 +120,7 @@ export const MARKS = {
   seq: {
     needles: 's',
     scale: true,
-    look: 'Red, spongy bark up to two feet thick on a trunk like a column, and a rounded top.',
+    look: 'Reddish, fibrous bark up to 2 feet thick on a columnar trunk beneath a rounded crown.',
     tall: '200 to 300 feet',
     leaf: 'Small, sharp scales all around the twig',
     cone: '2 to 3 inches, the size of a chicken’s egg',
@@ -167,7 +167,7 @@ export const MARKS = {
     look: 'A stout, twisted trunk with cinnamon bark, growing straight out of a crack in the granite.',
     tall: '15 to 60 feet',
     leaf: 'Tiny scales, gray-green',
-    cone: 'A blue-black “berry”, ¼ inch',
+    cone: 'A blue-black “berry,” ¼ inch',
   },
   wwp: {
     needles: 5,
@@ -185,7 +185,7 @@ export const MARKS = {
   },
   hem: {
     needles: 0,
-    look: 'The top nods over like a sleepy head. It bends under snow instead of breaking.',
+    look: 'A drooping treetop that bends under heavy snow instead of snapping.',
     tall: '60 to 100 feet',
     leaf: 'One by one, ½ to ¾ inch, like small stars',
     cone: '1½ to 3 inches, soft',
@@ -199,7 +199,7 @@ export const MARKS = {
   },
   map: {
     needles: 'b',
-    look: 'The largest leaves of any maple in North America. It likes shady canyons near water.',
+    look: 'The largest leaves of any maple in North America; thrives in shady canyons near water.',
     tall: 'Up to 80 feet',
     leaf: 'Falls in autumn, yellow first, 4 to 12 inches wide',
     cone: 'Pairs of winged seeds that spin as they fall',
@@ -207,7 +207,7 @@ export const MARKS = {
   },
   cot: {
     needles: 'b',
-    look: 'The tall tree of the river bank. In midsummer its cotton drifts through the Valley like snow.',
+    look: 'Tall tree of the riverbank. In midsummer, its cottony seeds drift through Yosemite Valley like snow.',
     tall: '80 to 90 feet',
     leaf: 'Falls in autumn, 2 to 7 inches, silvery below',
     cone: 'Strings of capsules full of cotton',
@@ -215,7 +215,7 @@ export const MARKS = {
   },
   nut: {
     needles: 0,
-    look: 'Needles so sharp that they prick. No true nutmeg: the seed only looks like one.',
+    look: 'Needles sharp enough to prick. Not a true nutmeg; only the seed resembles one.',
     tall: '15 to 60 feet',
     leaf: 'One by one, 1 to 2½ inches, needle-sharp',
     cone: 'A green, plum-like seed, 1 to 2 inches',

@@ -20,7 +20,7 @@ const KINDS = [
   ],
   [
     'i',
-    'Beetles, bees and others',
+    'Beetles, bees, and others',
     s =>
       /Hippodamia|Chrysochus|Trichodes|Chalcophora|Monochamus|Bombus|Xylocopa|Camponotus|Aquarius|Libellula|Sympetrum|Trimerotropis|Uroctonus|Phidippus/.test(
         s.s,
@@ -73,7 +73,7 @@ function meetSmall() {
     draw();
   }, 'kindsp');
   A.note(
-    'Pictures and records are shared by people on iNaturalist. They show when people look, and not how many animals there are.',
+    'Community scientists shared these photographs and observations on iNaturalist. They reflect when visitors look rather than true abundance.',
   );
 }
 
@@ -123,8 +123,8 @@ function whenSmall() {
       });
     });
   });
-  A.read('When to look', 'The darkest month is the one with the most photographs.');
-  A.note('Each row is shaded against its own best month. From photographs that people shared on iNaturalist.');
+  A.read('When to look', 'The darkest month has the most photographs.');
+  A.note('Each row is shaded relative to its peak month, based on iNaturalist observations.');
   table();
 }
 
@@ -150,23 +150,23 @@ function kinds() {
         n,
         v,
         color[k],
-        [n, l + ' kinds'],
+        [n, l + ' species'],
         narrow ? l.split(', ')[0].replace('probably ', '') : l,
       ]),
       { max: 1500, l: narrow ? 118 : 150, r: narrow ? 96 : 120 },
     );
   });
-  A.read('Insects are not on this chart', 'Nobody has counted all the kinds that live in the park.');
+  A.read('Insects are not on this chart', 'No complete count exists for all insect species in the park.');
   A.legend([
     { c: color.small, l: 'Small animals on this page' },
     { c: color.animal, l: 'Other animals' },
     { c: color.plant, l: 'Plants and lichens' },
   ]);
   A.note(
-    'Numbers from National Park Service pages. California has about 30,000 kinds of insects, spiders and their relatives.',
+    'Counts come from National Park Service webpages. California supports about 30,000 species of insects, spiders, and their relatives.',
   );
   A.table(
-    ['Group', 'Kinds'],
+    ['Group', 'Species'],
     GROUPS.map(g => [g[0], g[2]]),
   );
 }

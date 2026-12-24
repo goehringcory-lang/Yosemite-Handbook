@@ -6,60 +6,60 @@ import { visitor } from '../people.js';
 
 // five kinds of questions, from easy to deep: name, what it is good for, how much longer people need
 const STEPS = [
-  ['Look', 'Everybody can answer this one, and nobody can be wrong. Start here.', 0.8],
-  ['Remember', 'The answer lies in their own life. It tells you who is standing in front of you.', 1],
-  ['Explain', 'Now they have to think. Let them guess, and do not say yet what is right.', 1.25],
-  ['Prove it', 'Send them back to look again. This is what a scientist does.', 1.45],
-  ['Decide', 'There is no right answer, and people may disagree. Listen, and do not take sides.', 1.65],
+  ['Look', 'Everyone can answer this question, and nobody can be wrong. Start here.', 0.8],
+  ['Remember', 'The answer comes from their own lives. It shows you who is standing in front of you.', 1],
+  ['Explain', 'Now they have to think. Let them guess, and wait before giving the answer.', 1.25],
+  ['Prove it', 'Send them back to look more closely. This is how a scientist works.', 1.45],
+  ['Decide', 'There is no single right answer, and people may disagree. Listen without taking sides.', 1.65],
 ];
 const SUBJECTS = {
   dome: [
     'Half Dome',
     'What shapes do you see up there?',
-    'Where have you seen a rock like this before?',
+    'Where have you seen rock like this before?',
     'How could one side of a mountain become so flat?',
-    'What can you see from here that speaks for your idea?',
-    'If it wears away a little every year, should anybody try to stop it?',
+    'What can you see from here that supports your idea?',
+    'If it wears away a little every year, should anyone try to stop it?',
   ],
   tree: [
     'A giant sequoia',
-    'What is the first thing that you notice?',
-    'What is the oldest thing that you have ever touched?',
+    'What is the first thing you notice?',
+    'What is the oldest thing you have ever touched?',
     'Why would a tree need bark two feet thick?',
-    'How can you tell that there has been a fire here?',
+    'How can you tell fire has burned here?',
     'Should we light fires in this forest on purpose?',
   ],
   bear: [
     'A black bear',
     'If you were a bear in this parking lot, what would you smell first?',
     'When were you last so hungry that you could think of nothing else?',
-    'Why would a bear open a car when the forest is full of food?',
-    'What would show us that a bear was here last night?',
+    'Why would a bear break into a car when the forest is full of food?',
+    'What clues would show us that a bear was here last night?',
     'A bear has learned to break into cars. What should the park do?',
   ],
   river: [
     'The Merced River',
-    'Where is the water fastest?',
+    'Where is the water moving fastest?',
     'What do you know about the water that comes out of your tap?',
     'Why is this river higher at midnight than at noon in spring?',
-    'Where can you see how high the water has been?',
-    'Who should get this water first: farms, cities or fish?',
+    'Where can you see how high the water has risen?',
+    'Who should get this water first: farms, cities, or fish?',
   ],
   acorn: [
     'An acorn',
     'How many of these could you pick up in one minute?',
     'Which food reminds you of your grandparents?',
-    'Acorns are bitter. How would you make them good to eat?',
-    'How can we know that people ate them here long ago?',
-    'Who should decide how this valley is looked after?',
+    'Acorns are bitter. How would you make them edible?',
+    'How do we know people ate them here long ago?',
+    'Who should decide how this valley is cared for?',
   ],
   hetch: [
     'Hetch Hetchy',
-    'What do you see that people have built?',
-    'Have you ever lost a place that you loved?',
-    'Why did San Francisco want this valley and not another one?',
-    'What could tell us how it looked before the dam?',
-    'Would you vote to empty the lake again?',
+    'What do you see that people built?',
+    'Have you ever lost a place you loved?',
+    'Why did San Francisco choose this valley instead of another?',
+    'What could show us how it looked before the dam?',
+    'Would you vote to drain the reservoir?',
   ],
 };
 const COATS = ['#3f7cac', '#c2703d', '#7a8f3c', '#8a5a83', '#4f8f86', '#a34a4a', '#d1a23c', '#5a6b8c'],
@@ -141,22 +141,22 @@ export function ask() {
     question.textContent = `“${SUBJECTS[subject][step + 1]}”`;
     help.textContent = '';
     if (since != null) {
-      help.append('Say nothing. Press the button at the moment when you would start to speak again.');
+      help.append('Say nothing. Press the button the moment you would start speaking again.');
     } else if (waited != null) {
       const hands = handsAt(waited),
         s = waited.toFixed(1),
-        people = hands === 0 ? 'No hand is up yet.' : hands === 1 ? 'One hand is up.' : `${hands} hands are up.`;
+        people = hands === 0 ? 'No hands are up yet.' : hands === 1 ? 'One hand is up.' : `${hands} hands are up.`;
       H('strong', {}, help, `You waited ${s} seconds. ${people}`);
       help.append(
         waited < 1.6
-          ? ' That is what most teachers do. The people who think before they speak had no chance.'
+          ? ' That matches what most teachers do. People who think before they speak never get a chance.'
           : waited < 3
-            ? ' That is longer than most teachers wait. From three seconds on, answers get longer and more people join in.'
+            ? ' That is longer than most teachers wait. After three seconds, answers grow longer and more people join in.'
             : waited < LONGEST
-              ? ' That is long enough. After three seconds answers get longer and more people join in.'
-              : ' It felt long, and nobody minded.',
+              ? ' That is long enough. After three seconds, answers grow longer and more people join in.'
+              : ' That silence felt long, and nobody minded.',
       );
-      if (before.length > 1) help.append(` Before that: ${before.slice(-4, -1).join(', ')}.`);
+      if (before.length > 1) help.append(` Earlier tries: ${before.slice(-4, -1).join(', ')}.`);
     } else help.append(STEPS[step][1]);
     main.textContent = since != null ? 'Now I would speak' : waited != null ? 'Ask again' : 'Ask it';
   }
@@ -206,7 +206,7 @@ export function ask() {
     },
   );
   A.select(
-    'About',
+    'Topic',
     Object.entries(SUBJECTS).map(([key, [name]]) => [key, name]),
     subject,
     key => {
@@ -215,12 +215,12 @@ export function ask() {
     },
   );
   A.table(
-    ['About', 'Kind of question', 'Question'],
+    ['Topic', 'Question type', 'Question'],
     Object.values(SUBJECTS).flatMap(([name, ...list]) => list.map((q, i) => [name, STEPS[i][0], q])),
     'all 30 questions',
   );
   A.note(
-    'Your waiting time is really measured. The hands are only drawn, to show the idea. How long people need depends on the group and the question.',
+    'Your wait time is measured in real time. The raised hands are illustrated to show the concept; how long people actually need depends on the group and the question.',
   );
   if (calm()) g.redraw();
   write();

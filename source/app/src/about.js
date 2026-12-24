@@ -8,81 +8,81 @@ import { ABOUT } from './facts/tools.js';
 import { section, tips } from './page.js';
 const DATA = [
   [
-    'The ground',
+    'The land',
     [
-      'Rock: National Park Service digital geologic map of Yosemite and vicinity.',
-      'Ice: extent of the last glaciation from the National Park Service and USGS map SIM 3414. We estimated the thickness for this handbook.',
+      'Rock: National Park Service digital geologic map of Yosemite National Park and vicinity.',
+      'Ice: Extent of the last glaciation from the National Park Service and US Geological Survey (USGS) map SIM 3414. Ice thickness was estimated for this handbook.',
       'Rockfall: National Park Service rockfall database, 1857 to 2025.',
-      'Heights: AWS Terrain Tiles, built from USGS 3DEP and other sources. The 3D park is stretched upward by about a third, so slopes read clearly.',
-      'Laser scan of Yosemite Valley: USGS 3D Elevation Program, flown in October 2019. Shown at about 16 feet to a square, in the Valley only.',
-      'Heights of trees: Meta and World Resources Institute canopy height map, made from satellite pictures and checked against laser scans.',
+      'Elevation: AWS Terrain Tiles, built from the USGS 3D Elevation Program (3DEP) and other sources. The 3D park model is exaggerated vertically by about one-third so slopes read clearly.',
+      'Laser scan of Yosemite Valley: USGS 3D Elevation Program lidar survey, flown in October 2019. Displayed at about 16 feet per grid square, covering Yosemite Valley only.',
+      'Tree canopy heights: Meta and World Resources Institute canopy height map, derived from satellite imagery and verified against lidar scans.',
     ],
   ],
   [
     'From space',
     [
-      'Summer pictures, 1984 to 2026: NASA and USGS Landsat 5, 7 and 8, and European Copernicus Sentinel-2. Contains modified Copernicus Sentinel data.',
-      'The plant signal in “From space” is our own calculation from those pictures. It has not been published.',
+      'Summer satellite imagery, 1984 to 2026: NASA and USGS Landsat 5, 7, and 8, and European Copernicus Sentinel-2. Contains modified Copernicus Sentinel data.',
+      'The vegetation index in “From space” is this project’s own calculation from that imagery. It has not been published.',
     ],
   ],
   [
     'The night sky',
     [
-      'Stars: places, brightness and distances from the Hipparcos satellite, prepared by the d3-celestial project (Olaf Frohn, BSD license) and the HYG database (David Nash, CC BY-SA 4.0).',
-      'Sun, Moon and planets: worked out in this handbook with published formulas, and compared with a professional star program.',
-      'Skylines: worked out from USGS elevation data (AWS Terrain Tiles) for five places, without trees.',
+      'Stars: Positions, brightness, and distances from the Hipparcos satellite, prepared by the d3-celestial project (Olaf Frohn, BSD license) and the HYG database (David Nash, CC BY-SA 4.0).',
+      'Sun, Moon, and planets: Calculated for this handbook using published astronomical formulas and verified against professional planetarium software.',
+      'Skylines: Calculated from USGS elevation data (AWS Terrain Tiles) for five locations, without tree cover.',
     ],
   ],
   [
-    'Weather, snow, water and air',
+    'Weather, snow, water, and air',
     [
-      'Weather: NOAA daily records, Yosemite Park Headquarters (since 1905) and Hetch Hetchy.',
-      'Normal months: National Park Service averages for 1991 to 2020.',
-      'Snow: California Data Exchange Center snow pillows.',
-      'River: USGS gauge on the Merced River at Happy Isles. The numbers for 2026 are provisional.',
-      'Air: US Environmental Protection Agency monitors at Turtleback Dome.',
+      'Weather: NOAA daily records for Yosemite Park Headquarters (since 1905) and Hetch Hetchy.',
+      'Monthly normals: National Park Service averages from 1991 to 2020.',
+      'Snow: California Data Exchange Center automated snow sensors (snow pillows).',
+      'River: USGS stream gauge on the Merced River at Happy Isles. Figures for 2026 are provisional.',
+      'Air quality: US Environmental Protection Agency monitors at Turtleback Dome.',
     ],
   ],
   [
     'Fire and trees',
     [
-      'Fire: National Park Service fire history for Yosemite and CAL FIRE maps.',
+      'Fire: National Park Service fire history for Yosemite and CAL FIRE perimeters.',
       'Forest plots: USGS Sierra Nevada Forest Dynamics Plot Network.',
-      'Trees and their elevations: National Park Service vegetation plots of 1988 to 1993 and of 1998 and 1999, and the vegetation map drawn from air photographs of 1997. The ranges are our own count.',
-      'The mountains behind the climb on the Trees page: worked out from the elevation grid of the USGS 3D Elevation Program and colored by the vegetation map of 1997.',
+      'Trees and elevation ranges: National Park Service vegetation plots from 1988 to 1993 and from 1998 and 1999, plus the 1997 vegetation map interpreted from aerial photographs. Elevation ranges are this project’s own count.',
+      'Mountain profile behind the elevation climb on the Trees page: Built from the USGS 3D Elevation Program elevation grid and colored using the 1997 vegetation map.',
       'Meadows: National Park Service vegetation map, 1997.',
     ],
   ],
   [
     'Plants and animals',
     [
-      'Plant ranges: museum specimens and iNaturalist records shared through GBIF. Many of these are licensed for noncommercial use.',
-      'Out this month, Train your eye and the pictures of small animals: 79,880 iNaturalist records from Yosemite with open licenses.',
-      'The one-line notes on 260 species are general field-guide knowledge. They are not measurements made here.',
-      'Mammal map: museum specimens and photo sightings shared through GBIF, counted in squares of 1 km. Many are licensed for noncommercial use. Heights come from those records, Grinnell and Storer, the resurveys, park studies and California Fish and Wildlife.',
-      'Fish and frog map: water from the USGS National Hydrography Dataset. Common animals and trout are records shared through GBIF, counted in squares of 1 km, many licensed for noncommercial use. No site of a protected frog, toad or turtle is shown or stored.',
+      'Plant ranges: Museum specimens and iNaturalist observations shared through GBIF. Many records carry noncommercial licenses.',
+      'Out this month, Train your eye, and wildlife photographs: 79,880 openly licensed iNaturalist observations from Yosemite.',
+      'One-line species notes for 260 species reflect general field-guide knowledge, not measurements taken in Yosemite.',
+      'Mammal map: Museum specimens and photographic sightings shared through GBIF, tallied in 1 km grid squares. Many carry noncommercial licenses. Elevation ranges draw on those records, Grinnell and Storer, later resurveys, park studies, and the California Department of Fish and Wildlife.',
+      'Fish and frog map: Waterways from the USGS National Hydrography Dataset. Common species and trout come from GBIF records tallied in 1 km grid squares, many with noncommercial licenses. No locations of protected frogs, toads, or turtles are displayed or stored.',
       'Birds: National Park Service landbird counts, Sierra Nevada Network, 2011 to 2024.',
-      'Frogs: USGS records of one Yosemite meadow, 2003 to 2022.',
-      'Animal ranges then and now: Grinnell and Storer 1924, and the later resurveys by Moritz and others.',
-      'Results of the field season of 2025: “Yosemite Science”, annual review of research, volume 1, 2026. We checked its statements against public sources where we could.',
+      'Frogs: USGS monitoring records from one Yosemite meadow, 2003 to 2022.',
+      'Historical and modern animal ranges: Grinnell and Storer (1924) and the later resurveys led by Craig Moritz and colleagues.',
+      '2025 field season findings: “Yosemite Science,” annual review of research, volume 1, 2026. Statements were checked against public sources where available.',
     ],
   ],
   [
     'People and history',
     [
-      'Climbing times: lists kept by climbers.',
-      'Maps of the 1890s: USGS Historical Topographic Map Collection.',
-      'Paintings, photographs and stereo cards: Smithsonian museums, released free of rights.',
-      'The photograph of the Firefall: “Firefall - The real one!” by Cliff Stone, 1962, from Flickr, under a Creative Commons license that allows no changes (CC BY-ND 2.0). It is shown as it was published.',
-      'Photographs from old books, John Muir’s drawings of 1869 and pictures from the Sierra Club Bulletin (1904 to 1920): Biodiversity Heritage Library, free of rights.',
-      'Laws, letters and reports: Congress, the National Archives, the National Park Service, and Linda Greene’s history of the park (1987).',
-      'Borders of the park: drawn for this handbook from the words of each law and from the public land survey. Outline of the United States: US Census Bureau, prepared by the us-atlas project (ISC license).',
-      'Names, ranger notes and quotations: historic books about Yosemite, Yosemite Nature Notes (1922 to 1980 in this handbook) and Yosemite magazine.',
-      'Visitors: National Park Service visitor statistics. Counts before 1979 come from a public list that somebody else compiled.',
+      'Climbing times: Records maintained by the climbing community.',
+      '1890s maps: USGS Historical Topographic Map Collection.',
+      'Paintings, photographs, and stereo cards: Smithsonian Institution museums, released into the public domain.',
+      'Firefall photograph: “Firefall - The real one!” by Cliff Stone, 1962, via Flickr under a Creative Commons license that prohibits derivatives (CC BY-ND 2.0). Shown unaltered as published.',
+      'Historic book photographs, John Muir’s 1869 drawings, and Sierra Club Bulletin illustrations (1904 to 1920): Biodiversity Heritage Library, public domain.',
+      'Laws, letters, and reports: US Congress, the National Archives, the National Park Service, and Linda Wedel Greene’s historic resource study of Yosemite (1987).',
+      'Park boundaries: Drawn for this handbook from the text of each enabling statute and the Public Land Survey System. US outline: US Census Bureau, prepared by the us-atlas project (ISC license).',
+      'Place names, ranger notes, and quotations: Historic Yosemite books, Yosemite Nature Notes (1922 to 1980 in this handbook), and Yosemite magazine.',
+      'Visitation: National Park Service visitor statistics. Counts before 1979 come from a separately compiled public record.',
       'Roads and rivers: USGS National Map.',
-      'The Old Village: Ansel Hall’s map of 1920, free of rights. Today’s houses, paths and river: OpenStreetMap contributors, through the Overture Maps Foundation (Open Database License).',
-      'The cliffs over the Old Village, at Glacier Point and around Horsetail Fall: USGS 3D Elevation Program, from an elevation grid and the laser scan of 2019.',
-      'Methods for programs: guides and training papers for naturalists. We used only what a public source also says.',
+      'Old Village: Ansel Hall’s 1920 map, public domain. Modern buildings, trails, and river channels: OpenStreetMap contributors via the Overture Maps Foundation (Open Database License).',
+      'Cliffs above Old Village, at Glacier Point, and around Horsetail Fall: USGS 3D Elevation Program elevation grid and 2019 lidar scan.',
+      'Interpretive methods: Publicly available naturalist guides and training publications, cross-checked against public sources.',
     ],
   ],
 ];
@@ -91,7 +91,7 @@ export function about(p, band) {
   H('h1', {}, top, 'About this handbook');
   para(
     top,
-    `This is a reference book about Yosemite for anyone who needs a fact, and for the people who explain the park to others. It holds ${fmt(LIST.length)} facts with their sources, on ${STORY.length} subjects. It works without the internet.`,
+    `This reference handbook serves anyone seeking verified facts about Yosemite National Park and the rangers, educators, and guides who interpret the park for others. It gathers ${fmt(LIST.length)} sourced facts across ${STORY.length} subjects. It works without the internet.`,
     'lede',
   );
   const w = H('div', { class: 'cols about' }, p),
@@ -100,33 +100,33 @@ export function about(p, band) {
   const how = part('How every page works');
   const steps = H('ol', {}, how);
   [
-    'At the top: what the subject is, a few quick numbers, and pictures and maps that you can move and change.',
-    'Below: all the facts, then questions that people ask, common mistakes, old quotations and the sources.',
-    'At the bottom, in the colored band: tips for programs and classes.',
+    'At the top: a concise overview, key numbers at a glance, and interactive maps, charts, and diagrams.',
+    'Below: sourced facts, visitor questions, common myths, historic quotations, and full source citations.',
+    'At the bottom, in the shaded band: practical tips for interpretive programs and school groups.',
   ].forEach(t => H('li', {}, steps, t));
   para(
     how,
-    'Press “Keep” under a fact to put it on your own list. The Search button looks through everything at once.',
+    'Select “Keep” beneath any fact to save it to your personal list. Use Search to scan every page at once.',
   );
 
   const sure = part('How sure we are');
-  para(sure, 'Every subject page has a list that says how solid its facts are. These are the words that we use.');
+  para(sure, 'Every subject page rates the strength of its evidence using four plain labels.');
   const u = H('ul', {}, sure);
   [
-    ['Strong or published', 'a direct count, an agency source or a reviewed study says so.'],
-    ['Probable', 'the evidence points this way, and there is still room to be wrong.'],
+    ['Strong or published', 'Supported by a direct count, an agency publication, or a peer-reviewed study.'],
+    ['Probable', 'Supported by solid evidence, while leaving room for revision as research continues.'],
     [
       'Preliminary',
-      'we worked it out from public data for this project. Nobody outside has checked it. Say so if you use it.',
+      'Calculated from public data for this project and not yet externally reviewed. State this clearly if you cite it.',
     ],
-    ['Simulated or made up', 'a drawing or a game that shows how something works. The picture says so.'],
+    ['Simulated or made up', 'An illustration or interactive model showing how a process works, labeled directly on screen.'],
   ].forEach(([a, b]) => {
     const l = H('li', {}, u);
     H('b', {}, l, a + ': ');
     l.append(b);
   });
-  const both = para(sure, 'Good sources do not always agree. ');
-  H('button', { type: 'button', class: 'plain' }, both, 'See where they differ, and what we use.').addEventListener(
+  const both = para(sure, 'Reliable sources do not always agree. ');
+  H('button', { type: 'button', class: 'plain' }, both, 'See where they differ and which figures we use.').addEventListener(
     'click',
     () => A.go('numbers.tables'),
   );
@@ -134,31 +134,31 @@ export function about(p, band) {
   const made = part('Who made it');
   para(
     made,
-    'It was made from public data, published studies, official park pages, historic books and this project’s own library. It is not an official publication of the National Park Service or of any other organization. This is the third version, December 2026. Older books have a similar name. One of our sources is the “Handbook of Yosemite National Park” that Ansel Hall edited in 1921.',
+    'This handbook draws on public datasets, peer-reviewed research, official park pages, historic books, and this project’s own library. It is not an official publication of the National Park Service or any other organization. This is the third version, December 2026. Earlier books share a similar title, including Ansel Hall’s 1921 “Handbook of Yosemite National Park,” which serves as one of our historic sources.',
   );
 
   const out = part('Left out on purpose');
   para(
     out,
-    'Nests of falcons, eagles and owls, and the places where frogs, bighorn sheep, red foxes and rare plants live, are not on any map here. Their locations are not hidden in the file either.',
+    'To protect wildlife and fragile habitats, no map in this handbook shows nesting sites of falcons, eagles, or owls, or exact locations of sensitive frogs, Sierra Nevada bighorn sheep, red foxes, or rare plants. Those coordinates are excluded from the underlying data files as well.',
   );
   para(
     out,
-    'Village sites and other places that belong to Native history are not mapped, and sacred stories are not retold. The map of the march of 1851 shows only routes that historians have published.',
+    'Native American village sites and sensitive cultural places are not mapped, and sacred stories are not retold. The map of the 1851 Mariposa Battalion march displays only routes already published by historians.',
   );
 
   para(
     part('Native history'),
-    'This handbook uses published history, park pages, and words that tribal members have chosen to say in public. It names the seven associated tribes as they are today. Older books often write about Native people as if they were gone. They are not. For their history, ask them first. No tribe has reviewed this handbook yet.',
+    'This handbook draws on published history, official park pages, and public statements shared by Tribal members. It names Yosemite’s seven traditionally associated Tribes as the living, sovereign peoples they are today. Older books often wrote about Native American people in the past tense, as if they were gone. They are not. For their history and perspectives, turn to the Tribes directly. No Tribe has reviewed this handbook yet.',
   );
 
   para(
-    part('What the records of plants and animals can tell you'),
-    'They show where people looked and what they liked to photograph. We use them to say where and when something is seen. We never use them to say that it is increasing or declining.',
+    part('What plant and animal observations show'),
+    'Community observations record where people looked and which species they photographed. We use these records to show where and when species are commonly observed, never to claim that a population is increasing or declining.',
   );
 
   const data = part('Where the data came from');
-  para(data, 'The source of each fact stands under the fact. The maps, charts and pictures were made from these:');
+  para(data, 'Every fact cites its source directly underneath. Maps, charts, and visuals draw on these collections:');
   DATA.forEach(([t, L]) => {
     const d = H('details', {}, data);
     H('summary', {}, d, t);
@@ -169,7 +169,7 @@ export function about(p, band) {
   H('summary', {}, d, 'Photographers');
   para(
     d,
-    'Photographs of living things come from iNaturalist and were made smaller for this handbook. The ones on the species cards were also cut to a square. Each is in the public domain (CC0) or under a Creative Commons Attribution 4.0 license. The credit for each picture stands beside it. Thank you to:',
+    'Wildlife and plant photographs come from iNaturalist and were resized for offline use; species-card thumbnails were cropped square. Every image is in the public domain (CC0) or licensed under Creative Commons Attribution 4.0, with photographer credits displayed alongside each image. Thank you to:',
   );
   const by = [
     ...new Set([
@@ -181,7 +181,7 @@ export function about(p, band) {
   para(d, by.join(', ') + '.');
   para(
     d,
-    'For protected animals the credit leaves out where and when the picture was taken. Some were taken elsewhere in the West.',
+    'Credits for sensitive species omit the date and location of each photograph. Some images were taken elsewhere in the American West.',
   );
   const c = para(d, 'License: ');
   H(
@@ -194,7 +194,7 @@ export function about(p, band) {
   const mem = part('What this computer remembers');
   para(
     mem,
-    'Your theme, the facts that you kept, your notes, the pictures you have opened, your scores, your program and your pack are kept in this browser only. Nothing is sent anywhere. On a shared computer, clear them before you leave.',
+    'Your display theme, kept facts, notes, viewed visuals, quiz scores, custom program, and pack list stay in this browser alone. Nothing leaves your device. On a shared computer, clear your saved data before you leave.',
   );
   btn(mem, 'Forget everything', b => {
     ['yg-seen', 'yg-ask', 'yg-news', 'yg-prog', 'yg-told', 'yg-know', 'yg-miss', 'yg-pack', 'yg-kept', 'yg-trivia'].forEach(k =>
@@ -208,7 +208,7 @@ export function about(p, band) {
 
   para(
     part('Found a mistake?'),
-    'Please tell the person who gave you this file. Say which page and which fact, and what source you trust more. A handbook like this one is only as good as the people who correct it.',
+    'Please tell the person who gave you this file. Note the page, the specific fact, and the source you trust more. A reference handbook stays accurate only when its readers help correct it.',
   );
   const n = H('nav', { class: 'pn', 'aria-label': 'Other pages' }, p);
   btn(n, 'Go to the front page', () => A.go('home'));

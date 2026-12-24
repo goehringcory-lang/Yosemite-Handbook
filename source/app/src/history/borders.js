@@ -17,13 +17,13 @@ export const COLOR = {
 // Published sizes, and what to say beside the small map: [first year, border, border before it, headline, more]
 export const LAND = [
   [-1e6, null, null, 'Native homeland', 'All of it, on both sides of the mountains.'],
-  [1848, null, null, 'Native homeland', 'No treaty for this land was ever approved.'],
-  [1864.5, '1864', null, 'About 50 square miles', 'The Valley and the Mariposa Grove, held by the state.'],
-  [1890.75, '1890', '1864', 'About 1,512 square miles', 'The state keeps the Valley and the grove (yellow).'],
-  [1905.1, '1905', '1864', 'About 1,082 square miles', 'More than a quarter of the park is cut away.'],
-  [1906.45, '1906', null, 'About 1,124 square miles', 'The Valley and the grove are part of the park now.'],
-  [1932.62, 'today', null, 'Close to its size today', 'Wawona is added in 1932, and sugar pine forest in 1937.'],
-  [2016.69, 'today', null, '1,187 square miles', 'The park as it is today.'],
+  [1848, null, null, 'Native homeland', 'No treaty for this land was ever ratified.'],
+  [1864.5, '1864', null, 'About 50 square miles', 'Yosemite Valley and the Mariposa Grove, managed by California.'],
+  [1890.75, '1890', '1864', 'About 1,512 square miles', 'California retains Yosemite Valley and the grove (yellow).'],
+  [1905.1, '1905', '1864', 'About 1,082 square miles', 'Congress removes more than a quarter of the park.'],
+  [1906.45, '1906', null, 'About 1,124 square miles', 'Yosemite Valley and the grove join the national park.'],
+  [1932.62, 'today', null, 'Close to its size today', 'Wawona joins the park in 1932, and sugar pine forest in 1937.'],
+  [2016.69, 'today', null, '1,187 square miles', 'The park boundary as it stands today.'],
 ];
 export const landIn = year => LAND.findLast(l => l[0] <= year);
 

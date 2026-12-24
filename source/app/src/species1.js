@@ -91,7 +91,7 @@ export const S1 = {
             }),
           );
         },
-        { 'aria-label': 'A bear that fills up as you add food' },
+        { 'aria-label': 'American black bear silhouette that fills as you add food' },
       );
       H('h3', {}, r, 'Feed the bear');
       const say = () => {
@@ -100,10 +100,10 @@ export const S1 = {
         A.read(
           `${fmt(t)} of 20,000 calories`,
           t >= G
-            ? 'Full, for today. Tomorrow it starts again.'
+            ? 'Full for today. Tomorrow the search starts again.'
             : L.length
               ? `${F[i][1]}: ${fmt(F[i][3])} calories for ${F[i][2]}, ${((F[i][3] / G) * 100).toFixed(0)}% of the day`
-              : 'Choose what this bear finds to eat',
+              : 'Choose what this bear eats',
         );
         res.hidden = t < G;
         g.redraw();
@@ -125,7 +125,7 @@ export const S1 = {
         'p',
         { class: 'say', hidden: '' },
         r,
-        'The same day of food is 11 pounds of acorns, 77 pounds of blueberries, 10 pounds of trail mix or 7 jars of peanut butter. Which would you look for?',
+        'One day’s energy equals 11 pounds of acorns, 77 pounds of blueberries, 10 pounds of trail mix, or 7 jars of peanut butter. Which would you seek?',
       );
       const c = H('button', { type: 'button', class: 'btn' }, r, 'Start over');
       c.addEventListener('click', () => {
@@ -135,7 +135,7 @@ export const S1 = {
       say();
     }, 'bcal game');
     A.note(
-      'Calories as measured for people, from USDA food tables. Acorns are raw and shelled. A bear may get more or less.',
+      'Calorie counts reflect human nutrition values from USDA food tables, using raw, shelled acorns. A bear’s actual intake may differ.',
     );
     A.table(
       ['Food', 'Amount', 'Calories', 'To reach 20,000'],
@@ -147,7 +147,7 @@ export const S1 = {
     A.seg(
       [
         ['a', '2013 to 2025'],
-        ['b', 'Put 1998 back in'],
+        ['b', 'Include 1998'],
       ],
       m,
       v => {
@@ -161,8 +161,8 @@ export const S1 = {
       const ps = [H('div', { class: 'pane' }, h), H('div', { class: 'pane' }, h)],
         b = m === 'b';
       [
-        [HIT.i, 'Bear incidents: break-ins, stolen food, damage', '--c1', b ? 1700 : 180],
-        [HIT.h, 'Bears reported hit by cars', '--c2', b ? 1700 : 45],
+        [HIT.i, 'Bear incidents: break-ins, food theft, and damage', '--c1', b ? 1700 : 180],
+        [HIT.h, 'Bears reported struck by vehicles', '--c2', b ? 1700 : 45],
       ].forEach(([v, l, c, mx], j) => {
         const f = frame(ps[j], {
             x: [b ? 1997 : 2012.4, 2025.6],
@@ -179,7 +179,7 @@ export const S1 = {
               { x: f.X(y) - w / 2, y: f.Y(q), width: w, height: Math.max(1.5, f.Y(0) - f.Y(q)), rx: 3, fill: css(c) },
               f.g,
             ),
-            [String(y), [t || q, j ? 'bears hit' : 'incidents']],
+            [String(y), [t || q, j ? 'bears struck' : 'incidents']],
           );
           if (!b || y === 1998 || y === 2025)
             S('text', { x: f.X(y), y: f.Y(q) - 7, 'text-anchor': 'middle', class: 'dl' }, f.g, t || q);
@@ -190,19 +190,19 @@ export const S1 = {
             'text',
             { x: f.X(2005.5), y: f.Y(mx * 0.45), 'text-anchor': 'middle' },
             f.g,
-            j ? '1998 to 2012: not in the table we used' : '1999 to 2012: not in the table we used',
+            j ? '1998 to 2012: not in source table' : '1999 to 2012: not in source table',
           );
         }
         HIT.y.forEach((y, i) => bar(y, v[i]));
       });
     });
     A.read(
-      m === 'a' ? '34 incidents, 28 bears hit, in 2025' : '',
-      'Two problems that used to be very different in size',
+      m === 'a' ? '34 incidents and 28 bears struck by vehicles in 2025' : '',
+      'Two bear-safety challenges that once differed dramatically in scale',
     );
-    A.note('Counts from the park’s statistics page. Bears hit by cars and never reported are missing.');
+    A.note('Counts come from Yosemite National Park’s bear statistics page. Unreported vehicle strikes are not included.');
     A.table(
-      ['Year', 'Incidents', 'Bears hit by cars'],
+      ['Year', 'Incidents', 'Bears struck by vehicles'],
       [[1998, 'about 1,600', null], ...HIT.y.map((y, i) => [y, HIT.i[i], HIT.h[i]])],
     );
   },
@@ -393,8 +393,8 @@ export const S1 = {
         g.redraw();
         A.note(
           k === 't'
-            ? 'Circle, people and scale bar are drawn to the same scale.'
-            : 'Heights and the width of the base are to scale. The branches are a sketch.',
+            ? 'The trunk cross-section, people, and scale bar are drawn to the same scale.'
+            : 'Heights and base width are drawn to scale; the branches are illustrated.',
         );
       },
     );
@@ -409,12 +409,12 @@ export const S1 = {
         const n = C / (v / 12);
         A.read(
           `${(Math.round(n * 2) / 2).toString().replace('.5', '½')} people your size`,
-          'to circle the Grizzly Giant at the ground, fingertip to fingertip',
+          'to encircle the base of the Grizzly Giant, fingertip to fingertip',
         );
         g && g.redraw();
       },
     });
-    A.note('Circle, people and scale bar are drawn to the same scale.');
+    A.note('The trunk cross-section, people, and scale bar are drawn to the same scale.');
   },
   // ---- history written on a tree
   seq_rings() {
@@ -426,52 +426,52 @@ export const S1 = {
         2022,
         '2022',
         'The Washburn Fire reaches the grove',
-        'Crews set up sprinklers at the foot of this tree. Every mature sequoia in the grove lived.',
+        'Fire crews set up sprinklers around the tree’s base. Every mature giant sequoia in the grove survived.',
       ],
       [
         1970,
         '1970s',
-        'People light fires here on purpose',
-        'For about 80 years almost no fire had been let in, and almost no young sequoias had started.',
+        'Prescribed fire returns to the grove',
+        'For about 80 years fire suppression kept fire out, and almost no young giant sequoias took root.',
       ],
       [
         1890,
         '1890',
         'Yosemite becomes a national park',
-        'A hundred and thirty-six rings, in a tree this wide, are only a few inches.',
+        'In a trunk this massive, 136 annual rings span only a few inches.',
       ],
       [
         1864,
         '1864',
         'President Lincoln signs the Yosemite Grant',
-        'The Valley and this grove are set aside “for public use, resort, and recreation.”',
+        'Yosemite Valley and Mariposa Grove are set aside “for public use, resort, and recreation.”',
       ],
       [
         1776,
         '1776',
         'The Declaration of Independence',
-        'The whole history of the United States fits outside this line.',
+        'The entire history of the United States lies outside this ring.',
       ],
       [1492, '1492', 'Columbus crosses the Atlantic', 'The tree is already about 2,460 years old.'],
       [1347, '1347', 'The Black Death reaches Europe', ''],
-      [1066, '1066', 'William of Normandy takes England', ''],
+      [1066, '1066', 'William of Normandy conquers England', ''],
       [800, '800', 'Charlemagne is crowned in Rome', ''],
-      [476, '476', 'The last emperor in Rome is removed', ''],
-      [79, '79', 'Vesuvius buries Pompeii', ''],
-      [-43, '44 BC', 'Julius Caesar is killed', ''],
-      [-220, '221 BC', 'China is joined under its first emperor', ''],
-      [-489, '490 BC', 'The battle of Marathon', ''],
+      [476, '476', 'The last Western Roman emperor is deposed', ''],
+      [79, '79', 'Mount Vesuvius buries Pompeii', ''],
+      [-43, '44 BC', 'Julius Caesar is assassinated', ''],
+      [-220, '221 BC', 'China unites under its first emperor', ''],
+      [-489, '490 BC', 'The Battle of Marathon', ''],
       [
         -752,
         '753 BC',
-        'Rome is founded, by tradition',
-        'A village on a hill. This tree is already more than two centuries old.',
+        'Traditional founding of Rome',
+        'A hilltop village begins while this tree is already more than two centuries old.',
       ],
       [
         -968,
         'About 970 BC',
         'A seed lands on bare ground',
-        'Give or take 250 years. People were already living in Yosemite Valley, near where the Wahhoga village stands today.',
+        'Plus or minus 250 years. Native American people already lived in Yosemite Valley, near where Wahhoga village stands today.',
       ],
     ];
     let i = 0,
@@ -595,9 +595,9 @@ export const S1 = {
         g && g.redraw();
       },
     });
-    A.read('A slice of the Grizzly Giant', 'About 2,995 years, from the bark to the first ring');
+    A.read('Cross-section of the Grizzly Giant', 'About 2,995 years from the outer bark to the first ring');
     A.note(
-      'A drawing, not a real core. It assumes the tree grew at a steady rate, and uses its width about five feet above the ground. The date of the seed could be off by 250 years.',
+      'An illustration, not an actual core sample. It assumes a steady growth rate based on the trunk’s width about 5 feet above ground. The germination date could vary by 250 years.',
     );
     A.table(
       ['When', 'What', 'Years ago'],
@@ -608,8 +608,8 @@ export const S1 = {
   seq_fire() {
     const K = {
       n: ['No fire', 0, '0 seedlings per hectare'],
-      l: ['A light fire', 46, '18,500 per hectare'],
-      h: ['A hot spot', 248, 'more than 99,000 per hectare'],
+      l: ['Low-severity fire', 46, '18,500 per hectare'],
+      h: ['High-severity hot spot', 248, 'more than 99,000 per hectare'],
     };
     let k = 'n',
       t0 = 0,
@@ -766,7 +766,7 @@ export const S1 = {
       g.redraw();
       A.read(
         v === 'n' ? '0 seedlings here' : `${K[v][1]} seedlings here`,
-        `${K[v][0]}: ${K[v][2]}, on a patch about 16 feet on a side`,
+        `${K[v][0]}: ${K[v][2]} across a patch about 16 feet wide`,
       );
     };
     A.seg(
@@ -774,13 +774,13 @@ export const S1 = {
       k,
       go,
     );
-    A.btn('Show it again', () => go(k));
+    A.btn('Replay', () => go(k));
     go('n');
     A.note(
-      'Seedlings counted soon after fires in giant sequoia groves, from a US Forest Service review. Most will not live to be trees. The scene is drawn by the computer.',
+      'Seedling counts come from a US Forest Service review of recently burned giant sequoia groves. Most seedlings will not survive to maturity. This scene is computer-generated.',
     );
     A.table(
-      ['Ground', 'Seedlings per hectare', 'In a 5 by 5 meter patch'],
+      ['Burn severity', 'Seedlings per hectare', 'In a 5-by-5-meter patch'],
       [
         ['Not burned', 0, 0],
         ['Lower severity', 18500, 46],
@@ -792,10 +792,10 @@ export const S1 = {
   frog_meet: () => meet('frog'),
   frog_lake() {
     const K = {
-      t: ['With trout', 2, 'the lake has fish'],
-      a: ['One year later', 29, 'after crews began netting out the trout'],
-      b: ['Three years later', 206, 'after the netting began'],
-      n: ['Never had trout', 142, 'a lake that people never stocked'],
+      t: ['With trout', 2, 'nonnative trout remain in the lake'],
+      a: ['One year later', 29, 'after crews began removing trout with gill nets'],
+      b: ['Three years later', 206, 'after trout removal began'],
+      n: ['Never stocked', 142, 'a naturally fishless lake'],
     };
     let k = 't',
       g,
@@ -996,7 +996,7 @@ export const S1 = {
     });
     say();
     A.note(
-      'Walk the shore: move along the edge of the water and listen for the splashes. The lake is imaginary. Frogs per 10 meters of shore are measured: 0.08 with trout, 0.97 after one year, 6.85 after three, and 4.73 in lakes never stocked (Vredenburg 2004).',
+      'Move along the shoreline and listen for splashes. The lake is illustrative, while frog densities per 10 meters of shore are measured: 0.08 with trout, 0.97 after one year, 6.85 after three years, and 4.73 in lakes never stocked (Vredenburg 2004).',
     );
     A.table(
       ['Lake', 'Frogs per 10 meters of shore', 'On 300 meters'],
@@ -1023,43 +1023,43 @@ export const S1 = {
         [
           1955,
           '1955',
-          'A stranger in the pond',
-          'Bullfrogs from the East are noticed in the reflecting pond by the Ahwahnee. A bullfrog will eat almost anything it can swallow, and that includes smaller frogs.',
+          'An invasive predator arrives',
+          'Nonnative American bullfrogs from the eastern United States appear in the reflecting pond near The Ahwahnee. Bullfrogs eat almost anything they can swallow, including native frogs.',
         ],
         [
           2005,
           '2005',
-          'The long job begins',
-          'A crew of one or two starts taking them out. By day they net eggs and tadpoles. By night they go after the adults with bright flashlights. In the end they remove more than 8,000.',
+          'Removal begins',
+          'A crew of one or two begins removing bullfrogs, netting eggs and tadpoles by day and capturing adults with bright lights at night. In total, crews remove more than 8,000 bullfrogs.',
         ],
         [
           2012,
           '2012',
           'The last eggs',
-          'A bullfrog can lay thousands of eggs at once. This year crews find the last batch in the Valley.',
+          'A single bullfrog can lay thousands of eggs at once. Crews find the last egg mass in Yosemite Valley this year.',
         ],
-        [2013, '2013', 'The last tadpole', 'Nobody declares victory. They keep looking for six more years.'],
+        [2013, '2013', 'The last tadpole', 'Rather than declaring victory early, crews continue searching for six more years.'],
         [
           2016,
           '2016',
-          'The red-legged frog comes home',
-          'The first California red-legged frogs are released in Yosemite Valley. They were raised from eggs at the San Francisco Zoo, safe from the things that eat small frogs.',
+          'California red-legged frogs return',
+          'Biologists release the first California red-legged frogs in Yosemite Valley. The San Francisco Zoo raised them from eggs, safely away from predators.',
         ],
         [
           2019,
           '2019',
           'The last bullfrog',
-          'The last grown bullfrog in the Valley is recorded. The same year, crews find eggs laid by the red-legged frogs they had released.',
+          'Crews record the last adult bullfrog in Yosemite Valley. That same year, biologists find eggs laid by reintroduced red-legged frogs.',
         ],
         [
           2026,
           'May 7, 2026',
-          'Number 10,000',
-          'The ten-thousandth red-legged frog is released near Yosemite Falls. Several generations now live in the Valley.',
+          'Frog number 10,000',
+          'Biologists release the ten-thousandth California red-legged frog near Yosemite Falls. Several generations now live in Yosemite Valley.',
         ],
       ],
     });
-    A.note('Sources: US Fish and Wildlife Service, and California Department of Fish and Wildlife, May 2026.');
+    A.note('Sources: US Fish and Wildlife Service and California Department of Fish and Wildlife, May 2026.');
   },
   // ---- a race with gravity
   falcon_meet: () => meet('falcon'),
@@ -1203,7 +1203,7 @@ export const S1 = {
             });
           });
         },
-        { 'aria-label': 'A falcon, a skydiver and a raindrop falling past a 3,000-foot cliff' },
+        { 'aria-label': 'A peregrine falcon, a skydiver, and a raindrop falling past a 3,000-foot cliff' },
       );
       g.run();
     });
@@ -1231,7 +1231,7 @@ export const S1 = {
     });
     A.read('3,000 feet, three ways to fall', 'Speeds run in real time. Count along out loud.');
     A.note(
-      'A model with air drag. Top speeds used: 224 mph for a one-kilogram falcon in a full dive, 134 mph for a skydiver lying flat, 20 mph for a large raindrop. No falcon has been timed on this wall.',
+      'A modeled descent with air resistance using terminal speeds of 224 mph for a 1-kilogram peregrine falcon in a stoop, 134 mph for a skydiver in a flat posture, and 20 mph for a large raindrop. No falcon has been timed on this cliff.',
     );
     A.table(
       ['Falling', 'Top speed, mph', 'Seconds for 3,000 feet'],
@@ -1435,7 +1435,7 @@ export const S1 = {
           });
         },
         {
-          'aria-label': 'A snow-covered meadow seen from an owl. Use the arrow keys to move and Enter to plunge.',
+          'aria-label': 'A snow-covered meadow from an owl’s perspective. Use the arrow keys to move and Enter to plunge.',
           tabindex: 0,
         },
       );
@@ -1484,7 +1484,7 @@ export const S1 = {
     });
     say();
     A.note(
-      'The sound is made by your computer, with everything above 3,000 hertz taken out, as deep snow does. Real owls in the study hovered for up to 10 seconds before they dropped. The bars show how loud it is in each ear.',
+      'This computer-generated sound filters out frequencies above 3,000 hertz, mimicking deep snow. Real great gray owls in the study hovered for up to 10 seconds before plunging. The bars show sound intensity in each ear.',
     );
   },
   owl_mirage() {
@@ -1584,8 +1584,8 @@ export const S1 = {
           A.read(
             u < 2 ? 'No error: straight above' : `${e.toFixed(1)} degrees off`,
             u < 2
-              ? 'The sound comes straight up. This is where the owl hovers.'
-              : `From here the vole seems about ${Math.round(off)} inches from where it really is`,
+              ? 'Sound waves travel straight up. This is where the owl hovers.'
+              : `From this angle, the vole seems about ${Math.round(off)} inches from its actual position`,
           );
         },
         { 'aria-label': 'How sound bends as it leaves the snow' },
@@ -1617,11 +1617,11 @@ export const S1 = {
       },
     });
     A.legend([
-      { c: '#1f6fa8', l: 'The real path of the sound' },
-      { c: '#c2410c', l: 'Where the ear thinks it came from' },
+      { c: '#1f6fa8', l: 'Actual path of sound' },
+      { c: '#c2410c', l: 'Apparent source direction' },
     ]);
     A.note(
-      'Worked out from the bend measured in snow near Winnipeg, Manitoba, in 2022 (refractive index 1.16). Owls were seen to fly in at a slant, then hover directly overhead.',
+      'Modeled from acoustic refraction measured in snow near Winnipeg, Manitoba, in 2022 (refractive index 1.16). Researchers observed owls flying in at an angle, then hovering directly overhead.',
     );
   },
 };

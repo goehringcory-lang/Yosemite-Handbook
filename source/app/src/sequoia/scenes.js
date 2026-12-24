@@ -2,7 +2,7 @@
 import { album } from '../history/album.js';
 import { rng } from '../kit.js';
 
-const TAP = 'Tap a picture to look closer.';
+const TAP = 'Select an image to view it larger.';
 const photo = (key, t, p) => ({ show: ['hero', 'sq_' + key], t, p });
 const old = (key, t, p) => ({ show: ['hist', key], t, p });
 const number = (big, words, t, p) => ({ show: ['num', big, words], t, p });
@@ -34,11 +34,11 @@ function seeds(x, W, H, seconds, small) {
   x.font = '16px system-ui, sans-serif';
   x.textAlign = 'center';
   x.fillStyle = '#7d8480';
-  x.fillText('200 seeds. A drawing, not to scale.', W / 2, H - 12);
+  x.fillText('200 seeds. Drawn illustration, not to scale.', W / 2, H - 12);
 }
 
 const CLARK = [
-  old('r_clark', 'Galen Clark', 'The first guardian of the Yosemite Grant, from 1866 to 1880 and again from 1889.'),
+  old('r_clark', 'Galen Clark', 'First guardian of the Yosemite Grant, serving from 1866 to 1880 and again starting in 1889.'),
   {
     show: [
       'words',
@@ -46,55 +46,55 @@ const CLARK = [
       'Galen Clark',
     ],
     t: 'Why he came',
-    p: 'He moved to the mountains with a lung disease, and lived more than fifty years longer.',
+    p: 'Clark moved to the Sierra Nevada with a severe lung illness and lived more than 50 years longer.',
     link: ['Source: Wikipedia, Galen Clark', 'https://en.wikipedia.org/wiki/Galen_Clark'],
   },
-  photo('clark_tree', 'The Galen Clark Tree', 'A giant sequoia in the Mariposa Grove carries his name. Here it stands in burned forest.'),
-  number('1864', 'a law sets aside the Valley and the Mariposa Grove', 'Held for public use', 'President Lincoln signed the law on June 30, during the Civil War.'),
+  photo('clark_tree', 'The Galen Clark Tree', 'A giant sequoia in the Mariposa Grove bears his name, seen here standing amid burned forest.'),
+  number('1864', 'federal law protects Yosemite Valley and the Mariposa Grove', 'Held for public use', 'President Abraham Lincoln signed the Yosemite Grant Act on June 30, during the Civil War.'),
 ];
 
 const EMBLEM = [
-  photo('cones_hand', 'The cone on the hat band', 'Around 1920 the National Park Service took the giant sequoia cone as its emblem.'),
-  number('1930', 'sequoia cones on the ranger’s hat band', 'The hat band', 'Tooled leather with cones and foliage, and a metal cone at each end: silver at first, brass today.'),
-  number('1940', 'the uniform belt, tooled the same way', 'The belt', 'It was written into the uniform rules, and it is still worn.'),
-  number('1951', 'the arrowhead is approved', 'The arrowhead', 'A sequoia, a bison, a snowy mountain and water inside an arrowhead. It became a patch in 1952.'),
-  number('0', 'sequoias on the ranger badge', 'Not on the badge', 'The badge is a gold shield with the buffalo seal of the Department of the Interior.'),
+  photo('cones_hand', 'The cone on the hat band', 'Around 1920, the National Park Service adopted the giant sequoia cone as its emblem.'),
+  number('1930', 'sequoia cones appear on the ranger hat band', 'The hat band', 'Tooled leather displays sequoia cones and foliage, finished with metal cones at each end: silver originally, brass today.'),
+  number('1940', 'matching sequoia-cone belt added to uniform rules', 'The belt', 'Official uniform regulations added the matching tooled leather belt, which rangers still wear.'),
+  number('1951', 'the National Park Service arrowhead is approved', 'The arrowhead', 'A giant sequoia, bison, snow-capped mountain, and lake sit inside an arrowhead. It became a uniform patch in 1952.'),
+  number('0', 'sequoias on the ranger badge', 'Not on the badge', 'The ranger badge is a gold shield bearing the bison seal of the Department of the Interior.'),
 ];
 
 const CONES = [
-  photo('cones_hand', 'Small enough to hold', 'Two cones in one hand. Between the scales of each one lie about 200 seeds.'),
-  photo('cones_green', 'Green and shut', 'Cones take two seasons to ripen. Then they can wait on the branch, still green, for years.'),
-  photo('cone_palm', 'A dry cone', 'As a cone dries, its scales pull apart.'),
-  photo('cone_open', 'On the forest floor', 'An open cone among the needles and twigs.'),
-  photo('cone_seeds_hand', 'What opens them', 'Heat from a fire, a Douglas squirrel, a small beetle, or a break in wind or snow.'),
-  photo('cone_cache', 'A pile of cones', 'A Douglas squirrel can cut hundreds of cones in less than an hour.'),
+  photo('cones_hand', 'Small enough to hold', 'Two cones fit easily in one palm. About 200 seeds tuck between the scales of each cone.'),
+  photo('cones_green', 'Green and sealed', 'Cones need two growing seasons to mature, then can cling unopened to branches for years.'),
+  photo('cone_palm', 'A drying cone', 'As a cone loses moisture, its woody scales shrink and pull apart.'),
+  photo('cone_open', 'On the forest floor', 'An opened cone rests among fallen needles and twigs.'),
+  photo('cone_seeds_hand', 'What opens them', 'Radiant heat from fire, a feeding Douglas squirrel, a cone-boring beetle, or wind and snow breakage.'),
+  photo('cone_cache', 'A squirrel’s cache', 'One Douglas squirrel can clip hundreds of green cones from the canopy in under an hour.'),
   {
     show: ['draw', seeds, 'Two hundred seeds, drawn'],
-    t: 'One cone’s worth',
-    p: 'About 200 seeds, each like a flake of oatmeal. It takes about 5,000 of them to make an ounce.',
+    t: 'Inside one cone',
+    p: 'About 200 seeds, each resembling a flake of rolled oats. Roughly 5,000 seeds weigh a single ounce.',
   },
 ];
 
 const FIRE = [
-  photo('seedlings_fire', 'After a fire', 'Young sequoias coming up thick where a fire burned.'),
-  photo('seedling', 'One seedling', 'A seed needs to touch soil. Seedlings are far more common on burned ground than on a thick forest floor.'),
-  { show: ['hero', 'sequoia'], t: 'The old tree lives on', p: 'Thick bark with almost no resin protects it. Fire burned into this one, and it is still standing.' },
-  number('15 to 17 years', 'between fires at the foot of one tree, before fires were stopped', 'How often fire came', 'Scientists read it from scars in the rings.'),
+  photo('seedlings_fire', 'After a fire', 'Young giant sequoias sprout thickly where fire cleared bare mineral soil.'),
+  photo('seedling', 'One seedling', 'Sequoia seeds require direct contact with bare soil. Far more seedlings survive on burned ground than on thick forest duff.'),
+  { show: ['hero', 'sequoia'], t: 'An ancient survivor', p: 'Thick, fibrous bark with almost no flammable resin shields the tree. Fire carved into this trunk, yet it still thrives.' },
+  number('15 to 17 years', 'between fires at the base of one tree before fire suppression', 'How often fire returned', 'Scientists reconstruct historical fire frequency from scars preserved inside tree rings.'),
 ];
 
 const GROVES = [
-  photo('tunnel_tree', 'The California Tunnel Tree', 'Cut in 1895. The tree is alive, and you can walk through it.'),
-  old('r_wawona', 'The Wawona Tree', 'Cut through in 1881. It fell in the winter of 1968 to 1969.'),
-  old('r_monarch', 'The Fallen Monarch', 'A stage and its team stand on a tree that was already down when the first photographers came.'),
-  old('r_merced', 'The Merced Grove', 'A stage beside one of the trees, in a grove that people now reach on foot.'),
-  old('r_grove', 'On the Mariposa Grove road', 'Visitors came by stage. Roads inside the grove have since become trails.'),
+  photo('tunnel_tree', 'The California Tunnel Tree', 'Workers cut this passage in 1895. The tree remains alive, and visitors walk through it today.'),
+  old('r_wawona', 'The Wawona Tree', 'Cut through in 1881, this famous tunnel tree toppled during the heavy winter of 1968 to 1969.'),
+  old('r_monarch', 'The Fallen Monarch', 'A stagecoach and team pose atop a giant trunk that already lay fallen when the earliest photographers arrived.'),
+  old('r_merced', 'The Merced Grove', 'A stagecoach passes beside a giant sequoia in a quiet grove visitors now reach only on foot.'),
+  old('r_grove', 'On the Mariposa Grove road', 'Early visitors toured by stagecoach. Roads inside the grove have since been restored to footpaths.'),
 ];
 
 const NOW = [
-  photo('grizzly', 'The Grizzly Giant', 'Every full-grown sequoia in the Mariposa Grove lived through the Washburn Fire of 2022.'),
-  number('1 in 6', 'large sequoias killed by wildfire since 2015', 'What has been lost', 'Most of them died in 2020 and 2021, in groves south of Yosemite.'),
-  number('82%', 'of the groves’ area burned from 2015 to 2024', 'More fire than before', 'In the hundred years before, it was 24%.'),
-  number('65,000', 'seedlings planted in one southern grove in 2024', 'Planting', 'Where fire left few seedlings, crews have planted. Some people argue against it, above all in wilderness.'),
+  photo('grizzly', 'The Grizzly Giant', 'Every mature giant sequoia in the Mariposa Grove survived the 2022 Washburn Fire.'),
+  number('1 in 6', 'large sequoias killed by wildfire since 2015', 'Recent losses', 'Most deaths occurred in 2020 and 2021 in groves south of Yosemite.'),
+  number('82%', 'of all giant sequoia grove area burned from 2015 to 2024', 'A sharp rise in wildfire', 'In the previous hundred years, only 24% of grove area burned.'),
+  number('65,000', 'seedlings planted in one southern grove in 2024', 'Debate over planting', 'Where severe fire left too few natural seedlings, crews planted nursery trees. Some conservationists oppose planting, particularly inside designated wilderness.'),
 ];
 
 export const SEQ_SCENES = {

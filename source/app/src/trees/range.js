@@ -90,8 +90,8 @@ export function ranges() {
     } else {
       const here = rows.filter(k => d.sp[k].c >= FEW && at(d.sp[k].f, e) >= 1).sort((a, b) => at(d.sp[b].f, e) - at(d.sp[a].f, e));
       A.read(
-        `${feet(e)} feet: ${here.length ? here.length + (here.length > 1 ? ' kinds of trees' : ' kind of tree') : 'no trees'}`,
-        here.length ? 'Most often ' + here.slice(0, 3).map(soft).join(', ').replace(/, ([^,]*)$/, ' and $1') : 'Cushion plants, broken rock and lichen',
+        `${feet(e)} feet: ${here.length ? here.length + ' tree species' : 'no trees'}`,
+        here.length ? 'Most often ' + (here.length === 2 ? here.map(soft).join(' and ') : here.slice(0, 3).map(soft).join(', ').replace(/, ([^,]*)$/, ', and $1')) : 'Cushion plants, broken rock, and lichen',
       );
     }
   }

@@ -23,35 +23,35 @@ export const S2 = {
       [
         'About 1920',
         'Fishers on both sides',
-        'Trappers take them from the Tuolumne Grove to Chinquapin. Grinnell and Storer call the fisher “moderately common.”',
+        'Trappers take fishers from the Tuolumne Grove to Chinquapin. Grinnell and Storer call the Pacific fisher “moderately common.”',
         1,
         1,
       ],
       [
         '1940s',
         'Only south of the river',
-        'Trapping is banned, almost too late. Nobody will record a fisher north of the Merced for most of a century.',
+        'California bans trapping, nearly too late. No fisher is recorded north of the Merced River for most of a century.',
         0,
         1,
       ],
       [
         '2011',
         'A den in the park',
-        'Biologists follow a female with a radio collar to a hollow tree with kits inside. She is south of the river.',
+        'Biologists track a radio-collared female to a hollow tree holding kits south of the Merced River.',
         0,
         1,
       ],
       [
         '2017',
         'One crosses',
-        'For the first time in almost a century, a fisher is recorded north of the Merced River.',
+        'Biologists record a fisher north of the Merced River for the first time in almost a century.',
         2,
         1,
       ],
       [
         '2020',
         'Listed as endangered',
-        'Fishers of the southern Sierra Nevada get federal protection. There are 150 to 300 of them.',
+        'Southern Sierra Nevada fishers receive federal Endangered Species Act protection, with 150 to 300 individuals remaining.',
         2,
         1,
       ],
@@ -110,9 +110,9 @@ export const S2 = {
     A.legend([
       { c: '#2f8a5f', l: 'Fishers recorded on this side' },
       { c: 'repeating-linear-gradient(45deg,#2f8a5f 0 3px,transparent 3px 7px)', l: 'A few, just arriving' },
-      { c: '#6fc3f0', l: 'The Merced River' },
+      { c: '#6fc3f0', l: 'Merced River' },
     ]);
-    A.note('Whole sides of the river are colored. Nothing here shows where any fisher lives.');
+    A.note('Shading covers entire sides of the river; no specific fisher locations are shown.');
     A.table(
       ['When', 'What', 'Details'],
       E.map(e => e.slice(0, 3)),
@@ -122,26 +122,26 @@ export const S2 = {
   big_meet: () => meet('bighorn'),
   big_count() {
     const E = [
-      ['Before 1850', 'More than 1,000', 'Wild sheep live along the whole crest of the Sierra Nevada.', 1000],
+      ['Before 1850', 'More than 1,000', 'Wild bighorn sheep roam the entire crest of the Sierra Nevada.', 1000],
       [
         '1978',
         'About 250',
-        'Disease from domestic sheep, and hunting, have emptied most of the range. Yosemite lost its last ones by 1914.',
+        'Diseases from domestic sheep and unregulated hunting empty most of the range. Yosemite loses its last native herds by 1914.',
         250,
       ],
-      ['1995', 'About 100', 'The lowest count. A hard winter and lions have hit the herds that were left.', 100],
-      ['1999', 'About 125', 'The Sierra Nevada bighorn is listed as endangered.', 125],
+      ['1995', 'About 100', 'The population hits its lowest point after a severe winter and mountain lion predation reduce the remaining herds.', 100],
+      ['1999', 'About 125', 'Sierra Nevada bighorn sheep receive federal endangered status.', 125],
       [
         '2015',
         'More than 600',
-        'Moving sheep to empty ranges, and guarding them from lions, is working. A dozen go to the middle of the park.',
+        'Translocations to vacant habitat and predator management help herds recover. Biologists release a dozen sheep into the central park.',
         600,
       ],
-      ['2023', 'Fewer than 300', 'One of the deepest winters on record. More than half of the sheep die.', 290],
+      ['2023', 'Fewer than 300', 'One of the deepest snowpacks on record kills more than half of the population.', 290],
       [
         '2025',
         'More than 400',
-        'The herds grow again. People have moved sheep from strong herds to weak ones, and moved lions away from them.',
+        'Herds grow again as biologists bolster smaller groups with sheep from stronger herds and relocate mountain lions.',
         400,
       ],
     ];
@@ -231,7 +231,7 @@ export const S2 = {
       },
     });
     A.note(
-      'One mark for each animal in the whole range, not only in Yosemite. The first number is an estimate. Small gray dots are sheep that are gone.',
+      'Each symbol represents one sheep across the entire Sierra Nevada range, not just Yosemite. The pre-1850 figure is an estimate. Small gray dots mark sheep lost from earlier counts.',
     );
     A.table(
       ['When', 'Sheep', 'What happened'],
@@ -273,7 +273,7 @@ export const S2 = {
       else
         A.read(
           n ? `Your herd after eight winters: ${n}` : 'Your herd is gone',
-          'The real herd that was set free in the middle of the park in 2015 began with 12. Ten years later it had four.',
+          'The real herd released into the central park in 2015 began with 12 sheep; ten years later, four remained.',
         );
       for (const k of 'hsl') bt[k].hidden = st !== 'ask';
       bt.n.hidden = st !== 'out';
@@ -288,7 +288,7 @@ export const S2 = {
         lost = Math.min(n, Math.round(n * (1 - p) + (Math.random() - 0.5) * Math.sqrt(n) * 0.7)),
         live = n - Math.max(0, lost),
         lamb = live > 1 ? Math.round(live * 0.24) : 0;
-      msg = `The winter held ${fmt(s)} inches of water by April 1${s > 40 ? ', one of the deepest on record' : s < 10 ? ', a thin one' : ''}. ${Math.max(0, lost)} died and ${lamb} lambs were born.`;
+      msg = `By April 1, the snowpack held ${fmt(s)} inches of water${s > 40 ? ', one of the deepest on record' : s < 10 ? ', a sparse winter' : ''}. ${Math.max(0, lost)} died, and ${lamb} lambs were born.`;
       log.push([y, c, s, n, live + lamb]);
       n = live + lamb;
       ch = c;
@@ -415,11 +415,11 @@ export const S2 = {
               x.quadraticCurveTo(a + 34, b - 8, a + 36, b - 22);
               x.stroke();
             }
-          words(x, 'The high ridge: wind, little food, no lions', 14, Hh * 0.99 - Hh * (1 - 0.94), {
+          words(x, 'High ridge: wind, scarce food, no mountain lions', 14, Hh * 0.99 - Hh * (1 - 0.94), {
             s: 15,
             c: '#fff',
           });
-          words(x, 'The canyon: food, and lions', W - 14, Hh - (W < 480 ? 38 : 14), { s: 15, c: '#fff', a: 'right' });
+          words(x, 'Canyon: food and mountain lions', W - 14, Hh - (W < 480 ? 38 : 14), { s: 15, c: '#fff', a: 'right' });
           const lw = Math.min(24, (W - 40) / 30);
           log.forEach((l, k) => {
             const a = W - 22 - (log.length - 1 - k) * (lw + 12);
@@ -435,7 +435,7 @@ export const S2 = {
     }, 'game');
     say();
     A.note(
-      'The winters are real: snow measured at Tuolumne Meadows, 2016 to 2023. The odds of living through them are made up, to show the choice. Bars show your herd each spring.',
+      'The winters reflect real snow measurements at Tuolumne Meadows from 2016 to 2023. Survival odds are illustrative to demonstrate the trade-off. Bars track your herd size each spring.',
     );
   },
   // ---- how many holes is that?
@@ -443,7 +443,7 @@ export const S2 = {
   oak_granary() {
     const E = [
       [1, 'One hole, one acorn', 'Cut to fit. The bird turns the acorn until it is tight.'],
-      [24, '24 holes', 'A family of woodpeckers adds only a few holes in a year. Even this many takes them years.'],
+      [24, '24 holes', 'A family group of acorn woodpeckers drills only a few holes each year; even 24 takes years.'],
       [420, '420 holes', 'One good arm’s reach of a well-used trunk.'],
       [
         2360,
@@ -451,7 +451,7 @@ export const S2 = {
         'A dead incense cedar, 45 feet tall, in Yosemite Valley. This is Joseph Grinnell’s estimate.',
       ],
       [10500, '10,500 holes', 'One large living ponderosa pine in Yosemite Valley, by Grinnell’s estimate.'],
-      [50000, 'About 50,000 holes', 'The largest storage trees known anywhere hold about this many.'],
+      [50000, 'About 50,000 holes', 'The largest granary trees recorded anywhere hold about this many.'],
     ];
     let i = 0,
       ln = 0,
@@ -552,7 +552,7 @@ export const S2 = {
       },
     });
     A.note(
-      'Every hole on the screen is counted: the picture always holds the number shown. Dark holes are empty. The bark is a drawing.',
+      'Every hole shown is counted accurately to match the selected number. Dark holes are empty. The bark is illustrated.',
     );
     A.table(
       ['Holes', 'Where'],
@@ -712,13 +712,13 @@ export const S2 = {
         A.read(
           q >= 100 ? '67 against 7' : q ? `${L[1]} against ${L[0]}` : '200 seedlings go in the ground',
           q >= 100
-            ? 'What the tribal-led project measured at ten places in the Valley'
+            ? 'Results measured by the Tribal-led project at ten sites in Yosemite Valley'
             : 'Drag or press Play. Deer find the open ones first.',
         );
         g && g.redraw();
       },
     });
-    A.note('The start and the end are measured. What happens in between is an illustration.');
+    A.note('Starting and ending survival counts are measured; the intervening decline is illustrative.');
     A.table(
       ['Seedlings', 'Alive at the end, of 100'],
       [
@@ -771,7 +771,7 @@ export const S2 = {
       bt.n.textContent = rd === 1 ? 'Play round two' : 'Start over';
     };
     const end = () => {
-      if (rd === 1) return 'A nutcracker has thousands, and can still find them nine months later. Now try round two.';
+      if (rd === 1) return 'A Clark’s nutcracker hides thousands of caches and still recovers them nine months later. Now try round two.';
       const s = g.W * 0.055,
         D = G.map(d => {
           let b = null,
@@ -1018,7 +1018,7 @@ export const S2 = {
           }
         },
         {
-          'aria-label': 'A mountain ridge with rocks, trees and a pond. Use the arrow keys and Enter to bury and dig.',
+          'aria-label': 'A mountain ridge with rocks, trees, and a pond. Use the arrow keys and Enter to bury and dig.',
         },
       );
       aim(g, {
@@ -1035,7 +1035,7 @@ export const S2 = {
       { c: '#c2410c', l: 'Where they really were' },
     ]);
     A.note(
-      'Based on an experiment by Stephen Vander Wall. He moved the landmarks around hidden seeds by eight inches, and the birds searched in the wrong place by about the same distance.',
+      'Based on Stephen Vander Wall’s experiment: when he shifted landmarks around hidden seeds by 8 inches, Clark’s nutcrackers searched off-target by about the same distance.',
     );
   },
   nut_year() {
@@ -1055,18 +1055,18 @@ export const S2 = {
       ],
       NC = [70, 230, 360, 400, 378, 335, 290, 240, 185, 130, 95, 70],
       TX = [
-        'Whitebark cones are ripe. The bird tears them open and starts to carry seeds away.',
-        'The busiest weeks. Four or five seeds go in each hole, on slopes where the wind keeps the snow thin.',
-        'Still hiding. A nutcracker can carry seeds more than seven miles to a good place.',
-        'Snow covers the high country. The larder is full.',
-        'It digs down through the snow to holes it filled months ago.',
-        'Dead of winter. It lives almost entirely on what it hid.',
-        'It is already thinking about a nest.',
-        'It lays eggs while there is snow on the ground, and lives on its caches.',
-        'Chicks hatch. Their food was buried last autumn.',
-        'The young leave the nest and learn where to look.',
-        'Snow leaves the high slopes. Seeds that nobody collected begin to swell.',
-        'New cones are growing. The seeds the bird forgot are now small trees.',
+        'Whitebark pine cones ripen. Clark’s nutcrackers pry them open and begin caching seeds.',
+        'Peak harvest: birds tuck four or five seeds per hole on windswept slopes where snow stays thin.',
+        'Caching continues. A nutcracker can carry seeds more than seven miles to a promising slope.',
+        'Snow blankets the high country. The winter food supply is full.',
+        'Nutcrackers dig through snow to retrieve caches buried months earlier.',
+        'Midwinter: the birds survive almost entirely on stored pine seeds.',
+        'Pairs begin preparing to nest while winter still grips the high country.',
+        'Females lay eggs with snow still on the ground, sustained by stored caches.',
+        'Chicks hatch and feed on seeds buried the previous autumn.',
+        'Fledglings leave the nest and learn to forage.',
+        'Snow melts from high slopes. Unclaimed seeds absorb moisture and begin to swell.',
+        'New cones mature, while forgotten seeds sprout into young whitebark pines.',
       ];
     let i = 0,
       g;
@@ -1164,7 +1164,7 @@ export const S2 = {
       { c: '#ffc845', l: 'A cache of seeds in the ground' },
       { c: '#3f8a4a', l: 'A seed that was never collected' },
     ]);
-    A.note('An illustration of the pattern through the year. The dots are not counted birds or counted seeds.');
+    A.note('An illustration of the annual cycle; dots do not represent counted birds or seeds.');
   },
   // ---- a day too warm to work
   pika_meet: () => meet('pika'),
@@ -1288,18 +1288,18 @@ export const S2 = {
         A.read(
           `${n.toFixed(n < 14.9 ? 1 : 0)} hours to work`,
           n > 14.8
-            ? 'All day long. This is the summer it was built for.'
+            ? 'All day long. This is the cool alpine summer pikas evolved for.'
             : n > 10
               ? 'A long rest at midday. It makes up time early and late.'
               : n > 6
-                ? 'Half the day is gone. The pile grows slowly.'
-                : 'It can work only at dawn. This pile will not last a winter.',
+                ? 'Half the day is gone. The haypile grows slowly.'
+                : 'It can work only at dawn. This haypile will not last a winter.',
         );
         g && g.redraw();
       },
     });
     A.note(
-      'A simple curve for a clear July day at 9,000 feet, about 30 degrees warmer by afternoon than at dawn. It is not a weather record. Pile size here simply follows the hours.',
+      'An illustrative temperature curve for a clear July day at 9,000 feet, about 30 degrees warmer by afternoon than at dawn, not a weather record. Haypile size scales directly with cool foraging hours.',
     );
   },
   pika_talus() {
@@ -1315,14 +1315,14 @@ export const S2 = {
             viewBox: `0 0 ${W} ${Hh}`,
             class: 'cht',
             role: 'img',
-            'aria-label': '44 rock slides sorted by how warm they got inside',
+            'aria-label': '44 talus slopes sorted by internal temperature',
           },
           h,
         ),
         G = [
-          [32, '--c1', '32 stayed cool', '3 hours or fewer at 75 °F or warmer, in any year'],
+          [32, '--c1', '32 stayed cool', '3 hours or fewer at 75 °F or warmer in any year'],
           [10, '--c2', '10 warmed up at times', 'more than 3 hours at 75 °F, but never 82 °F'],
-          [2, '#b3261e', '2 reached 82 °F', 'only these two, in all the readings'],
+          [2, '#b3261e', '2 reached 82 °F', 'only these two across all readings'],
         ];
       const nx = W > 560 ? 11 : 8,
         cw = W / nx,
@@ -1369,12 +1369,12 @@ export const S2 = {
         y += rows[gi] * ch;
       });
     });
-    A.read('44 rock slides', 'Thermometers two to three feet down, northern Sierra Nevada');
+    A.read('44 talus slopes', 'Temperature sensors two to three feet deep, northern Sierra Nevada');
     A.note(
-      'Wright and Stewart 2018. What set apart the places that lost their pikas was the air outside, which was warmer by more than 2 °C (about 4 °F).',
+      'Wright and Stewart 2018. Sites that lost pikas differed most in outside air temperature, which averaged more than 2 °C (about 4 °F) warmer.',
     );
     A.table(
-      ['Rock slides', 'How warm inside'],
+      ['Talus slopes', 'Internal temperature'],
       [
         [32, '3 hours or fewer at 75 °F or above in any year'],
         [10, 'More than 3 hours, never 82 °F'],
