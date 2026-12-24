@@ -26,18 +26,14 @@ const SHORT = {
   },
 };
 
-// Two sections were made of several, and keep the words of each: a list, in which every entry but the first has its own title
+// Three sections were made of several, and keep the words of each: a list, in which every entry but the first has its own title
 export const OVERVIEW = {
   ...SHORT,
-  land: LONG.land,
+  land: [LONG.land, { title: 'How to read Yosemite’s clocks', ...LONG.time }],
   key: [
     LONG.life,
     { title: 'Species that tell Yosemite’s story', ...LONG.key },
     { title: 'The giant sequoias', ...SEQ_SECTION },
   ],
-  human: [
-    LONG.human,
-    { title: 'What the timeline shows', ...LONG.timeline },
-    { title: 'How to read Yosemite’s clocks', ...LONG.time },
-  ],
+  human: [LONG.human, { title: 'What the timeline shows', ...LONG.timeline }],
 };

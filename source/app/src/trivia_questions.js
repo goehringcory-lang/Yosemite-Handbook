@@ -48,14 +48,14 @@ const land = [
   ['Mountains once stood on top of the granite. Where did most of that rock end up?', 'In the Central Valley, as gravel, sand, and mud', ['Blown east to Nevada as dust', 'Melted back into the volcanoes', 'Piled on the valley floor by glaciers'], 'making|The missing mountains'],
   ['About 3,600 years ago, what happened at El Capitan?', 'A massive section of rock fell', ['The first people climbed it', 'A glacier scraped its face', 'Lava erupted at its foot'], 'lidar|About 3,600 years ago'],
   ['What is the largest change across 42 years of satellite imagery of Yosemite?', 'The Rim Fire of 2013', ['The melting of the glaciers', 'The Ferguson Fire of 2018', 'The growth of the campgrounds'], 'sat|The biggest change in all 42 pictures'],
-];
-
-const life = [
   ['Before 1905, how often did fire return to any one spot in these forests?', 'About every ten years', ['About every 200 years', 'About every 1,000 years', 'Hardly ever'], 'fire|Before 1905'],
   ['For how long have Native American peoples used fire here?', 'More than 4,000 years', ['About 50 years', 'About 200 years', 'About 500 years'], 'fire|Native people have used fire'],
   ['What is the largest wildfire on record in Yosemite?', 'The Rim Fire of 2013', ['The Washburn Fire of 2022', 'The Ferguson Fire of 2018', 'The Ackerson Fire of 1996'], 'fire|The Rim Fire of 2013 is the largest'],
   ['When did the park begin setting fires intentionally?', '1970', ['1890', '1905', '2013'], 'fire|The park has lit fires on purpose'],
   ['Why did the giant sequoias of the Mariposa Grove survive the Washburn Fire of 2022?', 'Crews had conducted burns there for 50 years, so the fire found little to climb', ['Sequoia wood cannot burn', 'It snowed as the fire reached the grove', 'The fire stayed on the far side of a river'], 'fire|The Mariposa Grove came through'],
+];
+
+const life = [
   ['The largest known pine in the world grows in Yosemite. Which species is it?', 'Sugar pine', ['Ponderosa pine', 'Jeffrey pine', 'Lodgepole pine'], 'forest|The largest known pine'],
   ['How many needles does a lodgepole pine hold in each bundle?', 'Two', ['One', 'Three', 'Five'], 'forest|You can sort most pines'],
   ['Which pine’s bark smells like vanilla or pineapple to many people?', 'Jeffrey pine', ['Sugar pine', 'Gray pine', 'Lodgepole pine'], 'forest|Jeffrey pine smells sweet'],

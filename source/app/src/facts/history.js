@@ -24,7 +24,7 @@ export const HISTORY = {
       ask: 'Which date on this timeline changed Yosemite the most, and who might choose a different date?',
       do: 'Walk the timeline together. Mark 80 paces along a flat path. Place one person at the start and others at 1851, 1864, 1890, and today. The final four people will stand shoulder to shoulder.',
       where:
-        'Beside any historic building: ask when workers built it and what stood there before. A meadow overlooking Yosemite Valley brings the 1851 Mariposa Battalion, the 1864 Yosemite Grant, and the floods of the Merced River into one frame. Any overlook showing a burned slope, an open meadow, or a glacial moraine works too.',
+        'Beside any historic building: ask when workers built it and what stood there before. A meadow overlooking Yosemite Valley brings the 1851 Mariposa Battalion, the 1864 Yosemite Grant, and the floods of the Merced River into one frame.',
       care: 'Use words like “first” and “discovered” with care. Native American peoples knew and cared for Yosemite Valley for thousands of years before outsiders arrived. Yosemite’s seven traditionally associated Tribes are living communities today, so speak of them in the present tense, and leave sacred stories to Tribal members. Some historic photographs, maps, and accounts reflect past bias, and all reflect their makers’ priorities. Ask visitors what the creator chose to leave out.',
       tricks: [
         'Build a program around just three dates: what came before, what changed, and what followed.',
@@ -68,11 +68,6 @@ export const HISTORY = {
           'Grade 4',
           'History 4.4',
           'Research how a group of historic roadbuilders constructed Yosemite’s early travel corridors.',
-        ],
-        [
-          'Middle school',
-          'MS-ESS2-2',
-          'Match landscape changes to their timescales: a week, a century, or a million years.',
         ],
         [
           'High school',

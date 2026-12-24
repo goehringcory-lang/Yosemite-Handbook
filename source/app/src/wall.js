@@ -221,7 +221,7 @@ function tiles(host, ids, name) {
   const w = H('div', { class: `wall n${ids.length} of-${name}` }, host);
   ids.forEach(id => {
     const c = get(id),
-      b = H('button', { type: 'button', class: 'tile' }, w);
+      b = H('button', { type: 'button', class: `tile is-${id}` }, w);
     art(b, id, c, env.D);
     const s = H('span', { class: 'tx' }, b);
     H('strong', {}, s, c.nav);
