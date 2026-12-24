@@ -1,6 +1,6 @@
 // The night sky page: a sky to look around in, and a tour of what to find in each season.
 import { H, fmt } from '../chart.js';
-import { env, alive, canvas, calm, clamp, MO, MONTH } from '../kit.js';
+import { env, alive, canvas, calm, clamp, headRoom, MO, MONTH } from '../kit.js';
 import { EVENTS } from '../history/events.js';
 import { Dome, CLOUDS, sky } from './dome.js';
 import { above, at, clock, moment, phase, sun, PLANETS } from './ephemeris.js';
@@ -233,8 +233,10 @@ async function live() {
       dome.lit = f ? f[1] : [];
       dome.ring = [ra, dec, name, f ? f[5] : name === 'Moon' ? 22 : 17];
       what = body ? { kind: name === 'Moon' ? 'moon' : 'planet', ...body } : null;
-      g.turn(u.az, Math.max(u.alt - 6, 12), fov);
       say();
+      // it comes to the middle of what the headline leaves free
+      const degree = (g.W / 4 / Math.tan((fov * Math.PI) / 720)) * (Math.PI / 180);
+      g.turn(u.az, Math.max(u.alt - 6 + headRoom() / 2 / degree, 12), fov);
     },
   );
   // a summer evening from the ball field: the Dipper on its way down into the Falls
@@ -306,7 +308,7 @@ async function live() {
         return above(q.ra, q.dec, t, dome.spot).alt < -9 && u.alt > dome.ground(u.az) + 1 ? u.alt : 0;
       };
     for (let h = hour; h <= 32; h += 0.25)
-      if (seen(at(YEAR, m, d, h))) return `In this night it comes up at about ${clock(at(YEAR, m, d, h))}`;
+      if (seen(at(YEAR, m, d, h))) return `On this night it rises at about ${clock(at(YEAR, m, d, h))}.`;
     if (moving) return 'It cannot be seen in this night. Try another date.';
     let best = [0, 0];
     for (let k = 1; k <= 365; k += 5) {

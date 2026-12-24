@@ -2,7 +2,7 @@
 // Three frames are used: the sky itself (right ascension and declination), the ground (x east, y north, z up),
 // and the picture (x right, y up, z into the picture). Matrices turn one into the next.
 import { LZ, img, once } from '../data.js';
-import { clamp, covered } from '../kit.js';
+import { clamp, covered, meets } from '../kit.js';
 import { moment, sidereal, above, sun, moon, planet, PLANETS } from './ephemeris.js';
 
 const RAD = Math.PI / 180,
@@ -199,6 +199,7 @@ export class Dome {
     this.lit = []; // constellations that are drawn in gold: ['UMa']
     this.show = []; // stars that carry their names even when names are off
     this.ring = null; // [right ascension, declination, words] of the thing to look at
+    this.keep = () => []; // boxes that names must leave free: words that a scene writes on the finished picture
     this.glow = document.createElement('canvas');
   }
 
@@ -546,7 +547,8 @@ export class Dome {
 
   // ---------- words
   drawWords(x, n) {
-    const taken = covered(),
+    const heads = covered(x.canvas),
+      taken = [...heads, ...this.keep()],
       { W, H } = this;
     // writes a word if nothing else stands there
     const put = (text, a, b, { size = 15, color = '#dce8f2', weight = 600, align = 'left', always } = {}) => {
@@ -555,7 +557,7 @@ export class Dome {
         l = align === 'center' ? a - w / 2 : a;
       if (!always && (l < 4 || l + w > W - 4 || b < size + 2 || b > H - 4)) return;
       const box = [l - 4, b - size, l + w + 4, b + 5];
-      if (!always && taken.some(t => box[0] < t[2] && box[2] > t[0] && box[1] < t[3] && box[3] > t[1])) return;
+      if (!always && meets(box, taken)) return;
       taken.push(box);
       x.textAlign = align;
       x.lineWidth = 3.5;
@@ -581,8 +583,13 @@ export class Dome {
         x.stroke();
         taken.push([q[0] - r, q[1] - r, q[0] + r, q[1] + r]);
         const gold = { size: 19, color: '#ffd34d', weight: 650, always: true };
-        if (text && r) put(text, q[0] + r + 7, q[1] + 6, gold);
-        else if (text) {
+        if (text && r) {
+          // beside the ring, or below it where the picture ends
+          x.font = `650 19px 'Source Sans 3', sans-serif`;
+          const w = x.measureText(text).width;
+          if (q[0] + r + 7 + w < W - 4) put(text, q[0] + r + 7, q[1] + 6, gold);
+          else put(text, clamp(q[0], w / 2 + 6, W - w / 2 - 6), q[1] + r + 24, { ...gold, align: 'center' });
+        } else if (text) {
           // the name of a whole constellation stands above it, or below it where there is no room
           const points = this.d.figures
               .filter(f => this.lit.includes(f.id))
@@ -590,8 +597,9 @@ export class Dome {
               .filter(Boolean),
             high = Math.min(...points.map(p => p[1])),
             low = Math.max(...points.map(p => p[1])),
-            middle = points.reduce((s, p) => s + p[0], 0) / points.length;
-          put(text, clamp(middle, 80, W - 80), high > 44 ? high - 16 : Math.min(low + 30, H - 40), {
+            middle = clamp(points.reduce((s, p) => s + p[0], 0) / points.length, 80, W - 80),
+            roof = Math.max(4, ...heads.filter(h => h[0] < middle + 80 && h[2] > middle - 80).map(h => h[3]));
+          put(text, middle, high - 40 > roof ? high - 16 : Math.min(low + 30, H - 40), {
             ...gold,
             align: 'center',
           });
@@ -630,7 +638,7 @@ export class Dome {
     if (this.names && this.lines && n.sun.alt < -8)
       this.d.figures.forEach(f => {
         const gold = this.lit.includes(f.id);
-        if (f.own || !open(...f.at)) return;
+        if (f.own || f.name === this.ring?.[2] || !open(...f.at)) return;
         const q = this.onSky(...f.at);
         if (q)
           put(f.name, ...q, {

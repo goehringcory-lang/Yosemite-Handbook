@@ -60,8 +60,8 @@ function peakNight(s, spot, ground) {
 function moonWords(n) {
   if (n.lit < 0.12) return 'Virtually no moonlight.';
   const pct = `The Moon is ${Math.round(n.lit * 100)}% lit`;
-  if (n.moonset && n.moonset > n.sunset && n.moonset < n.sunrise) return `${pct} and sets at ${clock(n.moonset).replace(/\.$/, '')}.`;
-  if (n.moonrise && n.moonrise > n.sunset && n.moonrise < n.sunrise) return `${pct} and rises at ${clock(n.moonrise).replace(/\.$/, '')}.`;
+  if (n.moonset && n.moonset > n.sunset && n.moonset < n.sunrise) return `${pct} and sets at ${clock(n.moonset)}.`;
+  if (n.moonrise && n.moonrise > n.sunset && n.moonrise < n.sunrise) return `${pct} and rises at ${clock(n.moonrise)}.`;
   return n.moonless.length && n.hours > 3 ? 'The Moon stays down for most of the night.' : `${pct} and remains up most of the night.`;
 }
 
@@ -118,7 +118,7 @@ async function year() {
     const s = SHOWERS[i],
       n = nights[i];
     buttons.forEach((b, j) => b.setAttribute('aria-pressed', j === i));
-    const est = n.best.n >= 1.5 ? `About ${Math.round(n.best.n)} per hour from the field around ${clock(n.best.ms).replace(/\.$/, '')}, by our estimate.` : 'Expect very few from the field.';
+    const est = n.best.n >= 1.5 ? `About ${Math.round(n.best.n)} per hour from the field around ${clock(n.best.ms)}, by our estimate.` : 'Expect very few from the field.';
     A.read(`${s[0]}: the morning of ${MONTH[s[1]]} ${s[2]}`, `${moonWords(n)} ${est}${s[8] ? ' ' + s[8] : ''}`);
     fit();
   }
@@ -227,6 +227,10 @@ async function watch() {
   }
   g = skyIn(box, dome, {});
   Object.assign(dome, { az: 45, alt: 40, fov: 105, names: true, lines: false });
+  dome.keep = () => {
+    const q = dome.onSky(s()[5], s()[6]);
+    return q ? [[q[0] - 22, q[1] - 22, q[0] + 84, q[1] + 22]] : [];
+  };
   A.keys(e => {
     if (!g.keys(e)) return false;
     e.preventDefault();
@@ -502,7 +506,7 @@ async function month() {
       r = Math.max(40, Math.min(W * 0.26, (barY - top - 40) / 2)),
       cy = top + 10 + r;
     V.moonDisc(x, W / 2, cy, r, n.age, n.lit);
-    say(x, `${Math.round(n.lit * 100)}% lit`, W / 2, cy + r + 22, { s: 15, a: 'center', c: MUT });
+    say(x, `${Math.round(n.lit * 100)}% lit`, W / 2 + r + 14, cy + 5, { s: 15, c: MUT });
     // the night, from sunset to sunrise, with the Moon over the walls marked
     const x0 = 24,
       x1 = W - 24,
@@ -592,7 +596,7 @@ async function month() {
       `${MONTH[m]} ${d}: ${name.toLowerCase()}`,
       (hours < 0.2
         ? 'No Moon above the valley walls tonight. '
-        : `The Moon is above the walls ${n.spans.map(([p, q]) => `${clock(p)} to ${clock(q)}`).join(' and ').replace(/\.$/, '')}. `) +
+        : `The Moon is above the walls ${n.spans.map(([p, q]) => `${clock(p)} to ${clock(q)}`).join(' and ')}. `) +
         (dark > 3 ? 'A good night for the Milky Way.' : dark > 1 ? 'Some truly dark hours.' : 'A bright night for viewing the Moon.'),
     );
     if (g) g.redraw();

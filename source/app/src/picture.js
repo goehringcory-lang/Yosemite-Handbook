@@ -82,6 +82,11 @@ addEventListener('unhandledrejection', e => e.reason?.lost && e.preventDefault()
 // a small picture that is only there to look at leaves its place empty, without the sign for a broken picture
 addEventListener('error', e => e.target.alt === '' && (e.target.style.visibility = 'hidden'), true);
 
+// On a phone the opening picture of a section has no room for both its name and what it shows now.
+// As soon as the reader uses the controls, the name gives way (page.css, .used).
+for (const act of ['input', 'change', 'click'])
+  el.ctl.addEventListener(act, e => e.target.closest('button, input, select') && el.stage.classList.add('used'));
+
 // everything a scene can call. app.js adds the functions that move between pages.
 export const A = {
   map() {
@@ -132,9 +137,13 @@ export const A = {
     if (!drawChart || drawing) return;
     tip(null);
     drawing = true;
-    drawnSize = sizeNow();
     try {
-      drawChart();
+      // a longer headline leaves the chart less height: then it is drawn once more, before anyone sees the first
+      drawnSize = '';
+      for (let k = 0; k < 2 && sizeNow() !== drawnSize; k++) {
+        drawnSize = sizeNow();
+        drawChart();
+      }
     } finally {
       drawing = false;
     }
@@ -324,6 +333,7 @@ export function clear() {
   missing = false;
   wait('');
   ['--pic', '--least'].forEach(p => el.stage.style.removeProperty(p));
+  el.stage.classList.remove('used');
   el.view.style.removeProperty('--top');
   top = 0;
   tip(null);

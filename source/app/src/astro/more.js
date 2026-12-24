@@ -68,7 +68,7 @@ async function shapes() {
     x.fillRect(0, 0, W, Hh);
     const top = V.headRoom(),
       [cx0, cy0, span] = views[which],
-      s = Math.min(W / span, (Hh - top) / (span * 0.72)),
+      s = Math.min((W - (which === 'sages' ? 70 : 0)) / span, (Hh - top) / (span * 0.72)), // the sages need room beside the stars
       // the bear is turned so that it stands on its feet
       c = Math.cos(which === 'bear' ? 0.61 : 0),
       n = Math.sin(which === 'bear' ? 0.61 : 0),
@@ -935,10 +935,10 @@ async function plan() {
       x.font = "600 15px 'Source Sans 3', sans-serif";
       x.textAlign = 'center';
       x.fillText(text, clamp(px(ms), 30, W - 30), 61);
-      x.fillText(clock(ms).replace(/ [ap]\.?m\.?/i, ''), clamp(px(ms), 30, W - 30), 78);
+      x.fillText(clock(ms).replace(/ [ap]m/, ''), clamp(px(ms), 30, W - 30), 78);
     };
     label(n.sunset, 'sunset');
-    label(n.civil, W < 520 ? '' : 'first stars');
+    if (W >= 520) label(n.civil, 'first stars');
     label(n.dark, 'dark');
     head.textContent = '';
     const fact = (k, v) => {
@@ -965,7 +965,7 @@ async function plan() {
     const rows = long ? LONG : SHORT;
     rows.forEach(([min, place, text]) => {
       const li = H('li', {}, list);
-      H('time', {}, li, clock(t0 + min * 6e4).replace(/ [ap]\.?m\.?/i, ''));
+      H('time', {}, li, clock(t0 + min * 6e4).replace(/ [ap]m/, ''));
       const b = H('div', {}, li);
       H('b', {}, b, place);
       H('p', {}, b, fill(text, season));

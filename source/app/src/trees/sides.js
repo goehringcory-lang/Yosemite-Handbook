@@ -1,6 +1,6 @@
 // "Two sides of one mountain": the left side faces north and lies in the shade, the right side faces south into the sun.
 // Which tree stands at which height on each side follows the park's 1997 vegetation map.
-import { env, canvas, clamp, rng, css } from '../kit.js';
+import { env, canvas, clamp, rng, css, covered, meets } from '../kit.js';
 import { stamp } from './draw.js';
 import { data, nameOf, soft, feet, about } from './zones.js';
 
@@ -148,7 +148,9 @@ export function sides() {
       x.arc(sx, sy, r, 0, 7);
       x.fill();
     }
-    // heights
+    // heights. On a phone the plate of the picked tree stands in the same column
+    const low = narrow && picked ? m.y(d.face[picked].mn[1]) + 22 : -99,
+      kept = [...covered(x.canvas), [8, low - 13, 90, low + 13], [8, m.base - 27, 150, m.base - 1]];
     x.font = "600 15px 'Source Sans 3',sans-serif";
     for (let e = 4000; e <= 12000; e += 2000) {
       const y = m.y(e);
@@ -156,7 +158,7 @@ export function sides() {
       x.fillRect(0, y, W, 1);
       x.fillStyle = '#1b3038';
       x.textAlign = 'left';
-      if (e < 11000) x.fillText(feet(e) + ' ft', 8, y - 4);
+      if (e < 11000 && !meets([8, y - 18, 78, y], kept)) x.fillText(feet(e) + ' ft', 8, y - 4);
     }
     // the two faces: rock near the top, earth below; the shady one darker, with old snow
     const face = (from, to, light) => {

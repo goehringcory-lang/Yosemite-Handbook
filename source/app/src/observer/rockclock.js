@@ -287,7 +287,7 @@ export function rfclock() {
   A.read(...say.all);
   A.legend([...KINDS.map(([l, c]) => ({ c, l })), { l: 'Ring: eyewitness account' }]);
   A.note(
-    `From the park’s inventory of ${fmt(S.all)} rockfalls and other slope movements since 1857. ${fmt(falls.length)} have a recorded clock time, shown in Pacific Standard Time year-round; some times are estimates. Larger dots represent larger volumes of rock. Eyewitness accounts are shortened, and falls that injured people are omitted.`,
+    `From the park’s inventory of about ${fmt(S.all)} rockfalls and other slope movements since 1857. ${fmt(falls.length)} have a recorded clock time, shown in Pacific Standard Time year-round; some times are estimates. Larger dots represent larger volumes of rock. Eyewitness accounts are shortened, and falls that injured people are omitted.`,
   );
   A.table(
     ['Hour', 'All', ...KINDS.map(k => k[0])],

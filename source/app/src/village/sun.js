@@ -149,8 +149,8 @@ export function sunlight() {
     data.points.forEach(p => {
       if (Math.round(p[0] / 6e4) % 60) return;
       disc(x, X(p[1]), Y(p[2]), 3.4, '#fff');
-      const text = clock(p[0]).replace(':00', '').replace('12 p.m.', 'noon');
-      if (['9 a.m.', 'noon', '3 p.m.'].includes(text)) name(text, X(p[1]), [Y(p[2]) + 21, Y(p[2]) - 11]);
+      const text = clock(p[0]).replace(':00', '').replace('12 pm', 'noon');
+      if (['9 am', 'noon', '3 pm'].includes(text)) name(text, X(p[1]), [Y(p[2]) + 21, Y(p[2]) - 11]);
     });
     if (W > 560)
       LZ('village').rocks[key].forEach(([rockName, az]) => {

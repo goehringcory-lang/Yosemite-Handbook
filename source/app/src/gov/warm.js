@@ -104,8 +104,8 @@ export async function warm() {
   }
   // where the Valley stands: the summit of El Capitan always has sky above it
   const place = (W, Hh) => {
-    const slim = W < 700,
-      top = Hh * (slim ? 0.36 : 0.17),
+    const slim = W < 900, // the headline is as wide as the picture
+      top = Hh * (slim ? 0.4 : 0.17),
       w = Math.max(W, (Hh - top) * 2.5),
       h = w / 2,
       y = top - h * 0.125;
@@ -114,7 +114,7 @@ export async function warm() {
       y,
       w,
       h,
-      rows: [slim ? 0.27 : 0, (y + h * 0.25) / Hh],
+      rows: [slim ? 0.31 : 0, (y + h * 0.25) / Hh],
     };
   };
   const value = (y, k = path) => (y < S.from ? S.measured[y - first] : S[k][y - S.from]);
@@ -228,10 +228,11 @@ export async function warm() {
     const { rows } = place(W, Hh);
     tags.forEach((s, i) => {
       const [k, name] = PATHS[i];
-      s.textContent = W < 700 ? `${name} +${mean(k).toFixed(1)} °F` : `${name}: +${mean(k).toFixed(1)} °F by the 2090s`;
+      s.textContent = W < 900 ? `${name} +${mean(k).toFixed(1)} °F` : `${name}: +${mean(k).toFixed(1)} °F by the 2090s`;
       s.style.top = `${100 * (rows[0] + ((rows[1] - rows[0]) * (i + 0.5)) / 3)}%`;
     });
   };
+  A.tall(480);
   A.pane(h => {
     host = h;
     pane = glass(h, LIGHT);

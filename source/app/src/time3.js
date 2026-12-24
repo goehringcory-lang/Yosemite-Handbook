@@ -707,7 +707,7 @@ export const T3 = {
   },
 
   line_year() {
-    A.tall(470);
+    A.tall(490);
     A.room(420);
     let i = 0;
     A.pane(h => {

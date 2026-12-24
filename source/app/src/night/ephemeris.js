@@ -33,7 +33,7 @@ export function clock(ms) {
   if (ms == null) return '';
   const d = new Date(Math.round((ms - hoursBehind(ms) * 36e5) / 6e4) * 6e4),
     h = d.getUTCHours();
-  return `${h % 12 || 12}:${String(d.getUTCMinutes()).padStart(2, '0')} ${h < 12 ? 'a.m.' : 'p.m.'}`;
+  return `${h % 12 || 12}:${String(d.getUTCMinutes()).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}`;
 }
 
 // ---------- places in the sky: right ascension and declination in degrees

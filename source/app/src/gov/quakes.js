@@ -4,7 +4,7 @@ import { fmt } from '../chart.js';
 import { LZ, un } from '../data.js';
 import { env, alive, calm, clamp } from '../kit.js';
 import { A } from '../tool.js';
-import { T, EX, NOISE, clear, dress, space, frames } from './ground.js';
+import { T, EX, NOISE, dress, space, frames } from './ground.js';
 
 const DEEP = 46, // km, the bottom of the block
   MILE = 1.609344,
@@ -88,7 +88,6 @@ export async function quakes() {
   A.tall(460);
   A.room(430);
   TR.set({ labels: [] });
-  clear();
   const far = TR.c.maxPolarAngle;
   TR.c.maxPolarAngle = 1.6;
   A.on(() => (TR.c.maxPolarAngle = far));

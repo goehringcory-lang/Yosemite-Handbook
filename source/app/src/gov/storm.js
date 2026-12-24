@@ -4,7 +4,7 @@ import { LZ } from '../data.js';
 import { env, canvas, words, calm, clamp, rng } from '../kit.js';
 import { A } from '../tool.js';
 import { el } from '../picture.js';
-import { T, clear, dress, space, frames, heaven, sway, NOISE } from './ground.js';
+import { T, dress, space, frames, heaven, sway, NOISE } from './ground.js';
 
 const LIGHTS = 6, // bolts that can be seen at one time
   ROOF = 6.2, // how high above the ground a bolt starts, in km as drawn
@@ -173,7 +173,6 @@ export function storm() {
     ],
   });
   TR.view([26, 54, 34, 230, 16]);
-  clear();
   sway();
   const uSky = { value: 0.1 },
     uTone = { value: new T.Vector3() },
@@ -317,8 +316,10 @@ export function storm() {
     x.fillRect(p.x0, p.foot, p.x1 - p.x0, 1);
     words(x, 'Flashes per ten minutes', p.x0, 22, { s: 15, c: '#dfeaf0' });
     const small = W < 560;
+    x.font = "600 15px 'Source Sans 3',sans-serif";
+    const free = p.x1 - x.measureText('Fires reported').width - 34;
     for (let h = 0; h * 180 < S.end; h++) {
-      if (small && h % 2) continue;
+      if ((small && h % 2) || X(h * 180) > free) continue;
       words(x, clock(S.from + h * 60).replace(':00', ''), Math.max(p.x0, X(h * 180)), Hh - 7, {
         s: 15,
         w: 500,

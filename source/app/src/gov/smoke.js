@@ -5,7 +5,7 @@ import { LZ, un } from '../data.js';
 import { env, alive, canvas, words, calm, clamp, rng } from '../kit.js';
 import { A } from '../tool.js';
 import { el } from '../picture.js';
-import { T, EX, clear, dress, space, frames, heaven, shift, sway, ease } from './ground.js';
+import { T, EX, dress, space, frames, heaven, shift, sway, ease } from './ground.js';
 
 const FIRE = [27.6, 73.4], // where the Washburn Fire burned, km from the northwest corner
   FT = 3.28084,
@@ -131,7 +131,6 @@ export async function smoke() {
   TR.set({ labels: SPOTS });
   TR.view([30.5, 67, 38, 200, 27]);
   shift(() => [0, -0.05]);
-  clear();
   sway(8, 70);
   const [seen, blown] = await Promise.all([un(S.d), un(S.wind.d)]);
   if (!open()) return;

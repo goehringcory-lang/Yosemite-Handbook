@@ -2,7 +2,7 @@
 // strip between falling rock and high water. Pictures and places come from scripts/observer/flood_pack.py.
 import { tip } from '../chart.js';
 import { LZ, img } from '../data.js';
-import { alive, canvas, words, calm, clamp } from '../kit.js';
+import { alive, canvas, words, calm, clamp, covered, meets } from '../kit.js';
 import { A } from '../tool.js';
 
 const HALO = 'rgba(6,13,16,.85)',
@@ -24,7 +24,23 @@ const fade = (x, W, p) => {
   s.addColorStop(1, 'rgba(10,18,22,0)');
   x.fillStyle = s;
   x.fillRect(0, top, W, p.h * 0.34);
+  if (W >= 700) shade(x);
   return top;
+};
+// The soft shade behind the headline belongs to the picture here, so that the names beside the headline stay bright
+const shade = x => {
+  const r = document.getElementById('read'),
+    [w, h] = [r.offsetWidth / 2 + 65, r.offsetHeight / 2 + 38],
+    s = x.createRadialGradient(0, 0, 0, 0, 0, 1);
+  s.addColorStop(0, 'rgba(6,13,16,.66)');
+  s.addColorStop(0.6, 'rgba(6,13,16,.46)');
+  s.addColorStop(1, 'rgba(6,13,16,0)');
+  x.save();
+  x.translate(r.offsetLeft - 60 + w, r.offsetTop - 40 + h);
+  x.scale(w, h);
+  x.fillStyle = s;
+  x.fillRect(-1, -1, 2, 2);
+  x.restore();
 };
 // The names, the most important first. One that would touch another name or the headline is left out
 const NAMES = [
@@ -39,11 +55,7 @@ const NAMES = [
   'Ahwahnee Meadow',
 ];
 const signs = (x, W, p, top, names) => {
-  const at = x.canvas.getBoundingClientRect(),
-    taken = [...document.querySelectorAll('#read:not([hidden]) > *')].map(e => {
-      const b = e.getBoundingClientRect();
-      return [b.left - at.left, b.top - at.top, b.right - at.left, b.bottom - at.top];
-    });
+  const taken = covered(x.canvas);
   for (const name of NAMES) {
     const [u, v] = names[name],
       px = p.x + (u / 100) * p.w,
@@ -51,13 +63,7 @@ const signs = (x, W, p, top, names) => {
     x.font = "650 16px 'Source Sans 3',sans-serif";
     const half = x.measureText(name).width / 2 + 6,
       box = [px - half, py - 40, px + half, py];
-    if (
-      py < top + 34 ||
-      box[0] < 4 ||
-      box[2] > W - 4 ||
-      taken.some(t => t[0] < box[2] && t[2] > box[0] && t[1] < box[3] && t[3] > box[1])
-    )
-      continue;
+    if (py < top + 34 || box[0] < 4 || box[2] > W - 4 || meets(box, taken)) continue;
     taken.push(box);
     x.fillStyle = '#fff';
     x.fillRect(px - 0.75, py - 18, 1.5, 16);
@@ -122,11 +128,15 @@ export async function vflood() {
   A.tall(520);
   A.pane(h => {
     g = canvas(h, draw, {
-      'aria-label': 'Aerial view of Yosemite Valley showing the Merced River on a summer day and during four flood levels',
+      'aria-label':
+        'Aerial view of Yosemite Valley showing the Merced River on a summer day and during four flood levels',
     });
-  }, 'opener');
+  }, 'opener shaded');
   const say = [
-    ['Merced River in summer', 'The river stays within its banks, leaving the meadows dry. Move the slider to watch the water rise.'],
+    [
+      'Merced River in summer',
+      'The river stays within its banks, leaving the meadows dry. Move the slider to watch the water rise.',
+    ],
     [
       `2-year flood: ${S.acres[0]} acres`,
       'Snowmelt or a winter storm fills old channels across the meadows. The meadows depend on this periodic flooding.',
@@ -159,7 +169,9 @@ export async function vflood() {
       g.redraw();
     },
   });
-  A.legend([{ l: 'A 10-year flood has a 1-in-10 chance of occurring in any year; a 100-year flood has a 1-in-100 chance' }]);
+  A.legend([
+    { l: 'A 10-year flood has a 1-in-10 chance of occurring in any year; a 100-year flood has a 1-in-100 chance' },
+  ]);
   A.note(
     'Rendered in 3D from Yosemite National Park flood lines, airborne laser-scanned terrain, satellite imagery, and park road and building maps. The flood lines come from a 1998 model. Water extent between lines, flood depth, and building counts are this project’s calculations. Trees are illustrated. The model covers only the east end of Yosemite Valley.',
   );
@@ -287,7 +299,7 @@ export async function squeeze() {
       'aria-label':
         'Aerial view of eastern Yosemite Valley showing the rockfall hazard line below the cliffs and the 100-year floodplain',
     });
-  }, 'opener');
+  }, 'opener shaded');
   const n = S.count;
   const say = {
     both: [

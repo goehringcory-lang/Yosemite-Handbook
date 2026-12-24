@@ -105,6 +105,13 @@ export function scenes(panel, c, open) {
     row.classList.remove('tight');
     row.classList.toggle('tight', row.scrollWidth > row.clientWidth);
     const b = picks[now];
+    // a name in two lines is only as wide as its longer line, so that the next ones still look in at the sides
+    picks.forEach(p => (p.style.width = ''));
+    if (b.offsetHeight > 44) {
+      const line = document.createRange();
+      line.selectNodeContents(b);
+      b.style.width = Math.ceil(line.getBoundingClientRect().width) + 34 + 'px';
+    }
     row.scrollLeft = b.offsetLeft - (row.clientWidth - b.offsetWidth) / 2;
   };
   new ResizeObserver(fit).observe(row);

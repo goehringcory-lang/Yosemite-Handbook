@@ -654,7 +654,10 @@ export const HUM = [
       ['NPS: Horsetail Fall', N + 'planyourvisit/horsetailfall.htm'],
       ['NPS: Fire history', N + 'learn/nature/firehistory.htm'],
       ['F. L. Olmsted’s report of 1865', LIB + 'olmsted/'],
-      ['J. Grinnell and T. I. Storer, Animal Life in the Yosemite (1924)', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
+      [
+        'J. Grinnell and T. I. Storer, Animal Life in the Yosemite (1924)',
+        'https://npshistory.com/publications/yose/grinnell-storer/contents.htm',
+      ],
       ['NPS blog: Yosemite’s ghost forests', N + 'blogs/yosemites-ghost-forests.htm'],
       ['M. E. Beatty 1943, Bears of Yosemite', ''],
       ['C. P. Russell, One Hundred Years in Yosemite (1947)', LIB + 'one_hundred_years_in_yosemite/'],
@@ -686,6 +689,12 @@ export const HUM = [
         t: 'History written in a single curve',
         b: ['5.0 million', 'visits in 2016, Yosemite’s busiest year on record'],
         p: 'In 1906, about 5,400 people visited Yosemite. Follow the graph to see national history reflected in park attendance: early automobiles, the Great Depression, World War II, the 1997 flood, and the pandemic. Hover over any point to read the annual total.',
+      },
+      {
+        k: 'campers',
+        t: 'Most campers are neighbors',
+        b: ['3 of 4', 'campsite reservations with a US home ZIP code come from California'],
+        p: 'Each light marks a ZIP code where someone has reserved a Yosemite campsite since 2007. Half of the reservations on the map come from within about 250 miles; the San Francisco Bay Area alone accounts for about 29%, and Los Angeles for 21%. Press Play to move through the years. California’s share has declined from about 81% in 2007 to about 70% in 2025, while more campers travel from over 800 miles away. One in five reservations carries no US ZIP code, because the camper lives abroad or left it blank, and does not appear on the map. Enter your own town, or the hometown of the visitor in front of you.',
       },
       {
         k: 'months',
@@ -734,6 +743,7 @@ export const HUM = [
       ['Visits 1906–1978, compiled list', 'https://nationalparked.com/yosemite/visitation-statistics'],
       ['Yosemite National Park map data: no-camping areas, no-campfire zone', 'https://yose-nps.opendata.arcgis.com/'],
       ['NPS: Wilderness regulations', 'https://www.nps.gov/yose/planyourvisit/wildregs.htm'],
+      ['Data: Recreation.gov, campsite reservations 2007 to 2025', 'https://ridb.recreation.gov/'],
     ],
     arrive: 'Take a moment to count the people visible from where you stand, and hold that number in mind.',
     leave: 'Millions of visitors arrive each year, each carrying questions of their own. Let us prepare to answer them well.',

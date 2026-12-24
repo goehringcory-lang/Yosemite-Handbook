@@ -395,7 +395,7 @@ async function hop(plan) {
     return true;
   });
   A.note(
-    `Sky over the Yosemite Valley school ball field on ${plan.when}, ${YEAR}, at ${clock(dome.ms).replace(/\.$/, '')}. Skylines use elevation data without trees. Drag to look around.`,
+    `Sky over the Yosemite Valley school ball field on ${plan.when}, ${YEAR}, at ${clock(dome.ms)}. Skylines use elevation data without trees. Drag to look around.`,
   );
   function set(k) {
     const s = plan.steps[k];

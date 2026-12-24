@@ -34,6 +34,7 @@ DATA_KEYS.append("ffphoto")
 DATA_KEYS.append("render")
 DATA_KEYS.extend("lakeall rockclock rules springs squeeze veg37 vflood".split())  # maps of the park, app/src/observer/
 DATA_KEYS.extend("domefire heat nightlights quakes rings smoke storms valley warm".split())  # government data, app/src/gov/
+DATA_KEYS.extend("campers deer quiet sounds stands wall winters".split())  # government data, second set, app/src/gov/
 
 TYPEFACES = [
     ("National Park", "national-park-latin-wght-normal.woff2", "200 800"),

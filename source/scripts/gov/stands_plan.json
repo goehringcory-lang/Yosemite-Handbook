@@ -1,0 +1,12 @@
+[
+  {"k": "oaks", "file": "oaks.npz", "center": [248975, 4172375]},
+  {"k": "ponderosa", "file": "ponderosa1_6757.npz", "center": [267068, 4157776]},
+  {"k": "blackoak", "file": "blackoak1_6559.npz", "center": [265136, 4159392]},
+  {"k": "mixed", "file": "mixed1_5283.npz", "center": [252758, 4183420]},
+  {"k": "sequoia", "file": "sequoia_7053.npz", "center": [270115.8, 4153917.4], "star": [270111.6, 4153912.4, "the Grizzly Giant"], "most": 140000, "crown": 0.15, "reach": 16.5, "look": 40},
+  {"k": "redfir", "file": "redfir1_6373.npz", "center": [263282, 4173588]},
+  {"k": "jeffrey", "file": "jeffrey1_7375.npz", "center": [273322, 4175612]},
+  {"k": "hemlock", "file": "hemlock1_8591.npz", "center": [285128, 4191088]},
+  {"k": "lodgepole", "file": "lodgepole1_9093.npz", "center": [290754, 4193814]},
+  {"k": "whitebark", "file": "whitebark1_9899.npz", "center": [298264, 4199078]}
+]

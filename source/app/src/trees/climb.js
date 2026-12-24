@@ -565,7 +565,8 @@ export function climb() {
   function seenFrom(x, chart) {
     const a = chart.small ? 14 : 22,
       b = (chart.small ? chart.top + chart.high : parts.under) + 12;
-    behind.from.forEach(([name, clear]) => onView(x, 'View from ' + name, a, b, clear, 'left'));
+    // while one view fades into the next, only the clearer one is named
+    behind.from.forEach(([name, clear]) => clear > 0.5 && onView(x, 'View from ' + name, a, b, clear * 2 - 1, 'left'));
     return [0, b - 12, 210, b + 12];
   }
   // the names of the mountains. They fade where a tree or another name comes near.

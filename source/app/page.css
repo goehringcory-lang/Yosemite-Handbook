@@ -203,6 +203,7 @@ header {
 }
 .picks {
   display: flex;
+  align-items: center;
   gap: 6px;
   overflow-x: auto;
   scrollbar-width: none;
@@ -234,6 +235,11 @@ header {
   background: var(--ink);
   border-color: var(--ink);
   color: var(--panel);
+  /* the open picture's name is always there in full, on a narrow phone in two lines */
+  max-width: 100%;
+  border-radius: 19px;
+  white-space: normal;
+  text-wrap: balance;
 }
 /* the name of the handbook, or of a section, over its large picture */
 #bar:has(.over) {
@@ -2127,8 +2133,19 @@ blockquote.tip-b small {
   .shown {
     grid-template-columns: minmax(0, 1fr);
   }
-  #bar:has(.over) ~ #view:not(:has(.under-map)) #read {
+  #stage:not(.used) #bar:has(.over) ~ #view:not(:has(.under-map)) #read,
+  #stage.used #bar:has(.over):not(:has(.bigfind)) {
     display: none;
+  }
+  /* once the reader has used the controls, what the picture shows now takes the place of the section's name */
+  #stage.used #bar:has(.over) ~ #view:not(:has(.under-map)) #read {
+    left: 12px;
+    right: auto;
+    top: 10px;
+    max-width: calc(100% - 24px);
+    background: var(--glass);
+    text-align: left;
+    text-shadow: none;
   }
   .k-page .glance,
   .k-home .glance {
@@ -3285,9 +3302,9 @@ figcaption small {
 }
 
 @media (min-width: 901px) {
+  /* in the corner of the map, so that the letter beside it can be read to its end */
   #pane:has(> .us) ~ #tblbtn {
-    top: auto;
-    bottom: 12px;
+    inset: auto calc(33.4% + 14px) 12px auto;
   }
 }
 /* ---------- letters on a map, a vote, and places inside and outside the park (history/charts.js) */
@@ -3651,7 +3668,7 @@ figcaption small {
   grid-template-rows: auto minmax(0, 1fr);
 }
 .askq {
-  padding: 22px 26px 14px;
+  padding: 22px 200px 14px 26px; /* on the right stands the button for all questions */
   min-height: 158px;
 }
 .askq p {
@@ -5448,7 +5465,7 @@ section.dl .btn:disabled {
 }
 #bar:has(.over) ~ #view:has(.under-map) #read {
   left: 22px;
-  max-width: 460px;
+  max-width: 520px;
   background: none;
   text-shadow: 0 0 10px var(--panel), 0 0 3px var(--panel);
 }
@@ -5468,7 +5485,7 @@ section.dl .btn:disabled {
 }
 @media (min-width: 901px) and (max-width: 1240px) {
   #bar:has(.bigfind) {
-    max-width: 400px;
+    max-width: 480px;
   }
   #bar .bigfind {
     width: 330px;
@@ -5509,6 +5526,9 @@ section.dl .btn:disabled {
   z-index: -1;
   inset: -40px -70px -36px -60px;
   background: radial-gradient(closest-side, rgba(6, 13, 16, 0.66), rgba(6, 13, 16, 0.46) 60%, transparent);
+}
+.opener.shaded ~ #read::before {
+  content: none; /* the picture draws it */
 }
 #pane.opener ~ #read strong {
   font-size: clamp(23px, 2.4vw, 36px);
@@ -5741,7 +5761,7 @@ section.dl .btn:disabled {
   font-weight: 750;
   opacity: 1;
 }
-@media (max-width: 700px) {
+@media (max-width: 900px) {
   .futures span {
     font-size: 15px;
     white-space: normal;
@@ -5783,3 +5803,77 @@ section.dl .btn:disabled {
   bottom: calc(clamp(112px, 25%, 190px) + 12px);
 }
 /* the park's own maps: end */
+
+/* ---------- pictures from government data, second set (app/src/gov) ---------- */
+.homebox {
+  width: 13.5rem;
+  max-width: 100%;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.faces {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  display: grid;
+  grid-template-columns: repeat(8, 46px);
+  gap: 8px;
+}
+.faces button {
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  overflow: hidden;
+  color: #fff;
+  background: #1a2a35;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+  cursor: pointer;
+}
+.faces button[aria-pressed='true'] {
+  border-color: #ffd27a;
+  box-shadow: 0 0 0 3px rgba(255, 210, 122, 0.35);
+}
+.faces svg {
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin: 7px;
+  fill: none;
+  stroke: #e8f2f4;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.faces img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* below a headline as wide as the picture: two rows on an upright tablet, one long row on a phone */
+@media (max-width: 900px) {
+  .faces {
+    top: calc(var(--top, 60px) + 6px);
+    grid-template-columns: repeat(12, 46px);
+    column-gap: 8px;
+  }
+}
+@media (max-width: 700px) {
+  .faces {
+    right: 0;
+    left: 0;
+    display: flex;
+    gap: 7px;
+    padding: 4px 14px;
+    overflow-x: auto;
+  }
+  .faces button {
+    flex: 0 0 46px;
+  }
+}
+/* ---------- end of the second set ---------- */

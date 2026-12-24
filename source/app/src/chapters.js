@@ -178,6 +178,12 @@ export const CH = [
         b: ['2,619', 'earthquakes located inside the park since 1977'],
         p: 'Each light marks an earthquake at the depth where rock fractured. Rotate the block to view it from the south. Beneath the western foothills, cold rock remains brittle enough to snap more than 20 miles underground. Beneath Mammoth Lakes, beside an ancient volcanic system, warmer, softer crust keeps quakes shallow. Inside Yosemite, three out of four quakes cluster near Merced Peak. Most are too small to feel, though the strong earthquakes of May 1980 shook rockfalls from Yosemite’s cliffs.',
       },
+      {
+        k: 'wall',
+        t: 'A cliff measured with light',
+        b: ['59 million', 'laser points, all measured from one spot beside the meadow'],
+        p: 'In May 2022, scientists set up a laser scanner at the edge of El Capitan Meadow and measured the wall from more than half a mile away. Fly up the cliff, select two points, and read the distance between them. The orange dot marks a climber at true scale. Comparing measurements like these reveals where rock has broken away: between 1976 and 2017, this wall lost rock at least 115 times. The largest piece fell in September 2017; shaped into a cube, it would measure 70 feet on each side.',
+      },
     ],
     tell: {
       hook: 'Pause and listen. Somewhere in Yosemite, a cliff will likely shed rock this week.',
@@ -215,6 +221,8 @@ export const CH = [
       ['Ryan and others 2020, Geosphere', 'https://experts.arizona.edu/en/publications/unusually-deep-earthquakes-in-the-central-sierra-nevada-californi/'],
       ['Eos 2024: the lithosphere below the Sierra may be peeling away', 'https://eos.org/research-spotlights/deep-beneath-californias-sierra-nevada-earths-lithosphere-may-be-peeling-away'],
       ['Eos: Reducing rockfall risk in Yosemite National Park', 'https://eos.org/science-updates/reducing-rockfall-risk-yosemite-national-park'],
+      ['Data: USGS laser scan of El Capitan, May 4, 2022', 'https://doi.org/10.5066/P1YT5RK3'],
+      ['Guerin and others 2020, Geomorphology: 40 years of rockfall', 'https://www.nps.gov/yose/learn/nature/upload/Guerin-et-al-2020-Geomorphology-sm.pdf'],
     ],
   },
 
@@ -309,6 +317,12 @@ export const CH = [
         p: 'Drag through the year to watch the snow line descend each autumn and retreat up the Sierra each spring, swelling park rivers as it melts. The chart below pairs those records: snowpack water above the line and river flow below. Switch to 2026 to compare a sparse snow year, when half of the year’s river flow had already passed by April 12.',
       },
       {
+        k: 'winters',
+        t: 'Two Aprils, two extremes',
+        b: ['18 times', 'as much water in the April 2017 snowpack as in April 2015'],
+        p: 'An airplane carrying a laser crossed the upper Tuolumne River watershed in April 2015 and again in April 2017, measuring how deep the snow lay. Here the snow stands as high as the water it held, enlarged 75 times. In 2015, that water would have filled one-fifth of Hetch Hetchy Reservoir; two years later, it would have filled the reservoir more than three times. The bars reach back to 1930. Only one April in four falls within one-fifth of the average, so an average winter is a rare event here.',
+      },
+      {
         k: 'snowsat',
         t: 'Same week, two different worlds',
         b: ['51 inches or 4', 'of water stored in snow at Tuolumne Meadows on April 1 of 2023 and 2022'],
@@ -356,6 +370,8 @@ export const CH = [
       ['Data: California Data Exchange Center snow pillows', 'https://cdec.water.ca.gov/'],
       ['Images: Copernicus Sentinel-2, April 6 2022 and 2023', 'https://registry.opendata.aws/sentinel-2-l2a-cogs/'],
       ['NPS: Snowpack and waterfalls', 'https://www.nps.gov/yose/learn/nature/ccsnowpack.htm'],
+      ['Data: USDA snow water maps of the Tuolumne River from laser flights', 'https://doi.org/10.15482/USDA.ADC/29403614.v1'],
+      ['Water Education Foundation: Hetch Hetchy Reservoir', 'https://www.watereducation.org/aquapedia/hetch-hetchy-reservoir-and-water-system'],
     ],
   },
 
@@ -460,6 +476,18 @@ export const CH = [
         b: ['57 to 5', 'average unhealthy ozone days a year, 2000–2008 and 2019–2025'],
         p: 'Ozone forms when sunlight reacts with exhaust drifting uphill from the Central Valley. Cleaner cars, trucks, and industry cut those ingredients, and Yosemite’s air responded. Switch to smoke, however, and the picture reverses: fine particles spike sharply during major wildfire seasons.',
       },
+      {
+        k: 'sounds',
+        t: 'Park sounds in the shape of mountains',
+        b: ['24 recordings', 'including 11 made in Yosemite'],
+        p: 'Select a picture and listen. Each sound rolls toward you as a mountain range, with low notes on the left, high notes on the right, and louder sounds rising taller. A hermit thrush appears as a few slender peaks, while thunder builds a broad wall on the left. The spotted bat calls at the far right, near the upper limit of what many people can hear. Learn five voices indoors, then step outside and find them by ear.',
+      },
+      {
+        k: 'quiet',
+        t: 'What people add to natural quiet',
+        b: ['3 decibels', 'of added noise cuts the area where you can hear a natural sound in half'],
+        p: 'Blue shows wind, water, and wildlife on a summer day; orange shows what people add with vehicles, aircraft, and voices. Switch between the two to compare them. Across most of the park, people add less than 3 decibels. That increase is hard to notice, yet it can take away almost half of the area where you, or a hunting owl, can hear a faint sound. The map comes from a computer model trained on 1.5 million hours of recordings nationwide. Climb high and far from any road, and you come close to natural quiet.',
+      },
     ],
     tell: {
       hook: 'Let me share a rare environmental story about something that truly worked.',
@@ -487,6 +515,11 @@ export const CH = [
     src: [
       ['Data: US EPA Air Quality System, site 06-043-0003', 'https://aqs.epa.gov/aqsweb/airdata/download_files.html'],
       ['NPS: Air quality in Yosemite', 'https://www.nps.gov/yose/learn/nature/airquality.htm'],
+      ['Data: National Park Service, sound gallery', 'https://www.nps.gov/subjects/sound/gallery.htm'],
+      ['Data: National Park Service, national sound map', 'https://irma.nps.gov/DataStore/Reference/Profile/2217356'],
+      ['NPS: Questions about the sound map', 'https://www.nps.gov/subjects/sound/mapfaq.htm'],
+      ['NPS: Spotted bat', 'https://www.nps.gov/subjects/sound/sounds-spotted-bat.htm'],
+      ['Yosemite Superintendent’s Compendium 2026: no recordings to attract wildlife', 'https://www.nps.gov/yose/learn/management/upload/yose-compendium.pdf'],
     ],
   },
 
@@ -625,6 +658,12 @@ export const CH = [
         p: 'Pull the mountain past the ranger to watch the forest shift with elevation. Each tree is drawn to scale and placed where field crews recorded it, backed by the real skyline calculated from terrain data. Tap any tree to meet it.',
       },
       {
+        k: 'stands',
+        t: 'Ten real forests at one scale',
+        b: ['210 feet', 'height of the Grizzly Giant, measured by laser from an airplane'],
+        p: 'A survey airplane crossed the park and sent billions of laser pulses toward the ground. Each dot here marks an echo from a needle, a branch, or the forest floor, so these are real trees in their real places. Climb from the oaks near El Portal to the whitebark pines near Tioga Pass. The tallest trees stand midway up the mountain: summers are too dry for giants on the lower slopes and too short for them higher up. Pause at the giant sequoias, where the broad crown in front belongs to the Grizzly Giant.',
+      },
+      {
         k: 'trees_range',
         t: 'Every tree’s elevation band, side by side',
         b: ['74 of 100', 'survey plots near 5,500 feet held incense-cedar'],
@@ -695,6 +734,7 @@ export const CH = [
       ['Data: SIEN sugar pine inventory 2023', 'https://irma.nps.gov/'],
       ['Data: USGS 3D Elevation Program', 'https://www.usgs.gov/3d-elevation-program'],
       ['Dolanc and others 2014, Changing forest structure of the Sierra Nevada since the 1930s', 'https://doi.org/10.1890/ES14-00103.1'],
+      ['Fricker and others 2019: where trees grow tall in the Sierra Nevada', 'https://research.fs.usda.gov/treesearch/57577'],
     ],
   },
 
@@ -834,6 +874,12 @@ export const CH = [
         p: 'Choose a species to see recorded sightings as dots and its elevation band shaded across the park; sensitive species appear without location dots. For seven species, switch back to the 1914 to 1920 survey to compare how ranges shifted.',
       },
       {
+        k: 'deer',
+        t: 'Up in May, down in October',
+        b: ['48 miles', 'a typical spring migration into the high country, completed in 27 days'],
+        p: 'From 2010 to 2015, California Department of Fish and Wildlife biologists followed 83 collared female mule deer. Press Play to travel through a year with them. The deer winter low on the west side, around Jawbone Ridge near 4,000 feet. In spring they climb behind the melting snow, and their fawns are born in the high country. Then compare two years: after the deep snow of 2011, deer reached the high country near the end of June; in 2015, with hardly any snow, they arrived a month earlier.',
+      },
+      {
         k: 'grinslice',
         t: 'Grinnell’s transect across the Sierra Nevada',
         b: ['40 stations', 'from the Central Valley to Mono Lake, 1914 to 1920'],
@@ -889,6 +935,8 @@ export const CH = [
       ['NPS: Bear facts', 'https://www.nps.gov/yose/learn/nature/bearfacts.htm'],
       ['Grinnell & Storer 1924', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
       ['Grinnell & Storer 1924, introduction', 'https://npshistory.com/publications/yose/grinnell-storer/introduction.htm'],
+      ['Data: migration routes of the Jawbone Ridge deer herd, USGS', 'https://doi.org/10.5066/P9TKA3L8'],
+      ['Grinnell & Storer 1924: the mule deer', 'https://npshistory.com/publications/yose/grinnell-storer/mammals75.htm'],
     ],
   },
 

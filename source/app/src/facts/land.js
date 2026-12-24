@@ -457,6 +457,7 @@ export const LAND = {
       'What triggers a rockfall',
       'Between the cliffs and the river',
       'Earthquakes beneath the park',
+      'El Capitan measured point by point',
     ],
     facts: [
       [
@@ -758,6 +759,7 @@ export const LAND = {
     ],
     scenes: [
       'One winter across the entire park',
+      'Two winters measured from the air',
       'The same spring week in two winters',
       'Every winter snowpack since 1980',
       'Trends at each snow station',
@@ -1065,7 +1067,12 @@ export const LAND = {
       ['Every 3 minutes', 'average daytime interval between audible aircraft'],
       ['16 times', 'quieter than a suburb on a remote trail'],
     ],
-    scenes: ['Daily ozone readings since the 1990s', 'Smog fell while wildfire smoke rose'],
+    scenes: [
+      'Daily ozone readings since the 1990s',
+      'Smog fell while wildfire smoke rose',
+      'Listen to Yosemite’s sounds',
+      'Natural quiet and human sound',
+    ],
     facts: [
       [
         'Ozone smog',

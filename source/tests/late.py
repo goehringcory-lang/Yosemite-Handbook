@@ -45,7 +45,7 @@ SLOW_UNPACKING = """{
 
 
 def website():
-    """The page with an address in place of every picture, and the pictures by address."""
+    """The page with an address in place of every picture, sound and cloud of points, and these by address."""
     pictures = {}
 
     def out(found):
@@ -53,7 +53,8 @@ def website():
         pictures[address] = (found[1], found[2])
         return address
 
-    page = re.sub(r"data:(image/[a-z]+);base64,([A-Za-z0-9+/=]+)", out, PAGE.read_text(encoding="utf-8"))
+    kinds = r"data:(image/[a-z]+|audio/mpeg|application/octet-stream);base64,([A-Za-z0-9+/=]+)"
+    page = re.sub(kinds, out, PAGE.read_text(encoding="utf-8"))
     return page, pictures
 
 
@@ -136,7 +137,9 @@ async def main():
             if mode == "broken":
                 await page.wait_for_timeout(350)
                 told += await page.evaluate("!document.querySelector('#wait').hidden")
-                words = await page.evaluate("document.body.innerText.match(/.{0,40}(undefined|NaN|\\[object).{0,30}/)?.[0]")
+                words = await page.evaluate(
+                    "document.body.innerText.match(/.{0,40}(undefined|NaN|\\[object).{0,30}/)?.[0]"
+                )
                 found = [f"broken words: {words}"] if words else []
             elif mode == "press":
                 await settled()

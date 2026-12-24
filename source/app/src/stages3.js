@@ -79,7 +79,10 @@ function meetSmall() {
 
 // ---------- the months in which people photograph each one
 function whenSmall() {
+  // on a phone long names take two lines
+  const room = () => A.tall(Math.max(560, 140 + inKind(kind).length * 37));
   kindSwitch(() => {
+    room();
     A.redraw();
     table();
   });
@@ -92,11 +95,11 @@ function whenSmall() {
       ['Animal', ...MO],
       rows().map(({ s }) => [s.n, ...s.m]),
     );
-  A.tall(560);
+  room();
   A.chart(h => {
     const L = rows(),
       narrow = h.clientWidth < 620,
-      left = narrow ? 146 : 220,
+      left = narrow ? 152 : 236,
       f = frame(h, { x: [0, 12], y: [0, L.length], noX: true, noY: true, m: { l: left, r: 6, t: 26, b: 4 } }),
       cw = f.X(1) - f.X(0),
       rh = Math.min(40, (f.H - f.m.t - f.m.b) / L.length);

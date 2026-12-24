@@ -4,7 +4,7 @@ import { LZ, img } from '../data.js';
 import { env, alive, canvas, words, clamp } from '../kit.js';
 import { A } from '../tool.js';
 import { el } from '../picture.js';
-import { T, clear, dark, dress, shift, sway } from './ground.js';
+import { T, dark, dress, shift, sway } from './ground.js';
 
 // degrees Fahrenheit and their color: cold is blue and dark, hot is almost white
 const RAMP = [
@@ -62,7 +62,6 @@ export async function heat() {
   A.tall(500);
   TR.view(VIEWS.all);
   shift(w => [w > 1000 ? 0.05 : 0, -0.03]);
-  clear();
   const p = await img(S.picture);
   if (!open()) return;
   const c = document.createElement('canvas');

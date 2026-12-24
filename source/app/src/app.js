@@ -312,7 +312,7 @@ function caption() {
     };
   if (page && page.s) {
     H('strong', {}, words, page.s[at].t);
-    H('p', {}, words, page.s[at].p.replace(/ ?Tap the dots to look closer[^.]*\./, ''));
+    H('p', {}, words, page.s[at].p.replace(/ ?Tap the dots to explore closer[^.]*\./, ''));
     add('Back', () => step(-1), !at && !nextPage(-1));
     add('Next', () => step(1), !page.s[at + 1] && !nextPage(1));
   }

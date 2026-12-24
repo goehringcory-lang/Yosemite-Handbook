@@ -1,6 +1,6 @@
 // Scenes for the time machine, first half: the satellite years and the map of the 1890s
 import { H, S, fmt, frame, hoverX, path } from './chart.js';
-import { env, alive, canvas, css, clamp, words } from './kit.js';
+import { env, alive, canvas, css, clamp, headRoom, words } from './kit.js';
 import { LZ, img, once, un } from './data.js';
 import { firesAt, firePaths } from './stages.js';
 const A = new Proxy({}, { get: (_, k) => env.A[k] });
@@ -182,7 +182,8 @@ const near = (x, z) => {
   return p[0] < 0.5 ? p[1] : `${p[0] < 1.6 ? 'Near' : (p[0] * 0.6214).toFixed(1) + ' miles from'} ${p[1]}`;
 };
 
-// ---------- things to find on the old map: clue, hint, km place, how close counts, the story, where the camera goes to show it
+// ---------- things to find on the old map: clue, hint, km place, how close counts, the story, where the camera goes to show
+// it, and how far north of the place its name stands (km)
 const FIND = [
   [
     'Yosemite Valley lay outside the national park when this map was drawn. Find the boundary that surrounded it.',
@@ -192,7 +193,7 @@ const FIND = [
     1.6,
     'The state park boundary',
     'From 1864 to 1906, California managed Yosemite Valley, so the 1890 national park surrounded it like a doughnut. US Army soldiers guarded one side of this line while a state guardian oversaw the other.',
-    [28.5, 50, 17, 180, 74],
+    [28.3, 49.2, 17, 180, 74],
   ],
   [
     'Find the hotels and stores of the 1890s village.',
@@ -243,6 +244,7 @@ const FIND = [
     '“Lambert Dome”',
     'The correct name is Lembert, honoring John Lembert, who homesteaded in Tuolumne Meadows in 1885 and sold butterflies to museums. Once printed on a government map, a misspelling is hard to erase.',
     [51.5, 35.9, 8, 180, 76],
+    0.35, // the misspelled name on the map stays in sight
   ],
   [
     'Find the glacier that has lost the most ice since this map was drawn.',
@@ -470,6 +472,8 @@ export const T2 = {
           m: { l: 36, r: 12, t: 28, b: 26 },
           label: 'Vegetation index each summer',
         });
+        let end = -99,
+          row = 0;
         F.forEach(e => {
           const x = f.X(e[0]);
           S(
@@ -485,10 +489,14 @@ export const T2 = {
             },
             f.g,
           );
-          const r = x > f.W * 0.68;
+          const r = x > f.W * 0.68,
+            wide = `${e[1]} ${e[0]}`.length * 7.8 + 6,
+            from = r ? x - wide : x;
+          row = from < end ? row + 1 : 0;
+          end = Math.max(end, from + wide);
           S(
             'text',
-            { x: x + (r ? -6 : 6), y: f.m.t + 13, 'text-anchor': r ? 'end' : 'start', class: 'halo dl' },
+            { x: x + (r ? -6 : 6), y: f.m.t + 13 + row * 18, 'text-anchor': r ? 'end' : 'start', class: 'halo dl' },
             f.g,
             `${e[1]} ${e[0]}`,
           );
@@ -759,7 +767,7 @@ export const T2 = {
         n++;
       });
       A.btn('Take me there', () => hit(true));
-      A.btn('See the whole map', () => T.view([31.5, 41, 94, 180, 70]));
+      A.btn('See the whole map', () => T.view([31.5, 41, 94, 180, 70], false, 0));
       A.note('Click the map where you think it is. Drag to pan, and scroll or pinch to zoom.');
       T.points(done.map(d => ({ x: d[2], z: d[3], c: '#2f8a5f', s: 11 })));
     };
@@ -768,7 +776,10 @@ export const T2 = {
       if (!gave) won++;
       done.push(f);
       ctl.textContent = '';
-      T.view(f[7]);
+      A.read(gave ? f[5] : n ? `Found it: ${f[5]}` : `First try: ${f[5]}`, f[6]);
+      // in the middle of what the headline leaves free. On a phone the headline stands above the map
+      const { offsetTop, clientHeight } = T.host;
+      T.view(f[7], false, clamp(headRoom() - offsetTop, 0, clientHeight / 2) / 2);
       T.points(
         done.map((d, j) => ({
           x: d[2],
@@ -777,8 +788,7 @@ export const T2 = {
           s: j === done.length - 1 ? 17 : 11,
         })),
       );
-      T.label([[f[5], f[2], f[3], 140, 'tag']]);
-      A.read(gave ? f[5] : n ? `Found it: ${f[5]}` : `First try: ${f[5]}`, f[6]);
+      T.label([[f[5], f[2], f[3] - (f[8] || 0), 140, 'tag']]);
       A.btn(
         i < FIND.length - 1 ? 'Next clue' : 'See how you did',
         () => {
@@ -816,7 +826,7 @@ export const T2 = {
     };
     const end = () => {
       ctl.textContent = '';
-      T.view([31.5, 41, 94, 180, 70]);
+      T.view([31.5, 41, 94, 180, 70], false, 0);
       T.label(done.map(f => [f[5], f[2], f[3], 140, 'tag']));
       T.points(done.map(d => ({ x: d[2], z: d[3], c: '#2f8a5f', s: 13 })));
       A.read(`You found ${won} of ${FIND.length} on your own`, 'Nine stories on one historical map.');
@@ -864,6 +874,7 @@ export const T2 = {
       old = null,
       showOld = 0;
     const D = env.D;
+    A.tall(660); // the view, the paper, and the words under each other
     A.pane(h => {
       const up = H('div', { class: 'sv-up' }, h),
         dn = H('div', { class: 'sv-dn' }, h),
@@ -1006,9 +1017,20 @@ export const T2 = {
             x.lineTo(X(s.x) + 9, Y(s.z) + 6);
             x.lineTo(X(s.x) - 9, Y(s.z) + 6);
             x.fill();
-            words(x, s.n, X(s.x) + (X(s.x) > W * 0.6 ? -14 : 14), Y(s.z) + 5, {
+            // the name stands to the right of the mark, or to the left, or above it where the paper is too narrow for both
+            x.font = "600 16px 'Source Sans 3',sans-serif";
+            const long = x.measureText(s.n).width,
+              right = X(s.x) + 20 + long < X(x1),
+              left = X(s.x) - 20 - long > X(x0),
+              half = long / 2 + 6,
+              [a, at, up] = right
+                ? ['left', X(s.x) + 14, 5]
+                : left
+                  ? ['right', X(s.x) - 14, 5]
+                  : ['center', clamp(X(s.x), X(x0) + half, X(x1) - half), -17];
+            words(x, s.n, at, Y(s.z) + up, {
               s: 16,
-              a: X(s.x) > W * 0.6 ? 'right' : 'left',
+              a,
               c: '#18282b',
               halo: 'rgba(250,242,220,.9)',
             });

@@ -76,7 +76,7 @@ export const KINDS = [
     'Grasses, ferns, mosses, and weeds',
     'Giant chain fern',
     'plants',
-    /^(Grasses|Ferns|Mosses|Weeds)/,
+    /^(Grasses|Ferns|Mosses|Weeds|Invasive)/,
     'Plants of meadows, shade, and wet ground, along with non-native weeds. In total, 275 plant species in Yosemite are non-native.',
     'Grasses and ferns',
   ],

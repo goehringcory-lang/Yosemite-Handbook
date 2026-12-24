@@ -19,6 +19,7 @@ from pathlib import Path
 
 from common import HERE, OUT, PAGE
 from selenium import webdriver
+from selenium.common.exceptions import TimeoutException
 from selenium.webdriver.firefox.options import Options as FirefoxOptions
 from selenium.webdriver.firefox.service import Service as FirefoxService
 from selenium.webdriver.webkitgtk.options import Options as WebKitOptions
@@ -79,7 +80,7 @@ def main():
     named = [word for word in rest if word not in ("phone", "press")]
     driver = {"firefox": firefox, "webkit": webkit}[name]()
     try:
-        driver.set_script_timeout(60)
+        driver.set_script_timeout(180)  # the largest 3D pictures are slow without a graphics card
         if phone:
             around = Path(tempfile.mkdtemp()) / "phone.html"
             around.write_text(PHONE.format(PAGE.as_uri()))
@@ -100,7 +101,10 @@ def main():
             too_wide = driver.execute_script("return document.documentElement.scrollWidth - innerWidth")
             words = None
             if press:
-                n, words = driver.execute_async_script(PRESS)
+                try:
+                    n, words = driver.execute_async_script(PRESS)
+                except TimeoutException:
+                    n, words = 0, "it took too long to press everything"
                 actions += n
             errors = driver.execute_script("return errors.slice(0, 3)")
             if errors or words or too_wide > 0:

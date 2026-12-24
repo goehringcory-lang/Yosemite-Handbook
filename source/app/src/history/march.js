@@ -4,7 +4,7 @@
 // The routes follow the description in L. C. Greene, Yosemite: the Park and its Resources (1987). Nobody measured them at
 // the time, so they are drawn as rough lines. No village is marked and no text says where one was.
 import { calm, clamp } from '../kit.js';
-import { relief, view, ground, place, path } from './borders.js';
+import { relief, view, ground, placeAll, path } from './borders.js';
 
 const SOLDIERS = '#ff8a5c',
   FAMILIES = '#ffffff';
@@ -99,7 +99,13 @@ const map = (box, lines, places, label) => ({
         x.stroke();
       });
       x.restore();
-      if (!small) places.forEach(n => place(x, v, PLACE[n], W < 460 ? 15 : 17));
+      if (!small)
+        placeAll(
+          x,
+          v,
+          places.map(n => PLACE[n]),
+          W < 460 ? 15 : 17,
+        );
     },
     label,
     2.4,
@@ -228,7 +234,12 @@ export const MARCH = [
     by: 'Tenaya, as Bunnell recorded it. Bunnell remembered the date as June 5.',
   },
   {
-    ...map(SOUTH, [['toRiver', FAMILIES, 'new']], ['wawona', 'valley'], 'Map: from Yosemite Valley to the Fresno River'),
+    ...map(
+      SOUTH,
+      [['toRiver', FAMILIES, 'new']],
+      ['wawona', 'valley'],
+      'Map: from Yosemite Valley to the Fresno River',
+    ),
     when: 'Summer 1851',
     tab: 'Summer',
     t: 'On the reservation',

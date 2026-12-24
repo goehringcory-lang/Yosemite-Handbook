@@ -7,6 +7,7 @@ import {
   dark,
   calm,
   clamp,
+  headRoom,
   rng,
   disc,
   oval,
@@ -143,6 +144,7 @@ export const S1 = {
     );
   },
   bear_inc() {
+    A.tall(500);
     let m = 'a';
     A.seg(
       [
@@ -186,11 +188,10 @@ export const S1 = {
         };
         if (b) {
           if (!j) bar(1998, 1600, 'about 1,600');
-          S(
-            'text',
-            { x: f.X(2005.5), y: f.Y(mx * 0.45), 'text-anchor': 'middle' },
-            f.g,
-            j ? '1998 to 2012: not in source table' : '1999 to 2012: not in source table',
+          const gap = [j ? '1998 to 2012:' : '1999 to 2012:', 'not in source table'],
+            lines = f.X(2013) - f.X(1998) < 280 ? gap : [gap.join(' ')];
+          lines.forEach((text, i) =>
+            S('text', { x: f.X(2005.5), y: f.Y(mx * 0.45) + (i - (lines.length - 1)) * 19, 'text-anchor': 'middle' }, f.g, text),
           );
         }
         HIT.y.forEach((y, i) => bar(y, v[i]));
@@ -220,6 +221,7 @@ export const S1 = {
         (x, W, Hh) => {
           const n = C / (v / 12),
             dk = dark();
+          x.clearRect(0, 0, W, Hh);
           if (m === 't') {
             const R = Math.min(W * 0.36, (Hh - 120) * 0.4, 300),
               cx = W / 2,
@@ -353,7 +355,7 @@ export const S1 = {
             man(cx + 27 * k, v / 12, css('--c2'));
             words(x, 'You', cx + 27 * k, gy - (v / 12 + 4) * k - 4, { s: 16, a: 'center' });
             // a school bus for comparison
-            const X = cx + 44 * k;
+            const X = cx + 52 * k;
             if (X + 40 * k < W - 10) {
               x.fillStyle = '#e0a526';
               x.beginPath();
@@ -363,7 +365,7 @@ export const S1 = {
               for (let i = 0; i < 7; i++) x.fillRect(X + (3 + i * 5) * k, gy - 9 * k, 3.6 * k, 2.6 * k);
               disc(x, X + 8 * k, gy - 1.7 * k, 1.7 * k, '#22302f');
               disc(x, X + 31 * k, gy - 1.7 * k, 1.7 * k, '#22302f');
-              words(x, 'A 40-foot bus', X + 20 * k, gy - 13 * k - 4, { s: 16, a: 'center' });
+              words(x, 'A 40-foot bus', X, gy - 13 * k - 4, { s: 16 });
             }
             x.strokeStyle = css('--mut');
             x.lineWidth = 1.5;
@@ -479,18 +481,22 @@ export const S1 = {
       g,
       hov = null;
     const rad = y => Math.sqrt(clamp((AGE - (NOW - y)) / AGE, 0, 1));
+    A.tall(520);
     A.pane(h => {
       let base = null,
         bk = '';
       g = canvas(
         h,
         (x, W, Hh) => {
+          x.clearRect(0, 0, W, Hh);
+          // on a phone the words stand under the wood: the year, two lines of title and three of text
           const nar = W < 640,
-            R = nar ? Math.min(W * 0.42, Hh * 0.21) : Math.min(W * 0.33, (Hh - 60) * 0.47),
+            top = nar ? headRoom() + 12 : 0,
+            R = nar ? clamp((Hh - top - 180) / 2, 50, W * 0.42) : Math.min(W * 0.33, (Hh - 60) * 0.47),
             cx = nar ? W / 2 : R + 26,
-            cy = nar ? R + 92 : Hh / 2 + (Hh > 560 ? 24 : 36);
-          // the wood is drawn once
-          const key = W + 'x' + Hh;
+            cy = nar ? top + R : Hh / 2 + (Hh > 560 ? 24 : 36);
+          // the wood is drawn once for each size
+          const key = [W, Hh, R].join();
           if (bk !== key) {
             bk = key;
             const d = Math.min(2, devicePixelRatio || 1),
@@ -558,7 +564,7 @@ export const S1 = {
             inch = RIN * (1 - rad(e[0])),
             tx = nar ? 18 : cx + R + 44,
             tw = W - tx - 24;
-          let y = nar ? cy + R + 42 : Math.max(112, cy - 90);
+          let y = nar ? cy + R + 34 : Math.max(112, cy - 90);
           words(x, e[1], tx, y + 8, { s: nar ? 32 : 52, w: 700, f: "'National Park',sans-serif", c: css('--hi') });
           y += nar ? 34 : 46;
           x.font = `650 ${nar ? 20 : 22}px 'National Park',sans-serif`;
@@ -1092,7 +1098,7 @@ export const S1 = {
               on = false;
             }
           }
-          const top = Math.max(132, Hh * 0.2) + (W < 760 ? 66 : 0),
+          const top = Math.max(132, Hh * 0.2) + (W < 900 ? 66 : 0), // below a headline as wide as the picture
             bot = Hh - 46,
             Y = m => top + ((bot - top) * m) / D0;
           const sky = x.createLinearGradient(0, 0, 0, Hh);
@@ -1194,9 +1200,10 @@ export const S1 = {
               x.lineTo(cx + 4.4, py - 8);
               x.fill();
             }
-            words(x, q[0], cx, top - 58, { s: 18, w: 700, a: 'center', c: '#18282b' });
-            words(x, done ? `${Math.round(tend[i])} seconds` : `${Math.round(v * 2.23694)} mph`, cx, top - 36, {
-              s: 17,
+            const tight = (W - wx) * 0.29 < 92; // three columns on a phone
+            words(x, q[0], cx, top - 58, { s: tight ? 16 : 18, w: 700, a: 'center', c: '#18282b' });
+            words(x, done ? `${Math.round(tend[i])} ${tight ? 'sec' : 'seconds'}` : `${Math.round(v * 2.23694)} mph`, cx, top - 36, {
+              s: tight ? 16 : 17,
               a: 'center',
               c: done ? '#8a3b06' : '#18282b',
               w: done ? 700 : 500,
@@ -1585,7 +1592,7 @@ export const S1 = {
             u < 2 ? 'No error: straight above' : `${e.toFixed(1)} degrees off`,
             u < 2
               ? 'Sound waves travel straight up. This is where the owl hovers.'
-              : `From this angle, the vole seems about ${Math.round(off)} inches from its actual position`,
+              : `From this angle, the vole seems about ${Math.round(off)} inch${Math.round(off) === 1 ? '' : 'es'} from its actual position`,
           );
         },
         { 'aria-label': 'How sound bends as it leaves the snow' },

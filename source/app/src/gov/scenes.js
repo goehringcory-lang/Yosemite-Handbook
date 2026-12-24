@@ -9,6 +9,13 @@ import { rings } from './rings.js';
 import { heat } from './heat.js';
 import { warm } from './warm.js';
 import { lights } from './lights.js';
+import { stands } from './stands.js';
+import { campers } from './campers.js';
+import { sounds } from './sounds.js';
+import { quiet } from './quiet.js';
+import { deer } from './deer.js';
+import { winters } from './winters.js';
+import { wall } from './wall.js';
 
 // A picture that stands on the 3D map. Where the browser has no 3D graphics, the map says so by itself, and the headline
 // still tells what the picture would have shown
@@ -31,14 +38,41 @@ export const GOV_SCENES = {
     'Smoke sinks at night and climbs by day',
     'Modeled smoke movement during the July 2022 Washburn Fire.',
   ),
-  quakes: solid(quakes, 'West: deep. East: shallow.', '11,033 earthquakes since 1970, including 2,619 inside the park.'),
+  quakes: solid(
+    quakes,
+    'West: deep. East: shallow.',
+    '11,033 earthquakes since 1970, including 2,619 inside the park.',
+  ),
   heat: solid(
     heat,
     'Bare ground bakes. Trees and water stay cool.',
     'El Capitan Meadow reached 111 °F while Tenaya Lake measured 69 °F on the morning of August 30, 2021.',
   ),
-  lights: solid(lights, 'An island of darkness', 'Satellites detect no artificial light across more than 99% of the park.'),
+  lights: solid(
+    lights,
+    'An island of darkness',
+    'Satellites detect no artificial light across more than 99% of the park.',
+  ),
   domefire,
   rings,
   futures: warm,
+  stands,
+  campers,
+  sounds,
+  quiet: solid(
+    quiet,
+    'What people add to natural quiet',
+    'Across most of the park, vehicles, aircraft, and voices add less than 3 decibels on a summer day.',
+  ),
+  deer: solid(
+    deer,
+    'Up in May, down in October',
+    'In spring, a typical mule deer migrates 48 miles from its winter range into the high country.',
+  ),
+  winters: solid(
+    winters,
+    '18 times the snow, two years apart',
+    'Water in the April 2017 snowpack would fill Hetch Hetchy Reservoir 3.3 times; the April 2015 snowpack would fill one-fifth of it.',
+  ),
+  wall,
 };

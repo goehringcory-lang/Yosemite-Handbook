@@ -4,7 +4,7 @@ import { LZ, img } from '../data.js';
 import { env, alive, canvas, words, clamp, calm } from '../kit.js';
 import { A } from '../tool.js';
 import { el } from '../picture.js';
-import { T, clear, dark, dress, whole } from '../gov/ground.js';
+import { T, dark, dress, whole } from '../gov/ground.js';
 
 // the colors of the groups, in the order of the data
 const TONE = [
@@ -90,7 +90,6 @@ export async function forest37() {
   A.map();
   A.tall(560);
   A.room(440);
-  clear();
   TR.set({ labels: PLACES.map(([n, x, z]) => [n, x, z, 160]) });
   const [a, b] = await Promise.all([img(S.then), img(S.now)]);
   if (!open()) return;

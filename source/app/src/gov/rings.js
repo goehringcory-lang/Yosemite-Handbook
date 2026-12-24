@@ -330,6 +330,14 @@ export async function rings() {
       x.fillRect(px - 0.5, m + reach, 1, w < 700 ? 5 : 9);
       words(x, y, px, m + reach + (w < 700 ? 20 : 25), { s: 15, w: 600, a: 'center', c: '#f4ead8', halo: HALO });
     }
+    // where the plate of the chosen year will stand
+    const i = year - y0,
+      px = X((cum[i] + cum[i + 1]) / 2),
+      chosen = `${year}: ${flow[i]}% of average`,
+      up = close && w >= 700;
+    x.font = "700 17px 'Source Sans 3',sans-serif";
+    const tw = x.measureText(chosen).width + 22,
+      bx = clamp(px - tw / 2, 6, w - tw - 6);
     // the part that was measured
     const a = X(cum[GAUGE - y0]),
       b = X(1);
@@ -350,7 +358,15 @@ export async function rings() {
       x.stroke();
       const text =
         w < 700 ? 'Measured' : z - q < 220 ? `Measured since ${GAUGE}` : `Measured by stream gauge since ${GAUGE}`;
-      plate(x, text, (q + z) / 2, Y - 4, '#bfeaf6', w);
+      // on a phone, close up, it shares its row with the plate of the chosen year and takes the wider side
+      const row =
+        !close || up
+          ? [q, z]
+          : [
+              [q, Math.min(z, bx - 8)],
+              [Math.max(q, bx + tw + 8), z],
+            ].sort((c, d) => d[1] - d[0] - c[1] + c[0])[0];
+      if (row[1] - row[0] > 96) plate(x, text, (row[0] + row[1]) / 2, Y - 4, '#bfeaf6', w);
     }
     // the periods of the buttons, on a wide stage
     if (whole && k >= 1 && w >= 900)
@@ -372,15 +388,8 @@ export async function rings() {
       x.strokeRect(p, m - reach, q - p, reach * 2);
     }
     // the chosen year
-    const i = year - y0,
-      px = X((cum[i] + cum[i + 1]) / 2);
     if (px > -5 && px < w + 5) {
-      const text = `${year}: ${flow[i]}% of average`;
-      x.font = "700 17px 'Source Sans 3',sans-serif";
-      const tw = x.measureText(text).width + 22,
-        bx = clamp(px - tw / 2, 6, w - tw - 6),
-        up = close && w >= 700,
-        by = up ? m - reach - 42 : close ? h - 36 : Math.min(h - 40, m + T * 2.5 + 6);
+      const by = up ? m - reach - 42 : close ? h - 36 : Math.min(h - 40, m + T * 2.5 + 6);
       x.strokeStyle = '#fff';
       x.lineWidth = 1.5;
       x.beginPath();
@@ -394,7 +403,7 @@ export async function rings() {
       x.roundRect(bx, by, tw, 32, 8);
       x.fill();
       x.stroke();
-      words(x, text, bx + 11, by + 22, { s: 17, w: 700, c: '#fff' });
+      words(x, chosen, bx + 11, by + 22, { s: 17, w: 700, c: '#fff' });
     }
   };
   const step1 = q => q < 10;

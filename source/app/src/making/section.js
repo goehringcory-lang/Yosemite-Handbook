@@ -1,6 +1,7 @@
 // The cut through the ground: ocean, sinking plate, volcanoes, magma and granite, then erosion and tilt.
 // Places are in kilometers. x runs from the ocean in the west to the desert in the east, z runs down from sea level.
 import { Lava, Lens } from './lava.js';
+import { meets } from '../kit.js';
 import { time, at, clamp, smooth, mix, follow } from './story.js';
 
 const TRENCH = 96,
@@ -167,6 +168,7 @@ export class Section {
     this.lava = new Lava();
     this.lens = new Lens();
     this.covered = false; // true while something lies over the lower part of the picture
+    this.over = []; // boxes that names stay out of: the headline, the buttons
   }
   // p: the point in the film. beat: seconds since the scene opened, for everything that never stops moving
   draw(x, W, H, p, beat) {
@@ -628,6 +630,11 @@ export class Section {
         x.textAlign = o.align || 'center';
         const half = x.measureText(t).width / 2;
         if (!o.align) a = clamp(a, half + (ruler ? 62 : 8), W - half - 8);
+        const left = a - half * { left: 0, center: 1, right: 2 }[o.align || 'center'];
+        if (meets([left - 6, b - 17, left + 2 * half + 6, b + 6], this.over)) {
+          x.restore();
+          return true;
+        }
         x.lineJoin = 'round';
         x.lineWidth = 4;
         x.strokeStyle = o.light ? 'rgba(255,255,255,.7)' : 'rgba(24,15,10,.78)';
@@ -644,12 +651,14 @@ export class Section {
         (1 - smooth(at('quiet', 0.7), at('quiet', 1), s.p));
     const far = 1 - smooth(0.05, 0.4, close);
     if (far > 0.03 && s.p < at('worn', 0.9)) {
-      const q = this.plate(s)(-62, 5);
-      say('Ocean', X(38), s.sea - 10, { alpha: far, light: true });
+      const q = this.plate(s)(-62, 5),
+        deep = Math.min(Z(66), H - 58); // above the button for the ten parts, also in a low window
+      // over the water, or in it where the headline hangs low
+      if (say('Ocean', X(38), s.sea - 10, { alpha: far, light: true })) say('Ocean', X(38), s.sea + 18, { alpha: far });
       if (s.dive > 0.05) {
         say(small ? 'Farallon Plate' : 'Farallon Plate, sliding east', X(q[0]), Z(q[1] + 24), { alpha: far });
         // on a phone the last label of this view needs the same place
-        say(small ? 'North America' : 'North American Plate', X(small ? 300 : 348), Z(66), {
+        say(small ? 'North America' : 'North American Plate', X(small ? 300 : 348), deep, {
           alpha: far * gone(214, 200) * (small ? 1 - gone(84, 80) : 1),
         });
         say('Volcanoes', X(250), s.up(5.7), { alpha: far * gone(196, 180) * (1 - gone(84, 80)), light: true });
@@ -659,7 +668,7 @@ export class Section {
         say('Water leaves the plate', X(152), Z(112), {
           alpha: far * gone(190, 170) * (1 - gone(84, 80)) * (small ? 0 : 1),
         });
-        say('The plate slides in at a flatter angle', X(236), Z(66), { alpha: far * gone(80, 70) });
+        say('The plate slides in at a flatter angle', X(236), deep, { alpha: far * gone(80, 70) });
       }
     }
     if (s.tilt > 0.02 && s.p < at('river', 0.15)) {

@@ -2,14 +2,17 @@ const J = k => JSON.parse(document.getElementById('d-' + k).textContent);
 // big files are parsed the first time a scene asks for them
 const CA = {};
 export const LZ = k => CA[k] || (CA[k] = J(k));
-export async function un(b) {
+const bytes = b => {
   const s = atob(b),
     u = new Uint8Array(s.length);
   for (let i = 0; i < s.length; i++) u[i] = s.charCodeAt(i);
-  return new Uint8Array(
+  return u;
+};
+const inflate = async u =>
+  new Uint8Array(
     await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer(),
   );
-}
+export const un = async b => inflate(bytes(b));
 export const grid = async g => {
   const a = new Int16Array((await un(g.d)).buffer),
     e = new Float32Array(a.length),
@@ -33,18 +36,15 @@ const bits = (b, n) => {
 // In the one file they are at hand. On the website each one comes over the network, so it can be late or not come at all.
 // pause: milliseconds before a lost picture is asked for again. watch: gets every picture that is on its way (picture.js)
 export const net = { pause: 1500, watch: coming => coming };
+const gone = () =>
+  Object.assign(new Error('A picture did not arrive. Check the connection and load the page again.'), { lost: true });
 const arrival = i =>
   new Promise((done, lost) => {
     let more = 2;
     i.addEventListener('load', () => done(i));
     i.addEventListener('error', () => {
       if (more--) setTimeout(() => (i.src = i.src), net.pause);
-      else
-        lost(
-          Object.assign(new Error('A picture did not arrive. Check the connection and load the page again.'), {
-            lost: true,
-          }),
-        );
+      else lost(gone());
     });
   });
 // a picture to draw from
@@ -59,6 +59,24 @@ export const shown = i =>
     .watch(arrival(i))
     .then(() => i.decode())
     .catch(() => {});
+// Sounds and clouds of laser points are as heavy as pictures, so they come in the same way: "data:…" in the one file, an
+// address on the website. Gives the bytes.
+export const file = async src => {
+  if (src.startsWith('data:')) return bytes(src.slice(src.indexOf(',') + 1));
+  const ask = async more => {
+    try {
+      const r = await fetch(src);
+      if (!r.ok) throw new Error(`${r.status} ${src}`);
+      return new Uint8Array(await r.arrayBuffer());
+    } catch (e) {
+      if (!more) throw gone();
+      await new Promise(done => setTimeout(done, net.pause));
+      return ask(more - 1);
+    }
+  };
+  return net.watch(ask(2));
+};
+export const unfile = async src => inflate(await file(src));
 // Does a slow job once and keeps what it gives. After a failure the next call tries again.
 export const once = job => {
   let kept = null;

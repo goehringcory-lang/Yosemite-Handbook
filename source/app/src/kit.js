@@ -42,14 +42,23 @@ export const headRoom = () => {
   const r = document.getElementById('read');
   return r && !r.hidden ? r.offsetTop + r.offsetHeight + 8 : 10;
 };
-// Where the name of a section and the headline beside it lie on its opening picture: boxes of left, top, right, bottom.
-// Words in the picture keep away from them
-export const covered = () =>
-  document.querySelector('#bar .over')
-    ? ['bar', 'read']
-        .map(id => document.getElementById(id))
-        .map(e => [e.offsetLeft, e.offsetTop, e.offsetLeft + e.offsetWidth, e.offsetTop + e.offsetHeight])
-    : [];
+// Where the headline's own words lie over a canvas, on the opening picture of a section also its name, and the button for
+// the numbers: boxes of left, top, right, bottom. A short title takes less room than the sentence below it. Names in a
+// picture keep away from them. more: a selector for other things that lie over this canvas
+export const covered = (canvas, more = '') => {
+  const at = canvas.getBoundingClientRect(),
+    line = document.createRange();
+  return [
+    ...document.querySelectorAll(
+      '#bar:has(.over), #read:not([hidden]) > *, #tblbtn:not([hidden])' + (more && ', ' + more),
+    ),
+  ].map(e => {
+    line.selectNodeContents(e);
+    const b = (e.matches('#bar, #read > *') ? line : e).getBoundingClientRect();
+    return [b.left - at.left, b.top - at.top, b.right - at.left, b.bottom - at.top];
+  });
+};
+export const meets = (a, boxes) => boxes.some(b => a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1]);
 // a canvas that fills its host, redraws on resize and theme change, and stops when the scene closes
 export function canvas(host, draw, a = {}) {
   const cv = H('canvas', { class: 'full', role: 'img', ...a }, host),
@@ -124,32 +133,49 @@ export const oval = (x, a, b, rx, ry, c, t = 0) => {
   x.ellipse(a, b, rx, ry, t, 0, 7);
   x.fill();
 };
+// A name whose place is in the picture stands there in full: at the edge it is moved in.
+const inward = (x, t, a, align) => {
+  const m = x.getTransform(),
+    from = -m.e / m.a,
+    to = from + x.canvas.width / m.a,
+    w = x.measureText(t).width,
+    left = a - (align === 'right' ? w : align === 'center' ? w / 2 : 0);
+  if (m.b || !(a >= from && a <= to) || w > to - from - 8) return a;
+  return a + clamp(left, from + 4, to - 4 - w) - left;
+};
+// breaks a sentence into lines that are no wider than w
+const inLines = (x, t, w) => {
+  const lines = [];
+  for (const k of t.split(' ')) {
+    const longer = lines.length ? lines.at(-1) + ' ' + k : k;
+    if (lines.length && x.measureText(longer).width <= w) lines[lines.length - 1] = longer;
+    else lines.push(k);
+  }
+  return lines;
+};
+// words on a canvas. o: s size, w weight, f font, a and b alignment, c color, halo, wide (break the lines at this width)
 export function words(x, t, a, b, o = {}) {
-  x.font = `${o.w || 600} ${o.s || 16}px ${o.f || "'Source Sans 3',sans-serif"}`;
+  const size = o.s || 16;
+  x.font = `${o.w || 600} ${size}px ${o.f || "'Source Sans 3',sans-serif"}`;
   x.textAlign = o.a || 'left';
   x.textBaseline = o.b || 'alphabetic';
-  if (o.halo) {
-    x.lineWidth = 4;
-    x.lineJoin = 'round';
-    x.strokeStyle = o.halo;
-    x.strokeText(t, a, b);
-  }
-  x.fillStyle = o.c || css('--ink');
-  x.fillText(t, a, b);
+  (o.wide ? inLines(x, String(t), o.wide) : [t]).forEach((line, i) => {
+    const at = inward(x, line, a, o.a),
+      y = b + i * size * 1.25;
+    if (o.halo) {
+      x.lineWidth = 4;
+      x.lineJoin = 'round';
+      x.strokeStyle = o.halo;
+      x.strokeText(line, at, y);
+    }
+    x.fillStyle = o.c || css('--ink');
+    x.fillText(line, at, y);
+  });
 }
 export function wrap(x, t, a, b, w, lh) {
-  let l = '',
-    y = b;
-  for (const k of t.split(' ')) {
-    const n = l ? l + ' ' + k : k;
-    if (x.measureText(n).width > w && l) {
-      x.fillText(l, a, y);
-      l = k;
-      y += lh;
-    } else l = n;
-  }
-  x.fillText(l, a, y);
-  return y + lh;
+  const lines = inLines(x, t, w);
+  lines.forEach((line, i) => x.fillText(line, a, b + i * lh));
+  return b + lines.length * lh;
 }
 // smooth closed outline through points in a 100-unit box
 const sm = P => {
