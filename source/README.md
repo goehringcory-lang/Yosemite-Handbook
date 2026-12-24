@@ -142,6 +142,7 @@ The other files came with version 2, which is not in this repository.
 | Fish and frogs map | `app/src/fishfrog.js`, `data/d_fishfrog.json`, made by `scripts/fishfrog/make_data.py` |
 | Astronomy pages beside Night sky | `app/src/astro/`, and the block between two marker comments in `app/page.css` |
 | Drag-across timeline on Time machine | `app/src/history/dragline.js`, `dragline_dates.js` |
+| Films to watch on the pages, and the Films page | `app/src/films/`: `list.js` says which film stands on which page |
 | Trivia quiz | `app/src/trivia*.js`. After a fact is rewritten, run `node scripts/trivia_snapshots.mjs` |
 
 ## Rules built into the data. Please keep them.
@@ -189,6 +190,15 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `prints.py` | Everything that prints, and how many pages it takes |
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
+
+Later on December 24, 2026: the film windows (`app/src/films/`) and the maps of iNaturalist sightings on the species cards
+(`app/src/field/sightings.js`, `data/d_inat.json`, `scripts/inat/`) were added: 268 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 and 390 x 780, no errors. `cards.py`: all 364 cards opened at three sizes. `monkey.py`: 9,573
+  presses, no errors. `tools.py`, `content.py`, `no_3d.py`: no troubles. WebKit (at 390 x 780) and Firefox: all of them, no errors.
+- The films are the only thing in the handbook that needs the internet. YouTube and nps.gov cannot be reached from the test machine, so a
+  real film has not been played there. The windows were tested with stand-ins.
+- Nothing about a species under HIDDEN or NEVER in `scripts/inat/species.py` is stored in the handbook, not even a count.
 
 Version of December 24, 2026 (the park service wording of pull request 4, joined with seven pictures from government data): 267 pages
 and pictures.

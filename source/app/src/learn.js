@@ -12,6 +12,7 @@ import { askPage, askPractice, checkPage, checkPractice, factsPage, newsPage, ne
 import { keptPage } from './kept.js';
 import { NUMBERS, numbersBelow } from './numbers.js';
 import { placeSide } from './place.js';
+import { FILMS_TOOL } from './films/films.js';
 
 // ---------- studies: a dot for every study, and a list to search below
 let paperSubj = '';
@@ -222,6 +223,7 @@ const LOOK = [
     short: 'Click anywhere on the map for a site report on that location.',
     words: 'map location report',
   },
+  FILMS_TOOL,
   {
     id: 'papers',
     nav: 'Studies',
@@ -258,6 +260,6 @@ const PROGRAMS = [
   TRIVIA_TOOL,
   from2('paths', { short: 'Eight guided routes through the handbook for different roles and seasons.' }),
 ];
-export const TOOLS = [...LOOK, ...PROGRAMS].map(t => ({ ...t, what: TOOL[t.id].what, tips: TOOL[t.id].tips }));
+export const TOOLS = [...LOOK, ...PROGRAMS].map(t => ({ ...t, what: t.what || TOOL[t.id].what, tips: t.tips || TOOL[t.id].tips }));
 export const LOOK_IDS = LOOK.map(t => t.id);
 export const PROGRAM_IDS = PROGRAMS.map(t => t.id);
