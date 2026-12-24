@@ -4,7 +4,7 @@ import { LZ } from '../data.js';
 import { env, canvas, words } from '../kit.js';
 import { A } from '../tool.js';
 import { el } from '../picture.js';
-import { T, clear, dark, dress, frames, space, whole } from '../gov/ground.js';
+import { T, dark, dress, frames, space, whole } from '../gov/ground.js';
 
 const NAMED = {
   'Soda Springs': [
@@ -50,7 +50,6 @@ export function springs() {
   A.map();
   A.tall(500);
   A.room(430);
-  clear();
   const U = { uVoid: { value: dark() }, uTime: { value: 0 } };
   dress(GROUND, U);
   const G = space(),

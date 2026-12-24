@@ -1275,6 +1275,7 @@ export const HUMAN = {
     scenes: [
       'Comparing Yosemite’s first tourists with today’s crowds',
       'Annual park visits since 1906',
+      'Where Yosemite’s campers come from',
       'Monthly visitation patterns, 1979 to 2025',
       'Where you may camp and build a fire',
     ],

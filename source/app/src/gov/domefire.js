@@ -2,7 +2,7 @@
 // pictures rendered in Blender from satellite pictures, heights and tree heights.
 import { tip } from '../chart.js';
 import { LZ, img } from '../data.js';
-import { alive, canvas, words, calm, clamp } from '../kit.js';
+import { alive, canvas, words, calm, clamp, covered, meets } from '../kit.js';
 import { A } from '../tool.js';
 
 const CLASSES = [
@@ -54,10 +54,13 @@ export async function domefire() {
     s.addColorStop(1, 'rgba(10,18,22,0)');
     x.fillStyle = s;
     x.fillRect(0, top, W, p.h * 0.3);
+    const over = covered(x.canvas);
+    x.font = "650 16px 'Source Sans 3',sans-serif";
     for (const [name, [u, v]] of Object.entries(S.names)) {
       const px = p.x + (u / 100) * p.w,
-        py = p.y + (v / 100) * p.h;
-      if (py < top + 34 || px < 60 || px > W - 60 || (W > 700 && px < 470 && py < 120)) continue;
+        py = p.y + (v / 100) * p.h,
+        half = x.measureText(name).width / 2 + 6;
+      if (py < top + 34 || px < 60 || px > W - 60 || meets([px - half, py - 38, px + half, py], over)) continue;
       x.fillStyle = '#fff';
       x.fillRect(px - 0.75, py - 16, 1.5, 14);
       words(x, name, px, py - 21, { s: 16, w: 650, a: 'center', c: '#fff', halo: HALO });

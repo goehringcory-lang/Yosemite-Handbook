@@ -1,7 +1,7 @@
 // The film "How Yosemite formed", and a magma chamber to fill by hand.
 // The film can be played, or pulled back and forth on its timeline or on the picture itself.
 import { H } from '../chart.js';
-import { env, canvas, calm } from '../kit.js';
+import { env, canvas, calm, covered } from '../kit.js';
 import { CHAPTERS, chapterAt, time, at, ageInWords, clamp, smooth } from './story.js';
 import { Section } from './section.js';
 import { Valley } from './valley.js';
@@ -31,6 +31,7 @@ function film() {
     playing = false,
     touched = false,
     moved = 0, // when the timeline moved last
+    measured = -1e9, // when the headline and the buttons over the picture were measured last
     shown = '',
     spare = null; // a second canvas for the moment when one view gives way to the other
   const parts = {};
@@ -86,6 +87,10 @@ function film() {
       text();
     }
     section.covered = !touched && W < 560; // the play button and its line of help lie over the picture
+    if (now - measured > 250) {
+      measured = now;
+      section.over = covered(x.canvas, touched ? '' : '.filmplay, .filmhint');
+    }
     if (turn < 1 || !valley) section.draw(x, W, Hh, valley ? p : Math.min(p, at('river', 0.05)), beat);
     if (turn > 0 && valley) {
       if (turn < 1) {
@@ -95,6 +100,7 @@ function film() {
         spare.height = x.canvas.height;
         spare.getContext('2d').drawImage(x.canvas, 0, 0);
       }
+      valley.over = section.over;
       valley.draw(x, W, Hh, p, beat, still ? 1.5 : 1);
       if (turn < 1) {
         x.globalAlpha = 1 - turn;
@@ -116,6 +122,7 @@ function film() {
   function touch() {
     if (touched) return;
     touched = true;
+    measured = -1e9;
     parts.big.remove();
     parts.hint.remove();
   }

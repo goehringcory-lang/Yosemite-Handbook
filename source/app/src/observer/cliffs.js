@@ -2,7 +2,7 @@
 import { tip } from '../chart.js';
 import { env } from '../kit.js';
 import { A } from '../tool.js';
-import { T, EX, clear, dark, dress, frames, space, whole } from '../gov/ground.js';
+import { T, EX, dark, dress, frames, space, whole } from '../gov/ground.js';
 
 // known pairs in 2025, by region, from the park's page on climbing closures. The light stands over the middle of a region
 const REGIONS = [
@@ -27,7 +27,6 @@ export function falconland() {
   const TR = env.TR;
   A.map();
   A.tall(480);
-  clear();
   const U = {
     uVoid: { value: dark() },
     uGrow: { value: TR.reduced ? 1 : 0 },

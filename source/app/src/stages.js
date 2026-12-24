@@ -1850,12 +1850,12 @@ export const ST = {
         { x1: f.X(1851), x2: f.X(1851), y1: f.m.t - 6, y2: f.H - f.m.b, stroke: c.ink, 'stroke-width': 2 },
         f.g,
       );
-      const right = f.W > 620;
+      const right = f.W - f.X(1851) > 185; // room for the words beside the line
       S(
         'text',
         { x: f.X(1851) + (right ? 8 : -8), y: f.m.t + 6, class: 'dl', 'text-anchor': right ? 'start' : 'end' },
         f.g,
-        right ? '1851: Tribes forced out' : '1851: Tribes forced out',
+        '1851: Tribes forced out',
       );
     });
     tbl(
@@ -2083,7 +2083,7 @@ export const ST = {
           y: [mn >= 0 && mn < mx * 0.5 ? 0 : mn - (mx - mn) * 0.08, mx + (mx - mn) * 0.05 || 1],
           xt: nice(x0, y1, 5),
           yl: n,
-          m: { l: 58 },
+          m: { l: mx >= 1e6 ? 80 : 58 },
         });
         lines(f, ys, [{ v, c: col, w: 2.5 }]);
         v.forEach((z, i) => z != null && S('circle', { cx: f.X(ys[i]), cy: f.Y(z), r: 2.6, fill: col }, f.g));
@@ -2102,7 +2102,7 @@ export const ST = {
           xf: fmt,
           xt: nice(...fx, 4),
           yl: 'Each dot is one year',
-          m: { l: 62, b: 48 },
+          m: { l: fy[1] >= 1e6 ? 84 : 62, b: 48 },
         });
         S(
           'text',

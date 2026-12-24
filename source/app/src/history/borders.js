@@ -1,7 +1,7 @@
 // Maps of the park's borders, drawn on the relief picture that scripts/borders/border_map.py makes.
 // Places are in kilometers east and south of the northwest corner of the guide's own map.
 import { LZ, img, once } from '../data.js';
-import { words } from '../kit.js';
+import { words, meets } from '../kit.js';
 
 export const border = () => LZ('border');
 export const relief = once(() => img(border().img));
@@ -133,12 +133,10 @@ export function homeland(x, v, picture) {
   x.fill();
 }
 
-// a ring on the map with a name beside it
-export function place(x, v, [east, south, name], size = 16) {
+// a ring on the map with a name beside it, on the side with more room
+export function place(x, v, [east, south, name], size = 16, right = v.X(east) - v.frame[0] < v.frame[2] * 0.5) {
   const a = v.X(east),
-    b = v.Z(south),
-    [l, , w] = v.frame,
-    right = a - l < w * 0.5;
+    b = v.Z(south);
   x.beginPath();
   x.arc(a, b, 6, 0, 7);
   x.lineWidth = 6;
@@ -149,4 +147,34 @@ export function place(x, v, [east, south, name], size = 16) {
   x.stroke();
   if (name)
     words(x, name, a + (right ? 13 : -13), b + 5, { s: size, a: right ? 'left' : 'right', c: '#fff', halo: '#0b1a1c' });
+}
+// several places at once. Each name stands to the left or right of its ring, so that on a small map too no name lies on
+// another name or on a ring
+export function placeAll(x, v, list, size) {
+  x.font = `600 ${size}px 'Source Sans 3',sans-serif`;
+  const [l, , w] = v.frame,
+    at = list.map(([east, south, name]) => {
+      const a = v.X(east),
+        b = v.Z(south),
+        wide = x.measureText(name).width + 15,
+        [up, down] = [b - size * 0.6, b + size * 0.6];
+      return {
+        ring: [a - 8, b - 8, a + 8, b + 8],
+        left: [a - wide, up, a - 10, down],
+        right: [a + 10, up, a + wide, down],
+      };
+    }),
+    usual = at.map(p => (p.ring[0] + p.ring[2]) / 2 - l < w * 0.5);
+  let best;
+  for (let k = 0; k < 2 ** at.length; k++) {
+    const sides = usual.map((right, i) => right !== !!((k >> i) & 1)),
+      names = at.map((p, i) => (sides[i] ? p.right : p.left)),
+      faults = names.reduce((n, q, i) => {
+        const others = [...names.slice(i + 1), ...at.filter((p, j) => j !== i).map(p => p.ring)];
+        return n + others.filter(r => meets(q, [r])).length + (q[0] < l || q[2] > l + w ? 1 : 0);
+      }, 0),
+      turned = sides.filter((right, i) => right !== usual[i]).length;
+    if (!best || faults * 10 + turned < best.score) best = { score: faults * 10 + turned, sides };
+  }
+  list.forEach((p, i) => place(x, v, p, size, best.sides[i]));
 }

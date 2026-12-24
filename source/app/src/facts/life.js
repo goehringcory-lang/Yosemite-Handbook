@@ -458,6 +458,7 @@ export const LIFE = {
     ],
     scenes: [
       'Where mammal species live across Yosemite',
+      'Mule deer that follow the melting snow',
       'Grinnell’s transect across the Sierra Nevada',
       'Which mammals gained and lost elevation range',
       'Human food in the diet of Yosemite bears',

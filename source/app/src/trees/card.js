@@ -33,7 +33,7 @@ export function card(host, k, close) {
   const b = H('div', { class: 'row' }, box);
   H('button', { type: 'button', class: 'btn main' }, b, 'Compare its range').addEventListener('click', () => {
     env.tree = k;
-    A.go('forest.2');
+    A.go('forest.3');
   });
   H('button', { type: 'button', class: 'btn' }, b, 'Close').addEventListener('click', close);
 }

@@ -1,6 +1,6 @@
 // A whole year of nights in one picture: when the Sun is down far enough, and when the Moon is down as well.
 import { fmt } from '../chart.js';
-import { env, alive, canvas, clamp, css, dark, MO, MONTH } from '../kit.js';
+import { env, alive, canvas, clamp, css, dark, MO, MONTH, covered, meets } from '../kit.js';
 import { sky } from './dome.js';
 import { night, clock, phase, above, moon, moment } from './ephemeris.js';
 import { wish } from './wish.js';
@@ -132,7 +132,8 @@ export async function darkness() {
       x.fillStyle = COLOR.best;
       x.fillRect(X(i), m.t + h + 5, w / list.length + 0.6, 9);
     });
-    // meteor showers, above the picture
+    // meteor showers, above the picture, where a long headline leaves room for their names
+    const heads = covered(x.canvas);
     list.forEach((n, i) => {
       if (!n.shower) return;
       const a = X(i + 0.5);
@@ -143,8 +144,9 @@ export async function darkness() {
       x.lineTo(a, m.t - 3);
       x.fill();
       // two of them come so soon after another shower that their names do not fit
-      if (!narrow && n.shower !== 'Eta Aquariids' && n.shower !== 'Leonids')
-        say(n.shower, clamp(a, m.l + 40, W - 42), m.t - 17, soft, 'center');
+      if (narrow || n.shower === 'Eta Aquariids' || n.shower === 'Leonids') return;
+      const mid = clamp(a, m.l + 40, W - 42);
+      if (!meets([mid - 42, m.t - 30, mid + 42, m.t - 12], heads)) say(n.shower, mid, m.t - 17, soft, 'center');
     });
     // words on the picture
     const c = 'rgba(255,255,255,.92)';
@@ -189,13 +191,13 @@ export async function darkness() {
         : n.hours > n.all - 0.01
           ? 'No Moon during dark hours.'
           : up && set
-            ? `The Moon sets at ${set.replace(/\.$/, '')}.`
+            ? `The Moon sets at ${set}.`
             : rise
-              ? `The Moon rises at ${rise.replace(/\.$/, '')}.`
+              ? `The Moon rises at ${rise}.`
               : '';
     A.read(
       `${MONTH[n.month]} ${n.day}: truly dark from ${clock(n.dark)} to ${clock(n.dawn)}`,
-      `Sunset ${clock(n.sunset)}, sunrise ${clock(n.sunrise).replace(/\.$/, '')}. ${luna} Moonless dark hours: ${n.hours ? hours(n.hours) : 'none'}.` +
+      `Sunset ${clock(n.sunset)}, sunrise ${clock(n.sunrise)}. ${luna} Moonless dark hours: ${n.hours ? hours(n.hours) : 'none'}.` +
         (n.shower ? ` The ${n.shower} meteor shower peaks tonight.` : ''),
     );
     g.redraw();

@@ -2,7 +2,7 @@
 // the Dipper in three dimensions, the Summer Triangle at one distance, star colors, the moving pole, Algol, and the
 // river between Vega and Altair.
 import { H, fmt } from '../chart.js';
-import { env, canvas, clamp, calm, MONTH, rng } from '../kit.js';
+import { env, canvas, clamp, calm, meets, MONTH, rng } from '../kit.js';
 import { Dome } from '../night/dome.js';
 import { skyIn, dayName, dateOf } from '../night/scenes.js';
 import { at, clock, moment, moon, planet, sun, sidereal, above, PLANETS } from '../night/ephemeris.js';
@@ -184,7 +184,7 @@ async function wheel() {
     x.strokeStyle = 'rgba(160,184,210,.35)';
     x.stroke();
     // names, most important first, without writing over each other
-    const taken = [];
+    const taken = [[cx - 6, cy - 6, cx + 70, cy + 18]]; // the word at the zenith
     names
       .sort((a, b) => a[4] - b[4])
       .forEach(([text, a, b, color]) => {
@@ -859,7 +859,7 @@ async function bright() {
     });
     // bars: how bright each looks, on a scale that grows ten times at each mark
     const base = Hh - 30,
-      high = base - (cy + 100),
+      high = base - (cy + (W < 520 ? 124 : 106)),
       scale = v => ((Math.log10(clamp(v, 0.1, 1e4)) + 1) / 5) * high;
     if (high < 50) return;
     x.strokeStyle = 'rgba(160,184,210,.25)';
@@ -902,6 +902,7 @@ async function bright() {
     }
     say(x, 'How bright it looks, next to Vega tonight = 1', W / 2, Hh - 9, { s: 13, a: 'center', c: MUT, w: 500 });
   }
+  A.tall(480);
   g = canvas(box, draw, { 'aria-label': 'Vega, Altair and Deneb: how bright they look, and how bright they would look at the same distance.' });
   A.slider({
     k: 'same',
@@ -997,9 +998,11 @@ async function color() {
       x.lineTo(l, y + 21);
       x.stroke();
       say(x, letter, (l + rr) / 2, y - 9, { s: on ? 22 : 16, a: 'center', c: on ? GOLD : MUT });
-      // one name to a class on a narrow scale, on two levels so that neighbors stay apart
-      (W < 620 ? who.slice(0, 1) : who.slice(0, 3)).forEach((n, i) =>
-        say(x, n, (l + rr) / 2, y + 38 + (W < 620 ? (k % 2 ? 0 : 17) : i * 17), {
+      // fewer names to a class on a narrow scale, and every second class one level lower, so that neighbors stay apart
+      const names = W < 620 ? 1 : W < 920 ? 2 : 3,
+        low = W < 920 && !(k % 2) ? names * 17 : 0;
+      who.slice(0, names).forEach((n, i) =>
+        say(x, n, (l + rr) / 2, y + 38 + low + i * 17, {
           s: W < 620 ? 12.5 : 14,
           a: 'center',
           c: on ? INK : MUT,
@@ -1119,6 +1122,18 @@ async function pole() {
     x.strokeStyle = 'rgba(255,211,77,.45)';
     x.lineWidth = 1.5;
     x.stroke();
+    // the words beside the pole stand where no star is named; the names and the years keep clear of them
+    const text = `North pole of the sky, ${era(year)}`;
+    x.font = "600 15px 'Source Sans 3', sans-serif";
+    const wide = x.measureText(text).width / 2 + 6,
+      mid = clamp(here[0], wide, W - wide),
+      box = y => [mid - wide, y - 15, mid + wide, y + 5],
+      names = show.map(n => {
+        const [a, b] = put(...stars[n]);
+        return [a + 8, b - 20, a + 8 + x.measureText(n).width, b - 3];
+      }),
+      hits = y => names.filter(n => meets(box(y), [n])).length,
+      line = (here[1] > cy ? [here[1] + 30, here[1] - 24] : [here[1] - 24, here[1] + 30]).sort((a, b) => hits(a) - hits(b))[0];
     for (let y = -10000; y < 16000; y += 2000) {
       const a = (90 - 0.013969 * (y - 2000)) * RAD,
         p = [cx - R * Math.cos(a), cy - R * Math.sin(a)],
@@ -1137,27 +1152,23 @@ async function pole() {
         const side = Math.cos(a) > 0.35 ? 1 : Math.cos(a) < -0.35 ? -1 : 0,
           w = x.measureText(era(y)).width,
           l = side > 0 ? lx - w : side < 0 ? lx : lx - w / 2,
-          crowded = show.some(n => {
-            const [u, v] = put(...stars[n]);
-            return l < u + 8 + x.measureText(n).width && l + w > u + 8 && ly - 11 < v - 3 && ly + 3 > v - 19;
-          });
+          crowded = meets([l, ly - 11, l + w, ly + 3], [...names, box(line)]);
         if (!crowded) say(x, era(y), lx, ly, { s: 14, a: side > 0 ? 'right' : side < 0 ? 'left' : 'center', c: '#d9bd6a' });
       }
     }
-    show.forEach(n => {
-      const [ra, dec] = stars[n],
-        q = put(ra, dec);
-      say(x, n, q[0] + 8, q[1] - 6, { s: 14, c: INK });
-    });
     // where the pole is in the chosen year
     const q = here;
+    show.forEach((n, i) => {
+      const [a, b] = put(...stars[n]);
+      if (!meets(box(line), [names[i]])) say(x, n, a + 8, b - 6, { s: 14, c: INK });
+    });
     x.strokeStyle = GOLD;
     x.lineWidth = 2.6;
     x.beginPath();
     x.arc(q[0], q[1], 11, 0, 7);
     x.stroke();
     dot(x, q[0], q[1], 2.6, [255, 211, 77]);
-    say(x, `North pole of the sky, ${era(year)}`, q[0], q[1] + (q[1] > cy ? 30 : -24), { s: 15, a: 'center', c: GOLD });
+    say(x, text, mid, line, { s: 15, a: 'center', c: GOLD });
   }
   g = canvas(box, draw, { 'aria-label': 'The north pole of the sky moves in a circle past Thuban, Polaris and Vega over 26,000 years.' });
   A.slider({

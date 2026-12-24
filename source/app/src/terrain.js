@@ -232,6 +232,12 @@ export class Terrain {
     this.view('park', true);
     new ResizeObserver(() => this.size()).observe(host);
     this.size();
+    this.over = { at: -1e9, boxes: [] };
+    const grown = new ResizeObserver(() => {
+      this.over.at = -1e9;
+      this.dirty = true;
+    });
+    document.querySelectorAll('#read, #mapbtns, #tblbtn, #inset').forEach(e => grown.observe(e));
     let dn = null;
     r.domElement.addEventListener('pointerdown', e => (dn = [e.clientX, e.clientY]));
     r.domElement.addEventListener('pointerup', e => {
@@ -436,6 +442,7 @@ export class Terrain {
     this.cam.aspect = w / h;
     this.cam.updateProjectionMatrix();
     if (this.fitted && !this.moved) this.refit(!!this.fly);
+    else if (this.cam.view?.enabled) this.aside(...this.asideNow());
     this.r.getDrawingBufferSize(this.U.uRes.value);
     this.dirty = true;
   }
@@ -600,8 +607,9 @@ export class Terrain {
       d: 1700,
     };
   }
-  view(v, now) {
-    let off = null;
+  // down: how many pixels below the middle the place stands, where a headline covers the upper part of the map
+  view(v, now, down = null) {
+    let off = down == null ? null : [this.asideNow(), [0, -down]];
     if (this.fitted) {
       if (v === 'park') return this.refit(true);
       off = [this.asideNow(), this.free(this.fitted.room(this.host.clientWidth, this.host.clientHeight))];
@@ -827,12 +835,28 @@ export class Terrain {
     });
     this.dirty = true;
   }
+  // the boxes of what lies over the map: the headline, the buttons, a graph. Measured four times a second at most
+  above() {
+    const now = performance.now();
+    if (now - this.over.at > 250) {
+      const m = this.host.getBoundingClientRect();
+      this.over = {
+        at: now,
+        boxes: [...document.querySelectorAll('#read, #mapbtns, #tblbtn, #inset, .under-map.low')]
+          .filter(e => e.offsetWidth)
+          .map(e => e.getBoundingClientRect())
+          .map(b => [b.left - m.left, b.top - m.top, b.right - m.left, b.bottom - m.top]),
+      };
+    }
+    return this.over.boxes;
+  }
   place() {
     const W = this.host.clientWidth,
       H = this.host.clientHeight,
+      over = this.above(),
       used = [];
-    // names stay clear of the headline, unless the map does so itself, and of a graph that lies over the map
-    let [left, top, right, foot] = [0, this.host.offsetTop || this.fitted ? 26 : 90, W, H - 30];
+    // names stay clear of the edges, and of everything that lies over the map
+    let [left, top, right, foot] = [0, 26, W, H - 30];
     if (this.fitted) {
       const [x0, y0, x1, y1] = this.room;
       foot = Math.min(foot, y1);
@@ -841,8 +865,15 @@ export class Terrain {
     }
     for (const l of this.labels) {
       const s = this.scr(l.v);
-      const w = l.e.offsetWidth || 90;
-      let ok = s[2] < 1 && s[0] - w / 2 > left && s[0] + w / 2 < right && s[1] > top && s[1] < foot;
+      const w = l.e.offsetWidth || 90,
+        h = l.e.offsetHeight + 2;
+      let ok =
+        s[2] < 1 &&
+        s[0] - w / 2 > left &&
+        s[0] + w / 2 < right &&
+        s[1] > top &&
+        s[1] < foot &&
+        !over.some(b => s[0] + w / 2 + 5 > b[0] && s[0] - w / 2 - 5 < b[2] && s[1] > b[1] && s[1] - h < b[3]);
       if (ok)
         for (const u of used)
           if (Math.abs(u[0] - s[0]) < (u[2] + w) / 2 + 4 && Math.abs(u[1] - s[1]) < 24) {

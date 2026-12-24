@@ -352,7 +352,7 @@ export function nose() {
         x.moveTo(8, y);
         x.lineTo(26, y);
         x.stroke();
-        label(x, feet(h), 30, y + 5, { s: 14, w: 600, c: '#fff', halo: 'rgba(20,32,31,.7)' });
+        label(x, feet(h), 30, y + 5, { s: 15, w: 600, c: '#fff', halo: 'rgba(20,32,31,.7)' });
       });
     }
     // at the foot on a wide screen; in the sky on a phone, where the name of the start needs the foot

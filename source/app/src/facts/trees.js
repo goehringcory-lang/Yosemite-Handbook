@@ -14,6 +14,7 @@ export const TREES_PAGE = {
   ],
   scenes: [
     'Climb from the oaks to the last trees',
+    'Ten real forests, built from laser light',
     'Every tree’s elevation range, side by side',
     'Two sides of one mountain',
     'Which tree leads each forest zone',
@@ -404,7 +405,7 @@ export const TREE_MYTHS = [
     'Yosemite has 17 native conifer species bearing needles or scales, and only nine are true pines. The rest are firs, Douglas-fir, mountain hemlock, incense-cedar, giant sequoia, juniper, and California nutmeg.',
     '“Check a fallen needle. If it grew in a bundle, it came from a pine.”',
     'High',
-    'forest.6',
+    'forest.7',
   ],
   [
     '“Trees stop at 9,500 feet.”',
@@ -412,6 +413,6 @@ export const TREE_MYTHS = [
     'Lodgepole pine, mountain hemlock, and whitebark pine all form subalpine forests well above 9,500 feet. Field crews recorded lodgepole pine in 64 of 100 plots near 10,000 feet.',
     '“Continuous forest ends near 10,800 feet, and dwarfed whitebark pines shorter than a person survive up to 12,000 feet.”',
     'High',
-    'forest.2',
+    'forest.3',
   ],
 ];

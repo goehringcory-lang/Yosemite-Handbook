@@ -135,15 +135,23 @@ export function walk() {
     }
     // the planets: each in a glass that makes them larger, on a post at the true distance
     const jupiter = bodies[5].mm,
-      glass = clamp(H * 0.095, 32, 58),
+      glass = clamp(H * 0.095, 32, W < 520 ? 32 : 58),
       zoom = (glass * 0.62) / (jupiter / 2);
+    let next = -1e9;
     bodies.slice(1).forEach((p, i) => {
-      const a = X(p.f);
-      if (a < -160 || a > W + 160) return;
-      const lift = i % 2 ? 0.38 : 0.26, // the first four stand close together
-        b = floor - H * lift + glass * 0.2;
-      x.fillStyle = '#7f8f88';
-      x.fillRect(a - 1.5, b + glass, 3, floor - b - glass);
+      const foot = X(p.f),
+        lift = i % 2 ? 0.38 : 0.26, // the first four stand close together
+        b = floor - H * lift + glass * 0.2,
+        // glasses that would lie on each other move apart, and their posts lean toward the true places
+        a = Math.max(foot, next);
+      next = a + glass + 34;
+      if (foot < -160 || a > W + 160) return;
+      x.strokeStyle = '#7f8f88';
+      x.lineWidth = 3;
+      x.beginPath();
+      x.moveTo(a, b + glass);
+      x.lineTo(foot, floor);
+      x.stroke();
       x.fillStyle = 'rgba(8,14,28,.92)';
       x.beginPath();
       x.arc(a, b, glass, 0, 7);
@@ -170,7 +178,11 @@ export function walk() {
         x.arc(a + Math.min(glass * 0.86, (384400 / 12742) * p.mm * zoom), b, Math.max(0.8, q * 0.27), 0, 7);
         x.fill();
       }
-      words(x, p.name, a, b - glass - 10, { s: 17, w: 650, a: 'center', c: '#fff' });
+      // the name moves in at the edge of the picture
+      x.font = "650 17px 'Source Sans 3',sans-serif";
+      const half = x.measureText(p.name).width / 2 + 8;
+      if (a > 0 && a < W)
+        words(x, p.name, clamp(a, half, W - half), b - glass - 10, { s: 17, w: 650, a: 'center', c: '#fff' });
     });
     hiker(x, me - 1.7 * scale, floor + 4, 5.6 * scale, (at / 2.5) * Math.PI);
     // the whole walk, small
@@ -235,7 +247,7 @@ export function walk() {
       );
     else if (near)
       A.read(
-        `${near.name}: ${feet(near.f)}, about ${fmt(Math.max(1, Math.round(near.f / 2.5)))} steps`,
+        `${near.name}: ${feet(near.f)}, about ${near.f < 3.75 ? '1 step' : `${fmt(Math.round(near.f / 2.5))} steps`}`,
         `About the size of ${like(near.mm)}. ${near.name === 'Earth' ? `The Moon sits ${near.mm * 30.17 > 25 ? feet((near.mm * 30.17) / 304.8) : 'one-tenth of an inch'} away, the farthest humans have ever traveled. ` : ''}${near.text} Sunlight takes ${near.light} to reach it.`,
       );
     else if (next)

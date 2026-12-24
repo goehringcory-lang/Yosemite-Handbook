@@ -107,21 +107,33 @@ export function web() {
       g.addEventListener('keydown', e => (e.key === 'Enter' || e.key === ' ') && (e.preventDefault(), pick(k)));
     });
 
-    // numbers on the steps of a thread, each placed on its line where it covers no part's circle or name
+    // numbers on the steps of a thread, each on its line, or close beside it where the line is short, and in the place that
+    // keeps it farthest from the parts, their names and the other numbers if no place is quite free
     const taken = [],
-      clear = ([x, y]) =>
-        taken.every(([u, v]) => Math.hypot(x - u, y - v) > 28) &&
-        Object.keys(NODES).every(k => {
-          const [u, v] = pos(k),
-            half = Math.max(...(NODES[k][4] || [name(k)]).map(q => q.length)) * 3.9 + 12,
-            high = (NODES[k][4] || [name(k)]).length * 18 + radius(k) + 14;
-          return Math.abs(x - u) > half || y < v - radius(k) - 12 || y > v + high;
-        });
+      names = Object.keys(NODES).map(k => {
+        const [x, y] = pos(k),
+          lines = NODES[k][4] || [name(k)],
+          half = Math.max(...lines.map(q => q.length)) * 3.9 + 4,
+          c = Math.max(half, Math.min(W - half, x)),
+          top = y + radius(k) + 3;
+        return { x, y, r: radius(k), box: [c - half, top, c + half, top + 2 + lines.length * 18] };
+      }),
+      room = ([x, y]) =>
+        Math.min(
+          ...taken.map(([u, v]) => Math.hypot(x - u, y - v) - 24),
+          ...names.flatMap(n => [
+            Math.hypot(x - n.x, y - n.y) - n.r - 12,
+            Math.hypot(Math.max(n.box[0] - x, 0, x - n.box[2]), Math.max(n.box[1] - y, 0, y - n.box[3])) - 12,
+          ]),
+        );
     if (t)
       steps.forEach((l, i) => {
         const { a, b, m } = curve(l),
-          on = q => [0, 1].map(n => (1 - q) * (1 - q) * a[n] + 2 * q * (1 - q) * m[n] + q * q * b[n]),
-          [x, y] = [0.5, 0.6, 0.4, 0.68, 0.32, 0.76, 0.24].map(on).find(clear) || on(0.5),
+          long = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1,
+          side = [(b[1] - a[1]) / long, (a[0] - b[0]) / long],
+          on = (q, off) => [0, 1].map(n => (1 - q) * (1 - q) * a[n] + 2 * q * (1 - q) * m[n] + q * q * b[n] + off * side[n]),
+          places = [0, 15, -15].flatMap(off => [0.5, 0.58, 0.42, 0.66, 0.34, 0.74, 0.26, 0.8, 0.2].map(q => on(q, off))),
+          [x, y] = places.find(p => room(p) >= 3) || places.reduce((p, q) => (room(q) > room(p) ? q : p)),
           g = S('g', { class: 'nd', role: 'button', 'aria-label': `Step ${i + 1}: ${name(l[0])} to ${name(l[1])}` }, s);
         taken.push([x, y]);
         S('circle', { cx: x, cy: y, r: 12, fill: i === st.step ? hot : css('--panel'), stroke: i === st.step ? hot : ink, 'stroke-width': 1.5 }, g);

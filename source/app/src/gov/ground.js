@@ -107,9 +107,10 @@ export function shift(at) {
 }
 // The whole park, as large as the headline, the buttons and the strip below leave room for it: beside the headline or under
 // it. az: from where the camera looks, in degrees. flat, steep: how high it stands at least and at most, in degrees; in
-// between it takes the height that fills the room best. sway: how far the map swings to either side.
+// between it takes the height that fills the room best. sway: how far the map swings to either side. spare: how many pixels
+// a map with empty corners may reach under the headline, and under the buttons on the right.
 // Call it after TR.set(). It gives back a function that flies back to the whole park
-export function whole(az, flat, steep, sway = 0, strip = null) {
+export function whole(az, flat, steep, sway = 0, strip = null, spare = [0, 0]) {
   const TR = env.TR,
     // the park lies on the ground about nine tenths as deep as wide, seen from the southwest
     lift = (w, h) => Math.min(steep, Math.max(flat, (Math.asin(Math.min(1, h / w / 0.9)) * 180) / Math.PI)),
@@ -124,7 +125,7 @@ export function whole(az, flat, steep, sway = 0, strip = null) {
         right = side ? Math.min(side.left, numbers?.left ?? side.left) - m.left - 16 : W - 12,
         // on a phone the button for the numbers stands at the lower edge of the map
         foot = Math.min(low ? low.top - m.top - 2 : H - 14, side || !numbers ? H : numbers.top - m.top - 4),
-        beside = [(head ? head.right - m.left : 0) + 20, 18, right, foot],
+        beside = [(head ? head.right - m.left : 0) + 20 - spare[0], 18, right + spare[1], foot],
         below = [14, (head ? head.bottom - m.top : 0) + 16, right, foot];
       return wide(beside) > wide(below) * 0.9 ? beside : below;
     },
@@ -138,33 +139,6 @@ export function whole(az, flat, steep, sway = 0, strip = null) {
   [el.read, el.mapbtns, el.tblbtn, strip].forEach(e => e && again.observe(e));
   A.on(() => again.disconnect());
   return () => show(true);
-}
-// the names of places stay away from the headline, the buttons and the strip below the map
-export function clear() {
-  const TR = env.TR,
-    place = TR.place;
-  let no = [],
-    read = 0;
-  TR.place = function () {
-    place.call(TR);
-    const now = performance.now();
-    if (now - read > 250) {
-      read = now;
-      const m = TR.host.getBoundingClientRect();
-      no = [...document.querySelectorAll('#read, #mapbtns, #tblbtn, .under-map.low')]
-        .filter(e => e.offsetWidth)
-        .map(e => e.getBoundingClientRect())
-        .map(b => [b.left - m.left, b.top - m.top, b.right - m.left, b.bottom - m.top]);
-    }
-    for (const l of TR.labels) {
-      if (l.e.style.visibility !== 'visible') continue;
-      const [x, y] = TR.scr(l.v),
-        w = l.e.offsetWidth / 2 + 5,
-        h = l.e.offsetHeight + 2;
-      if (no.some(b => x + w > b[0] && x - w < b[2] && y > b[1] && y - h < b[3])) l.e.style.visibility = 'hidden';
-    }
-  };
-  A.on(() => delete TR.place);
 }
 // things of a scene's own in the space of the map
 export function space() {

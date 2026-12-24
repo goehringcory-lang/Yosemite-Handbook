@@ -3,7 +3,7 @@ import { tip } from '../chart.js';
 import { LZ, img } from '../data.js';
 import { env, alive } from '../kit.js';
 import { A } from '../tool.js';
-import { T, clear, dark, dress, whole } from '../gov/ground.js';
+import { T, dark, dress, whole } from '../gov/ground.js';
 
 const BOTH = '#ff9838',
   COLD = '#5c90ff',
@@ -42,7 +42,6 @@ export async function rules() {
     S = LZ('rules');
   A.map();
   A.tall(500);
-  clear();
   TR.set({ labels: PLACES.map(([n, x, z]) => [n, x, z, 160]) });
   const p = await img(S.picture);
   if (!open()) return;

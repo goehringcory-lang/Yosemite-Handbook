@@ -2,12 +2,12 @@
 
 Usage:  python3 tools/make_website.py
 
-The handbook is one file of about 50 MB, because it has to work without the internet. A website should not send all of
-that before the first page opens. So this takes the pictures out of the file and saves them in docs/pictures/, and the
-browser fetches each one when a page needs it. The pictures keep their exact bytes.
+The handbook is one file of about 60 MB, because it has to work without the internet. A website should not send all of
+that before the first page opens. So this takes the pictures, the sounds and the clouds of laser points out of the file
+and saves them in folders in docs/, and the browser fetches each one when a page needs it. They keep their exact bytes.
 
-Besides the pictures only the lines in CHANGES differ. The script checks that: it undoes both, and stops if the result
-is not the handbook byte for byte.
+Besides these files only the lines in CHANGES differ. The script checks that: it undoes both, and stops if the result is
+not the handbook byte for byte.
 
 GitHub Pages publishes the docs/ folder of the main branch.
 """
@@ -34,23 +34,32 @@ CHANGES = [
     ("Please tell the person who gave you this file.", "Please tell the person who gave you this address."),
 ]
 
-ENDING = {"webp": "webp", "jpeg": "jpg", "png": "png"}
-INSIDE = re.compile(r"data:image/(webp|jpeg|png);base64,([A-Za-z0-9+/]{1000,}={0,2})")
-OUTSIDE = re.compile(r"pictures/[0-9a-f]{16}\.(?:webp|jpg|png)")
+# What is taken out of the handbook: its type there, and the folder and ending of its files on the website.
+KINDS = {
+    "image/webp": ("pictures", "webp"),
+    "image/jpeg": ("pictures", "jpg"),
+    "image/png": ("pictures", "png"),
+    "audio/mpeg": ("sounds", "mp3"),
+    "application/octet-stream": ("points", "bin"),
+}
+FOLDERS = sorted({folder for folder, _ in KINDS.values()})
+INSIDE = re.compile(rf"data:({'|'.join(KINDS)});base64,([A-Za-z0-9+/]{{1000,}}={{0,2}})")
+OUTSIDE = re.compile("|".join(rf"{folder}/[0-9a-f]{{16}}\.{ending}" for folder, ending in KINDS.values()))
 
 
 def main():
     handbook = HANDBOOK.read_bytes().decode()
     if OUTSIDE.search(handbook):
-        sys.exit("The handbook already names a file in pictures/. Rename the folder in this script.")
+        sys.exit("The handbook already names a file like the ones this script makes. Rename the folders in KINDS.")
 
-    pictures = {}  # name of the file: its bytes
-    inline = {}  # name of the file: the same picture as it stands in the handbook
+    files = {}  # name of the file: its bytes
+    inline = {}  # name of the file: the same thing as it stands in the handbook
 
     def take_out(match):
+        folder, ending = KINDS[match[1]]
         data = base64.b64decode(match[2], validate=True)
-        name = f"pictures/{hashlib.sha256(data).hexdigest()[:16]}.{ENDING[match[1]]}"
-        pictures[name] = data
+        name = f"{folder}/{hashlib.sha256(data).hexdigest()[:16]}.{ending}"
+        files[name] = data
         inline[name] = match[0]
         return name
 
@@ -60,28 +69,31 @@ def main():
             sys.exit(f"Found {page.count(old)} times instead of once, so CHANGES needs a look: {old}")
         page = page.replace(old, new)
 
-    (SITE / "pictures").mkdir(parents=True, exist_ok=True)
-    (SITE / ".nojekyll").touch()  # tells GitHub to publish the files as they are
-    (SITE / "index.html").write_bytes(page.encode())
-    for name, data in pictures.items():
+    for folder in FOLDERS:
+        (SITE / folder).mkdir(parents=True, exist_ok=True)
+        for file in (SITE / folder).iterdir():
+            if f"{folder}/{file.name}" not in files:
+                file.unlink()
+    for name, data in files.items():
         if not (SITE / name).exists():
             (SITE / name).write_bytes(data)
-    for file in (SITE / "pictures").iterdir():
-        if f"pictures/{file.name}" not in pictures:
-            file.unlink()
+    (SITE / ".nojekyll").touch()  # tells GitHub to publish the files as they are
+    (SITE / "index.html").write_bytes(page.encode())
 
     # Read everything back from the disk and turn it into the handbook again.
     again = (SITE / "index.html").read_bytes().decode()
     for old, new in CHANGES:
         again = again.replace(new, old)
-    for name in pictures:
-        if (SITE / name).read_bytes() != pictures[name]:
-            sys.exit(f"{name} differs from the picture in the handbook")
+    for name in files:
+        if (SITE / name).read_bytes() != files[name]:
+            sys.exit(f"{name} differs from what is in the handbook")
     if OUTSIDE.sub(lambda match: inline[match[0]], again) != handbook:
-        sys.exit("The website differs from the handbook in more than the pictures and CHANGES.")
+        sys.exit("The website differs from the handbook in more than its files and CHANGES.")
 
-    size = sum(map(len, pictures.values()))
-    print(f"docs/index.html: {len(page.encode()) / 1e6:.1f} MB. docs/pictures/: {len(pictures)} files, {size / 1e6:.1f} MB.")
+    print(f"docs/index.html: {len(page.encode()) / 1e6:.1f} MB")
+    for folder in FOLDERS:
+        sizes = [len(data) for name, data in files.items() if name.startswith(f"{folder}/")]
+        print(f"docs/{folder}/: {len(sizes)} files, {sum(sizes) / 1e6:.1f} MB")
 
 
 if __name__ == "__main__":

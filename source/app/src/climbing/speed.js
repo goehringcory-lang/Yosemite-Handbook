@@ -97,7 +97,7 @@ export function speed() {
     if (!log) say(at('free', 1994), narrow ? 'Hill, free' : '1994: Hill, free in a day', 8, -6);
     const best = at('team', 2018);
     S('text', { x: f.X(2027), y: Y(best.h) - 9, class: 'dl halo', 'text-anchor': 'end' }, f.g, '1:58:07');
-    if (!narrow) say(at('women', 2014), '2014: women’s record', 8, -8);
+    if (!narrow) say(at('women', 2014), f.W - f.X(2014) > 175 ? '2014: women’s record' : '2014: women', 8, -8);
   });
   A.read('From 45 days to under 2 hours', 'Hover over or select a dot to see the team and time.');
   A.legend(KINDS.map(([, l, c]) => ({ c, l })));

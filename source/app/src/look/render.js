@@ -2,7 +2,7 @@
 // the pictures. Next to each picture is a small map of what stands at every point of it, so that the pointer can ask.
 import { tip, fmt } from '../chart.js';
 import { LZ, img } from '../data.js';
-import { alive, canvas, clamp, css, words } from '../kit.js';
+import { alive, canvas, clamp, covered, css, meets, words } from '../kit.js';
 import { A } from '../tool.js';
 import { ROCK } from '../stages.js';
 
@@ -34,10 +34,13 @@ const place = (W, H, fill, u = 0.5, v = 0.5) => {
     h,
   };
 };
-// the name of a place. At the edge of the picture it moves in, and outside there is none
+// the name of a place. At the edge of the picture it moves in; outside, and under the headline, there is none
 const label = (x, name, px, py, up = 22) => {
   const W = x.canvas.clientWidth;
-  if (px < 0 || px > W) return;
+  x.font = "650 16px 'Source Sans 3',sans-serif";
+  const half = x.measureText(name).width / 2 + 6,
+    middle = clamp(px, half, W - half);
+  if (px < 0 || px > W || meets([middle - half, py - up - 20, middle + half, py - up], covered(x.canvas))) return;
   if (up) {
     x.strokeStyle = 'rgba(255,255,255,.75)';
     x.lineWidth = 1.5;
@@ -46,9 +49,7 @@ const label = (x, name, px, py, up = 22) => {
     x.lineTo(px, py - up);
     x.stroke();
   }
-  x.font = "650 16px 'Source Sans 3',sans-serif";
-  const half = x.measureText(name).width / 2 + 6;
-  words(x, name, clamp(px, half, W - half), py - up - 6, {
+  words(x, name, middle, py - up - 6, {
     s: 16,
     w: 650,
     a: 'center',
@@ -213,7 +214,8 @@ export async function rockBlock() {
   };
   A.pane(h => {
     g = canvas(h, draw, {
-      'aria-label': 'Yosemite National Park cut out as a 3D rock block, viewed from the southwest. Each color represents one rock group.',
+      'aria-label':
+        'Yosemite National Park cut out as a 3D rock block, viewed from the southwest. Each color represents one rock group.',
     });
   }, 'opener');
   const show = i => {

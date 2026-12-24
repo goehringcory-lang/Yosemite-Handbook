@@ -703,7 +703,7 @@ export const HS = {
             top = Math.max(170, Hh * 0.3),
             L = clamp(W * 0.27, W < 620 ? 154 : 132, 290),
             R = W - clamp(W * 0.09, 40, 96),
-            lh = (Hh - top - 8) / 5,
+            lh = (Hh - top - (W < 620 ? 44 : 8)) / 5, // on a phone the button for the numbers stands below the last row
             s = clamp(Math.min(lh * 0.44, W * 0.032), 13, 34);
           const G = x.createLinearGradient(0, 0, 0, top);
           G.addColorStop(0, a);
@@ -800,7 +800,12 @@ export const HS = {
               const q = clock(d.end) + (d.end > 18 ? (d.end >= 24 ? ', next day' : '') : '');
               words(x, q, Math.min(px, R) - s * 1.9, y - s * 0.5, { s: nar ? 15 : 17, w: 650, a: 'right', c });
             } else if (d.k === 'coach' && h >= 10 && h < 24)
-              words(x, 'asleep at Wawona', px + s * 1.8, y - s * 0.4, { s: 15, w: 500, c: mut });
+              words(x, 'asleep at Wawona', px + s * (W < 620 ? -1.9 : 1.8), y - s * 0.4, {
+                s: 15,
+                w: 500,
+                a: W < 620 ? 'right' : 'left',
+                c: mut,
+              });
           });
         },
         { 'aria-label': 'Five travelers racing 60 miles to Yosemite Valley' },

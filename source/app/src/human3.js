@@ -467,7 +467,12 @@ export const HS3 = {
           ice();
           x.clip();
           // old crevasses, moving with the ice, bent by the faster middle
-          const px = (Hh * 0.42) / 47,
+          // on a phone the headline is as wide as the glacier, and the stakes stand below it. The room is that of the
+          // last and longest headline, so that nothing jumps on the last day
+          const room = Math.max(142, headRoom()),
+            down = narrow ? Math.max(0, k === 'a' ? room + 36 - Hh * 0.219 : room + 60 - Hh * 0.368) : 0,
+            row = down + Hh * (0.12 + 0.4 * 0.62), // the line of stakes, with room for 47 inches below it
+            px = Math.min(Hh * 0.42, Hh * 0.975 - 44 - row) / 47,
             v = u => (k === 'c' ? 0 : Math.pow(Math.max(0, 1 - Math.pow(Math.abs(u) * 0.98, 2.4)), 0.9));
           for (let i = 0; i < 16; i++) {
             const y0 = Hh * (i / 14 - 0.1) + R() * 22,
@@ -489,9 +494,7 @@ export const HS3 = {
             x.fillRect(a, b, 1 + R() * 3, 1 + R() * 2);
           }
           x.restore();
-          // on a phone the headline is as wide as the glacier, and the stakes stand below it
-          const down = narrow && k === 'a' ? Math.max(0, headRoom() + 36 - Hh * 0.219) : 0,
-            at = s => [cx - half * 0.98 + s[0] * half * 1.96, down + Hh * (0.12 + s[1] * 0.62)],
+          const at = s => [cx - half * 0.98 + s[0] * half * 1.96, down + Hh * (0.12 + s[1] * 0.62)],
             ln = q.s.filter(s => s[1] === 0.4).map(at),
             y0 = ln[0][1],
             ink = '#13282e';

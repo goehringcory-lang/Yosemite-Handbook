@@ -1544,15 +1544,16 @@ details ul {
 .sv-tx .btn {
   margin: 0 8px 8px 0;
 }
+/* one year for 105 million years: the words always get the height they need, and the four bars the rest */
 .yearp {
   display: grid;
-  grid-template-rows: minmax(0, 1fr) auto;
+  grid-template-rows: minmax(min-content, 1fr) minmax(156px, 200px);
+  gap: 8px;
   padding: 34px 44px 18px;
   overflow: hidden !important;
 }
 .yr-b {
   position: relative;
-  height: clamp(200px, 38vh, 270px);
 }
 .yearp .st-num strong {
   font-size: 64px;
@@ -2914,11 +2915,11 @@ details ul {
     bottom: 224px;
   }
   .survey {
-    grid-template-rows: 34% minmax(0, 1fr);
+    grid-template-rows: 30% minmax(0, 1fr);
   }
   .sv-dn {
     grid-template-columns: 1fr;
-    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(150px, 1fr) auto;
   }
   .sv-tx {
     padding: 12px 16px;
@@ -3113,7 +3114,7 @@ details ul {
     font-size: 15px;
   }
   .duo > .v.plainv {
-    padding: 12px 12px 34px 48px;
+    padding: 54px 12px 34px 48px; /* the button for the numbers stands above the dots */
   }
   .ny {
     left: -42px;
@@ -3433,9 +3434,6 @@ details ul {
   .yearp .st-num strong {
     font-size: 50px;
   }
-  .yr-b {
-    height: 200px;
-  }
 }
 @media (max-width: 600px) {
   .yearp .st-num {
@@ -3445,9 +3443,6 @@ details ul {
     white-space: normal;
     line-height: 1.15;
     max-width: 92px;
-  }
-  .yr-b {
-    height: 170px;
   }
 }
 @media (max-width: 900px) {
@@ -3526,5 +3521,41 @@ details ul {
   * {
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+}
+/* a picture beside the words is as high as they are, with its caption */
+@media (min-width: 901px) {
+  .yearp .st-side:has(figure) {
+    align-self: stretch;
+    position: relative;
+    min-height: 150px;
+  }
+  .yearp figure {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+  .yearp .st-side img {
+    max-height: 100%;
+  }
+}
+@media (max-width: 900px) {
+  .yearp .st-side img {
+    max-height: 110px;
+  }
+}
+@media (min-width: 901px) and (max-height: 720px), (min-width: 901px) and (max-width: 1240px) and (max-height: 830px) {
+  .yearp {
+    padding: 14px 44px 8px;
+  }
+  .yearp .st-y {
+    font-size: 40px;
+  }
+}
+/* a small laptop or a tablet: the button for the numbers gets a line of its own above the calendar */
+@media (min-width: 901px) and (max-width: 1360px) {
+  #pane.calp {
+    padding-top: 56px;
   }
 }

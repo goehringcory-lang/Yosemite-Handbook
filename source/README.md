@@ -1,6 +1,6 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 55 MB that needs no internet. Last updated December 23, 2026.
+Result: `../The_Yosemite_Handbook.html`, one file of about 62 MB that needs no internet. Last updated December 24, 2026.
 Until December 22 it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
@@ -31,7 +31,11 @@ A picture made of words, such as a vote or a table, gets the class `grow`: on a 
 scrolls as one. A picture is at least 384 pixels high in a low window. One that needs more asks for it with `A.room(height)`,
 and on a phone with `A.tall(height)`. On a phone a map stands between its headline and its small chart (`A.inset`), so that
 neither of them covers it. Drawings keep their words below `headRoom()` from `kit.js`, where the headline ends.
-Check every new picture at 1366 x 768, 1366 x 650, 1280 x 720 and 390 x 780.
+Check every new picture at 1366 x 768, 1366 x 650, 1280 x 720, 1024 x 768 and 390 x 780.
+
+A relief map that shows the whole park, or one whole region, gets its camera from `whole()` in `gov/ground.js`: nothing of it
+is then cut off or stands behind words, buttons or a graph. `TR.rim` holds the points that have to be seen. Where the corners
+of the map are empty, `spare` lets it reach under the headline and the buttons, and it becomes larger.
 
 Tool pages (class `k-tool`) keep their words on the left. The home page and groups with a `hero` picture (`HERO` in
 `guide.js`) carry their name over the picture (`.over`).
@@ -79,6 +83,7 @@ The moving pictures have their own folders:
 | `app/src/firefall/` | The photograph of the Firefall, visits by year, and the light on Horsetail Fall |
 | `app/src/look/` | The large opening pictures: a winter over the park, every night since 1907, a century of the river, the living park, and the two pictures rendered in Blender (the Valley under ice, the park as a block of rock) |
 | `app/src/gov/` | The pictures made from government data: a lightning storm, the smoke of the Washburn Fire, the Dome Fire, earthquakes below the park, the Merced in tree rings, the heat of the ground, two centuries of temperature, the city lights. Their data are `d_domefire`, `d_heat`, `d_nightlights`, `d_quakes`, `d_rings`, `d_smoke`, `d_storms`, `d_valley`, `d_warm`, made by `scripts/gov/` |
+| `app/src/gov/`, second set | Ten real forests and El Capitan made of laser points, the homes of the campers, recorded sounds drawn as mountains, how loud the park is, the journeys of 83 deer, and the snow of two winters. Their data are `d_campers`, `d_deer`, `d_quiet`, `d_sounds`, `d_stands`, `d_wall`, `d_winters`, made by `scripts/gov/`. Each script there starts with what it reads and where that comes from |
 | `app/src/observer/` | The pictures made from the park's own maps: the Valley in flood and between cliffs and river (rendered in Blender), the hour of rockfalls, springs, all lakes at one scale, the forest of the 1930s and of 1997, falcon regions, wilderness rules. A map in these pictures always shows the whole park (`whole()` in `gov/ground.js`). Their data are `d_lakeall`, `d_rockclock`, `d_rules`, `d_springs`, `d_squeeze`, `d_veg37`, `d_vflood`, made by `scripts/observer/` from copies of the park's map layers. The script that made the copies is not in this folder |
 | `app/src/trees/` | The Trees page: the climb, the ranges, the two sides of a mountain, the map, the leaf key, and the drawings on the tree cards |
 | `app/src/counts/` | Falcon pairs, spotted owls after the Rim Fire, a falcon's spring, and songbirds in nets |
@@ -86,6 +91,9 @@ The moving pictures have their own folders:
 
 On the website the pictures arrive one by one. Load them with `img()` or `shown()` from `app/src/data.js`, and ask `alive()` from
 `app/src/kit.js` before drawing anything that had to wait. Otherwise it lands on the page the reader opened next. `tests/late.py` checks this.
+Sounds and clouds of points are heavy too. They stand in the data as `data:audio/mpeg;base64,…` or
+`data:application/octet-stream;base64,…` and are loaded with `file()` or `unfile()` from `app/src/data.js`. The website can then
+keep each one in a file of its own, and a reader who never opens the picture never waits for them.
 
 After a change, run `node scripts/facts_list.mjs facts_and_sources.md` in this folder. It writes all facts with their links to one list.
 
@@ -148,6 +156,20 @@ The other files came with version 2, which is not in this repository.
 - Only pictures under CC0, CC BY, CC BY-SA or in the public domain are used, with credit and a link to the license.
 - The photograph of the Firefall is CC BY-ND, the one exception. Show it whole and unchanged: no cropping, no filter, and no words or shading over it.
 - Nobody who died in an accident is named, and closed routes are not described as places to go.
+- The picture with the recorded sounds says that using a recording to attract wildlife is against the rules in Yosemite. Keep that line.
+- The map of the campers leaves out the ZIP code of Yosemite Valley, 95389, because many of those bookings were probably made at the desk.
+
+## How the text is written
+
+The text follows the style of the National Park Service and its Harpers Ferry Center. Please keep it in new text.
+
+- Clear, short sentences in active voice, with the park's own terms: visitors, Yosemite Valley or the valley floor, Sierra Nevada, melt-out date, reservations, First Peoples, Tribal partners. "National Park Service" does the work, not "they".
+- Serial commas, "US" without periods, "am" and "pm" in lowercase without periods, numerals with "%", lowercase common names of species unless they hold a name.
+- A picture says what to do with "Select", "Press Play" or "Move the slider", what is "illustrated", and how much height is exaggerated.
+- A caption links what can be seen in the park to what it means, in 60 to 90 words.
+- Words such as "preliminary", "estimated" and "debated" stay where they are. Numbers, dates and quotations are never smoothed.
+- Sentences may grow, so names in a picture ask `covered()` in `app/src/kit.js` where the headline lies, and `words()` keeps a name inside the picture. After longer sentences, run `tests/words.py`.
+- Two places in the code go by words. If the words change, change them there too: `KINDS` in `app/src/field/all.js` finds the cards of a group by the headings on the subject pages, and `caption()` in `app/src/app.js` takes the sentence "Tap the dots to explore closer" out of the text beside a full picture.
 
 ## Tests
 
@@ -160,21 +182,28 @@ The other files came with version 2, which is not in this repository.
 | `pages.py 390x780 dark shots` | Opens every page and picture: errors, things wider than the screen, letters below 15 pixels, empty tables |
 | `cards.py 390x780 dark` | Opens every species card, by group, by tag and by address, and checks that the numbers add up |
 | `late.py 0 4 slow` | The handbook as a website on a slow connection (`slow`, `fresh`, `press`) and on one that breaks (`broken`): nothing may land on the next page, and every page must open |
-| `monkey.py` | Presses every control |
+| `monkey.py` | Uses every control, and looks after each press for broken words, on the page and in drawings, and for a number that is none |
+| `words.py 0 4 390x780 dark` | Uses every slider, list and button, and looks each time for words that lie on other words, are cut off, or stand below the edge, also those drawn on a canvas. Long sentences do this first on a phone |
+| `leftovers.py 0 4 1366x768 light` | Uses the controls and compares each drawing with a clean one: old words or marks that were never wiped show up |
 | `tools.py` | Quizzes, lists, search, program builder, saved facts, keyboard |
 | `prints.py` | Everything that prints, and how many pages it takes |
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Version of December 23, 2026, evening (eight pictures from the park's own maps): 260 pages and pictures.
+Version of December 24, 2026 (the park service wording of pull request 4, joined with seven pictures from government data): 267 pages
+and pictures.
 
-- Chrome: all of them at 1366 x 768 and 1366 x 650 (light), 1024 x 768 (light) and 390 x 780 (dark), no errors. `monkey.py`: 7,114 presses,
-  no errors. `cards.py`: 364 cards in 11 groups, all open, the numbers add up. `tools.py`, `content.py`, `no_3d.py`: no troubles.
-  `late.py`: no troubles in its four ways (this time only on the pages that changed).
-- WebKitGTK 2.52: all of them at 1366 x 768 and 390 x 780, no errors, and 7,115 presses without an error. The relief maps are drawn there.
-  Safari itself, on an iPhone or a Mac, has not been tried.
+- Chrome: all of them at 1366 x 768 and 1366 x 650 (light), 1024 x 768, 768 x 1024 and 390 x 780 (dark), no errors. `monkey.py`:
+  9,068 presses, no errors. `cards.py`: 364 cards in 11 groups, all open, the numbers add up. `tools.py`, `content.py`, `no_3d.py`: no
+  troubles. `words.py` at four sizes: what it still reports was looked at and is meant to be so. `late.py`: `broken` on all pages, `slow`
+  and `press` on 83 of them, no troubles; `fresh` was not run this time.
+- WebKitGTK 2.52: all of them at 390 x 780, no errors, and 9,054 presses at 1366 x 768 without an error. The relief maps are drawn
+  there. Safari itself, on an iPhone or a Mac, has not been tried.
 - Firefox 162: all of them, no errors. It had no 3D graphics on the test machine, so the relief maps have not been seen there.
-- `monkey.py` and `late.py` need more than the 170 seconds that `four.sh` gives: run them in 6 parts with a longer limit.
+- Until December 23 `press.js` often pressed the names of the pictures first and then missed the controls of the open one. Now it uses
+  the controls first and looks for broken words after each press.
+- `monkey.py`, `late.py` and `other_browsers.py … press` need more than the 170 seconds that `four.sh` gives: run them in 6 parts with
+  a longer limit.
 - Firefox has to be the program itself, `FirefoxApp/firefox` in the conda package, not the script beside it.
 
 `prints.py`: the printed facts of the Fire page take 6 pages, over the limit of 4. It is a long page, and that is left as it is.

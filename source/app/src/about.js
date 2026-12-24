@@ -55,6 +55,13 @@ const DATA = [
       'Ground temperature: This project’s own calculation from NASA and USGS Landsat 8 imagery from August 30, 2021. It is not corrected for atmospheric effects.',
       'Temperature since 1895: NOAA nClimGrid. Climate projections: Average of the LOCA2 climate models for California, via Cal-Adapt. Yosemite Valley below is a 3D rendering built from the 2019 USGS lidar scan, Sentinel-2 imagery, and the canopy height map.',
       'City lights: NOAA VIIRS satellite imagery from October 2024, via the World Bank’s Light Every Night.',
+      'Ten forests: USGS 3D Elevation Program airborne lidar, October 2019 and June 2022. Which points belong to which tree, and how many trees stand in each block, are this project’s own estimates.',
+      'El Capitan: Corbett, Collins, and Helfrich (2025), USGS data release, doi:10.5066/P1YT5RK3. About one point in 30 was kept, and the points were joined into a surface.',
+      'Campers’ home ZIP codes: Recreation.gov. Reservations with a Yosemite Valley ZIP code are excluded because most were probably made by staff at the desk. ZIP codes with fewer than five reservations are not shown.',
+      'Recorded sounds: National Park Service, public domain. Of the 24 recordings, 11 were made in Yosemite and most others in national parks of the West.',
+      'Natural and human sound levels: National Park Service Natural Sounds and Night Skies Division. Sound levels are modeled, not directly measured.',
+      'Deer migrations: California Department of Fish and Wildlife (2022), “Migration Routes of Mule Deer in the Jawbone Ridge Herd in California,” USGS data release, doi:10.5066/P9TKA3L8 (CC BY 4.0). Routes were simplified, and all years were placed on one calendar.',
+      'Two winters: Trujillo, Hedrick, and Marks (2025), US Department of Agriculture, doi:10.15482/USDA.ADC/29403614.v1, from Airborne Snow Observatory flights. Snow courses weighed by hand: California Cooperative Snow Surveys.',
     ],
   ],
   [

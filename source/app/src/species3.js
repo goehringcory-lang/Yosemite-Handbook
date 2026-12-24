@@ -7,6 +7,7 @@ import {
   dark,
   calm,
   clamp,
+  headRoom,
   rng,
   disc,
   oval,
@@ -222,30 +223,30 @@ export const S3 = {
               { s: 17, a: 'center', c: '#18282b', halo: 'rgba(255,255,255,.8)' },
             );
           if (st !== 'walk') {
+            // the hand held up before the animal: its width and its middle
+            const tw = 2 * F * Math.tan(((ang / 2) * Math.PI) / 180),
+              cy = fy - w * (sh === 'deer' ? 0.44 : 0.5);
             const zl = d - lim; // the safe line lies on the ground, lim feet from the animal
             if (zl > 4) {
-              const y = Y(zl);
+              const y = Y(zl),
+                text = `Safe line: ${lim} feet from the animal`;
+              x.font = "600 17px 'Source Sans 3',sans-serif";
+              // on a phone the hand would cover these words, so they stand below it
+              const over = cy - tw * (ang < 3 ? 0.8 : 0.36),
+                under = cy + tw * (ang < 3 ? 1.8 : 0.36),
+                behind = 18 + x.measureText(text).width > W / 2 - tw / 2 - 6 && y > over && y - 26 < under;
               x.strokeStyle = '#ffd34d';
               x.lineWidth = 5;
               x.beginPath();
               x.moveTo(0, y);
               x.lineTo(W, y);
               x.stroke();
-              words(x, `Safe line: ${lim} feet from the animal`, 18, y - 10, {
+              words(x, text, 18, behind ? Math.max(under, y) + 22 : y - 10, {
                 s: 17,
                 c: '#fff',
                 halo: 'rgba(24,40,20,.75)',
               });
-            } else
-              words(
-                x,
-                d < lim ? `The safe line is ${Math.round(lim - d)} feet behind you` : 'You are on the safe line',
-                18,
-                Hh - 18,
-                { s: 17, c: '#fff', halo: 'rgba(24,40,20,.75)' },
-              );
-            const tw = 2 * F * Math.tan(((ang / 2) * Math.PI) / 180),
-              cy = fy - w * (sh === 'deer' ? 0.44 : 0.5);
+            }
             x.save();
             x.globalAlpha = 0.78;
             x.fillStyle = '#d8a47e';
@@ -274,9 +275,18 @@ export const S3 = {
               x.stroke();
             }
             x.restore();
-            x.font = "600 17px 'Source Sans 3',sans-serif";
-            words(x, trick, W / 2, Math.max(118, hz * 0.42), {
+            // these words stand in front of the hand
+            if (zl <= 4)
+              words(
+                x,
+                d < lim ? `The safe line is ${Math.round(lim - d)} feet behind you` : 'You are on the safe line',
+                18,
+                Hh - 18,
+                { s: 17, c: '#fff', halo: 'rgba(24,40,20,.75)' },
+              );
+            words(x, trick, W / 2, Math.max(118, headRoom() + 16, hz * 0.42), {
               s: 17,
+              wide: W - 32,
               a: 'center',
               c: '#18282b',
               halo: 'rgba(255,255,255,.85)',
@@ -304,6 +314,7 @@ export const S3 = {
   // ---- cause and effect
   deer_web() {
     A.room(430);
+    A.tall(440);
     const N = {
         lion: ['Mountain lion', 15, 20],
         deer: ['Mule deer', 47, 17],
@@ -399,11 +410,12 @@ export const S3 = {
           },
           h,
         ),
-        P = q => [(N[q][1] / 100) * W, (N[q][2] / 100) * (Hh - 20) + 6],
+        rad = clamp(W / 22, 24, 38),
+        // the lowest circles stand at 88, with a name under each
+        P = q => [(N[q][1] / 100) * W, rad * 1.2 + 4 + ((N[q][2] - 17) / 71) * (Hh - rad * 2.4 - 30)],
         L = R[k][1].slice(0, n),
         on = Object.fromEntries(L.map(q => [q[0], q[1]])),
-        last = L.at(-1)[0],
-        rad = clamp(W / 22, 24, 38);
+        last = L.at(-1)[0];
       E.forEach(([a, b]) => {
         const [p, q] = [P(a), P(b)],
           live = on[a] != null && on[b] != null,
@@ -871,8 +883,10 @@ export const S3 = {
           x.moveTo(tx, 0);
           x.lineTo(tx, Hh);
           x.stroke();
-          words(x, 'You can hear', tx - 10, Hh - 44, { a: 'right', s: 17, c: '#ffe7a0' });
-          words(x, 'Silent to you', tx + 10, Hh - 44, { s: 17, c: '#c9d6ea' });
+          // on a phone the part that can be heard may be too narrow for its name
+          if (tx > 112) words(x, 'You can hear', tx - 10, Hh - 44, { a: 'right', s: 17, c: '#ffe7a0' });
+          else if (tx > 74) words(x, 'You can hear', tx - 10, Hh - 65, { a: 'right', s: 17, c: '#ffe7a0', wide: 64 });
+          words(x, 'Silent to you', Math.max(tx, 0) + 10, Hh - 44, { s: 17, c: '#c9d6ea' });
           x.fillStyle = '#0a1220';
           x.fillRect(0, Hh - 34, W, 34);
           [8, 10, 15, 20, 30, 40, 50].forEach(k =>
@@ -886,11 +900,12 @@ export const S3 = {
               yy = y0 + lane * (i + 0.5),
               on = i === sel,
               hear = b[1] <= top,
+              lift = i ? 0 : Math.max(0, 17 - lane), // in a low window the first two names would touch
               sz = on ? 50 : 34;
             shape(x, 'bat', a - sz / 2, yy - sz * 0.46, sz, on ? '#ffd34d' : hear ? '#ffe7a0' : '#93a6c4');
             const rt = a > W * 0.55;
             if (lane > 14.5 || on || (hear && sel < 0))
-              words(x, b[0], rt ? a - sz * 0.58 : a + sz * 0.58, yy + 5, {
+              words(x, b[0], rt ? a - sz * 0.58 : a + sz * 0.58, yy + 5 - lift, {
                 s: W < 560 ? 15 : 16,
                 a: rt ? 'right' : 'left',
                 c: on ? '#ffd34d' : '#e8eefb',

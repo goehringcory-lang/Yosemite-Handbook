@@ -5,7 +5,7 @@ import { LZ, img } from '../data.js';
 import { env, alive, canvas, words, calm, clamp } from '../kit.js';
 import { A } from '../tool.js';
 import { el } from '../picture.js';
-import { T, EX, NOISE, clear, dress, shift, space, frames, heaven, ease } from './ground.js';
+import { T, EX, NOISE, dress, shift, space, frames, heaven, ease } from './ground.js';
 
 const UP = 2; // heights are drawn this much higher than on the map
 const TOWNS = [
@@ -212,7 +212,6 @@ export async function lights() {
   };
   // the picture moves down, so that the stars have room above the horizon
   shift(() => [0, 0.12]);
-  clear();
   const WEST = 98;
   to(0, WEST);
   const few = TR.host.clientWidth < 700,

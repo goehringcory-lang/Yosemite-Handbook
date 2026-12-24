@@ -439,7 +439,8 @@ function tall() {
       tip = l => [l[0], [fmt(l[1]) + ' feet', l[2]]];
     if (W / L.length < 62) {
       // narrow: bars that lie on their side
-      const f = frame(h, { x: [0, max], y: [0, 1], noY: true, noX: true, m: { l: 152, r: 62, t: 8, b: 6 } }),
+      const left = W < 620 ? 152 : 176, // “Empire State Building” in one line where there is room
+        f = frame(h, { x: [0, max], y: [0, 1], noY: true, noX: true, m: { l: left, r: 62, t: 8, b: 6 } }),
         rh = (f.H - 14) / L.length;
       L.forEach((l, i) => {
         const y = 8 + rh * i,
@@ -448,16 +449,16 @@ function tall() {
         S(
           'rect',
           {
-            x: 152,
+            x: left,
             y: y + rh * 0.2,
-            width: Math.max(2, f.X(l[1]) - 152),
+            width: Math.max(2, f.X(l[1]) - left),
             height: rh * 0.6,
             rx: 3,
             fill: `var(${INK[l[3]][0]})`,
           },
           g,
         );
-        rowName(g, 144, y + rh / 2, l[0]);
+        rowName(g, left - 8, y + rh / 2, l[0]);
         S('text', { x: f.X(l[1]) + 7, y: y + rh / 2 + 5, class: 'dl' }, g, fmt(l[1]));
         mark(g, tip(l));
       });
@@ -622,7 +623,9 @@ function far() {
     ['Start: Yosemite Valley', 28.6, 50.6, 120, 'tag'],
     ...[...L].sort((a, b) => b[2] - a[2]).map(f => [`${f[0]}, ${time(f[2]).replace('minutes', 'min')}`, f[3], f[4]]),
   ]);
-  A.hover(p => p.far && [p.far[0], p.far[2] ? [time(p.far[2]), `${p.far[1]} miles from Yosemite Valley`] : 'Starting point']);
+  A.hover(
+    p => p.far && [p.far[0], p.far[2] ? [time(p.far[2]), `${p.far[1]} miles from Yosemite Valley`] : 'Starting point'],
+  );
   A.click(q => {
     const n = L.map(f => [Math.hypot(f[3] - q.x, f[4] - q.z), f]).sort((a, b) => a[0] - b[0])[0][1];
     A.read(`${n[0]}: ${time(n[2])}`, `${n[1]} miles by car from Yosemite Valley`);
@@ -637,7 +640,9 @@ function far() {
       [105, '1 hour 30 minutes or more'],
     ].map(([m, l]) => ({ c: shade(m), l })),
   );
-  A.note('Driving times from the National Park Service, assuming no traffic or snow. White lines show main park roads.');
+  A.note(
+    'Driving times from the National Park Service, assuming no traffic or snow. White lines show main park roads.',
+  );
   A.table(
     ['From Yosemite Valley to', 'Miles', 'Driving time'],
     FAR.map(([n, mi, m]) => [n, mi, time(m)]),

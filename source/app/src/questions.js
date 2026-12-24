@@ -468,7 +468,7 @@ export const QA = [
     'Find a fallen needle bundle at your feet and count. Which pine stands above us?',
     'Elevation narrows your match further: gray pines grow in warm foothills, whereas whitebark pines cling near alpine timberline.',
     'trees',
-    'forest.6',
+    'forest.7',
     'Cone-bearing Trees of Yosemite',
     'https://www.yosemite.ca.us/library/cone-bearing_trees/',
   ],

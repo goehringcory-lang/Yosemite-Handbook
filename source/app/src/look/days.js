@@ -78,7 +78,7 @@ export function everyDay() {
     return {
       x0: small ? 46 : 64,
       x1: small ? W - 12 : W * 0.8,
-      y0: small ? Math.max(104, headRoom()) : 92,
+      y0: Math.max(small ? 104 : 92, headRoom()),
       y1: H - 30,
       small,
     };
@@ -133,7 +133,9 @@ export function everyDay() {
     );
   };
   A.pane(h => {
-    g = canvas(h, draw, { 'aria-label': 'Daily temperatures in Yosemite Valley since 1907, shown as one color cell per day' });
+    g = canvas(h, draw, {
+      'aria-label': 'Daily temperatures in Yosemite Valley since 1907, shown as one color cell per day',
+    });
   }, 'opener');
   A.seg(
     [
@@ -195,7 +197,9 @@ export function everyDay() {
     g.redraw();
     const f = frost.find(q => q[0] === y),
       k = (y - R.y0) * 366 + i,
-      count = f ? [`About ${fmt(f[1])}`, 'freezing nights that year'] : 'Too few readings to count freezing nights that year';
+      count = f
+        ? [`About ${fmt(f[1])}`, 'freezing nights that year']
+        : 'Too few readings to count freezing nights that year';
     if (i > 365) return tip(e, [String(y), count]);
     tip(e, [
       `${dayName(i)}, ${y}`,

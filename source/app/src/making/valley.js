@@ -3,6 +3,7 @@
 // The picture is made column by column on a plain canvas (from near to far, each hill hides what lies behind it),
 // so it needs no graphics card. Places are in kilometers east (x) and south (z), heights in meters.
 import { LZ, grid } from '../data.js';
+import { meets } from '../kit.js';
 import { at, clamp, smooth, mix, follow } from './story.js';
 
 const CELL = 0.04;
@@ -589,6 +590,11 @@ export class Valley {
         x.textAlign = o.align || 'center';
         const half = x.measureText(t).width / 2;
         if (!o.align) a = clamp(a, half + 8, W - half - 8);
+        const left = a - half * { left: 0, center: 1, right: 2 }[o.align || 'center'];
+        if (meets([left - 6, b - 17, left + 2 * half + 6, b + 6], this.over)) {
+          x.restore();
+          return;
+        }
         x.lineJoin = 'round';
         x.lineWidth = 4;
         x.strokeStyle = 'rgba(18,16,14,.74)';
@@ -627,7 +633,7 @@ export class Valley {
       const mine = line.filter(q => q[2]);
       if (mine.length > 12) {
         const q = mine[Math.round((mine.length - 1) * part)];
-        say(label, q[0], q[1] - 11, { alpha: on, size: small ? 14 : 16 });
+        say(label, q[0], q[1] - 11, { alpha: on, size: small ? 15 : 16 });
       }
     };
     const cut = 1 - smooth(at('today', 0.4), at('today', 0.55), p),
@@ -689,7 +695,7 @@ export class Valley {
       x.lineTo(v[0], v[1] - up + 4);
       x.stroke();
       x.restore();
-      say(name, v[0], v[1] - up, { alpha: k, size: small ? 14 : 16 });
+      say(name, v[0], v[1] - up, { alpha: k, size: small ? 15 : 16 });
     }
     if (s.cold > 0.4 && beat !== undefined) {
       x.save();

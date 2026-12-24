@@ -1,6 +1,6 @@
 // How the borders of Yosemite moved, from the Native homeland to today: one map after the other, for album.js.
 // Published sizes come from L. C. Greene 1987 and from the laws. Where sources differ, the text says so.
-import { relief, view, protectedLand, homeland, ground, place, outline, border, COLOR } from './borders.js';
+import { relief, view, protectedLand, homeland, ground, placeAll, outline, border, COLOR } from './borders.js';
 
 const PLACE = {
   valley: [28.5, 52.3, 'Yosemite Valley'],
@@ -27,7 +27,13 @@ const map = (o, places, label) => ({
     (x, W, Hh, t, small) => {
       const v = view(W, Hh, small ? [-9, 4, 81, 62.1] : undefined);
       typeof o === 'function' ? o(x, v) : protectedLand(x, v, picture, o);
-      if (!small) places.forEach(n => place(x, v, PLACE[n], W < 460 ? 15 : 17));
+      if (!small)
+        placeAll(
+          x,
+          v,
+          places.map(n => PLACE[n]),
+          W < 460 ? 15 : 17,
+        );
     },
     label,
   ],
