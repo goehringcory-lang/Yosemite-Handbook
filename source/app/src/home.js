@@ -82,7 +82,7 @@ export function home({ panel, below, band, find }) {
       );
     links(
       // below the groups of species: the pages that are not about one of these groups
-      g.id === 'key' ? ['fire', 'links', ...g.parts[1][1]] : g.ch,
+      g.id === 'key' ? ['links', ...g.parts[1][1]] : g.ch,
       id => get(id).nav,
       id => id,
     );
@@ -137,7 +137,7 @@ export function group(g, { below, band, rest }) {
       para(o, g.what, 'under');
     } else heading(w, g);
     wall(w, g);
-    overview(below, OVERVIEW[g.id]);
+    [OVERVIEW[g.id]].flat().forEach(o => overview(below, o));
   }
   if (g.top) sectionFacts(below, g);
   tips(band, { nav: g.nav, tips: g.tips });

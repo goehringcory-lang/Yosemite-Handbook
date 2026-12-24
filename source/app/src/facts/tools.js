@@ -116,7 +116,7 @@ export const ABOUT = {
 
 export const GROUP = {
   land: {
-    what: 'Rock, ice, rivers, weather, and air: the geologic and climatic forces that shaped Yosemite and continue transforming it today.',
+    what: 'Rock, ice, rivers, weather, air, and fire: the geologic and climatic forces that shaped Yosemite and continue transforming it today.',
     top: [
       'making|The whole range tipped to',
       'rock|The Sierra Nevada is the largest',
@@ -125,9 +125,15 @@ export const GROUP = {
       'climate|One day can swing',
       'snow|Above 6,000 feet',
       'rivers|In spring the river is highest',
+      'fire|Before 1905',
+      'fire|The Rim Fire of 2013 is the largest',
+      'sat|Green comes back long',
+      'sat|The satellites see light',
+      'lidar|About 3,600 years ago',
+      'line|El Capitan’s granite turned solid',
     ],
     tips: {
-      where: 'Glacier Point displays granite, glacial carving, waterfalls, and rockfall from a single overlook.',
+      where: 'Glacier Point displays granite, glacial carving, waterfalls, and rockfall from a single overlook. Any overlook showing a burned slope, an open meadow, or a glacial moraine works too.',
       care: 'Keep your group well back from cliff bases and fast-moving water to stay safe from rockfalls and strong currents.',
       tricks: [
         'Sequence a geology walk as Rock, Ice, and Rockfall. Each stop raises a question that the next stop answers.',
@@ -145,6 +151,11 @@ export const GROUP = {
           'Middle school',
           'MS-ESS2-2',
           'Interpret one viewpoint through changes unfolding over a second, a year, and a million years.',
+        ],
+        [
+          'Middle school',
+          'MS-ESS2-2',
+          'Match landscape changes to their timescales: a week, a century, or a million years.',
         ],
       ],
       epc: 'III',
@@ -274,12 +285,8 @@ export const GROUP = {
       'names|Tenaya Lake already',
       'minds|For nearly a century,',
       'people|Between 1855 and 1864,',
-      'sat|Green comes back long',
-      'sat|The satellites see light',
       'oldmap|Yosemite Valley was not',
       'oldmap|Before airplanes',
-      'lidar|About 3,600 years ago',
-      'line|El Capitan’s granite turned solid',
     ],
   },
   look: {

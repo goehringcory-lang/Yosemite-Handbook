@@ -198,7 +198,16 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Newest version, December 24, 2026: the styles of climbing (`app/src/climbing/styles.js`, `styles_text.js`, `data/d_styles.json`,
+Newest version, December 24, 2026: every page sorted into its section again. Fire moved from Plants and animals to
+Geology and climate. From space, Under the trees and One long line moved from Cultural history to Geology and climate, with the overview
+“How to read Yosemite’s clocks”, their facts and one classroom task. The 1890s map and People now stand in the part Life in the park of
+Cultural history, and the part The same ground through time is gone. Page addresses did not change. The five quiz questions about fire
+belong to Geology and climate too. The wide tiles of that section are set in `app/page.css` (`.wall.of-land`). 280 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `content.py`, `tools.py`, `prints.py`, `no_3d.py`, and
+  `late.py` on the Fire page: nothing new. The section openings and the moved pages in WebKit (laptop and phone) and Firefox: no troubles.
+
+The version before it: the styles of climbing (`app/src/climbing/styles.js`, `styles_text.js`, `data/d_styles.json`,
 `scripts/climbing/styles/`), a picture with four climbers rendered in Blender and a section of descriptions. 280 pages and pictures.
 
 - Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `styles.py`, `climbers.py`, `content.py`, `tools.py`,

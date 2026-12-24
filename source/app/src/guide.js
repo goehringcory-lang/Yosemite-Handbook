@@ -99,12 +99,19 @@ by.timeline = { ...TIMELINE, ...FACTS.timeline };
 // hero: a section that opens with one large picture. home: a page that is itself the opening of its section.
 // folds: pages that show in the row of tabs only while the first one of them, or one of its own, is open
 const SECTIONS = [
-  { id: 'land', nav: 'Geology and climate', parts: [['', 'making rock ice rockfall climate snow rivers air']] },
+  {
+    id: 'land',
+    nav: 'Geology and climate',
+    parts: [
+      ['Rock and ice', 'making rock ice rockfall lidar line'],
+      ['Weather, water, and fire', 'climate snow rivers air fire sat'],
+    ],
+  },
   {
     id: 'key',
     nav: 'Plants and animals',
     parts: [
-      ['Explore by group', 'mammals birds water small forest plants fire links'],
+      ['Explore by group', 'mammals birds water small forest plants links'],
       [
         'Species with a page of their own',
         'bear deer bighorn fisher pika bats falcon owl nutcracker dipper frog oak snowplant sequoia',
@@ -119,7 +126,6 @@ const SECTIONS = [
       'forest oak',
       'sequoia seq_clark seq_emblem seq_cone seq_fire seq_groves seq_future',
       'plants snowplant',
-      'fire',
       'links',
     ],
   },
@@ -129,12 +135,11 @@ const SECTIONS = [
     nav: 'Cultural history',
     home: 'timeline',
     parts: [
+      ['First Peoples, conflict, and protection', 'first battalion grant muir park army club borders hetch mather'],
       [
-        'First Peoples, conflict, and protection',
-        'first lives battalion grant muir park army club borders hetch mather',
+        'Life in the park',
+        'lives archive rangers roads pictures oldvillage firefall climbing names oldmap minds people',
       ],
-      ['Life in the park', 'archive rangers roads pictures oldvillage firefall climbing names minds people'],
-      ['The same ground through time', 'oldmap sat lidar line'],
     ],
   },
   { id: 'look', nav: 'Look it up', parts: [['', LOOK_IDS.join(' ')]] },
@@ -150,7 +155,7 @@ export const GR = SECTIONS.map(q => {
 GR.forEach(g => g.pages.forEach(id => (by[id].g = g.id)));
 
 // Sections that were joined to another one. An old address still opens the right section.
-export const JOINED = { parklife: 'human', time: 'human', life: 'key', seq: 'key' };
+export const JOINED = { parklife: 'human', time: 'land', life: 'key', seq: 'key' };
 export const ALL = GR.flatMap(g => g.pages.map(id => by[id]));
 export const get = id => by[id];
 // the pages that are about one subject of the park (the tools are not)
