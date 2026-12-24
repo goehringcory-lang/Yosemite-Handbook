@@ -61,31 +61,31 @@ export async function rules() {
   dress(GROUND, U);
   const say = {
     0: [
-      `On ${Math.round(S.both)}% of the park you may sleep out and light a fire`,
-      `On another ${Math.round(S.sleep)}% you may sleep, but not burn wood. You always need a wilderness permit to stay the night.`,
+      `Wilderness camping and campfires are allowed on ${Math.round(S.both)}% of the park`,
+      `Camping without wood fires is allowed on another ${Math.round(S.sleep)}%. Every overnight wilderness stay requires a wilderness permit.`,
     ],
     1: [
-      `Nobody may camp in the wild on ${Math.round(S.camp)}% of the park in summer`,
-      'The rule keeps tents one trail mile from any road and four from the Valley, Tuolumne Meadows, Glacier Point, Hetch Hetchy and Wawona.',
+      `Wilderness camping is closed on ${Math.round(S.camp)}% of the park in summer`,
+      'To protect heavily visited areas, campers must pitch tents at least one trail mile from any road and four miles from Yosemite Valley, Tuolumne Meadows, Glacier Point, Hetch Hetchy, and Wawona.',
     ],
     2: [
-      `No campfire on ${Math.round(S.fire)}% of the park`,
-      'Above 9,600 feet trees grow so slowly that people burn wood faster than it grows back. Fires are also out at Half Dome, the Cathedral Lakes and near Kibbie Lake.',
+      `Campfires are prohibited on ${Math.round(S.fire)}% of the park`,
+      'Above 9,600 feet, trees grow so slowly that campfires consume wood faster than forests can replace it. Fires are also prohibited at Half Dome, Cathedral Lakes, and near Kibbie Lake.',
     ],
   };
   const LEG = {
     0: [
-      { c: BOTH, l: 'Sleep, and light a fire in an old fire ring' },
-      { c: COLD, l: 'Sleep, but no fire' },
-      { c: NONE, l: 'No camping in the wild' },
+      { c: BOTH, l: 'Camping and fire in an existing ring' },
+      { c: COLD, l: 'Camping only (no campfires)' },
+      { c: NONE, l: 'No wilderness camping' },
     ],
     1: [
-      { c: '#8fdcb8', l: 'Camping with a permit' },
-      { c: NONE, l: 'No camping in the wild' },
+      { c: '#8fdcb8', l: 'Wilderness camping with permit' },
+      { c: NONE, l: 'No wilderness camping' },
     ],
     2: [
-      { c: BOTH, l: 'Fire in an old fire ring' },
-      { c: NONE, l: 'No campfire' },
+      { c: BOTH, l: 'Fire in an existing ring' },
+      { c: NONE, l: 'No campfires' },
     ],
   };
   const show = k => {
@@ -106,14 +106,14 @@ export async function rules() {
   show('0');
   whole(236, 32, 50, 6);
   A.note(
-    'From the park’s own map layers of 2022 and 2023 for summer. The shares are our count. The layers draw the rules in broad strokes, and fire bans in dry weeks go further. Your permit and the rangers have the last word.',
+    'From Yosemite National Park summer wilderness map layers (2022 and 2023). Percentages are this project’s calculation. Map layers generalize regulations, and temporary fire restrictions during dry periods go further. Always follow the rules on your permit and guidance from park rangers.',
   );
   A.table(
-    ['In summer', 'Share of the park'],
+    ['Summer wilderness rules', 'Share of park'],
     [
-      ['Camping and campfires allowed', S.both + '%'],
-      ['Camping allowed, no campfires', S.sleep + '%'],
-      ['No camping in the wild', S.camp + '%'],
+      ['Wilderness camping and campfires allowed', S.both + '%'],
+      ['Wilderness camping allowed, no campfires', S.sleep + '%'],
+      ['No wilderness camping', S.camp + '%'],
     ],
   );
   const over = e => {
@@ -125,10 +125,10 @@ export async function rules() {
       !env.D.parkm[Math.min(2024, Math.floor(q.z * 25)) * 1550 + Math.min(1549, Math.floor(q.x * 25))]
         ? null
         : seen[i] > 127
-          ? ['No camping in the wild', 'Campgrounds are not part of this rule']
+          ? ['No wilderness camping', 'Developed campgrounds follow separate rules']
           : seen[i + 1] > 127
-            ? ['You may sleep here with a permit', 'No campfire']
-            : ['You may sleep here with a permit', 'A fire may burn in an old fire ring'],
+            ? ['Wilderness camping with a permit', 'No campfires']
+            : ['Wilderness camping with a permit', 'Campfire allowed in an existing ring'],
     );
   };
   const out = () => tip(null);

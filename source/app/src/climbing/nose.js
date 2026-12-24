@@ -35,41 +35,41 @@ export const PLACES = [
     ft: 0,
     t: 'The start',
     when: 'July 4, 1957',
-    p: 'The Nose is the great prow where El Capitan’s two main faces meet. Warren Harding, Mark Powell and Bill Feuerer started up it on July 4, 1957, fixing ropes behind them so that they could go down and come back.',
+    p: 'The Nose is the great prow where El Capitan’s two main faces meet. Warren Harding, Mark Powell, and Bill Feuerer began climbing it on July 4, 1957, fixing ropes behind them so they could descend and return.',
   },
   {
     ft: 550,
     t: 'Sickle Ledge',
     tab: 'Sickle',
     when: 'July 1957',
-    p: 'A curved ledge shaped like a sickle. The first team made a camp here on their third day.',
+    p: 'A curved ledge shaped like a sickle. The first team camped here on their third day.',
   },
   {
     ft: 900,
     t: 'Stoveleg Cracks',
     tab: 'Stovelegs',
     when: 'Summer 1957',
-    p: 'Straight cracks two to three inches wide. Pitons made from the legs of old stoves fitted them. By the end they were too battered to hold, and the team went down, 150 feet short of the tower above, leaving ropes in place.',
+    p: 'Straight cracks two to three inches wide that fit pitons forged from old stove legs. By the end, the pitons were too battered to hold, so the team descended 150 feet short of the tower above, leaving ropes in place.',
   },
   {
     ft: 1200,
     t: 'Dolt Tower',
     when: 'Spring 1958',
-    p: 'A ledge named for Bill “Dolt” Feuerer, who built a wheeled cart to haul gear up to it. The team carried a winch up here.',
+    p: 'A ledge named for Bill “Dolt” Feuerer, who built a wheeled cart to haul gear up to it. The team also hauled a winch here.',
   },
   {
     ft: 1500,
     t: 'El Cap Towers',
     tab: 'Towers',
     when: 'May 1958',
-    p: 'The goal of the first push. The team reached these pinnacles ten months after they started.',
+    p: 'The goal of the first push. The team reached these pinnacles ten months after they began.',
     real: ['cl_tf_pratt', 'El Cap Tower, 1960'],
   },
   {
     ft: 1650,
     t: 'Boot Flake',
     when: 'Spring 1958',
-    p: 'A flake of rock shaped like a boot. It was the high point when the spring of 1958 ended.',
+    p: 'A flake of rock shaped like a boot. It marked the team’s high point when spring 1958 ended.',
     real: ['cl_bootflake', 'The real one'],
   },
   {
@@ -77,21 +77,21 @@ export const PLACES = [
     t: 'The King Swing',
     tab: 'King Swing',
     when: 'A pendulum',
-    p: 'To reach the next crack, a climber hangs on the rope and runs back and forth across the wall until a hand can grab it. Swings like this made the first team climb about 3,400 feet on a wall 2,900 feet high.',
+    p: 'To reach the next crack, a climber hangs on the rope and runs back and forth across the wall until grasping it. Pendulums like this meant the first team climbed about 3,400 feet on a wall 2,900 feet high.',
   },
   {
     ft: 2000,
     t: 'The Great Roof',
     tab: 'Great Roof',
     when: '1958 and 1993',
-    p: 'A huge overhang that the first team dreaded. They went around its right side and found it easier than they had feared. In 1993 Lynn Hill climbed it free on the first try of that climb.',
+    p: 'A huge overhang the first team dreaded. They bypassed it on the right and found it easier than feared. In 1993, Lynn Hill free-climbed it on her first try during that ascent.',
     real: ['cl_greatroof', 'The real one'],
   },
   {
     ft: 2400,
     t: 'Camp VI',
     when: 'November 1958',
-    p: 'A ledge below the last hard pitches. The first team sat out a storm here on their final push.',
+    p: 'A ledge below the final difficult pitches. The first team weathered a storm here during their final push.',
     real: ['cl_tf_diamond', 'Camp VI, 1960'],
   },
   {
@@ -99,20 +99,20 @@ export const PLACES = [
     t: 'Changing Corners',
     tab: 'Corners',
     when: '1993',
-    p: 'A tiny, smooth corner, the hardest part of climbing the Nose free. Hill practiced it for three days and then freed it, with a move that turns the whole body around.',
+    p: 'A narrow, smooth corner and the hardest pitch to free-climb on the Nose. Lynn Hill practiced it for three days before freeing it with a move that turns the entire body around.',
   },
   {
     ft: 2800,
     t: 'The last overhang',
     tab: 'Overhang',
     when: 'November 11 and 12, 1958',
-    p: 'Ninety feet of rock that leans out. Harding drilled bolt after bolt all night, 28 of them, and pulled over the top at 6 in the morning.',
+    p: 'Ninety feet of overhanging granite. Harding drilled 28 bolts through the night and topped out at 6 am.',
   },
   {
     ft: 2900,
     t: 'The top',
     when: 'November 12, 1958',
-    p: 'The first ascent took 45 days of climbing, spread over 18 months. The second team, in 1960, needed about a week. The fastest time today is 1 hour, 58 minutes and 7 seconds.',
+    p: 'The first ascent took 45 days of climbing spread over 18 months. The second team, in 1960, needed about a week. Today’s fastest time is 1 hour, 58 minutes, and 7 seconds.',
   },
 ];
 const feet = n => n.toLocaleString('en-US') + ' ft';
@@ -158,7 +158,7 @@ export function nose() {
   back = A.btn('Back', () => set(at - 1));
   on = A.btn('Climb higher', () => set(at + 1), true);
   on.after(say);
-  A.note('A drawing from a laser survey of El Capitan. The line of the route is approximate. Tap a dot, or climb.');
+  A.note('Illustrated from a laser survey of El Capitan; the route line is approximate. Select a dot or step upward along the climb.');
   A.keys(e => {
     const by = { ArrowUp: 1, ArrowRight: 1, ArrowDown: -1, ArrowLeft: -1 }[e.key];
     if (!by || !PLACES[at + by]) return false;
@@ -167,7 +167,7 @@ export function nose() {
     return true;
   });
   A.table(
-    ['Place', 'About how high (feet)', 'When', 'What happened'],
+    ['Place', 'Approximate height (feet)', 'When', 'What happened'],
     PLACES.map(p => [p.t, p.ft, p.when, p.p]),
     'the places',
   );
@@ -186,7 +186,7 @@ export function nose() {
       write();
       glide();
     });
-    const s = H('p', { class: 'al-cr' }, box, 'Drawn from the 2019 laser survey (USGS 3DEP). Heights and dates: ');
+    const s = H('p', { class: 'al-cr' }, box, 'Illustrated from the 2019 USGS 3DEP laser survey. Heights and dates: ');
     H('a', { href: CLIMB_SOURCES.harding59[1], target: '_blank', rel: 'noopener' }, s, 'Harding’s account');
     s.append('.');
   }

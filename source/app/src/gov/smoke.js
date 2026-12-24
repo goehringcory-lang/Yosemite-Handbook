@@ -110,7 +110,7 @@ const day = (h, o = { month: 'long', day: 'numeric' }) =>
   new Date(Date.UTC(2022, 6, 7, 11) + h * 36e5).toLocaleDateString('en-US', { ...o, timeZone: 'UTC' });
 const hour = h => {
   const t = (((11 + h) % 24) + 24) % 24;
-  return `${Math.floor(t) % 12 || 12} ${t < 12 ? 'AM' : 'PM'}`;
+  return `${Math.floor(t) % 12 || 12} ${t < 12 ? 'am' : 'pm'}`;
 };
 // a color for each height of the sun: night, first light, day
 const mixed = (up, night, dusk, noon) => {
@@ -321,7 +321,7 @@ export async function smoke() {
       x.stroke();
       x.restore();
     }
-    words(x, W < 560 ? 'How high the smoke lies' : 'How high the smoke lies, in feet above the sea', p.x0, 20, {
+    words(x, W < 560 ? 'Smoke elevation' : 'Average smoke elevation, in feet above sea level', p.x0, 20, {
       s: 15,
       c: '#dfeaf0',
       halo: 'rgba(6,13,16,.7)',
@@ -337,7 +337,7 @@ export async function smoke() {
     x.fillRect(X(now) - 1, p.top - 6, 2, p.foot - p.top + 8);
   };
   g = canvas(box, draw, {
-    'aria-label': 'How high the middle of the smoke lies through nine days: high by day, low at night',
+    'aria-label': 'Average smoke elevation over nine days: rising by day and sinking at night',
   });
 
   // ---------- one moment
@@ -365,12 +365,12 @@ export async function smoke() {
     A.read(
       `${hour(t)}, ${day(t)}, 2022`,
       spot
-        ? `At the spot you chose: ${said(at(...spot, t))}, about ${fmt(Math.round(at(...spot, t)))} micrograms in a cubic meter of air.`
+        ? `At your selected spot: ${said(at(...spot, t))} smoke, about ${fmt(Math.round(at(...spot, t)))} micrograms per cubic meter of air.`
         : feet == null
           ? t < 3
             ? 'The air is clear. The fire starts this afternoon.'
-            : 'The fire has started near the Mariposa Grove. Hardly any smoke has spread yet.'
-          : `Smoke: ${said(at(22.8, 73.3, t))} in Wawona, ${said(at(28.5, 51.7, t))} in Yosemite Valley, ${said(at(48.4, 36.1, t))} in Tuolumne Meadows.`,
+            : 'The fire has started near Mariposa Grove, with little smoke spreading yet.'
+          : `Smoke: ${said(at(22.8, 73.3, t))} in Wawona, ${said(at(28.5, 51.7, t))} in Yosemite Valley, and ${said(at(48.4, 36.1, t))} in Tuolumne Meadows.`,
     );
     TR.dirty = true;
     g.redraw();
@@ -385,8 +385,8 @@ export async function smoke() {
     f: t => `${day(t, { month: 'short', day: 'numeric' })}, ${hour(t)}`,
     on: show,
   });
-  A.btn('A night: it sinks', () => set(64));
-  A.btn('A day: it climbs', () => set(77));
+  A.btn('Night: smoke sinks', () => set(64));
+  A.btn('Day: smoke rises', () => set(77));
   A.click(q => {
     spot = [q.x, q.z];
     TR.points([{ x: q.x, z: q.z, c: '#ffd98a', s: 12 }]);
@@ -394,14 +394,14 @@ export async function smoke() {
   });
   A.legend([
     { c: '#e9dfd0', l: 'Smoke near the ground' },
-    { c: '#ff7a2a', l: 'The Washburn Fire' },
-    { c: '#ffc98a', l: 'Height of the middle of the smoke' },
+    { c: '#ff7a2a', l: 'Washburn Fire' },
+    { c: '#ffc98a', l: 'Average smoke elevation' },
   ]);
   A.note(
-    'From NOAA’s weather model HRRR, which carries the smoke of every fire that satellites see. It is a model, not a measurement, and it knows the smoke near the ground: how high it rises is drawn. Tap a spot for its amount.',
+    'From NOAA’s HRRR weather model, which tracks smoke from fires detected by satellites. This is a model, not a direct measurement, and it estimates smoke near the ground; plume height is illustrated. Select a spot to check its modeled concentration.',
   );
   A.table(
-    ['Time', 'Middle of the smoke, feet', ...SPOTS.map(q => `${q[0]}, micrograms`)],
+    ['Time', 'Average smoke elevation (feet)', ...SPOTS.map(q => `${q[0]} (micrograms/m³)`)],
     middle.map((v, i) => [
       `${day(i * S.stepHours, { month: 'short', day: 'numeric' })}, ${hour(i * S.stepHours)}`,
       v == null ? null : Math.round(v),

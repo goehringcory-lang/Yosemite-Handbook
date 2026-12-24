@@ -23,7 +23,7 @@ const state = (id, T) => {
   const c = chap(id);
   if (T.has(id)) return ['You can tell it', 'told'];
   const n = c.s.filter((s, i) => A.seen.has(id + '.' + i)).length;
-  return n ? [n < c.s.length ? `${n} of ${c.s.length} pictures seen` : 'Explored', 'some'] : ['Not opened yet', ''];
+  return n ? [n < c.s.length ? `${n} of ${c.s.length} interactive views seen` : 'Explored', 'some'] : ['Not opened yet', ''];
 };
 LS2.paths = arg => {
   const [a, b] = (arg || '').split('.');
@@ -49,7 +49,7 @@ function trail() {
       H('p', {}, t, c.theme);
       H('small', {}, t, s);
       const g = H('div', { class: 'tr-b' }, t);
-      btn(g, k ? 'Open it again' : 'Open it', () => A.go(id), !k);
+      btn(g, k ? 'Open again' : 'Open topic', () => A.go(id), !k);
       btn(
         g,
         k === 'told' ? 'Practice again' : 'Practice telling it',
@@ -59,7 +59,7 @@ function trail() {
     });
   }, 'pathp');
   const n = P.ch.filter(i => T.has(i)).length;
-  A.note(n ? `You can tell ${n} of these ${P.ch.length} stories.` : 'Your progress is kept on this computer only.');
+  A.note(n ? `You can tell ${n} of these ${P.ch.length} stories.` : 'Your progress is saved only on this device.');
 }
 function pathSide(p) {
   const w = H('div', { class: 'toc' }, p);
@@ -74,12 +74,12 @@ function pathSide(p) {
     });
   };
   pathPanel();
-  H('h2', {}, p, 'How to use a path');
+  H('h2', {}, p, 'How to use a learning path');
   para(
     p,
-    'Open a story and play with its pictures. Then close the screen and tell the story to somebody: a friend, a coworker or a tree. Come back and check yourself.',
+    'Open a topic and explore its interactive features. Then step away from the screen and tell the story aloud to a friend, a coworker, or a tree. Return here to check yourself.',
   );
-  para(p, 'You can tell a story when you can do it with no notes, in two minutes, and say how we know.');
+  para(p, 'You know a story when you can tell it in two minutes without notes and explain how we know.');
 }
 // tell it out loud, then compare with the guide
 function practice(id) {
@@ -87,20 +87,20 @@ function practice(id) {
     P = PATHS.find(p => p.id === pathId),
     soft = c.sure.filter(s => !/^(Strong|High)/.test(s[0]));
   const W = [
-    ['I opened with something better than my name', c.tell.hook],
-    ['I used one number, and got it right', `${c.s[0].b[0]} ${c.s[0].b[1]}.`],
-    ['I said how we know', c.know],
-    ['I was honest about what is not certain', (soft[0] || c.sure[0])[1]],
-    ['I ended with a question or something to try', c.tell.door],
+    ['I opened with a hook stronger than my name', c.tell.hook],
+    ['I included one accurate number', `${c.s[0].b[0]} ${c.s[0].b[1]}.`],
+    ['I explained how we know', c.know],
+    ['I was transparent about what remains uncertain', (soft[0] || c.sure[0])[1]],
+    ['I closed with a question or an invitation to look closer', c.tell.door],
   ];
   A.pane(h => {
     const v = H('div', { class: 'v' }, h);
     pic(v, id, 'full');
     const t = H('div', { class: 't' }, h);
-    H('h3', {}, t, 'Tell it out loud: ' + c.nav);
+    H('h3', {}, t, 'Practice aloud: ' + c.nav);
     para(
       t,
-      'You have two minutes. No notes. When you are done, tick what you did, and compare your version with this one.',
+      'You have two minutes and no notes. When you finish, check off each element you covered and compare your version with this guide.',
     );
     const cl = H('div', { class: 'clock' }, t),
       bar = H('i', {}, cl),
@@ -108,7 +108,7 @@ function practice(id) {
     let iv = 0;
     const go = btn(
       t,
-      'Start the two minutes',
+      'Start two-minute timer',
       b => {
         if (iv) {
           clearInterval(iv);
@@ -118,7 +118,7 @@ function practice(id) {
         }
         let s = 120;
         const end = Date.now() + 12e4;
-        b.textContent = 'I am done';
+        b.textContent = 'Finished';
         iv = setInterval(() => {
           s = Math.max(0, Math.round((end - Date.now()) / 1000));
           out.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
@@ -151,7 +151,7 @@ function practice(id) {
     const g = H('div', { class: 'tr-b' }, t),
       ok = btn(
         g,
-        'I can tell this one',
+        'I can tell this story',
         () => {
           const T = told();
           T.add(id);
@@ -161,34 +161,34 @@ function practice(id) {
         true,
       );
     ok.disabled = true;
-    btn(g, 'Back to the path', () => A.go('paths.' + pathId));
-    btn(g, 'Open the page', () => A.go(id));
+    btn(g, 'Back to learning path', () => A.go('paths.' + pathId));
+    btn(g, 'Open topic page', () => A.go(id));
   }, 'duo');
-  A.note('Nobody is listening. This page does not record you.');
+  A.note('Nothing is recorded. This timer runs locally in your browser.');
 }
 
 // ---------- species of the month
 const GROUPS = [
-  ['all', 'Everything'],
+  ['all', 'All groups'],
   ['f', 'Wildflowers'],
   ['t', 'Trees'],
   ['s', 'Shrubs'],
   ['b', 'Birds'],
   ['m', 'Mammals'],
   ['i', 'Insects'],
-  ['h', 'Reptiles, frogs'],
-  ['u', 'Fungi, lichens'],
+  ['h', 'Reptiles and amphibians'],
+  ['u', 'Fungi and lichens'],
   ['n', 'Ferns'],
   ['w', 'Trout'],
 ];
 const PLACE = [
-  ['any', 'Any height', [0, 9]],
+  ['any', 'Any elevation', [0, 9]],
   ['foot', 'El Portal and Hetch Hetchy, below 4,000 feet', [0, 1]],
   ['valley', 'Yosemite Valley and Wawona, about 4,000 feet', [1, 2]],
-  ['mid', 'Crane Flat and the big trees, about 6,000 feet', [3, 4]],
+  ['mid', 'Crane Flat and giant sequoia groves, about 6,000 feet', [3, 4]],
   ['fir', 'Glacier Point and Badger Pass, about 7,500 feet', [4, 5]],
   ['meadow', 'Tuolumne Meadows, about 8,600 feet', [6, 7]],
-  ['top', 'The passes and summits, above 10,000 feet', [8, 9]],
+  ['top', 'High passes and summits, above 10,000 feet', [8, 9]],
 ];
 let CELL;
 const cells = () =>
@@ -246,12 +246,12 @@ LS2.now = arg => {
       'h2',
       { class: 'pt' },
       host,
-      `${MONTH[nowS.m]}, ${PLACE.find(p => p[0] === nowS.h)[1].replace(/^Any height$/, 'at any height')}`,
+      `${MONTH[nowS.m]}, ${PLACE.find(p => p[0] === nowS.h)[1].replace(/^Any elevation$/, 'at any elevation')}`,
     );
     if (!R.length)
       para(
         host,
-        'Too few people take pictures here at this time of year to say. Try another month or another height.',
+        'Too few observations exist for this elevation and month. Try another month or elevation band.',
         'ps',
       );
     const w = H('div', { class: 'spw' }, host);
@@ -259,7 +259,7 @@ LS2.now = arg => {
       const t = H('button', { type: 'button' }, w);
       H('img', { src: s.p, alt: '', loading: 'lazy' }, t);
       H('strong', {}, t, s.n);
-      if (pk > 0.85 && 'fuibsnh'.includes(s.g)) H('small', {}, t, 'At its best');
+      if (pk > 0.85 && 'fuibsnh'.includes(s.g)) H('small', {}, t, 'Peak season');
       t.addEventListener('click', () => A.go('now.' + s.id));
     });
   };
@@ -293,7 +293,7 @@ LS2.now = arg => {
     },
   });
   A.note(
-    'Ranked by how often people photograph each one, compared with everything else photographed in that month at that height. “At its best” means close to its busiest month. It is not a count of how many there are.',
+    'Ranked by how often observers photograph each species compared with all other species photographed in that month and elevation band. “Peak season” marks species near their busiest month; it does not measure population size.',
   );
 };
 // one species: its picture, and the months and heights where people find it
@@ -316,7 +316,7 @@ function species(s) {
     H('h3', {}, t, s.n);
     para(t, s.s, 'sci');
     para(t, s.t);
-    H('h4', {}, t, s.e ? 'When and how high people find it' : 'When people find it');
+    H('h4', {}, t, s.e ? 'When and at what elevations observers find it' : 'When observers find it');
     const box = H('div', { class: 'hm' }, t);
     const draw = () => {
       box.textContent = '';
@@ -343,7 +343,7 @@ function species(s) {
             viewBox: `0 0 ${W} ${Hh}`,
             class: 'cht',
             role: 'img',
-            'aria-label': `${s.n}: records by month and height`,
+            'aria-label': `${s.n}: observations by month and elevation`,
           },
           box,
         ),
@@ -375,7 +375,7 @@ function species(s) {
             );
           mark(r, [
             `${MONTH[m]}, ${e === 0 ? 'under 3,000' : e === 9 ? 'over 11,000' : BL[e] + ' to ' + fmt((e + 3) * 1000)} feet`,
-            q == null ? 'Too few pictures of anything to say' : `${z[i]} of ${fmt(all[i])} records are this one`,
+            q == null ? 'Too few total observations to estimate' : `${z[i]} of ${fmt(all[i])} records are this species`,
           ]);
         }
       }
@@ -387,35 +387,35 @@ function species(s) {
     para(
       t,
       s.e
-        ? `Darker means a larger share of everything people photographed in that month at that height. From ${fmt(s.c)} records, half of them above ${fmt(s.e[1])} feet.`
-        : `From ${fmt(s.c)} records. The exact places are hidden, so we cannot say how high.`,
+        ? `Darker shading indicates a larger share of all observations photographed in that month and elevation band. Based on ${fmt(s.c)} records, half above ${fmt(s.e[1])} feet.`
+        : `Based on ${fmt(s.c)} records. Exact locations are obscured to protect this species, so elevation is not shown.`,
       'dim',
     );
     const g = H('div', { class: 'tr-b' }, t);
-    btn(g, 'Back to the pictures', () => A.go('now'), true);
-    if (key) btn(g, 'It has its own page', () => A.go(key.id));
-    btn(g, 'Test yourself on this group', () => {
+    btn(g, 'Back to species list', () => A.go('now'), true);
+    if (key) btn(g, 'Open full topic page', () => A.go(key.id));
+    btn(g, 'Quiz yourself on this group', () => {
       eye.g = s.g;
       A.go('eye');
     });
   }, 'duo');
   A.note(
-    'Pictures are shared by people on iNaturalist. The dashed boxes are months and heights where almost nobody has been looking.',
+    'Photographs are contributed by community observers on iNaturalist. Dashed cells indicate months and elevations with too few observations.',
   );
 }
 function nowSide(p) {
   para(
     p,
-    'Before a walk, set the month and the place, and learn the first dozen. That is what people are going to ask about.',
+    'Before leading a walk, select the month and elevation, and review the first dozen species. Visitors are most likely to spot and ask about them.',
   );
-  H('h3', {}, p, 'What this can tell you');
-  para(p, 'Which plants and animals people here notice, by month and by height, from 79,880 records.');
-  H('h3', {}, p, 'What it cannot');
+  H('h3', {}, p, 'What this tool shows');
+  para(p, 'Which plants and animals observers most frequently record, by month and elevation, drawn from 79,880 records.');
+  H('h3', {}, p, 'What it does not show');
   para(
     p,
-    'How many there are, or whether they are increasing. People photograph what is pretty, slow and near the road.',
+    'Population size or long-term trends. Observers most often photograph conspicuous, slow-moving species near roads and trails.',
   );
-  para(p, 'Owls, hawks, falcons and other sensitive species are left out.', 'dim');
+  para(p, 'Owls, hawks, falcons, and other sensitive species are omitted to protect them.', 'dim');
 }
 
 // ---------- train your eye
@@ -433,10 +433,10 @@ const NAMES = {
   w: 'trout',
 };
 const ZONES = [
-  ['The foothills, below 4,000 feet', 0, 4000],
-  ['Around the Valley and Wawona, 4,000 to 6,000 feet', 4000, 6000],
-  ['The fir forests, 6,000 to 8,000 feet', 6000, 8000],
-  ['Tuolumne and above, over 8,000 feet', 8000, 2e4],
+  ['Foothills, below 4,000 feet', 0, 4000],
+  ['Yosemite Valley and Wawona, 4,000 to 6,000 feet', 4000, 6000],
+  ['Fir forests, 6,000 to 8,000 feet', 6000, 8000],
+  ['Tuolumne Meadows and above, over 8,000 feet', 8000, 2e4],
 ];
 let eyePanel = () => {};
 LS2.eye = () => {
@@ -463,22 +463,28 @@ LS2.eye = () => {
     if (s.e)
       para(
         b,
-        `Half of its records are above ${fmt(s.e[1])} feet, and most fall between ${fmt(s.e[0])} and ${fmt(s.e[2])}.`,
+        `Half of its records occur above ${fmt(s.e[1])} feet, and most fall between ${fmt(s.e[0])} and ${fmt(s.e[2])} feet.`,
         'dim',
       );
-    btn(b, 'Open its page', () => A.go('now.' + s.id));
+    btn(b, 'View species profile', () => A.go('now.' + s.id));
   };
   const Q = pick.map(s => {
     const w = near(s, 3),
-      im = { u: s.p, alt: 'A photograph to name', cap: `Photo: ${s.by}, iNaturalist` };
+      im = { u: s.p, alt: 'A photograph to identify', cap: `Photo: ${s.by}, iNaturalist` };
     if (eye.mode === 'find' && w.length === 3)
-      return { k: s.n, t: 'Which picture is it?', o: [s, ...w].map(q => ({ u: q.p, alt: q.n })), a: 0, r: after(s) };
+      return {
+        k: s.n,
+        t: 'Which photograph shows this species?',
+        o: [s, ...w].map(q => ({ u: q.p, alt: q.n })),
+        a: 0,
+        r: after(s),
+      };
     if (eye.mode === 'where') {
       const z = ZONES.findIndex(q => s.e[1] < q[2]);
       return {
         k: s.n,
         pic: { ...im, alt: s.n },
-        t: 'Where would you go to find it?',
+        t: 'At which elevation would you look for it?',
         o: ZONES.map(q => q[0]),
         keep: true,
         a: z,
@@ -516,7 +522,7 @@ LS2.eye = () => {
   A.pane(
     h =>
       quiz(h, Q, {
-        yes: 'Yes.',
+        yes: 'Correct.',
         no: 'Not this one.',
         pick(i, ok) {
           const s = pick[i],
@@ -538,7 +544,7 @@ LS2.eye = () => {
         end(m, n, t, got) {
           H('strong', { class: 'qz-k' }, m, `${n} of ${t}`);
           const x = pick.filter((_, i) => got[i] === false);
-          H('h3', {}, m, x.length ? 'These will come back next time' : 'All of them. Now try it outside.');
+          H('h3', {}, m, x.length ? 'These species will return in future rounds' : 'All correct. Now look for them on the trail.');
           const w = H('div', { class: 'spw small' }, m);
           x.forEach(s => {
             const b = H('button', { type: 'button' }, w);
@@ -551,12 +557,12 @@ LS2.eye = () => {
     'quizp',
   );
   A.note(
-    'Pictures: iNaturalist, under open licenses. Real plants and animals are harder. Take what you learn here for a walk.',
+    'Photographs: iNaturalist, under open licenses. Field identification is harder than photos; practice on the trail.',
   );
 };
 function eyeSide(p) {
-  para(p, 'Learn the plants and animals people will point at. Ten at a time. The ones you miss come back.');
-  H('h2', {}, p, 'What you know so far');
+  para(p, 'Practice identifying the plants and animals visitors ask about most, ten at a time. Species you miss return in future rounds.');
+  H('h2', {}, p, 'Your progress');
   const w = H('div', { class: 'kn' }, p);
   eyePanel = () => {
     const k = saved('yg-know', {}),
@@ -577,7 +583,7 @@ function eyeSide(p) {
   eyePanel();
   para(
     p,
-    'The dark bar counts the ones you have named correctly twice. The pale bar counts those you have right once.',
+    'The dark bar counts species identified correctly twice. The pale bar counts those identified correctly once.',
     'dim',
   );
 }
@@ -599,12 +605,12 @@ LS2.props = arg => {
       const t = H('div', { class: 't' }, h);
       H('h3', {}, t, o.t);
       para(t, `About ${o.min} minutes`, 'dim');
-      H('h4', {}, t, 'Pack');
+      H('h4', {}, t, 'What to pack');
       const u = H('ul', {}, t);
       o.need.forEach(n => H('li', {}, u, n));
-      H('h4', {}, t, 'Do');
+      H('h4', {}, t, 'Steps');
       para(t, o.do);
-      H('h4', {}, t, 'What they find out');
+      H('h4', {}, t, 'What visitors discover');
       para(t, o.sees);
       if (o.care) {
         H('h4', {}, t, 'Take care');
@@ -613,45 +619,45 @@ LS2.props = arg => {
       const g = H('div', { class: 'tr-b' }, t);
       btn(
         g,
-        pack().has(o.id) ? 'Take it out of my pack' : 'Put it in my pack',
+        pack().has(o.id) ? 'Remove from pack' : 'Add to pack',
         b => {
           flip(o.id);
-          b.textContent = pack().has(o.id) ? 'Take it out of my pack' : 'Put it in my pack';
+          b.textContent = pack().has(o.id) ? 'Remove from pack' : 'Add to pack';
         },
         true,
       );
-      btn(g, 'The facts behind it: ' + chap(o.ch).nav, () => A.go(o.ch));
-      btn(g, 'All of them', () => A.go('props'));
+      btn(g, 'Related topic: ' + chap(o.ch).nav, () => A.go(o.ch));
+      btn(g, 'All demonstrations', () => A.go('props'));
     }, 'duo');
     return;
   }
   A.pane(h => {
-    H('h2', { class: 'pt' }, h, 'Small things that make a big idea visible');
+    H('h2', { class: 'pt' }, h, 'Small props that bring big ideas to life');
     const w = H('div', { class: 'prw' }, h),
       P = pack();
     PROPS.forEach(q => {
       const b = H('button', { type: 'button', class: P.has(q.id) ? 'in' : '' }, w);
       pic(b, q.ch);
       H('strong', {}, b, q.t);
-      H('span', {}, b, `${q.min} minutes. ${q.need.slice(0, 2).join(', ')}${q.need.length > 2 ? ' and more' : ''}`);
+      H('span', {}, b, `${q.min} minutes. ${q.need.slice(0, 2).join(', ')}${q.need.length > 2 ? ', and more' : ''}`);
       b.addEventListener('click', () => A.go('props.' + q.id));
     });
   }, 'propp');
-  A.note('We tested the arithmetic, not the props. Try each one at home before you try it on a crowd.');
+  A.note('We checked the calculations, not the physical props. Test each demonstration before using it with visitors.');
 };
 let propPanel = () => {};
 function propSide(p) {
   para(
     p,
-    'People remember what they do. Each of these fits in a daypack and makes one idea something you can hold, hear or see.',
+    'Visitors remember what they experience firsthand. Each demonstration fits in a daypack and turns an abstract concept into something visitors can hold, hear, or see.',
   );
   const w = H('div', {}, p);
   propPanel = () => {
     const L = PROPS.filter(q => saved('yg-pack', []).includes(q.id));
     w.textContent = '';
-    H('h2', {}, w, L.length ? 'In my pack' : 'Your pack is empty');
+    H('h2', {}, w, L.length ? 'In your pack' : 'Your pack is empty');
     if (!L.length) {
-      para(w, 'Open one and put it in your pack. The handbook will write the packing list.');
+      para(w, 'Open any demonstration and add it to your pack. The handbook builds your packing list automatically.');
       return;
     }
     L.forEach(q => {
@@ -660,17 +666,17 @@ function propSide(p) {
     });
     btn(
       w,
-      'Print the packing list and the steps',
+      'Print packing list and steps',
       () =>
         A.print(f => {
-          para(f, 'In my pack', 'ck');
-          H('h1', {}, f, 'Things to carry and show');
+          para(f, 'In your pack', 'ck');
+          H('h1', {}, f, 'Hands-on demonstrations');
           L.forEach(q => {
             const d = H('div', { class: 'it' }, f);
             H('h2', {}, d, `${q.t} (${q.min} minutes)`);
             para(d, 'Pack: ' + q.need.map((x, i) => (i ? x[0].toLowerCase() + x.slice(1) : x)).join(', ') + '.');
-            para(d, 'Do: ' + q.do);
-            para(d, 'They find out: ' + q.sees);
+            para(d, 'Steps: ' + q.do);
+            para(d, 'What visitors discover: ' + q.sees);
             if (q.care) para(d, 'Take care: ' + q.care);
           });
         }),
@@ -693,8 +699,8 @@ export const TOOLS2 = [
     id: 'paths',
     nav: 'Learning paths',
     k: 'paths',
-    theme: 'Pick the path that fits your season. Practice each story until you can tell it.',
-    short: 'Eight routes through the handbook, and a way to check that you can tell each story.',
+    theme: 'Choose a learning path suited to your role and season, then practice each story until you can interpret it without notes.',
+    short: 'Eight guided routes through the handbook with two-minute storytelling practice.',
     side: pathSide,
     words: 'training course learn new ranger',
     tile: b => {
@@ -730,8 +736,8 @@ export const TOOLS2 = [
     id: 'now',
     nav: 'Out this month',
     k: 'now',
-    theme: 'Set the month and the place. See what people are finding there.',
-    short: '260 plants and animals, sorted by month and by height.',
+    theme: 'Select a month and elevation to see which plants and animals observers encounter across Yosemite.',
+    short: '260 plants and animals, sorted by month and elevation.',
     side: nowSide,
     words: 'species wildflowers birds bloom calendar season',
     pict: 1,
@@ -749,8 +755,8 @@ export const TOOLS2 = [
     id: 'eye',
     nav: 'Train your eye',
     k: 'eye',
-    theme: 'A picture quiz with 260 plants and animals of Yosemite.',
-    short: 'Name it, find it, and say where it lives.',
+    theme: 'Sharpen your field identification skills with a photo quiz covering 260 Yosemite plants and animals.',
+    short: 'Identify species by photo, find matches, and learn their elevation zones.',
     side: eyeSide,
     words: 'quiz identify species flash cards',
     pict: 1,
@@ -763,8 +769,8 @@ export const TOOLS2 = [
     id: 'props',
     nav: 'Carry and show',
     k: 'props',
-    theme: 'Twenty-three small demonstrations that make one big idea visible.',
-    short: 'What to pack, what to do and what people find out.',
+    theme: 'Twenty-three portable, hands-on demonstrations that make Yosemite’s stories tangible for visitors.',
+    short: 'What to pack, how to run each activity, and what visitors discover.',
     side: propSide,
     words: 'demonstration activity props hands-on kids',
     pict: 1,

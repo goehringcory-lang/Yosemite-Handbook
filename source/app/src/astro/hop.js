@@ -19,7 +19,7 @@ const SPRING = {
   steps: [
     {
       t: 'Start with the Big Dipper',
-      p: 'In late spring it stands almost overhead in the north, upside down. Find the bowl, then the curve of the handle.',
+      p: 'In late spring, it stands almost overhead in the north, upside down. Locate the bowl first, then trace the curved handle.',
       at: [180, 58],
       fov: 92,
       lit: ['dipper'],
@@ -27,7 +27,7 @@ const SPRING = {
     },
     {
       t: 'Arc to Arcturus',
-      p: 'Let your eye ride the bend of the handle outward. The first bright star it meets is Arcturus, an orange giant about 25 times as wide as the Sun.',
+      p: 'Follow the curve of the handle outward. The first bright star you reach is Arcturus, an orange giant about 25 times wider than the Sun.',
       at: [205, 35],
       fov: 100,
       lit: ['dipper', 'Boo'],
@@ -37,7 +37,7 @@ const SPRING = {
     },
     {
       t: 'Speed on to Spica',
-      p: 'Carry the curve on past Arcturus to Spica, the brightest star of Virgo. It is blue-white, and really two stars that circle each other every four days.',
+      p: 'Continue the arc past Arcturus to Spica, the brightest star in Virgo. Blue-white to the eye, it is actually two stars orbiting each other every four days.',
       at: [206, 5],
       fov: 92,
       lit: ['Boo', 'Vir'],
@@ -47,7 +47,7 @@ const SPRING = {
     },
     {
       t: 'West to the Lion',
-      p: 'Let the Dipper’s bowl leak, and the drops fall on Leo. Its head is a backward question mark, the Sickle, with Regulus at the foot. In May and June 2027 Jupiter and Mars are here too.',
+      p: 'Imagine the Dipper’s bowl leaking water onto Leo below. Its head forms a backward question mark, the Sickle, anchored by Regulus. In May and June 2027, Jupiter and Mars appear here too.',
       at: [160, 20],
       fov: 82,
       lit: ['Leo', 'dipper'],
@@ -57,7 +57,7 @@ const SPRING = {
     },
     {
       t: 'The Northern Crown',
-      p: 'Back to Arcturus, then a short way east: a neat half circle of stars. A star in it, T Coronae Borealis, erupts about every 80 years. Learn the shape, so that you would notice an extra star.',
+      p: 'Return to Arcturus and move a short distance east to find a neat semicircle of stars. One star in the Crown, T Coronae Borealis, erupts about every 80 years. Learning the shape helps you notice an extra star if it brightens.',
       at: [228, 28],
       fov: 66,
       lit: ['CrB', 'Boo'],
@@ -66,7 +66,7 @@ const SPRING = {
     },
     {
       t: 'Hercules and its ball of stars',
-      p: 'East of the Crown, four stars make a lopsided square, the Keystone. On one side of it is M13, several hundred thousand stars in one ball. Vega, the next great star, is still behind the north wall: it clears it at about 10:10.',
+      p: 'East of the Crown, four stars form a lopsided square called the Keystone. Along one side sits M13, several hundred thousand stars packed into one ball. Vega, the next bright star, remains behind the north wall until about 10:10 pm.',
       at: [252, 34],
       fov: 74,
       lit: ['CrB', 'Her'],
@@ -83,7 +83,7 @@ const SUMMER = {
   steps: [
     {
       t: 'Three corners',
-      p: 'Look high up for three bright stars far apart: Vega, the brightest, Deneb and Altair. They belong to three constellations, and together they make the Summer Triangle.',
+      p: 'Look high overhead for three widely spaced bright stars: Vega (the brightest), Deneb, and Altair. They belong to three constellations and together form the Summer Triangle.',
       at: [296, 30],
       fov: 100,
       lit: ['triangle'],
@@ -91,7 +91,7 @@ const SUMMER = {
     },
     {
       t: 'The little harp',
-      p: 'Vega sits at the top of a small slanted box of stars: Lyra, the lyre of Orpheus. Vega is only 25 light-years away, and it was the North Star about 14,000 years ago.',
+      p: 'Vega sits at the top of a small slanted box of stars: Lyra, the lyre of Orpheus. Only 25 light-years away, Vega served as the North Star about 14,000 years ago.',
       at: [282, 36],
       fov: 48,
       lit: ['Lyr'],
@@ -101,7 +101,7 @@ const SUMMER = {
     },
     {
       t: 'The Swan on the river',
-      p: 'Deneb is the tail of Cygnus, the Swan, which flies along the Milky Way. Its long arm and wings make the Northern Cross. Deneb is so far that its distance is still uncertain.',
+      p: 'Deneb marks the tail of Cygnus, the Swan, flying along the Milky Way. Its body and wings form the Northern Cross. Deneb is so distant that its exact distance remains uncertain.',
       at: [305, 40],
       fov: 70,
       lit: ['Cyg'],
@@ -111,7 +111,7 @@ const SUMMER = {
     },
     {
       t: 'The Eagle and the dark rift',
-      p: 'Altair sits between two fainter stars. Between Cygnus and Altair the Milky Way splits in two. The dark lane is the Great Rift: not a gap, but dust and gas in front of the stars.',
+      p: 'Altair sits flanked by two fainter stars. Between Cygnus and Altair, the Milky Way splits in two. The dark lane is the Great Rift: not an empty gap, but clouds of dust and gas blocking starlight behind them.',
       at: [292, 16],
       fov: 76,
       lit: ['Aql'],
@@ -121,7 +121,7 @@ const SUMMER = {
     },
     {
       t: 'South to the Scorpion',
-      p: 'Follow the river down to the southwest. The orange star is Antares, so large that Mars could circle inside it. From the field its stinger stays behind the south wall.',
+      p: 'Follow the Milky Way down to the southwest. The orange star is Antares, so huge that Mars could orbit inside it. From the field, the Scorpion’s stinger stays behind the south wall.',
       at: [250, -26],
       fov: 80,
       lit: ['Sco'],
@@ -129,8 +129,8 @@ const SUMMER = {
       far: [550, 'light-years to Antares, about'],
     },
     {
-      t: 'The Teapot and the middle of the galaxy',
-      p: 'East of the Scorpion, stars make a teapot. The Milky Way rises like steam from its spout, and the center of our galaxy lies just off the tip. Earlier in summer the south wall hides the Teapot from the field.',
+      t: 'The Teapot and the center of the galaxy',
+      p: 'East of the Scorpion, a group of stars outlines a teapot. The Milky Way rises like steam from its spout, and the center of our galaxy lies just off the tip. Earlier in summer, the south wall hides the Teapot from the field.',
       at: [274, -24],
       fov: 66,
       lit: ['teapot'],
@@ -175,7 +175,7 @@ const DRACO = {
   steps: [
     {
       t: 'Start at Vega',
-      p: 'On a summer evening Vega is high in the east. The dragon’s head is right beside it.',
+      p: 'On a summer evening, Vega shines high in the east with the dragon’s head right beside it.',
       at: [276, 46],
       fov: 80,
       show: ['Vega'],
@@ -183,7 +183,7 @@ const DRACO = {
     },
     {
       t: 'The head',
-      p: 'Four stars make a small lopsided square. Eltanin and Rastaban are the two brighter ones. Some see the eyes of the dragon here.',
+      p: 'Four stars form a small, lopsided square. Eltanin and Rastaban are the two brightest, often pictured as the dragon’s eyes.',
       at: [268, 54],
       fov: 58,
       show: ['Eltanin', 'Rastaban', 'Vega'],
@@ -191,7 +191,7 @@ const DRACO = {
     },
     {
       t: 'The neck reaches north',
-      p: 'From the head the dragon stretches toward the north, to Altais and on to a sharp turn near the Little Dipper.',
+      p: 'From the head, the dragon stretches north to Altais and makes a sharp turn near the Little Dipper.',
       at: [272, 64],
       fov: 66,
       show: ['Eltanin', 'Altais'],
@@ -199,7 +199,7 @@ const DRACO = {
     },
     {
       t: 'The body swings back',
-      p: 'Then it turns back and curves between the two Dippers. Its stars are faint: go slowly, one at a time.',
+      p: 'The body then curves back between the two Dippers. Its stars are faint, so trace them slowly, one at a time.',
       at: [245, 66],
       fov: 76,
       lit: ['UMi', 'dipper'],
@@ -208,7 +208,7 @@ const DRACO = {
     },
     {
       t: 'Thuban, the old North Star',
-      p: 'Look midway between the bowl of the Little Dipper and the handle of the big one for this modest star. About 5,000 years ago, in the age of the first pyramids, the pole of the sky sat close to it.',
+      p: 'Look midway between the Little Dipper’s bowl and the Big Dipper’s handle for this modest star. About 5,000 years ago, when the first pyramids were built, Earth’s north celestial pole lay close to Thuban.',
       at: [208, 62],
       fov: 64,
       lit: ['UMi', 'dipper'],
@@ -219,7 +219,7 @@ const DRACO = {
     },
     {
       t: 'The tip of the tail',
-      p: 'The tail ends between the Big Dipper and the Little Dipper. You have traced the eighth largest of the 88 constellations.',
+      p: 'The tail ends between the Big Dipper and the Little Dipper. You have traced the eighth-largest of the 88 constellations.',
       at: [200, 68],
       fov: 80,
       lit: ['dipper', 'UMi', 'Dra'],
@@ -234,7 +234,7 @@ const FALL = {
   steps: [
     {
       t: 'Find the W',
-      p: 'High in the northeast, five bright stars make a W standing on its end. That is Cassiopeia. It is up every evening of the fall, when the Big Dipper has gone behind the wall.',
+      p: 'High in the northeast, five bright stars form an upright W: Cassiopeia. It shines every autumn evening after the Big Dipper drops behind the valley wall.',
       at: [12, 60],
       fov: 66,
       lit: ['Cas'],
@@ -242,7 +242,7 @@ const FALL = {
     },
     {
       t: 'The Great Square',
-      p: 'South of the W, four stars of nearly equal brightness make a big square, the body of Pegasus. Count the stars you can see inside it: it is a good test of how dark the sky is.',
+      p: 'South of the W, four stars of nearly equal brightness form the Great Square, the body of Pegasus. Counting the stars visible inside it is a reliable test of sky darkness.',
       at: [356, 24],
       fov: 66,
       lit: ['Peg'],
@@ -251,7 +251,7 @@ const FALL = {
     },
     {
       t: 'The corner that is not Pegasus’s',
-      p: 'The corner Alpheratz belongs to Andromeda. From it, two hops along a curve lead to Mirach, a reddish star.',
+      p: 'The corner star Alpheratz belongs to Andromeda rather than Pegasus. From it, two hops along a curve lead to Mirach, a reddish star.',
       at: [14, 33],
       fov: 62,
       lit: ['And', 'Peg'],
@@ -261,7 +261,7 @@ const FALL = {
     },
     {
       t: 'Two more steps to a galaxy',
-      p: 'From Mirach turn toward the W, past two faint stars. The soft smudge is the Andromeda Galaxy. Look a little to one side of it: the edge of the eye sees faint things better.',
+      p: 'From Mirach, turn toward the W past two faint stars to find a soft smudge: the Andromeda Galaxy. Look slightly beside it, because peripheral vision detects faint light better than the center of your eye.',
       at: [11, 40],
       fov: 44,
       lit: ['And'],
@@ -272,7 +272,7 @@ const FALL = {
     },
     {
       t: 'The W points the way too',
-      p: 'The deeper point of the W is an arrow aimed at the same smudge. Now you can find it two ways.',
+      p: 'The deeper point of the W aims directly at the same smudge, giving you two ways to find it.',
       at: [10, 49],
       fov: 58,
       lit: ['Cas', 'And'],
@@ -395,7 +395,7 @@ async function hop(plan) {
     return true;
   });
   A.note(
-    `The sky over the Valley school ball field on ${plan.when}, ${YEAR}, at ${clock(dome.ms)} Skylines from elevation data, without trees. Drag to look around.`,
+    `Sky over the Yosemite Valley school ball field on ${plan.when}, ${YEAR}, at ${clock(dome.ms).replace(/\.$/, '')}. Skylines use elevation data without trees. Drag to look around.`,
   );
   function set(k) {
     const s = plan.steps[k];

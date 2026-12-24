@@ -23,15 +23,15 @@ const EVENTS = [
     '1980-05-25',
     '1980-05-28',
     'Four earthquakes near magnitude 6 in three days',
-    'They struck beside Mammoth Lakes in May 1980. In the park the shaking set off at least 11 rockfalls and slides.',
+    'They struck near Mammoth Lakes in May 1980. Inside the park, the shaking triggered at least 11 rockfalls and slides.',
   ],
   [
     '1983-08-09',
     '1983-08-10',
-    'The strongest one inside the park: magnitude 4.0',
-    'August 9, 1983, northwest of Tuolumne Meadows and about six miles down.',
+    'The strongest earthquake inside the park: magnitude 4.0',
+    'August 9, 1983, northwest of Tuolumne Meadows and about six miles deep.',
   ],
-  ['1990-10-24', '1990-10-25', 'Magnitude 5.8 beside Mono Lake', 'October 24, 1990, a few miles outside the park.'],
+  ['1990-10-24', '1990-10-25', 'Magnitude 5.8 near Mono Lake', 'October 24, 1990, a few miles outside the park.'],
 ];
 const days = s => Date.parse(s + 'T00:00Z') / DAY;
 const dateOf = d =>
@@ -241,8 +241,8 @@ export async function quakes() {
   TR.label([
     ...NAMES.map(([t]) => [t, 0, 0, 0]),
     ...[10, 20].flatMap(m => [
-      [`${m} miles down`, 0, 0, 0],
-      [`${m} miles down`, 0, 0, 0],
+      [`${m} miles deep`, 0, 0, 0],
+      [`${m} miles deep`, 0, 0, 0],
     ]),
   ]);
   TR.labels.forEach((l, i) => {
@@ -280,13 +280,13 @@ export async function quakes() {
     if (i >= most)
       A.read(
         'West: deep. East: shallow.',
-        `${fmt(n)} earthquakes since ${first}, ${fmt(parkBy[n])} of them inside the park.`,
+        `${fmt(n)} earthquakes since ${first}, including ${fmt(parkBy[n])} inside the park.`,
       );
     else if (hot) A.read(hot[2], hot[3]);
     else
       A.read(
         String(first + Math.floor(i / 12)),
-        `${fmt(parkBy[k])} ${parkBy[k] === 1 ? 'earthquake' : 'earthquakes'} located inside the park so far, and ${fmt(k - parkBy[k])} around it.`,
+        `${fmt(parkBy[k])} ${parkBy[k] === 1 ? 'earthquake' : 'earthquakes'} located inside the park so far, and ${fmt(k - parkBy[k])} in the surrounding area.`,
       );
     TR.dirty = true;
   };
@@ -296,13 +296,13 @@ export async function quakes() {
     v: most,
     label: 'Time',
     play: 60,
-    f: i => (i >= most ? 'All of them' : String(first + Math.floor(i / 12))),
+    f: i => (i >= most ? 'All years' : String(first + Math.floor(i / 12))),
     on: show,
   });
   A.seg(
     [
       [0, 'All'],
-      [1, 'Only inside the park'],
+      [1, 'Inside the park only'],
     ],
     0,
     v => {
@@ -315,8 +315,8 @@ export async function quakes() {
     fly([46.3, 10, 62, 44, 205, 12]);
     set(most);
     A.read(
-      'Three of every four lie below one mountain',
-      'Of the earthquakes located inside the park, about 75% struck within four miles of Merced Peak, most of them less than 14 miles down. Our own count.',
+      'Three of every four strike beneath one peak',
+      'About 75% of earthquakes located inside the park struck within four miles of Merced Peak, most less than 14 miles deep (this project’s count).',
     );
   });
   A.btn('May 1980', () => {
@@ -325,21 +325,21 @@ export async function quakes() {
   });
   A.btn('Whole block', () => fly(START));
   A.legend(
-    RAMP.slice(0, -1).map(([d, c], i) => ({ c, l: i ? `${Math.round(d / MILE)} miles down` : 'At the surface' })),
+    RAMP.slice(0, -1).map(([d, c], i) => ({ c, l: i ? `${Math.round(d / MILE)} miles deep` : 'At the surface' })),
   );
   A.note(
-    'Located by seismometers of the U.S. Geological Survey and UC Berkeley. East of the crest only magnitude 2.5 and up is drawn: there are more than 200,000 smaller ones. The count grows after 1980 because instruments were added. Height and depth are drawn 1.35 times.',
+    'Located by US Geological Survey and UC Berkeley seismometers. East of the Sierra Nevada crest, only earthquakes of magnitude 2.5 and larger appear; more than 200,000 smaller quakes are omitted. Counts rise after 1980 because networks added more seismometers. Vertical elevation and depth are exaggerated 1.35 times.',
   );
   const strong = [...Array(n).keys()].filter(i => M[i] >= 50 || (IN[i] && M[i] >= 32));
   A.table(
-    ['Date', 'Magnitude', 'Depth, miles', 'Where'],
+    ['Date', 'Magnitude', 'Depth (miles)', 'Location'],
     strong.map(i => [
       dateOf(day[i]),
       M[i] / 10,
       Math.round((D[i] / 10 / MILE) * 10) / 10,
-      IN[i] ? 'inside the park' : 'around it',
+      IN[i] ? 'Inside the park' : 'Outside the park',
     ]),
-    'the strongest',
+    'strongest earthquakes',
   );
   // a slow swing, as long as nobody takes hold of the block
   let free = !calm(),

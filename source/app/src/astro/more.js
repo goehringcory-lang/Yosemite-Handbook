@@ -14,21 +14,21 @@ const toward = az => ['north', 'northeast', 'east', 'southeast', 'south', 'south
 // ---------- one shape, many pictures
 const DIPPER = ['Dubhe', 'Merak', 'Phecda', 'Megrez', 'Alioth', 'Mizar', 'Alkaid'];
 const TELL = {
-  ladle: ['A dipper', 'North America', 'Most people in the United States and Canada call it the Big Dipper, a ladle for water.'],
+  ladle: ['A dipper', 'North America', 'Most people in the United States and Canada call it the Big Dipper, a water ladle.'],
   bear: [
     'A great bear',
-    'ancient Greece',
-    'The bowl and handle are only part of a bear. In one Greek story the nymph Callisto was turned into this bear.',
+    'Ancient Greece',
+    'The bowl and handle form only part of a bear. In one Greek myth, the nymph Callisto was transformed into this bear.',
   ],
-  plough: ['A plough', 'Britain and Ireland', 'Farmers saw the tool they worked with. In Irish it is also the bent plough.'],
-  wagon: ['A wagon', 'old English and Swedish', 'Charles’s Wain in older English; Karl’s wagon in Sweden.'],
+  plough: ['A plough', 'Britain and Ireland', 'Farmers saw the tool they worked with in the fields. In Irish, it is also called the bent plough.'],
+  wagon: ['A wagon', 'Old English and Swedish', 'Known as Charles’s Wain in older English and Karl’s wagon in Sweden.'],
   sages: [
     'Seven sages',
     'Hindu tradition',
-    'The Saptarishi, seven great sages. Mizar is Vasishtha, and the faint star beside it is his wife Arundhati.',
+    'The Saptarishi, seven great sages. Mizar represents Vasishtha, and the faint star beside it represents his wife, Arundhati.',
   ],
-  bier: ['A bier and mourners', 'Arabic sky lore', 'The bowl is a bier. The three stars of the handle are daughters who walk in the funeral procession.'],
-  net: ['A salmon net', 'Finland', 'The Finnish name is Otava, a word that once meant a salmon net.'],
+  bier: ['A bier and mourners', 'Arabic sky lore', 'The bowl forms a funeral bier, and the three handle stars represent daughters walking in the procession.'],
+  net: ['A salmon net', 'Finland', 'Its Finnish name is Otava, a word that once meant a salmon net.'],
 };
 async function shapes() {
   const open = await V.opening('game astro shapes');
@@ -344,7 +344,7 @@ async function shapes() {
       tell();
     },
   );
-  A.note('The pictures are our own drawings over the real stars. The bear is turned to stand on its feet. Myths have many versions.');
+  A.note('Illustrations are drawn over accurate star positions. The bear is rotated to stand on its feet. Traditional stories exist in many versions.');
   function tell() {
     const [name, who, words] = TELL[which];
     A.read(`${name}: ${who}`, words);
@@ -357,15 +357,15 @@ async function shapes() {
 // name, light time in seconds, how it is said, a few words
 const YR = 3.156e7;
 const RUNGS = [
-  ['The Moon', 1.28, '1.3 seconds', 'You see it as it was a moment ago.'],
-  ['The Sun', 499, '8 minutes', 'If the Sun went out, you would not know for 8 minutes.'],
-  ['Saturn', 70 * 60, '1 hour 10 minutes', 'At its closest to us, in October 2027.'],
-  ['Voyager 1', 86400, '1 day', 'The farthest thing people have sent. It left in 1977 and passed one light-day in November 2026.'],
-  ['Proxima Centauri', 4.24 * YR, '4.2 years', 'The nearest star after the Sun. It never rises at Yosemite.'],
-  ['Arcturus', 37 * YR, '37 years', 'The light you see tonight left around 1990.'],
-  ['Deneb', 1400 * YR, '1,400 years or more', 'It left around the year 600, or earlier.'],
-  ['The center of the galaxy', 26000 * YR, '26,000 years', 'It left in the last ice age.'],
-  ['The Andromeda Galaxy', 2.5e6 * YR, '2.5 million years', 'It left before there were people like us.'],
+  ['The Moon', 1.28, '1.3 seconds', 'You see the Moon as it was a moment ago.'],
+  ['The Sun', 499, '8 minutes', 'If the Sun went out, we would not know for 8 minutes.'],
+  ['Saturn', 70 * 60, '1 hour 10 minutes', 'At its closest approach to Earth, in October 2027.'],
+  ['Voyager 1', 86400, '1 day', 'The farthest human-made object. Launched in 1977, it passed one light-day from Earth in November 2026.'],
+  ['Proxima Centauri', 4.24 * YR, '4.2 years', 'The nearest star beyond the Sun. It never rises above Yosemite’s horizon.'],
+  ['Arcturus', 37 * YR, '37 years', 'The light you see tonight left the star around 1990.'],
+  ['Deneb', 1400 * YR, '1,400 years or more', 'Its light left around the year 600, or earlier.'],
+  ['The center of the galaxy', 26000 * YR, '26,000 years', 'Its light left during the last ice age.'],
+  ['The Andromeda Galaxy', 2.5e6 * YR, '2.5 million years', 'Its light left before modern humans existed.'],
 ];
 async function ladder() {
   const open = await V.opening('game astro ladder');
@@ -521,9 +521,9 @@ async function ladder() {
     set(k + by);
     return true;
   });
-  A.note('Each mark on the scale is ten or more times farther than the one below. Distances from NASA and the Hipparcos catalog; Deneb’s is uncertain.');
+  A.note('Each mark on the scale represents ten or more times the distance below it. Distances come from NASA and the Hipparcos catalog; Deneb’s distance remains uncertain.');
   A.table(
-    ['What', 'Light takes'],
+    ['Object', 'Light travel time'],
     RUNGS.map(r => [r[0], r[2]]),
     'the ladder',
   );
@@ -545,46 +545,46 @@ const LIVES = {
     label: 'Half a Sun',
     mass: 0.5,
     stages: [
-      ['A cold cloud', 'Gravity draws a pocket of gas and dust together.', 'about a hundred thousand years', 'cloud'],
-      ['A young star', 'It grows hot at the center, inside a disk that can form planets.', 'tens of millions of years', 'young'],
-      ['A small orange star', 'It turns hydrogen into helium very slowly.', 'longer than the universe is old', 'small'],
-      ['No ending yet', 'No star this small has finished its life since the universe began.', 'some day, a white dwarf', 'dwarf'],
+      ['A cold cloud', 'Gravity pulls a pocket of gas and dust together.', 'about a hundred thousand years', 'cloud'],
+      ['A young star', 'Its core heats up inside a disk where planets can form.', 'tens of millions of years', 'young'],
+      ['A small orange star', 'It fuses hydrogen into helium very slowly.', 'longer than the universe is old', 'small'],
+      ['No ending yet', 'No star this small has finished its life since the universe began.', 'someday, a white dwarf', 'dwarf'],
     ],
   },
   sun: {
     label: 'The Sun',
     mass: 1,
     stages: [
-      ['A cold cloud', 'Gravity draws a pocket of gas and dust together.', 'about a hundred thousand years', 'cloud'],
-      ['A young star', 'It grows hot at the center, inside a disk that becomes planets.', 'tens of millions of years', 'young'],
-      ['A steady star', 'It turns hydrogen into helium. The Sun is here, about halfway.', 'about 10 billion years', 'sun'],
-      ['A red giant', 'The center runs low on hydrogen and the star swells. Helium becomes carbon and oxygen.', 'about a billion years', 'giant'],
+      ['A cold cloud', 'Gravity pulls a pocket of gas and dust together.', 'about a hundred thousand years', 'cloud'],
+      ['A young star', 'Its core heats up inside a disk that forms planets.', 'tens of millions of years', 'young'],
+      ['A steady star', 'It fuses hydrogen into helium. The Sun is about halfway through this stage.', 'about 10 billion years', 'sun'],
+      ['A red giant', 'Hydrogen runs low in the core and the star swells, fusing helium into carbon and oxygen.', 'about a billion years', 'giant'],
       ['A shell of gas', 'The outer layers drift away and glow.', 'some thousands of years', 'shell'],
-      ['A white dwarf', 'What is left is about the size of Earth and slowly cools.', 'for good', 'dwarf'],
+      ['A white dwarf', 'The remaining core, about Earth’s size, slowly cools.', 'for good', 'dwarf'],
     ],
   },
   big: {
     label: '10 Suns',
     mass: 10,
     stages: [
-      ['A cold cloud', 'Gravity draws a much larger pocket together.', 'a short while', 'cloud'],
-      ['A young star', 'It heats up fast.', 'less than a million years', 'young'],
-      ['A blue-white star', 'It burns through its hydrogen in a hurry, about a thousand times as bright as the Sun or more.', 'about 20 to 30 million years', 'blue'],
-      ['A red supergiant', 'It builds heavier elements, layer by layer, up to iron.', 'about a million years', 'super'],
-      ['A supernova', 'The center collapses and the star explodes, scattering heavy elements into space.', 'seconds, then weeks of light', 'nova'],
-      ['A neutron star', 'A ball as wide as a city, heavier than the Sun.', 'for good', 'neutron'],
+      ['A cold cloud', 'Gravity pulls a much larger pocket together.', 'a short while', 'cloud'],
+      ['A young star', 'Its core heats up rapidly.', 'less than a million years', 'young'],
+      ['A blue-white star', 'It consumes hydrogen rapidly, shining about a thousand times brighter than the Sun or more.', 'about 20 to 30 million years', 'blue'],
+      ['A red supergiant', 'It fuses heavier elements, layer by layer, up to iron.', 'about a million years', 'super'],
+      ['A supernova', 'The core collapses and the star explodes, scattering heavy elements into space.', 'seconds, then weeks of light', 'nova'],
+      ['A neutron star', 'A dense core as wide as a city, yet more massive than the Sun.', 'for good', 'neutron'],
     ],
   },
   huge: {
     label: '25 Suns',
     mass: 25,
     stages: [
-      ['A cold cloud', 'Gravity draws a much larger pocket together.', 'a short while', 'cloud'],
-      ['A young star', 'It heats up very fast.', 'some tens of thousands of years', 'young'],
-      ['A hot blue star', 'Tens of thousands of times as bright as the Sun.', 'less than 10 million years', 'hot'],
-      ['A supergiant', 'It builds heavier elements up to iron, faster and faster.', 'under a million years', 'super'],
-      ['A supernova', 'The center collapses and the star explodes.', 'seconds, then weeks of light', 'nova'],
-      ['A black hole', 'Gravity so strong that not even light gets out.', 'for good', 'hole'],
+      ['A cold cloud', 'Gravity pulls a much larger pocket together.', 'a short while', 'cloud'],
+      ['A young star', 'Its core heats up very rapidly.', 'some tens of thousands of years', 'young'],
+      ['A hot blue star', 'It shines tens of thousands of times brighter than the Sun.', 'less than 10 million years', 'hot'],
+      ['A supergiant', 'It fuses heavier elements up to iron faster and faster.', 'under a million years', 'super'],
+      ['A supernova', 'The core collapses and the star explodes.', 'seconds, then weeks of light', 'nova'],
+      ['A black hole', 'Gravity grows so strong that not even light escapes.', 'for good', 'hole'],
     ],
   },
 };
@@ -793,7 +793,7 @@ async function life() {
     f: v => LIVES[which].stages[Math.min(v, LIVES[which].stages.length - 1)][0],
     on: v => set(Math.min(v, LIVES[which].stages.length - 1)),
   });
-  A.note('Sizes are not to scale. Times are rough: the heavier a star is, the faster it lives.');
+  A.note('Sizes are not to scale, and timescales are approximate: the more massive a star is, the faster it burns through its fuel.');
   function set(i) {
     k = i;
     const s = stage();
@@ -871,7 +871,7 @@ async function plan() {
       set();
     },
   );
-  A.note('Times of dusk and dark are for the Valley school ball field in 2027. Walls hide the low sky. Change the plan for the Moon, the weather and your group.');
+  A.note('Twilight and darkness times are calculated for the Yosemite Valley school ball field in 2027. Valley walls block the low sky. Adjust your plan for the Moon, weather, and group.');
   addEventListener('resize', set);
   A.on(() => removeEventListener('resize', set));
   function set() {
@@ -935,7 +935,7 @@ async function plan() {
       x.font = "600 15px 'Source Sans 3', sans-serif";
       x.textAlign = 'center';
       x.fillText(text, clamp(px(ms), 30, W - 30), 61);
-      x.fillText(clock(ms).replace(' p.m.', '').replace(' a.m.', ''), clamp(px(ms), 30, W - 30), 78);
+      x.fillText(clock(ms).replace(/ [ap]\.?m\.?/i, ''), clamp(px(ms), 30, W - 30), 78);
     };
     label(n.sunset, 'sunset');
     label(n.civil, W < 520 ? '' : 'first stars');
@@ -950,22 +950,22 @@ async function plan() {
     fact(
       mm.lit < 0.12 ? 'No Moon' : `Moon ${Math.round(mm.lit * 100)}% lit`,
       mm.lit < 0.12
-        ? 'A good night for faint things.'
+        ? 'A good night for faint deep-sky objects.'
         : moonOver
-          ? 'It is up over the walls during the program. Lead with the Moon, the brightest stars and the lit walls.'
-          : 'It is not over the walls during the sky tour.',
+          ? 'Up above the valley walls during the program. Lead with the Moon, the brightest stars, and the moonlit cliffs.'
+          : 'Below the valley walls during the sky tour.',
     );
     fact(
       planets.length ? planets.map(p => p.name).join(' and ') : 'No planet',
       planets.length
         ? planets.map(p => `${p.name} ${toward(p.az)}, ${Math.round(p.alt)}° up`).join('; ') + '.'
-        : 'None clear of the walls at that hour. Say where they went.',
+        : 'None clear the walls at that hour. Explain where they are in the sky.',
     );
     list.textContent = '';
     const rows = long ? LONG : SHORT;
     rows.forEach(([min, place, text]) => {
       const li = H('li', {}, list);
-      H('time', {}, li, clock(t0 + min * 6e4).replace(' p.m.', '').replace(' a.m.', ''));
+      H('time', {}, li, clock(t0 + min * 6e4).replace(/ [ap]\.?m\.?/i, ''));
       const b = H('div', {}, li);
       H('b', {}, b, place);
       H('p', {}, b, fill(text, season));
@@ -1057,12 +1057,12 @@ async function eyes() {
   A.btn('Flash a white light', () => light(false, Math.min(min, 1)), true);
   A.btn('Use a dim red light', () => light(true, Math.max(0, min - 3)));
   A.on(() => cancelAnimationFrame(playing));
-  A.note('A drawing to show the idea, over the sky of an August evening. Eyes differ, and full adaptation can take 45 minutes or more.');
+  A.note('Conceptual illustration set over an August evening sky. Eyes vary, and full dark adaptation can take 45 minutes or more.');
   function tell() {
     g.redraw();
     A.read(
-      min < 1 ? 'Just outside: only the brightest stars' : min < 10 ? 'The pupils and then the cells adjust' : min < 25 ? 'The Milky Way appears' : 'Well adapted',
-      `About ${fmt(inView())} stars show in this view. Look overhead for the Summer Triangle.`,
+      min < 1 ? 'Just outside: only the brightest stars' : min < 10 ? 'Pupils widen and night-vision cells adjust' : min < 25 ? 'The Milky Way appears' : 'Well adapted',
+      `About ${fmt(inView())} stars are visible in this view. Look overhead for the Summer Triangle.`,
     );
   }
   tell();

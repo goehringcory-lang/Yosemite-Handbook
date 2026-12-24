@@ -2,8 +2,8 @@
 // H history, V visitors ask), status st, where, why it matters, how to know it, our own counts, a full page, and facts
 // in the same form as the files in ../facts.
 export const SMALL_LIFE = {
- "title": "Reptiles, insects and other small animals",
- "lede": "The park has 22 kinds of reptiles, 13 of them snakes, and only the rattlesnake is dangerous to people. Nobody has counted all the insects.",
+ "title": "Reptiles, insects, and other small animals",
+ "lede": "Yosemite is home to 22 reptile species, including 13 snakes, and only the rattlesnake is dangerous to people. No one has counted all of the park’s insect species.",
  "groups": [
   {
    "g": "Snakes",
@@ -13,43 +13,43 @@ export const SMALL_LIFE = {
      "s": "Crotalus oreganus",
      "t": "KV",
      "st": "Not listed.",
-     "where": "Up to about 9,000 feet, around rocks, logs and woodpiles.",
-     "why": "The one dangerous snake, and a top visitor question. A major hunter of ground squirrels.",
-     "know": "2 to 4 feet, brownish gray, triangle-shaped head, slit pupils, rattle.",
+     "where": "Up to about 9,000 feet, around rocks, logs, and woodpiles.",
+     "why": "Yosemite’s only dangerous snake, a top visitor question, and a major predator of ground squirrels.",
+     "know": "2 to 4 feet long, brownish gray, triangular head, vertical slit pupils, and a rattle.",
      "facts": [
       [
-       "Rattlesnakes usually stay still and silent instead of rattling.",
-       "The park says they rarely rattle, even near predators, so do not count on a warning.",
+       "Rattlesnakes usually stay still and silent rather than rattling.",
+       "The park notes that they rarely rattle, even near predators, so never rely on hearing a warning.",
        "snakes"
       ],
       [
-       "Baby rattlesnakes have no rattle but are just as venomous as adults.",
-       "An adult’s rattle can break off too.",
+       "Young rattlesnakes lack a rattle yet are just as venomous as adults.",
+       "An adult’s rattle can also break off.",
        "snakes"
       ],
       [
        "A rattlesnake can strike only about half the length of its body.",
-       "Keep your distance, and do not put hands or feet where you cannot see.",
+       "Give snakes plenty of space, and never place hands or feet where you cannot see.",
        "snakes"
       ],
       [
-       "About 30% of adult rattlesnake bites inject no venom, but every bite is an emergency.",
-       "Get to an emergency room. Do not use a tourniquet or ice, and do not cut or suck the wound.",
+       "About 30% of adult rattlesnake bites inject no venom, yet every bite is a medical emergency.",
+       "Seek emergency medical care immediately. Do not apply a tourniquet or ice, and do not cut or suck the wound.",
        "snakes"
       ],
       [
-       "California ground squirrels are the main food of adult rattlesnakes.",
-       "Young rattlesnakes eat smaller mammals.",
+       "California ground squirrels are the primary prey of adult rattlesnakes.",
+       "Young rattlesnakes hunt smaller mammals.",
        "snakes"
       ],
       [
-       "California ground squirrels warm their tails and wave them at rattlesnakes.",
-       "Rattlesnakes can sense heat. In tests the squirrels did not warm their tails for gopher snakes, which cannot.",
+       "California ground squirrels heat their tails and wave them at rattlesnakes.",
+       "Rattlesnakes detect heat. In tests, squirrels did not heat their tails for gopher snakes, which cannot sense heat.",
        "rundus07"
       ],
       [
-       "Ground squirrels that live among many rattlesnakes can resist their venom.",
-       "UC Davis researchers found strong resistance in squirrels from two areas where rattlesnakes are common.",
+       "California ground squirrels living among many rattlesnakes can resist their venom.",
+       "UC Davis researchers documented strong venom resistance in squirrels from two areas where rattlesnakes are common.",
        "ucdvenom"
       ]
      ]
@@ -59,33 +59,33 @@ export const SMALL_LIFE = {
      "s": "Thamnophis couchii, Thamnophis elegans",
      "t": "KV",
      "st": "Not listed.",
-     "where": "Streams, meadows, ponds and lakes. The Sierra gartersnake to about 8,000 feet; the mountain gartersnake higher.",
-     "why": "The snakes most often seen. They depend on frogs and toads, so trout affect them too.",
-     "know": "Sierra: 18 to 38 inches, olive brown to blackish, faint back stripe. Mountain: three clear light stripes on dark, the middle one yellow, orange or white.",
+     "where": "Streams, meadows, ponds, and lakes; the Sierra gartersnake reaches about 8,000 feet, and the mountain gartersnake ranges higher.",
+     "why": "The snakes visitors see most often; because they depend on frogs and toads, introduced trout affect them too.",
+     "know": "Sierra gartersnake: 18 to 38 inches, olive brown to blackish, with a faint back stripe. Mountain gartersnake: three clear light stripes on a dark body, the middle stripe yellow, orange, or white.",
      "facts": [
       [
-       "In the high Sierra, mountain gartersnakes live almost entirely on amphibians, mostly treefrogs.",
-       "Elsewhere they eat a wider range, from slugs to small mammals.",
+       "In the high Sierra Nevada, mountain gartersnakes feed almost entirely on amphibians, mostly treefrogs.",
+       "Elsewhere they eat a broader diet, ranging from slugs to small mammals.",
        "chelegans"
       ],
       [
-       "A mountain gartersnake has three light stripes on a dark body.",
-       "The middle stripe is yellow, orange or white.",
+       "A mountain gartersnake carries three bright stripes along a dark body.",
+       "Its center stripe is yellow, orange, or white.",
        "chelegans"
       ],
       [
-       "The Sierra gartersnake hunts in the water and often drags its catch ashore to eat it.",
-       "It eats mostly fish, frogs, tadpoles and salamander larvae.",
+       "The Sierra gartersnake hunts in water and often drags its prey ashore to swallow it.",
+       "It feeds mostly on fish, frogs, tadpoles, and salamander larvae.",
        "chcouchii"
       ],
       [
-       "Gartersnakes were about 30 times more likely to be found in Sierra lakes with amphibians than in lakes without them.",
-       "The survey covered 2,103 lakes. Stocked trout take away the amphibians.",
+       "Gartersnakes were about 30 times more likely to live in Sierra Nevada lakes with amphibians than in lakes without them.",
+       "The survey covered 2,103 lakes, showing how stocked trout eliminate the amphibians snakes rely on.",
        "matthews02"
       ],
       [
-       "In Yosemite, mountain gartersnakes are much scarcer in waters that have trout.",
-       "A study of 2,655 water bodies found it, and a weaker pattern for the Sierra gartersnake.",
+       "In Yosemite, mountain gartersnakes are far scarcer in waters that contain trout.",
+       "A study of 2,655 water bodies documented this decline, along with a weaker pattern for the Sierra gartersnake.",
        "knapp05bc"
       ]
      ]
@@ -95,22 +95,22 @@ export const SMALL_LIFE = {
      "s": "Lampropeltis zonata",
      "t": "V",
      "st": "Not listed.",
-     "where": "Forest and rocky places, often near shaded streams.",
-     "why": "The park calls it its most eye-catching snake. People take it for a coral snake.",
-     "know": "Rings of red, black and off-white. Black snout.",
+     "where": "Forests and rocky terrain, often near shaded streams.",
+     "why": "Described by the park as Yosemite’s most eye-catching snake; visitors often mistake it for a coral snake.",
+     "know": "Bands of red, black, and off-white, with a black snout.",
      "facts": [
       [
-       "A Sierra mountain kingsnake has a black snout and red bands that are wider than its black ones.",
-       "Its white bands are wider than the black too, and some Sierra snakes have little or no red.",
+       "A Sierra mountain kingsnake has a black snout and red bands wider than its black bands.",
+       "Its white bands are also wider than the black ones, though some Sierra Nevada individuals show little or no red.",
        "chkingsnake"
       ],
       [
-       "A saying quoted by the park separates coral snakes from look-alikes: “red-on-black is a friend of Jack’s.”",
+       "A saying quoted by the park separates coral snakes from harmless look-alikes: “red-on-black is a friend of Jack’s.”",
        "No coral snakes live in Yosemite.",
        "reptiles"
       ],
       [
-       "On very hot days, mountain kingsnakes come out mostly at night.",
+       "During hot weather, Sierra mountain kingsnakes shift their activity to night.",
        "They are normally active between about 55 and 85 °F.",
        "chkingsnake"
       ]
@@ -121,23 +121,23 @@ export const SMALL_LIFE = {
      "s": "Charina bottae",
      "t": "V",
      "st": "Not listed.",
-     "where": "Under logs, fallen wood and other cover, often in cool weather.",
-     "why": "An unusual snake that hikers meet on trails.",
-     "know": "Smooth gray or brown skin, loose-looking, with a tail as blunt as the head.",
+     "where": "Under logs, fallen wood, and other cover, often in cool weather.",
+     "why": "An unusual, secretive snake that hikers occasionally encounter on trails.",
+     "know": "Smooth, loose-looking gray or brown skin and a blunt tail nearly identical in shape to the head.",
      "facts": [
       [
-       "Rubber boas can be active when it is as cool as about 43 °F.",
-       "A Canadian wildlife assessment gives a range of about 43 to 82 °F.",
+       "Rubber boas can stay active at temperatures as cool as about 43 °F.",
+       "A Canadian wildlife assessment reports an active range of about 43 to 82 °F.",
        "cosewicboa"
       ],
       [
-       "A rubber boa that raids a nest of baby rodents uses its blunt tail against the parents.",
-       "The tail works as a decoy or a weapon while the snake eats the young.",
+       "A rubber boa raiding a rodent nest uses its blunt tail to fend off the adult parents.",
+       "The tail serves as a decoy or shield while the snake eats the young.",
        "cosewicboa"
       ],
       [
        "A wild rubber boa often lives 20 to 30 years.",
-       "It feeds at night and is rarely seen.",
+       "Because it hunts at night, people rarely see it.",
        "cosewicboa"
       ]
      ]
@@ -147,18 +147,18 @@ export const SMALL_LIFE = {
      "s": "Pituophis catenifer",
      "t": "V",
      "st": "Not listed.",
-     "where": "Lower elevations of the park, in open grassland and sandy foothill ground, as a 1946 park booklet describes it.",
-     "why": "The snake most likely to be mistaken for a rattlesnake, and often killed for it.",
-     "know": "Yellow to dark brown with dark spots, 2½ to 7 feet, round pupils, no rattle.",
+     "where": "Lower elevations of the park, in open grassland and sandy foothill ground, as described in a 1946 park booklet.",
+     "why": "The snake most often mistaken for a rattlesnake, and frequently killed because of it.",
+     "know": "Yellow to dark brown with dark blotches, 2½ to 7 feet long, round pupils, and no rattle.",
      "facts": [
       [
-       "A gopher snake can act like a rattlesnake: it hisses loudly, puffs up, flattens its head and shakes its tail.",
-       "In dry leaves the tail can sound like a rattle, but the snake has no venom.",
+       "A defensive gopher snake mimics a rattlesnake by hissing loudly, puffing up, flattening its head, and vibrating its tail.",
+       "In dry leaves the vibrating tail can buzz like a rattle, yet the snake has no venom.",
        "npsgopher"
       ],
       [
-       "A gopher snake has round pupils, but a rattlesnake’s pupils are upright slits.",
-       "Do not get close enough to check.",
+       "Gopher snakes have round pupils, whereas rattlesnakes have vertical slit pupils.",
+       "Observe from a safe distance rather than getting close enough to check.",
        "sekirept"
       ]
      ]
@@ -168,11 +168,11 @@ export const SMALL_LIFE = {
      "s": "Lampropeltis californiae",
      "t": "",
      "st": "Not listed.",
-     "know": "Black and white rings only.",
+     "know": "Alternating black and white bands only.",
      "facts": [
       [
-       "A cornered common kingsnake may shake its tail in dry leaves until it buzzes like a rattlesnake.",
-       "It is a bluff.",
+       "A cornered common kingsnake may vibrate its tail in dry leaves until it buzzes like a rattlesnake.",
+       "The display is a harmless bluff.",
        "walker46"
       ]
      ]
@@ -182,16 +182,16 @@ export const SMALL_LIFE = {
      "s": "Hypsiglena torquata",
      "t": "",
      "st": "Not listed.",
-     "know": "Small and pale with dark spots and upright pupils.",
+     "know": "Small and pale with dark spots and vertical slit pupils.",
      "facts": [
       [
-       "The night snake has a mild venom that does not harm people.",
-       "It has enlarged teeth at the back of the mouth.",
+       "The night snake carries a mild venom that does not harm people.",
+       "It delivers the venom through enlarged teeth at the back of its mouth.",
        "chnightsnake"
       ],
       [
-       "The night snake has upright slit pupils, like a rattlesnake, but it is a very small snake with no rattle.",
-       "Adults are seldom longer than 15 to 20 inches.",
+       "Although the night snake has vertical slit pupils like a rattlesnake, it is tiny and has no rattle.",
+       "Adults seldom grow longer than 15 to 20 inches.",
        "walker46 sekirept"
       ]
      ]
@@ -201,17 +201,17 @@ export const SMALL_LIFE = {
      "s": "Contia tenuis",
      "t": "",
      "st": "Not listed.",
-     "where": "To about 6,600 feet, and rare in 1946.",
-     "know": "Very small. The tail ends in a sharp point.",
+     "where": "Up to about 6,600 feet; recorded as rare in 1946.",
+     "know": "Very small snake whose tail tapers to a sharp point.",
      "facts": [
       [
-       "The sharp-tailed snake eats slugs and slender salamanders.",
-       "Its tail ends in a sharp point.",
+       "The sharp-tailed snake feeds on slugs and slender salamanders.",
+       "Its tail ends in a distinct sharp point.",
        "chsharptail"
       ],
       [
-       "In 1946 the sharp-tailed snake was the smallest and rarest snake known in Yosemite.",
-       "Only four had been recorded.",
+       "In 1946, the sharp-tailed snake was the smallest and rarest snake known in Yosemite.",
+       "Only four individuals had been recorded in the park at that time.",
        "walker46"
       ]
      ]
@@ -221,12 +221,12 @@ export const SMALL_LIFE = {
      "s": "Diadophis punctatus",
      "t": "",
      "st": "Not listed.",
-     "where": "Widely spread, under rocks and logs, as of 1946.",
-     "know": "A light ring on the neck and an orange-red belly.",
+     "where": "Widely distributed under rocks and logs, as of 1946.",
+     "know": "Pale ring around the neck and a bright orange-red belly.",
      "facts": [
       [
-       "A ring-necked snake that is uncovered may coil its tail to show the bright orange-red underside.",
-       "The park’s 1946 reptile booklet describes this.",
+       "When uncovered, a ring-necked snake may coil its tail to flash its bright orange-red underside.",
+       "The park’s 1946 reptile booklet documents this behavior.",
        "walker46"
       ]
      ]
@@ -236,7 +236,7 @@ export const SMALL_LIFE = {
      "s": "Masticophis lateralis",
      "t": "",
      "st": "Not listed.",
-     "know": "Long, slim and dark brown, with a light line along each side.",
+     "know": "Long, slender, and dark brown, with a pale stripe running along each side.",
      "facts": []
     },
     {
@@ -244,11 +244,11 @@ export const SMALL_LIFE = {
      "s": "Coluber constrictor",
      "t": "",
      "st": "Not listed.",
-     "know": "Adults are plain bluish brown with a yellow belly. The young are blotched.",
+     "know": "Adults are solid bluish brown with a yellow belly; juveniles are blotched.",
      "facts": [
       [
-       "Young western racers are blotched and are often mistaken for young gopher snakes.",
-       "Adults turn a plain bluish brown with a yellow belly.",
+       "Blotched young western racers are often mistaken for young gopher snakes.",
+       "As they mature, they turn solid bluish brown with a yellow belly.",
        "walker46"
       ]
      ]
@@ -262,39 +262,39 @@ export const SMALL_LIFE = {
      "n": "Northwestern pond turtle",
      "s": "Actinemys marmorata",
      "t": "PHV",
-     "st": "State Species of Special Concern. Proposed as federally threatened in 2023, with no final decision.",
-     "where": "Ponds, streams and meadows below about 6,500 feet.",
-     "why": "Yosemite’s only native turtle, in decline, and being restored after bullfrog removal.",
-     "know": "Up to 8 inches. Olive to brown-black with dark flecks. No red-orange stripe by the head.",
+     "st": "California Species of Special Concern. Proposed as federally threatened in 2023, with no final decision.",
+     "where": "Ponds, streams, and meadows below about 6,500 feet.",
+     "why": "Yosemite’s only native turtle, currently in decline and under restoration following bullfrog removal.",
+     "know": "Up to 8 inches long; olive to brown-black shell with dark flecks; lacks a red-orange stripe behind the eye.",
      "facts": [
       [
        "A northwestern pond turtle can live at least 55 years.",
-       "It grows to about 8 inches.",
+       "Adults reach up to about 8 inches in shell length.",
        "npsturtle"
       ],
       [
-       "The warmth of the nest decides whether a pond turtle hatches male or female.",
+       "Nest temperature determines whether a northwestern pond turtle hatches male or female.",
        "Warmer nests produce more females.",
        "npsturtle"
       ],
       [
-       "Pond turtles can spend months of the winter resting in mud or on land.",
-       "This winter rest of reptiles is called brumation.",
+       "Northwestern pond turtles can spend months of winter dormant in mud or on land.",
+       "Biologists call this winter dormancy in reptiles brumation.",
        "npsturtle"
       ],
       [
-       "A pond turtle can swallow only under water.",
-       "It eats invertebrates, fish, tadpoles and frogs.",
+       "A northwestern pond turtle can swallow food only underwater.",
+       "It feeds on invertebrates, fish, tadpoles, and frogs.",
        "npsturtle"
       ],
       [
-       "Pond turtles take 3½ to 12 years to grow up.",
-       "Their eggs take 75 to 134 days to hatch.",
+       "Northwestern pond turtles take 3½ to 12 years to reach maturity.",
+       "Their eggs incubate for 75 to 134 days before hatching.",
        "frturtle"
       ],
       [
-       "The northwestern pond turtle was proposed for federal protection as a threatened species in 2023.",
-       "No final decision had come by September 2026, when a group sued to get one.",
+       "The northwestern pond turtle was proposed for federal threatened status in 2023.",
+       "No final decision had been issued by September 2026, when a conservation group sued to compel one.",
        "frturtle cbdturtle"
       ]
      ]
@@ -304,23 +304,23 @@ export const SMALL_LIFE = {
      "s": "Sceloporus occidentalis",
      "t": "KV",
      "st": "Not listed.",
-     "where": "Sunny rocks, logs and walls, from the foothills into the high country.",
-     "why": "The reptile visitors see most.",
-     "know": "Rough, spiny scales. Males have blue on the belly and throat. Body up to about 4 inches.",
+     "where": "Sunlit rocks, logs, and walls, from the foothills into the high country.",
+     "why": "The reptile Yosemite visitors encounter most often.",
+     "know": "Rough, spiny scales; males display bright blue on the belly and throat; body up to about 4 inches long.",
      "facts": [
       [
        "A tick that feeds on a western fence lizard loses the Lyme disease bacteria it carries.",
-       "The lizard’s blood kills the bacteria, as Lane and Quistad showed in 1998.",
+       "Researchers Lane and Quistad demonstrated in 1998 that a protein in the lizard’s blood kills the bacteria.",
        "lane98 ucblizard"
       ],
       [
-       "Male fence lizards have bright blue bellies and throats.",
-       "Females have little or no blue.",
+       "Male western fence lizards display bright blue bellies and throats.",
+       "Females show little or no blue.",
        "chfence"
       ],
       [
-       "A fence lizard can break off its tail, which keeps wriggling while the lizard gets away.",
-       "A new tail grows.",
+       "A western fence lizard can shed its tail, which keeps wriggling to distract predators while the lizard escapes.",
+       "A replacement tail grows back.",
        "chfence"
       ],
       [
@@ -336,11 +336,11 @@ export const SMALL_LIFE = {
      "t": "",
      "st": "Not listed.",
      "where": "Up to about 10,500 feet.",
-     "know": "Like a small fence lizard, often with a black mark ahead of each front leg.",
+     "know": "Resembles a small western fence lizard, often with a dark blotch ahead of each front leg.",
      "facts": [
       [
-       "Sagebrush lizards live as high as about 10,500 feet in the Sierra.",
-       "They look like small fence lizards, often with a black mark in front of each front leg.",
+       "Sagebrush lizards live as high as about 10,500 feet in the Sierra Nevada.",
+       "They resemble small fence lizards and often have a dark mark in front of each foreleg.",
        "usfsherps chsage"
       ]
      ]
@@ -350,28 +350,28 @@ export const SMALL_LIFE = {
      "s": "Elgaria coerulea, Elgaria multicarinata",
      "t": "V",
      "st": "Not listed.",
-     "where": "Under rocks and logs. The Sierra one lives in woods and forest and can reach about 10,500 feet. The southern kind lives mostly lower down, to about 5,000 feet.",
-     "why": "The park says they are almost as common as the fence lizard, but they hide.",
-     "know": "Long body, short legs, very long tail. Sierra: dark eyes. San Diego: pale yellow eyes.",
+     "where": "Under rocks and logs; the Sierra alligator lizard lives in woods and forest up to about 10,500 feet, while the southern species stays mostly lower, to about 5,000 feet.",
+     "why": "Nearly as common as the western fence lizard according to the park, though far more secretive.",
+     "know": "Long body, short legs, and a very long tail; Sierra alligator lizard has dark eyes, while San Diego alligator lizard has pale yellow eyes.",
      "facts": [
       [
-       "The Sierra alligator lizard has dark eyes, and the San Diego alligator lizard has pale yellow ones.",
-       "Yosemite has both.",
+       "The Sierra alligator lizard has dark eyes, whereas the San Diego alligator lizard has pale yellow eyes.",
+       "Both live in Yosemite.",
        "chsalligator walker46 reptiles"
       ],
       [
-       "The Sierra alligator lizard gives birth to live young, but the southern alligator lizard lays eggs.",
-       "The San Diego alligator lizard of Yosemite is a southern alligator lizard.",
+       "The Sierra alligator lizard gives birth to live young, whereas the southern alligator lizard lays eggs.",
+       "Yosemite’s San Diego alligator lizard is a subspecies of the southern alligator lizard.",
        "chsalligator chsoalligator"
       ],
       [
-       "An alligator lizard that is picked up may bite hard and hang on.",
-       "It rarely breaks the skin. Leave it be.",
+       "If picked up, an alligator lizard may bite hard and hold on.",
+       "Its bite rarely breaks the skin, so leave the lizard undisturbed.",
        "chsalligator"
       ],
       [
-       "A Sierra alligator lizard’s tail can be twice as long as its body.",
-       "That is for a tail that has never been broken off and grown again.",
+       "A Sierra alligator lizard’s tail can measure twice the length of its body.",
+       "That holds for an original tail that has never broken off and regrown.",
        "chsalligator"
       ]
      ]
@@ -381,12 +381,12 @@ export const SMALL_LIFE = {
      "s": "Plestiodon gilberti",
      "t": "V",
      "st": "Not listed.",
-     "where": "Foothills and middle elevations, to about 7,300 feet.",
-     "know": "Shiny, smooth scales. The young have blue tails.",
+     "where": "Foothills and middle elevations, up to about 7,300 feet.",
+     "know": "Smooth, glossy scales; juveniles have bright blue tails.",
      "facts": [
       [
-       "Young Gilbert’s skinks have bright blue tails that keep wriggling after they break off.",
-       "These skinks live in the foothills and middle elevations, up to about 7,300 feet.",
+       "Young Gilbert’s skinks have bright blue tails that keep wriggling after breaking off.",
+       "These skinks inhabit foothills and middle elevations up to about 7,300 feet.",
        "chskink"
       ]
      ]
@@ -396,12 +396,12 @@ export const SMALL_LIFE = {
      "s": "Aspidoscelis tigris",
      "t": "",
      "st": "Not listed.",
-     "where": "The far western edge of the park, and in 1946 barely to lower Yosemite Valley.",
-     "know": "Very fast. The young have blue tails.",
+     "where": "The park’s far western edge, reaching just into lower Yosemite Valley in 1946.",
+     "know": "Extremely fast; juveniles have blue tails.",
      "facts": [
       [
-       "Western whiptails are very fast lizards of the foothills and can live up to about 7,000 feet.",
-       "The young have blue tails.",
+       "Western whiptails are fast-moving foothill lizards that can range up to about 7,000 feet.",
+       "Young whiptails have blue tails.",
        "usfsherps"
       ]
      ]
@@ -410,18 +410,18 @@ export const SMALL_LIFE = {
      "n": "Coast horned lizard",
      "s": "Phrynosoma blainvillii",
      "t": "P",
-     "st": "State Species of Special Concern. Recorded in the park only once or twice.",
-     "why": "Very rare here, and a state Species of Special Concern.",
-     "know": "A flat, wide, oval body with a crown of horns.",
+     "st": "California Species of Special Concern. Recorded in the park only once or twice.",
+     "why": "Extremely rare in Yosemite and designated a California Species of Special Concern.",
+     "know": "Wide, flat, oval body topped by a crown of horns.",
      "facts": [
       [
-       "As a last resort, a coast horned lizard can squirt blood from the corners of its eyes.",
-       "First it relies on its color and its spines.",
+       "As a last defense, a coast horned lizard can squirt blood from the corners of its eyes.",
+       "It relies first on camouflage and sharp spines.",
        "samohorn"
       ],
       [
-       "Coast horned lizards eat mostly ants.",
-       "Harvester ants are a favorite.",
+       "Coast horned lizards feed mostly on ants.",
+       "Harvester ants are a primary prey.",
        "samohorn"
       ]
      ]
@@ -434,17 +434,17 @@ export const SMALL_LIFE = {
     {
      "n": "Butterflies as a group",
      "t": "KV",
-     "where": "Every zone, from the foothills to the highest peaks.",
+     "where": "Every elevation zone, from the foothills to the highest peaks.",
      "topic": true,
      "facts": [
       [
-       "Yosemite has had 134 kinds of butterflies on record.",
-       "J. S. Garth and J. W. Tilden listed them in 1963. The whole Sierra Nevada has about 155.",
+       "Yosemite has 134 butterfly species on record.",
+       "J. S. Garth and J. W. Tilden compiled the list in 1963; the entire Sierra Nevada supports about 155 species.",
        "snepbutter"
       ],
       [
-       "Yosemite’s summer butterfly counts have recorded 100 kinds since 2011.",
-       "One day’s total rises and falls with the weather and the number of people, so it is not a trend.",
+       "Yosemite’s summer butterfly counts have recorded 100 species since 2011.",
+       "Single-day totals fluctuate with weather and volunteer numbers, so one count does not show a trend.",
        "bcount"
       ]
      ]
@@ -453,39 +453,39 @@ export const SMALL_LIFE = {
      "n": "California tortoiseshell",
      "s": "Nymphalis californica",
      "t": "KV",
-     "st": "No listing found. Numbers swing widely.",
-     "where": "Winters in the foothills, moves upslope in summer, up to the high peaks.",
-     "why": "The swarms people ask about; most numerous on the 2026 count.",
-     "know": "Orange-brown wings with dark marks, mottled brown underneath, about 2 inches across. Caterpillars are spiny, black with yellow.",
+     "st": "No listing found. Population numbers fluctuate dramatically.",
+     "where": "Winters in the foothills and migrates upslope in summer, reaching the highest peaks.",
+     "why": "Famous for dramatic migrating swarms; the most abundant butterfly on the 2026 count.",
+     "know": "Orange-brown wings with dark markings, mottled brown undersides, about 2 inches across; caterpillars are spiny, black, and yellow.",
      "facts": [
       [
-       "California tortoiseshells sometimes move through the Sierra in huge swarms.",
-       "A 2004 swarm was 40 to 50 miles long and 15 miles wide, heading south.",
+       "California tortoiseshells occasionally migrate through the Sierra Nevada in massive swarms.",
+       "A southbound swarm in 2004 stretched 40 to 50 miles long and 15 miles wide.",
        "tortoiseshell"
       ],
       [
-       "Tortoiseshell caterpillars eat Ceanothus, the shrubs often called wild lilac.",
-       "The caterpillars are spiny and black with yellow. There are two broods a year.",
+       "California tortoiseshell caterpillars feed on Ceanothus shrubs, often called wild lilac.",
+       "The spiny black-and-yellow caterpillars produce two broods each year.",
        "tortoiseshell"
       ],
       [
-       "California tortoiseshells rest through the heat of summer and spend winter in the foothills.",
-       "The summer rest is called estivation.",
+       "California tortoiseshells rest through summer heat and overwinter in the foothills.",
+       "Biologists call this summer dormancy estivation.",
        "tortoiseshell"
       ],
       [
-       "In June 1946 a driver passed through a cloud of tortoiseshells near Chinquapin.",
-       "They guessed it held a few million butterflies.",
+       "In June 1946, a motorist drove through a dense swarm of California tortoiseshells near Chinquapin.",
+       "The observer estimated the cloud held a few million butterflies.",
        "nn1946tort"
       ],
       [
-       "In 1951 thousands of tortoiseshells were seen flying over the Lyell Glacier.",
-       "A student at the park’s field school wrote it down.",
+       "In 1951, observers saw thousands of California tortoiseshells flying over the Lyell Glacier.",
+       "A student at Yosemite’s field school documented the flight.",
        "nn1953tort"
       ],
       [
-       "The number of tortoiseshells changes wildly from year to year.",
-       "The summer count found one or none in several years, 356 in 2018 and 397 in 2026.",
+       "California tortoiseshell numbers swing sharply from year to year.",
+       "Yosemite’s summer count recorded one or none in several years, compared with 356 in 2018 and 397 in 2026.",
        "bcountdata"
       ]
      ]
@@ -495,23 +495,23 @@ export const SMALL_LIFE = {
      "s": "Danaus plexippus",
      "t": "PV",
      "st": "Proposed as federally threatened. A final decision is due by June 6, 2030.",
-     "where": "Scarce in the park; recorded on the summer count.",
-     "why": "Proposed for federal protection; visitors ask.",
-     "know": "Large orange butterfly with black veins and a black border dotted with white.",
+     "where": "Scarce in the park; occasionally recorded on the summer count.",
+     "why": "Proposed for federal protection and a frequent subject of visitor questions.",
+     "know": "Large orange butterfly with black veins and a white-spotted black border.",
      "facts": [
       [
-       "The monarch butterfly is proposed for protection as a threatened species.",
-       "The U.S. Fish and Wildlife Service proposed it in 2024. The final decision is now due by June 6, 2030.",
+       "The monarch butterfly is proposed for federal protection as a threatened species.",
+       "The US Fish and Wildlife Service issued the proposal in 2024, with a final decision now due by June 6, 2030.",
        "monarchesa"
       ],
       [
-       "Western monarchs have dropped by more than 95% since the 1980s.",
-       "In the winter of 2025–26 volunteers counted 12,260 at 249 wintering places, the third fewest on record.",
+       "Western monarch populations have declined by more than 95% since the 1980s.",
+       "In the winter of 2025–26, volunteers counted 12,260 monarchs across 249 overwintering sites, the third lowest total on record.",
        "monarchesa monarch2026"
       ],
       [
        "Monarchs are scarce on Yosemite’s summer butterfly count.",
-       "The most in one count was 9, in 2016. In 2026 there was 1.",
+       "The highest single-count total was 9 in 2016; the 2026 count recorded 1.",
        "bcountdata"
       ]
      ]
@@ -521,23 +521,23 @@ export const SMALL_LIFE = {
      "s": "Parnassius behrii",
      "t": "PS",
      "st": "No legal listing found.",
-     "where": "High rocky ground, rock slides and stream edges where stonecrop grows.",
-     "why": "Found only in the Sierra; at risk from warming.",
-     "know": "White, about 2 inches across; two black spots and one to three small yellow-orange spots on each forewing; two round yellow-orange spots on each hind wing.",
+     "where": "High rocky terrain, talus slopes, and stream edges where stonecrop grows.",
+     "why": "Endemic to the Sierra Nevada and vulnerable to climate warming.",
+     "know": "White wings about 2 inches across; two black spots and one to three small yellow-orange spots on each forewing; two round yellow-orange spots on each hind wing.",
      "facts": [
       [
        "The Sierra Nevada parnassian lives only in the central and southern Sierra Nevada.",
-       "Its caterpillars are known to eat only stonecrop, a small fleshy plant of rocky ground.",
+       "Its caterpillars are known to feed only on stonecrop, a small succulent plant of rocky slopes.",
        "ccgpparn"
       ],
       [
-       "Many Sierra Nevada parnassians live near mountaintops, with little room to move higher.",
-       "A California genetics project calls it the most vulnerable parnassian in North America. Many of its groups have shrunk or vanished.",
+       "Many Sierra Nevada parnassians inhabit high summits with little room to shift upslope.",
+       "A California conservation genomics project calls it the most vulnerable parnassian in North America, noting that many populations have shrunk or disappeared.",
        "ccgpparn"
       ],
       [
-       "Look for a white butterfly with round yellow or orange spots on its hind wings.",
-       "This is the Sierra Nevada parnassian. It flies from mid-July to early September.",
+       "Watch for a white butterfly with round yellow or orange spots on its hind wings in high rocky terrain.",
+       "The Sierra Nevada parnassian flies from mid-July to early September.",
        "parnbamona"
       ]
      ]
@@ -546,29 +546,29 @@ export const SMALL_LIFE = {
      "n": "Sierra sulphur",
      "s": "Colias behrii",
      "t": "PSK",
-     "st": "No listing found. Warming and drying meadows threaten it.",
+     "st": "No listing found. Climate warming and drying meadows threaten it.",
      "where": "Wet meadows, usually above 9,000 feet.",
-     "why": "The clearest case of a butterfly found only in the Sierra, and a meadow regular.",
-     "know": "About 1½ inches across; males dull green with a dark border, females greenish yellow.",
+     "why": "The clearest example of a butterfly endemic to the Sierra Nevada, and a regular sight in high meadows.",
+     "know": "About 1½ inches across; males are dull green with a dark border, and females are greenish yellow.",
      "facts": [
       [
        "The Sierra sulphur is a small greenish butterfly found only in the Sierra Nevada.",
-       "A 1996 review named three butterflies found only in the Sierra, and this was the clearest case.",
+       "A 1996 scientific review identified three butterflies endemic to the range and highlighted the Sierra sulphur as the clearest case.",
        "snepbutter"
       ],
       [
-       "Sierra sulphur caterpillars eat low blueberry plants and a kind of gentian.",
-       "The adults fly in July and August over wet meadows, usually above 9,000 feet.",
+       "Sierra sulphur caterpillars feed on low blueberry shrubs and a gentian species.",
+       "Adults fly during July and August over wet meadows, usually above 9,000 feet.",
        "sulphurbamona"
       ],
       [
-       "Drying meadows threaten the Sierra sulphur.",
-       "It is tied to wet high meadows, which a warmer climate can dry out.",
+       "Drying high-elevation meadows threaten the Sierra sulphur.",
+       "The butterfly depends on wet alpine and subalpine meadows vulnerable to a warmer climate.",
        "ccgpsulph"
       ],
       [
-       "The Sierra sulphur has been on every summer butterfly count since 2011.",
-       "The most in one day was 287, in 2016.",
+       "The Sierra sulphur has appeared on every Yosemite summer butterfly count since 2011.",
+       "The highest single-day tally reached 287 in 2016.",
        "bcountdata"
       ]
      ]
@@ -578,23 +578,23 @@ export const SMALL_LIFE = {
      "s": "Oeneis chryxus ivallda",
      "t": "S",
      "st": "No listing found.",
-     "where": "Tops of high ridges along the Sierra crest.",
-     "why": "A specialist of the highest ridges.",
-     "know": "Brown and camouflaged on rock; hops like a grasshopper; leans to one side to bask.",
+     "where": "High ridge crests along the Sierra Nevada divide.",
+     "why": "A specialist of Yosemite’s highest exposed ridges.",
+     "know": "Brown and camouflaged against granite; hops like a grasshopper and tilts sideways to bask.",
      "facts": [
       [
-       "The Ivallda arctic is a butterfly of high, windy ridge tops.",
-       "The park says it is found only on ridge tops along the Tioga Crest.",
+       "The Ivallda arctic inhabits high, windswept ridge tops.",
+       "The park notes that it occurs only on ridge crests along the Tioga Crest.",
        "butterflies"
       ],
       [
-       "The Ivallda arctic can look like a piece of rock until it moves.",
-       "It leans to one side to catch the sun and hops off like a grasshopper.",
+       "The Ivallda arctic blends into bare rock until it moves.",
+       "It leans sideways to absorb sunlight and hops away like a grasshopper.",
        "baynature"
       ],
       [
-       "The Ivallda arctic can take two years to grow up.",
-       "Most alpine butterflies raise one generation a year. This caterpillar sleeps through two winters.",
+       "The Ivallda arctic can take two years to mature.",
+       "While most alpine butterflies complete one generation per year, its caterpillar overwinters twice.",
        "snepbutter"
       ]
      ]
@@ -604,18 +604,18 @@ export const SMALL_LIFE = {
      "s": "Agriades cassiope",
      "t": "S",
      "st": "No listing found.",
-     "where": "High places with white mountain heather.",
-     "why": "Not found on the park’s count since 2020.",
-     "know": "A small blue butterfly near white heather. Telling blues apart takes a guide.",
+     "where": "High-elevation habitats with white mountain heather.",
+     "why": "Has not been recorded on Yosemite’s summer butterfly count since 2020.",
+     "know": "Small blue butterfly found near white mountain heather; separating blue species requires a field guide.",
      "facts": [
       [
        "The heather blue lives alongside white mountain heather.",
-       "It was named as its own species only in 1998.",
+       "Entomologists did not recognize it as a distinct species until 1998.",
        "baynature"
       ],
       [
-       "Yosemite’s summer butterfly count has not found a heather blue since 2020.",
-       "It counted 45 in 2014. A missed count does not prove the butterfly is gone.",
+       "Yosemite’s summer butterfly count has not recorded a heather blue since 2020.",
+       "Counters tallied 45 in 2014, though missing a species on a count does not prove it has disappeared.",
        "bcount bcountdata"
       ]
      ]
@@ -624,12 +624,12 @@ export const SMALL_LIFE = {
      "n": "Edith’s checkerspot",
      "s": "Euphydryas editha",
      "t": "H",
-     "why": "A well-known climate change study.",
-     "know": "Checkered orange, black and cream wings.",
+     "why": "The focus of a landmark climate-change study.",
+     "know": "Checkered orange, black, and cream wings.",
      "facts": [
       [
-       "Edith’s checkerspot has shifted north and uphill as the climate warmed.",
-       "A 1996 study of its whole range, not just Yosemite, found local populations below 8,000 feet had died out about two and a half times as often as those above.",
+       "Edith’s checkerspot has shifted northward and upslope as the climate warmed.",
+       "A 1996 rangewide study, not limited to Yosemite, found local populations below 8,000 feet had died out about two and a half times as often as those above.",
        "utcheckerspot"
       ]
      ]
@@ -638,34 +638,34 @@ export const SMALL_LIFE = {
      "n": "Lodgepole needle miner",
      "s": "Coleotechnites milleri",
      "t": "KHS",
-     "st": "Native. The outbreak that began in 1973 was still going when the park page was last updated (2015).",
-     "where": "Lodgepole forest in the upper Tuolumne and Merced watersheds.",
-     "why": "Nearly all of its home is Yosemite; it shapes the high lodgepole forest; a long pest-control story.",
-     "know": "Tiny gray moth about ¼ inch across the wings, in July of odd years; hollow needles; patches of gray dead trees.",
+     "st": "Native. The outbreak that began in 1973 was still active when the park page was last updated (2015).",
+     "where": "Lodgepole pine forest in the upper Tuolumne and Merced watersheds.",
+     "why": "Lives almost exclusively in Yosemite, shapes the subalpine forest, and anchors a long pest-management history.",
+     "know": "Tiny gray moth about ¼ inch across, flying in July of odd-numbered years; hollowed needles and patches of silver-gray dead trees.",
      "facts": [
       [
-       "The moth behind Yosemite’s ghost forests lives almost nowhere else.",
-       "It is native only to the upper Tuolumne and Merced watersheds and one small headwater drainage of the San Joaquin River.",
+       "The native moth behind Yosemite’s ghost forests lives almost nowhere else.",
+       "It occurs natively only in the upper Tuolumne and Merced watersheds and one small headwater drainage of the San Joaquin River.",
        "needleminer"
       ],
       [
-       "Needle miner moths fly in July of odd-numbered years, so 2027 is a flight year.",
-       "The caterpillars spend two years living inside lodgepole needles.",
+       "Lodgepole needle miner moths emerge in July of odd-numbered years, making 2027 a flight year.",
+       "Their caterpillars spend two years feeding inside lodgepole pine needles.",
        "needleminer"
       ],
       [
-       "Needle miner outbreaks came in waves long before anyone sprayed them.",
-       "Tree rings show older ones. Recorded outbreaks ran 1903–1921, 1933–1941 and 1947–1963, and another began in 1973.",
+       "Lodgepole needle miner outbreaks occurred in cycles long before chemical spraying.",
+       "Tree rings reveal earlier cycles; recorded outbreaks ran from 1903 to 1921, from 1933 to 1941, and from 1947 to 1963, with another starting in 1973.",
        "needleminer"
       ],
       [
-       "Scientists studied the needle miner from a Tuolumne Meadows camp nicknamed Bug Camp.",
-       "The Insect Research Station worked from 1955 to 1963.",
+       "Scientists studied the lodgepole needle miner from a Tuolumne Meadows base nicknamed Bug Camp.",
+       "The Insect Research Station operated there from 1955 to 1963.",
        "ghost"
       ],
       [
-       "Lodgepoles weakened by needle miners can then be killed by mountain pine beetles.",
-       "Repeated years of lost needles leave a tree open to the beetle.",
+       "Lodgepole pines weakened by needle miners become vulnerable to mountain pine beetles.",
+       "Repeated years of defoliation leave trees unable to fend off beetle attacks.",
        "ghost"
       ]
      ]
@@ -675,33 +675,33 @@ export const SMALL_LIFE = {
      "s": "Coloradia pandora",
      "t": "KH",
      "st": "Native, with periodic outbreaks.",
-     "where": "Jeffrey, ponderosa and lodgepole pine forests, including the drier east side.",
-     "why": "An important traditional food that ties the park to its neighbors.",
-     "know": "Gray-brown moth about 3 to 4 inches across the wings, a small dark spot on each wing, pink hairs at the base of the hind wings; caterpillars 2 to 3 inches long.",
+     "where": "Jeffrey, ponderosa, and lodgepole pine forests, including the drier east side.",
+     "why": "A vital traditional food linking Yosemite with neighboring Tribal communities.",
+     "know": "Gray-brown moth 3 to 4 inches across with a small dark spot on each wing and pink hairs at the base of the hind wings; caterpillars measure 2 to 3 inches long.",
      "facts": [
       [
        "Pandora moth caterpillars are a traditional Paiute food called piagi.",
-       "Paiute people of the Owens Valley and Mono Lake have gathered the grown caterpillars in early July, every other year.",
+       "Paiute people of Owens Valley and Mono Lake have harvested mature caterpillars in early July every other year.",
        "pandorafidl piagi"
       ],
       [
-       "The Pandora moth takes two years to complete one life.",
-       "That is why the caterpillar harvest comes every other year.",
+       "The Pandora moth takes two years to complete a single life cycle.",
+       "That two-year cycle explains why piagi harvests take place every other year.",
        "pandorafidl"
       ],
       [
-       "Tribal knowledge about piagi has helped care for Jeffrey pine forest.",
-       "A 2019 study of work with tribal representatives found those practices softened the effects of a wildfire, helping both the forest and piagi.",
+       "Tribal knowledge of piagi has informed stewardship of Jeffrey pine forests.",
+       "A 2019 study of collaborative work with Tribal representatives found those practices reduced wildfire severity, benefiting both the forest and piagi.",
        "piagi"
       ],
       [
-       "Sierra Miwok people also ate Pandora moth pupae.",
-       "They found them high in the mountains and parched them.",
+       "Sierra Miwok people also harvested and ate Pandora moth pupae.",
+       "They gathered them in the high mountains and parched them before eating.",
        "miwokinsects"
       ],
       [
-       "In the 1920s Mono people trapped piagi in trenches dug around pine trunks.",
-       "A 1927 article described trenches 8 to 10 inches deep around Jeffrey pines just east of the park.",
+       "In the 1920s, Mono people trapped piagi in trenches dug around pine trunks.",
+       "A 1927 account described trenches 8 to 10 inches deep circling Jeffrey pines just east of Yosemite.",
        "nn1927pandora"
       ]
      ]
@@ -712,17 +712,17 @@ export const SMALL_LIFE = {
      "t": "V",
      "st": "Native.",
      "where": "White fir forest.",
-     "why": "Outbreaks are very visible, and the hairs cause rashes.",
-     "know": "Hairy caterpillar with four tufts of buff hair on its back.",
+     "why": "Periodic outbreaks strip whole hillsides, and caterpillar hairs trigger skin rashes.",
+     "know": "Hairy caterpillar with four distinctive tufts of buff hair along its back.",
      "facts": [
       [
        "Do not touch the tufted caterpillars of the Douglas-fir tussock moth.",
-       "Their hairs can cause itching and rashes. The moth is native and feeds mostly on white fir.",
+       "Their hairs cause itching and rashes. This native moth feeds primarily on white fir.",
        "tussock"
       ],
       [
-       "From 2002 to 2006 tussock moth caterpillars stripped thousands of acres of fir in Yosemite.",
-       "An air survey in 2005 mapped more than 10,000 acres. A natural virus later brought the numbers down.",
+       "From 2002 to 2006, Douglas-fir tussock moth caterpillars defoliated thousands of acres of fir in Yosemite.",
+       "A 2005 aerial survey mapped more than 10,000 affected acres before a natural virus collapsed the outbreak.",
        "tussock"
       ]
      ]
@@ -730,60 +730,60 @@ export const SMALL_LIFE = {
    ]
   },
   {
-   "g": "Bees, wasps and beetles",
+   "g": "Bees, wasps, and beetles",
    "cards": [
     {
      "n": "Bumble bees",
      "s": "Bombus vosnesenskii, Bombus occidentalis",
      "t": "KPV",
      "st": "The western bumble bee is a candidate under California’s Endangered Species Act.",
-     "where": "Foothills to alpine.",
-     "why": "Key pollinators; some species are in trouble.",
-     "know": "Yellow-faced bumble bee (B. vosnesenskii) has a yellow face, yellow front of the back and one yellow band near the tail. The western bumble bee has a mostly black face and often a white tail.",
+     "where": "Foothills to alpine habitats.",
+     "why": "Essential native pollinators, with several species in steep decline.",
+     "know": "Yellow-faced bumble bee (B. vosnesenskii) has a yellow face, yellow front thorax, and one yellow band near the tail. The western bumble bee has a mostly black face and often a white tail.",
      "facts": [
       [
-       "Yosemite has at least 15 kinds of bumble bees.",
-       "That is more than two thirds of the kinds known in California.",
+       "Yosemite supports at least 15 species of bumble bees.",
+       "That represents more than two thirds of all bumble bee species known in California.",
        "griswold14"
       ],
       [
-       "The yellow-faced bumble bee was the most common bumble bee in Yosemite surveys.",
-       "It made up 52% of those caught and led almost everywhere below about 8,200 feet.",
+       "The yellow-faced bumble bee was the most abundant bumble bee in Yosemite surveys.",
+       "It accounted for 52% of all specimens collected and dominated nearly everywhere below about 8,200 feet.",
        "griswold14"
       ],
       [
-       "A bumble bee’s face helps name it.",
-       "The yellow-faced bumble bee has a yellow face. The western bumble bee’s face is mostly black.",
+       "A bumble bee’s face color helps identify it.",
+       "The yellow-faced bumble bee has a yellow face, whereas the western bumble bee’s face is mostly black.",
        "bumbleguide"
       ],
       [
-       "An isolated alpine group of one cold-country bumble bee survives in Yosemite.",
+       "An isolated alpine population of a cold-adapted bumble bee persists in Yosemite.",
        "The species is Bombus balteatus.",
        "griswold14"
       ],
       [
-       "Surveys in Yosemite found Morrison’s bumble bee on the west side of the Sierra for the first time.",
-       "California ranks it as imperiled in the state.",
+       "Yosemite surveys documented Morrison’s bumble bee on the west slope of the Sierra Nevada for the first time.",
+       "California ranks the species as imperiled in the state.",
        "griswold14 cdfwlist"
       ],
       [
-       "The western bumble bee has become much harder to find across the West.",
-       "The share of places where it lives fell about 93% from 1998 to 2018.",
+       "The western bumble bee has vanished from much of its former range across the West.",
+       "The share of sites where it occurs fell by about 93% from 1998 to 2018.",
        "graves20"
       ],
       [
-       "California is weighing protection for the western bumble bee.",
-       "It has been a candidate under the state’s endangered species law since 2022.",
+       "California is evaluating state protection for the western bumble bee.",
+       "It has been a candidate under California’s Endangered Species Act since 2022.",
        "beecandidates"
       ],
       [
-       "Most bumble bees nest in the ground, often in old rodent burrows.",
-       "Queens spend the winter alone in a small hole they dig.",
+       "Most bumble bees nest underground, often inside abandoned rodent burrows.",
+       "Queens spend winter alone in small soil chambers they excavate.",
        "bumbleguide"
       ],
       [
-       "Even bumble bees get hunted.",
-       "A robber fly can grab one and inject it with juices that digest it.",
+       "Even bumble bees fall prey to ambush hunters.",
+       "Robber flies capture them mid-air and inject digestive enzymes.",
        "robberfly"
       ]
      ]
@@ -792,23 +792,23 @@ export const SMALL_LIFE = {
      "n": "Western yellowjacket and golden digger wasp",
      "s": "Vespula pensylvanica, Sphex ichneumoneus",
      "t": "V",
-     "where": "Campgrounds, picnic areas and meadows.",
-     "why": "The stings and big wasps visitors ask about.",
-     "know": "The yellowjacket is smooth, not fuzzy, with sharp black and yellow bands. The digger wasp is large, with an orange and black body.",
+     "where": "Campgrounds, picnic areas, and meadows.",
+     "why": "Behind most visitor questions about stings and large wasps.",
+     "know": "The western yellowjacket is smooth, not fuzzy, with crisp black and yellow bands; the golden digger wasp is large with an orange and black body.",
      "facts": [
       [
-       "Yellowjackets turn into picnic raiders in late summer.",
-       "Their colonies stop growing and need sugar, and the wasps get more defensive. Cover food and drinks.",
+       "Western yellowjackets turn into bold picnic raiders in late summer.",
+       "As colonies stop growing, workers seek sugar and grow more defensive. Keep food and drinks covered.",
        "yjipm yjblog"
       ],
       [
-       "Western yellowjackets usually nest in the ground, often in old rodent burrows.",
-       "A colony can hold thousands of wasps, and each one can sting more than once.",
+       "Western yellowjackets usually nest underground, often in old rodent burrows.",
+       "A single colony can hold thousands of wasps, and each wasp can sting repeatedly.",
        "yjipm"
       ],
       [
-       "The golden digger wasp is big but not aggressive.",
-       "Each female digs a burrow and stocks it with paralyzed crickets and grasshoppers for her young.",
+       "The golden digger wasp is large yet not aggressive.",
+       "Each female excavates a burrow and provisions it with paralyzed crickets and grasshoppers for her larvae.",
        "diggerwasp"
       ]
      ]
@@ -818,28 +818,28 @@ export const SMALL_LIFE = {
      "s": "Dendroctonus brevicomis, Dendroctonus ponderosae, Scolytus ventralis",
      "t": "KV",
      "st": "Native.",
-     "where": "All conifer forest.",
-     "why": "The answer to “why are these trees dead?”",
-     "know": "Adults about the size of a grain of rice; blobs of pitch on trunks; tunnel patterns under bark.",
+     "where": "Throughout Yosemite’s conifer forests.",
+     "why": "The primary answer when visitors ask, “why are these trees dead?”",
+     "know": "Adults about the size of a grain of rice; pitch tubes on trunks; distinctive tunnel patterns etched under the bark.",
      "facts": [
       [
-       "Yosemite’s tree-killing bark beetles are natives about the size of a grain of rice.",
-       "A healthy tree can push them out with pitch. Drought leaves it less able to.",
+       "Yosemite’s tree-killing bark beetles are native insects about the size of a grain of rice.",
+       "Healthy conifers push beetles out with sap, whereas drought-stressed trees cannot produce enough pitch.",
        "barkipm mortality"
       ],
       [
-       "You can often name a bark beetle by the pattern it leaves under the bark.",
-       "Western pine beetle tunnels wind like spaghetti. Mountain pine beetle tunnels are long and J-shaped. Fir engravers cut two arms across the wood grain.",
+       "Tunnel patterns beneath the bark often identify the bark beetle species.",
+       "Western pine beetles carve winding spaghetti-like galleries, mountain pine beetles cut long J-shaped tunnels, and fir engravers etch two arms across the wood grain.",
        "barkipm"
       ],
       [
-       "Pine beetles carry fungi with them into trees.",
-       "The fungi help to kill the tree.",
+       "Pine beetles carry fungi with them into host trees.",
+       "Those fungi help overwhelm and kill the tree.",
        "mortality"
       ],
       [
-       "In the 2012–2016 drought a small native beetle helped kill giant sequoias south of Yosemite.",
-       "In Sequoia and Kings Canyon 33 sequoias died standing. All had burned recently, and cedar bark beetles appear to have finished them.",
+       "During the 2012–2016 drought, a small native beetle helped kill giant sequoias south of Yosemite.",
+       "In Sequoia and Kings Canyon National Parks, 33 sequoias died standing; all had burned recently, and cedar bark beetles appear to have finished them.",
        "sequoiathreats"
       ]
      ]
@@ -849,23 +849,23 @@ export const SMALL_LIFE = {
      "s": "Phymatodes nitidus",
      "t": "K",
      "st": "Native.",
-     "where": "In the crowns of the giant sequoia groves.",
-     "why": "A friendly beetle that helps giant sequoias seed.",
-     "know": "You are unlikely to see the beetle. Look for fallen cones.",
+     "where": "High in the crowns of giant sequoia groves.",
+     "why": "A beneficial native beetle that helps giant sequoias release their seeds.",
+     "know": "You are unlikely to spot the tiny beetle; look instead for fallen brown cones.",
      "facts": [
       [
-       "A small beetle helps giant sequoias let go of their seeds.",
-       "Its young tunnel into the core of a cone and cut off its water. The cone dries, opens and drops seeds.",
+       "A tiny native beetle helps giant sequoias release their seeds.",
+       "Its larvae tunnel into the cone core and sever its water supply, causing the cone to dry, open, and shed seeds.",
        "sequoiacones"
       ],
       [
-       "The Douglas squirrel eats young sequoia cones, and a beetle works on the older ones.",
-       "Both help to free the seeds.",
+       "Douglas squirrels feed on young sequoia cones while the sequoia cone beetle targets older ones.",
+       "Both help free seeds from the canopy.",
        "sequoiaecology"
       ],
       [
-       "More than 150 kinds of insects, spiders and their relatives are tied to giant sequoias.",
-       "A National Park Service research monograph counted them.",
+       "More than 150 species of insects, spiders, and their relatives are associated with giant sequoias.",
+       "A National Park Service research monograph compiled the tally.",
        "sequoiaecology"
       ]
      ]
@@ -875,23 +875,23 @@ export const SMALL_LIFE = {
      "s": "Hippodamia convergens",
      "t": "VH",
      "st": "Native.",
-     "where": "Gatherings from the foothills to the high country, under leaf litter in the cold months.",
-     "why": "Huge gatherings that people remember; a long park record.",
-     "know": "Orange-red with black spots; two short white lines behind the head that angle toward each other.",
+     "where": "Dense aggregations from the foothills to the high country, sheltering under leaf litter during cold months.",
+     "why": "Forms memorable seasonal swarms with a long park history.",
+     "know": "Orange-red wing covers with black spots and two short white dashes behind the head angling toward each other.",
      "facts": [
       [
-       "Convergent lady beetles gather by the thousand in the Sierra high country.",
-       "They can rest in those gatherings for as long as nine months.",
+       "Convergent lady beetles gather by the thousand in the Sierra Nevada high country.",
+       "They can remain dormant in these aggregations for up to nine months.",
        "ladybeetle"
       ],
       [
-       "A 1954 park newsletter told of lady beetle swarms covering up to an acre in Little Yosemite Valley.",
-       "It reported swarms from the foothills up to about 8,000 feet.",
+       "A 1954 park newsletter described lady beetle swarms covering up to an acre in Little Yosemite Valley.",
+       "Observers reported swarms from the foothills up to about 8,000 feet.",
        "nn1954lady"
       ],
       [
-       "In the 1920s California sent people with pack trains to collect lady beetles for farms.",
-       "The beetles were stored in Sacramento and later released to eat aphids, for example in Imperial Valley melon fields.",
+       "In the 1920s, California dispatched pack trains to collect mountain lady beetles for agriculture.",
+       "Crews stored the beetles in Sacramento and released them to control aphids, including in Imperial Valley melon fields.",
        "nn1923lady"
       ]
      ]
@@ -902,22 +902,22 @@ export const SMALL_LIFE = {
      "t": "V",
      "st": "Native.",
      "where": "Freshly burned forest.",
-     "why": "They can sense fire. A good story for any burned slope.",
-     "know": "Small dark beetles landing on newly burned wood.",
+     "why": "Their heat-sensing organs make an unforgettable story on any burned slope.",
+     "know": "Small dark beetles alighting on newly charred wood.",
      "facts": [
       [
-       "Some beetles can sense a forest fire from far away.",
-       "Melanophila beetles have two small pits that pick up heat, and they lay eggs in freshly burned wood.",
+       "Some fire beetles can detect a forest fire from far away.",
+       "Melanophila beetles possess two heat-sensing pits and lay eggs in freshly burned wood.",
        "amnhbeetle"
       ],
       [
-       "In 1925 a burning oil tank in Coalinga drew swarms of fire beetles.",
-       "They most likely came from the Sierra foothills, across miles of dry country.",
+       "In 1925, a burning oil tank in Coalinga attracted swarms of fire beetles.",
+       "They most likely flew from the Sierra Nevada foothills across miles of dry country.",
        "amnhbeetle plosbeetle"
       ],
       [
-       "A 1921 park handbook already listed two kinds of fire beetle in Yosemite.",
-       "The entomologist E. C. Van Dyke wrote its chapter on insects.",
+       "A 1921 Yosemite handbook already listed two species of fire beetle in the park.",
+       "Entomologist E. C. Van Dyke authored its insect chapter.",
        "vandyke"
       ]
      ]
@@ -926,24 +926,24 @@ export const SMALL_LIFE = {
      "n": "Wawona riffle beetle",
      "s": "Atractelmis wawona",
      "t": "PS",
-     "st": "On California’s Special Animals List (globally G3, in the state S1S2). No legal protection.",
+     "st": "On California’s Special Animals List (globally G3, state S1S2). No legal protection.",
      "where": "Mossy riffles of clear mountain streams, about 2,000 to 5,000 feet.",
-     "why": "Named for Wawona, rare, and tied to clean streams.",
-     "know": "About 2 millimeters, shiny black with four red spots.",
+     "why": "Named for Wawona, rare, and dependent on clean, fast-flowing water.",
+     "know": "About 2 millimeters long; glossy black with four red spots.",
      "facts": [
       [
-       "A beetle about 2 millimeters long is named for Wawona.",
-       "It is shiny black with four red spots and was described in 1954.",
+       "A tiny aquatic beetle about 2 millimeters long is named for Wawona.",
+       "Shiny black with four red spots, it was described in 1954.",
        "rifflebeetle"
       ],
       [
-       "The Wawona riffle beetle lives on underwater moss in clear, fast mountain streams.",
-       "It is known from about 2,000 to 5,000 feet in California, Oregon and Idaho.",
+       "The Wawona riffle beetle lives on submerged moss in clear, fast mountain streams.",
+       "It is documented from about 2,000 to 5,000 feet in California, Oregon, and Idaho.",
        "rifflebeetle"
       ],
       [
-       "California tracks the Wawona riffle beetle as an imperiled animal.",
-       "No law protects it. The park’s river plan calls it sensitive.",
+       "California tracks the Wawona riffle beetle as an imperiled species.",
+       "No law formally protects it, though Yosemite’s Merced River plan designates it as sensitive.",
        "cdfwlist mercedplan"
       ]
      ]
@@ -953,23 +953,23 @@ export const SMALL_LIFE = {
      "s": "Desmocerus californicus dimorphus",
      "t": "P",
      "st": "Federally threatened.",
-     "where": "Only on elderberry, at low elevation.",
-     "why": "The park’s insect page names it as federally threatened.",
-     "know": "A long-horned beetle. The usual sign is a hole in an elderberry stem.",
+     "where": "Exclusively on elderberry shrubs at low elevations.",
+     "why": "Highlighted on the park’s insect page as a federally threatened species.",
+     "know": "Long-horned beetle; an exit hole in an elderberry stem is the most common sign.",
      "facts": [
       [
-       "The valley elderberry longhorn beetle, a threatened species, breeds only in elderberry.",
-       "Its young bore into the stems and feed on the soft core.",
+       "The federally threatened valley elderberry longhorn beetle breeds exclusively in elderberry shrubs.",
+       "Its larvae bore into stems and feed on the soft pith.",
        "velb"
       ],
       [
-       "A hole in an elderberry stem can be this beetle’s exit door.",
-       "Such holes are often the only sign that it was there.",
+       "A round hole in an elderberry stem can be the exit door of a valley elderberry longhorn beetle.",
+       "Exit holes are often the only sign that the beetle lived there.",
        "velb"
       ],
       [
-       "The park says this threatened beetle has been noted in and around Yosemite.",
-       "Most records anywhere are below 500 feet.",
+       "The park notes that the threatened valley elderberry longhorn beetle has been recorded in and around Yosemite.",
+       "Most records across its range occur below 500 feet.",
        "insects velb"
       ]
      ]
@@ -978,22 +978,22 @@ export const SMALL_LIFE = {
      "n": "Goldspotted oak borer",
      "s": "Agrilus auroguttatus",
      "t": "V",
-     "st": "Not native. No report of it in Yosemite has been found.",
-     "why": "A threat to keep out, especially for black oak.",
-     "know": "A small dark beetle with golden-yellow spots.",
+     "st": "Non-native. No report of it in Yosemite has been found.",
+     "why": "A destructive invasive pest to keep out of the park, especially to protect California black oaks.",
+     "know": "Small dark beetle marked with golden-yellow spots.",
      "facts": [
       [
-       "A beetle that kills oaks travels mostly in firewood.",
-       "The goldspotted oak borer has killed about 200,000 oaks in southern California and had reached Ventura County by early 2026.",
+       "The oak-killing goldspotted oak borer spreads primarily in transported firewood.",
+       "It has killed about 200,000 oaks in southern California and reached Ventura County by early 2026.",
        "gsob"
       ],
       [
        "Yosemite asks visitors not to bring firewood from more than 50 miles away.",
-       "Firewood can carry forest pests from place to place.",
+       "Moving firewood can introduce invasive forest pests into the park.",
        "campregs"
       ],
       [
-       "Park foresters count the goldspotted oak borer among the pests they worry about.",
+       "Park foresters track the goldspotted oak borer among Yosemite’s top forest threats.",
        "It is one of 16 forest pests and diseases of concern.",
        "forestpests"
       ]
@@ -1002,16 +1002,16 @@ export const SMALL_LIFE = {
    ]
   },
   {
-   "g": "Spiders, snails and biting things",
+   "g": "Spiders, snails, and other invertebrates",
    "cards": [
     {
      "n": "Tarantulas",
      "s": "Aphonopelma",
      "t": "V",
      "st": "No listing found.",
-     "where": "Foothills and other low ground.",
-     "why": "The spider people most hope to see.",
-     "know": "Large, hairy, brown to black.",
+     "where": "Foothills and other lower elevations.",
+     "why": "The spider visitors most hope to spot.",
+     "know": "Large, hairy, and brown to black.",
      "facts": []
     },
     {
@@ -1019,18 +1019,18 @@ export const SMALL_LIFE = {
      "s": "Latrodectus hesperus",
      "t": "V",
      "st": "Native.",
-     "where": "Sheltered spots.",
-     "why": "Safety, and the brown recluse myth.",
-     "know": "Shiny black female about ½ inch long with a red hourglass underneath.",
+     "where": "Dark, sheltered crevices.",
+     "why": "Important for visitor safety and dispelling the brown recluse myth.",
+     "know": "Glossy black female about ½ inch long with a red hourglass mark on the underside.",
      "facts": [
       [
-       "A female western black widow is shiny black with a red hourglass underneath.",
-       "She is about half an inch long. Sometimes the hourglass is missing. Bites are quite rare.",
+       "A female western black widow is glossy black with a red hourglass underneath.",
+       "She measures about half an inch long, though the hourglass is occasionally absent. Bites are quite rare.",
        "widow"
       ],
       [
-       "Brown recluse spiders do not live wild in California.",
-       "Fewer than 20 individuals have ever been confirmed in the state.",
+       "Brown recluse spiders do not have wild populations in California.",
+       "Fewer than 20 individual spiders have ever been confirmed in the state.",
        "recluse"
       ]
      ]
@@ -1040,23 +1040,23 @@ export const SMALL_LIFE = {
      "s": "Parobisium yosemite",
      "t": "S",
      "st": "No legal listing found.",
-     "where": "Deep, cool, dark passages in caves made of fallen boulders.",
+     "where": "Deep, cool, dark passages inside talus caves formed by fallen boulders.",
      "why": "Found nowhere else on Earth.",
-     "know": "Tiny, blind, pale tan with reddish-brown legs and pincers, no tail.",
+     "know": "Tiny, blind, pale tan with reddish-brown legs and pincers, and no tail.",
      "facts": [
       [
-       "The Yosemite cave pseudoscorpion is blind and spends its life in the dark.",
-       "It is pale tan with reddish-brown legs and lives deep in caves of fallen boulders, at about 51°F.",
+       "The Yosemite cave pseudoscorpion is blind and spends its entire life in darkness.",
+       "Pale tan with reddish-brown legs, it lives deep inside boulder talus caves at about 51 °F.",
        "pseudoscorpion"
       ],
       [
-       "The Yosemite cave pseudoscorpion hunts other small cave animals.",
-       "It eats mites, flies, small spiders, beetles, ants and millipedes.",
+       "The Yosemite cave pseudoscorpion preys on other tiny cave invertebrates.",
+       "It feeds on mites, flies, small spiders, beetles, ants, and millipedes.",
        "pseudoscorpion"
       ],
       [
-       "The Yosemite cave pseudoscorpion is only the second cave-only animal known from North America’s granite talus caves.",
-       "Talus caves are the gaps inside big piles of fallen rock.",
+       "The Yosemite cave pseudoscorpion is only the second cave-adapted species known from North America’s granite talus caves.",
+       "Talus caves form in the dark spaces inside massive piles of fallen rock.",
        "pseudoscorpion"
       ]
      ]
@@ -1066,16 +1066,16 @@ export const SMALL_LIFE = {
      "s": "Araneus gemma, Neriene litigiosa",
      "t": "V",
      "st": "Native.",
-     "why": "The webs people stop to look at.",
+     "why": "Weave intricate webs that draw visitors’ attention along trails.",
      "facts": [
       [
-       "The angulate orbweaver spins a fresh round web every night.",
-       "It can be more than an inch long. Adults die at the first frost and the eggs wait out the winter.",
+       "The angulate orbweaver spins a fresh circular web every night.",
+       "It can exceed an inch in length; adults die at the first frost while their eggs overwinter.",
        "orbweaver"
       ],
       [
-       "A web shaped like a little dome may belong to the Sierra dome spider.",
-       "The spider hangs upside down beneath the dome.",
+       "A delicate web shaped like a small dome may belong to the Sierra dome spider.",
+       "The spider hangs upside down beneath the canopy of its dome.",
        "domespider"
       ]
      ]
@@ -1083,22 +1083,22 @@ export const SMALL_LIFE = {
     {
      "n": "Ticks and fleas",
      "t": "V",
-     "where": "Brush and grass; old cabins; rodent burrows.",
-     "why": "Disease safety.",
+     "where": "Brush and tall grass, old cabins, and rodent burrows.",
+     "why": "Important for preventing tick- and flea-borne illnesses.",
      "facts": [
       [
-       "Check yourself for ticks after walking through brush.",
-       "Stay in the middle of the trail. Some ticks can carry Lyme disease.",
+       "Check your clothing and skin for ticks after walking through brush.",
+       "Stay in the center of trails to reduce contact; some ticks carry Lyme disease.",
        "nphealth"
       ],
       [
-       "A soft tick can bite a sleeper in a mountain cabin and be gone within minutes.",
-       "Soft ticks live in rodent nests above about 3,000 feet and can pass on relapsing fever. The bite usually does not hurt.",
+       "A soft tick can bite a sleeper in a mountain cabin and depart within minutes.",
+       "Soft ticks inhabit rodent nests above about 3,000 feet and can transmit relapsing fever; the bite is usually painless.",
        "softtick nphealth"
       ],
       [
-       "Fleas from wild rodents can carry plague.",
-       "In 2015 the park closed Crane Flat Campground for four nights to treat rodent burrows.",
+       "Fleas on wild rodents can carry plague.",
+       "In 2015, the park closed Crane Flat Campground for four nights to treat rodent burrows.",
        "plague nphealth"
       ]
      ]
@@ -1109,8 +1109,8 @@ export const SMALL_LIFE = {
      "t": "V",
      "facts": [
       [
-       "The big-headed, striped, wingless insect that turns up in the soil is a Jerusalem cricket.",
-       "It lives underground and eats roots.",
+       "The large-headed, striped, wingless insect occasionally unearthed in soil is a Jerusalem cricket.",
+       "It tunnels underground and feeds on roots.",
        "jcricket"
       ]
      ]
@@ -1119,11 +1119,11 @@ export const SMALL_LIFE = {
      "n": "Antlions",
      "s": "Myrmeleontidae",
      "t": "V",
-     "know": "Small cone-shaped pits in fine dust, often at the foot of boulders along trails.",
+     "know": "Small cone-shaped pits in fine dust, often at the base of boulders along trails.",
      "facts": [
       [
-       "Small cone-shaped pits in fine dust are traps set by antlions.",
-       "The young antlion hides at the bottom and throws grit at ants to bring them down.",
+       "Small cone-shaped pits in fine trailside dust are traps dug by antlion larvae.",
+       "The young antlion waits buried at the bottom and flicks grit to knock slipping ants down the slope.",
        "nn1922antlion"
       ]
      ]
@@ -1133,21 +1133,21 @@ export const SMALL_LIFE = {
      "s": "Andricus quercuscalifornicus",
      "t": "V",
      "where": "California foothill oaks.",
-     "why": "Visitors ask about the “apples” on oaks.",
+     "why": "Visitors frequently ask about the round “apples” growing on oak branches.",
      "facts": [
       [
-       "The round “oak apples” on California oaks are galls made by a tiny wasp.",
-       "The tree grows the gall around the wasp’s young. They can reach 4 inches across, mostly on valley oaks.",
+       "The round “oak apples” on California oaks are galls triggered by a tiny native wasp.",
+       "The oak grows each gall around the wasp’s larvae; galls can reach 4 inches across, mostly on valley oaks.",
        "oakinverts"
       ],
       [
-       "More than 130 kinds of gall wasps live on California oaks.",
+       "More than 130 species of gall wasps live on California oaks.",
        "",
        "oakinverts"
       ],
       [
-       "Old oak apples can stay on the tree for years.",
-       "Galls can hang on for up to four years.",
+       "Old oak apple galls can cling to branches for years.",
+       "Galls may remain attached for up to four years.",
        "oakinverts"
       ]
      ]
@@ -1156,13 +1156,13 @@ export const SMALL_LIFE = {
      "n": "Yosemite sideband snail",
      "s": "Monadenia yosemitensis",
      "t": "PS",
-     "st": "On California’s Special Animals List as critically imperiled worldwide (G1). No legal protection.",
-     "why": "Carries the park’s name and is very rare.",
-     "know": "A land snail. Sidebands have a dark band around the shell.",
+     "st": "On California’s Special Animals List as critically imperiled globally (G1). No legal protection.",
+     "why": "Bears Yosemite’s name and is exceedingly rare.",
+     "know": "A land snail; sidebands carry a dark band circling the shell.",
      "facts": [
       [
        "A rare land snail carries Yosemite’s name.",
-       "The Yosemite sideband is ranked critically imperiled worldwide, but no law protects it.",
+       "The Yosemite sideband snail is ranked critically imperiled globally, yet receives no legal protection.",
        "cdfwlist"
       ]
      ]
@@ -1170,49 +1170,49 @@ export const SMALL_LIFE = {
    ]
   },
   {
-   "g": "Streams, lakes, meadows and snow",
+   "g": "Streams, lakes, meadows, and snow",
    "cards": [
     {
      "n": "Mayflies, stoneflies and caddisflies",
      "t": "K",
      "st": "Native.",
-     "where": "Streams, rivers and lake edges.",
-     "why": "Food for trout, frogs, dippers and bats; a measure of clean water.",
-     "know": "Young mayflies have two or three tails and gills along the belly; young stoneflies have two tails and gills on the chest; most young caddisflies build cases.",
+     "where": "Streams, rivers, and lake edges.",
+     "why": "Primary food for trout, frogs, American dippers, and bats, and a key indicator of clean water.",
+     "know": "Mayfly nymphs have two or three tails and gills along the abdomen; stonefly nymphs have two tails and gills on the thorax; most caddisfly larvae build protective cases.",
      "facts": [
       [
-       "Young mayflies, stoneflies and caddisflies are the main animals on the bed of the Merced River.",
-       "In 1993–1995 samples at Happy Isles and Pohono they usually made up more than 60% of all animals. Riffle beetles, midges and black flies were also common.",
+       "Young mayflies, stoneflies, and caddisflies dominate the streambed of the Merced River.",
+       "In samples collected from 1993 to 1995 at Happy Isles and Pohono, they usually made up more than 60% of all invertebrates. Riffle beetles, midges, and black flies were also common.",
        "brownshort"
       ],
       [
-       "One square meter of the Merced River bed can hold thousands of small animals.",
-       "At Happy Isles scientists estimated about 6,700 in 1993 and 5,200 in 1994.",
+       "A single square meter of the Merced River bed can support thousands of aquatic invertebrates.",
+       "At Happy Isles, scientists estimated about 6,700 per square meter in 1993 and 5,200 in 1994.",
        "brownshort"
       ],
       [
-       "Stream insects can tell you how clean a river is.",
-       "A 1990s study used them and found the Merced’s water very good.",
+       "Aquatic insects indicate how clean a river is.",
+       "A 1990s survey used stream insects to rate the Merced River’s water quality as very good.",
        "brownshort"
       ],
       [
-       "You can tell young mayflies, stoneflies and caddisflies apart by tails, gills and cases.",
-       "Mayflies have two or three tails and belly gills. Stoneflies have chest gills. Most caddisflies build a case.",
+       "Tails, gills, and cases distinguish immature mayflies, stoneflies, and caddisflies.",
+       "Mayflies have two or three tails and abdominal gills, stoneflies have thoracic gills, and most caddisflies build cases.",
        "xercesstream"
       ],
       [
-       "Yosemite streams without trout hold more kinds of small animals.",
-       "Streams without trout had 10 to 20% more kinds. A large stonefly and a mayfly were among those trout cut back.",
+       "Yosemite streams without trout support a greater diversity of small aquatic animals.",
+       "Fishless streams held 10 to 20% more species, with a large stonefly and a mayfly among those reduced by trout.",
        "herbst"
       ],
       [
-       "Yosemite streams with trout grew about twice as much algae.",
-       "Scientists compared 21 streams with trout and 21 without.",
+       "Yosemite streams containing trout grew about twice as much algae.",
+       "Scientists reached this finding by comparing 21 streams with trout against 21 without.",
        "herbst"
       ],
       [
-       "Where pack stock wade a Yosemite stream, the animals living just below the ford change.",
-       "A study of two subalpine streams found more midges and fewer sensitive kinds downstream. Hikers mostly crossed on logs or rocks.",
+       "Where pack stock ford a Yosemite stream, the invertebrate community shifts downstream.",
+       "A study of two subalpine streams recorded more midges and fewer sensitive species below fords, whereas hikers mostly crossed on logs or rocks.",
        "holmquist15"
       ]
      ]
@@ -1220,28 +1220,28 @@ export const SMALL_LIFE = {
     {
      "n": "Lake animals",
      "t": "K",
-     "where": "High lakes and ponds.",
-     "why": "The other half of the fish removal story.",
+     "where": "High-elevation lakes and ponds.",
+     "why": "Reveals the aquatic invertebrate side of Yosemite’s fish-removal story.",
      "topic": true,
      "facts": [
       [
-       "Putting trout in a mountain lake takes away some of its small animals.",
-       "In Yosemite, stocked lakes had about 16% fewer kinds than lakes that never had fish.",
+       "Stocking trout in a mountain lake eliminates part of its native invertebrate community.",
+       "In Yosemite, stocked lakes held about 16% fewer species than lakes that never contained fish.",
        "knapp05"
       ],
       [
-       "Once trout are gone, many kinds of lake animals can return within two years.",
-       "That was the finding for Yosemite lakes that had lost their fish.",
+       "After trout are removed, many lake invertebrate species can return within two years.",
+       "Researchers observed this rapid recovery in Yosemite lakes cleared of introduced fish.",
        "knapp05"
       ],
       [
-       "A whole lake community can take more than ten years to look natural again.",
-       "A wider Sierra study found lakes still different 5 to 10 years after the fish were gone, and matching only after 11 to 20.",
+       "A full high-lake community can take more than ten years to recover its natural balance.",
+       "A broader Sierra Nevada study found lakes still altered 5 to 10 years after fish removal, matching natural lakes only after 11 to 20 years.",
        "knapp01"
       ],
       [
-       "A tiny crustacean of high lakes struggles to come back after trout.",
-       "Fish often wipe out the copepod Hesperodiaptomus shoshone, and a few survivors have trouble finding mates.",
+       "A tiny crustacean of high lakes struggles to recover after trout predation.",
+       "Introduced fish often eliminate the copepod Hesperodiaptomus shoshone, leaving sparse survivors unable to find mates.",
        "kramer08"
       ]
      ]
@@ -1250,13 +1250,13 @@ export const SMALL_LIFE = {
      "n": "Signal crayfish",
      "s": "Pacifastacus leniusculus",
      "t": "V",
-     "st": "Not native; invasive.",
+     "st": "Non-native; invasive.",
      "where": "Yosemite Valley waters.",
-     "know": "A small lobster-like animal, often with a pale patch at the joint of each claw.",
+     "know": "Small lobster-like crustacean, often marked with a pale patch at the joint of each claw.",
      "facts": [
       [
-       "The crayfish in Yosemite Valley’s meadows are not native.",
-       "The signal crayfish preys on insects and on the eggs and young of amphibians.",
+       "The crayfish found in Yosemite Valley’s meadows are non-native.",
+       "Invasive signal crayfish prey on aquatic insects as well as amphibian eggs and larvae.",
        "mercedplan"
       ]
      ]
@@ -1267,8 +1267,8 @@ export const SMALL_LIFE = {
      "t": "V",
      "facts": [
       [
-       "The New Zealand mud snail had not reached Yosemite as of the park’s 2023 page.",
-       "It has been found in waters east of the park. Elsewhere it can exceed 28,000 snails per square foot.",
+       "The invasive New Zealand mud snail had not reached Yosemite as of the park’s 2023 web page.",
+       "It occurs in waters east of the park and elsewhere can exceed 28,000 snails per square foot.",
        "invanimals"
       ]
      ]
@@ -1277,28 +1277,28 @@ export const SMALL_LIFE = {
      "n": "Black petaltail and other dragonflies",
      "s": "Tanypteryx hageni",
      "t": "V",
-     "where": "Petaltails in fens. Others from the Valley to 11,000 feet.",
-     "why": "An ancient family; young that live in burrows; hunters of mosquitoes.",
-     "know": "A large black dragonfly with yellow spots and eyes that do not touch.",
+     "where": "Black petaltails inhabit fens; other dragonflies range from Yosemite Valley to 11,000 feet.",
+     "why": "Represents an ancient dragonfly family with burrowing larvae; all dragonflies prey on mosquitoes.",
+     "know": "Large black dragonfly with yellow spots and eyes that do not touch.",
      "facts": [
       [
-       "Black petaltail young live in burrows that they dig in fens.",
-       "A fen is wet ground fed by water from below. The burrow fills with water.",
+       "Black petaltail larvae live in water-filled burrows they dig in mountain fens.",
+       "A fen is a groundwater-fed wetland where soggy soil stays saturated.",
        "petaltail"
       ],
       [
-       "The black petaltail belongs to a very old family of dragonflies.",
-       "The petaltail family is about 150 million years old.",
+       "The black petaltail belongs to an ancient dragonfly family.",
+       "The petaltail family dates back about 150 million years.",
        "petaltail"
       ],
       [
-       "A 1936 survey listed 39 kinds of dragonflies and damselflies in and around Yosemite.",
-       "A member of the park’s field school collected them that summer.",
+       "A 1936 survey documented 39 species of dragonflies and damselflies in and around Yosemite.",
+       "A member of Yosemite’s field school collected the specimens that summer.",
        "nn1938dragon"
       ],
       [
-       "Dragonflies turn up even at 11,000 feet.",
-       "In 1936 a darner was caught on a snowbank and a spot-winged glider on the Conness Glacier, both at that height.",
+       "Dragonflies range as high as 11,000 feet in Yosemite.",
+       "In 1936, collectors found a darner on a snowbank and a spot-winged glider on the Conness Glacier at that elevation.",
        "nn1938dragon"
       ]
      ]
@@ -1306,8 +1306,8 @@ export const SMALL_LIFE = {
     {
      "n": "Snow springtails",
      "t": "V",
-     "where": "Snowfields high in the park.",
-     "why": "The jumping specks on summer snow.",
+     "where": "High-elevation snowfields.",
+     "why": "The tiny leaping specks visitors spot on summer snow.",
      "facts": [
       [
        "The tiny jumping specks on summer snow are springtails, often called snow fleas.",
@@ -1315,8 +1315,8 @@ export const SMALL_LIFE = {
        "nn1950snow"
       ],
       [
-       "Snow springtails have been found between 10,500 and 12,000 feet in Yosemite.",
-       "Carl Sharsmith reported this in 1950.",
+       "Snow springtails have been recorded between 10,500 and 12,000 feet in Yosemite.",
+       "Carl Sharsmith published this observation in 1950.",
        "nn1950snow"
       ]
      ]
@@ -1325,18 +1325,18 @@ export const SMALL_LIFE = {
      "n": "Ice crawlers",
      "s": "Grylloblatta",
      "t": "S",
-     "where": "Cold rocky places high up, near snow.",
-     "why": "Rare cold specialists, and a climate story.",
-     "know": "Wingless, slender, with long antennae.",
+     "where": "Cold, rocky high-elevation habitats near snow.",
+     "why": "Rare cold-adapted specialists that highlight alpine climate sensitivity.",
+     "know": "Wingless and slender, with long antennae.",
      "facts": [
       [
-       "Ice crawlers are wingless insects that need near-freezing cold.",
-       "They feed on insects that the wind drops onto snowfields.",
+       "Ice crawlers are wingless insects adapted to near-freezing temperatures.",
+       "They scavenge insects blown by wind onto mountain snowfields.",
        "icecrawler"
       ],
       [
-       "Ice crawlers live in small, separate groups on cold islands in the mountains.",
-       "A 2010 genetic study showed the groups are cut off from one another.",
+       "Ice crawlers persist in isolated populations on cold mountain islands.",
+       "A 2010 genetic study confirmed that these populations are cut off from one another.",
        "icecrawler"
       ]
      ]
@@ -1347,18 +1347,18 @@ export const SMALL_LIFE = {
      "topic": true,
      "facts": [
       [
-       "Lower, wetter places in Yosemite hold more insects than higher, drier ones.",
-       "The park’s insect page says so.",
+       "Lower, wetter habitats in Yosemite support more insects than higher, drier ones.",
+       "The park’s insect page highlights this elevation and moisture pattern.",
        "insects"
       ],
       [
-       "A study of ten high meadow areas in Yosemite caught 7,880 insects, spiders and their kin from 78 families.",
-       "Heavy use by pack stock harmed them.",
+       "A study of ten high-elevation meadow areas in Yosemite collected 7,880 insects, spiders, and their kin across 78 families.",
+       "Heavy pack-stock use reduced their abundance and diversity.",
        "holmquist14"
       ],
       [
-       "New kinds of insects have been found in Yosemite’s caves in recent years.",
-       "The park’s insect page reports this.",
+       "Researchers have discovered new insect species in Yosemite’s caves in recent years.",
+       "The park’s insect page notes these discoveries.",
        "insects"
       ]
      ]
@@ -1374,13 +1374,13 @@ export const SMALL_LIFE = {
      "t": "H",
      "facts": [
       [
-       "The Mono Lake Kootzaduka’a Tribe takes its name from a fly.",
-       "Kootzabe is the pupa of the alkali fly of Mono Lake. Kootzaduka’a means “fly eater.”",
+       "The Mono Lake Kootzaduka’a Tribe takes its name from an alkali fly.",
+       "Kootzabe is the pupa of Mono Lake’s alkali fly, and Kootzaduka’a means “fly eater.”",
        "alkalifly kutzadikaa"
       ],
       [
-       "Kootzaduka’a people dried fly pupae and traded them across the Sierra.",
-       "They came through Bloody Canyon to Yosemite to trade for acorns and other goods.",
+       "Kootzaduka’a people dried alkali fly pupae and traded them across the Sierra Nevada.",
+       "Traders traveled through Bloody Canyon to Yosemite to exchange them for acorns and other goods.",
        "alkalifly kutzadikaa"
       ]
      ]
@@ -1391,23 +1391,23 @@ export const SMALL_LIFE = {
      "topic": true,
      "facts": [
       [
-       "Sierra Miwok families drove grasshoppers into pits to gather them.",
-       "Each family dug holes about a foot wide and three feet deep for a drive in June.",
+       "Sierra Miwok families drove grasshoppers into pits to harvest them.",
+       "During June drives, each family dug pits about a foot wide and three feet deep.",
        "miwokinsects"
       ],
       [
-       "To find a yellowjacket nest, Miwok people followed a wasp carrying bait.",
-       "They tied a dry grass pod to a grasshopper leg so the wasp was easy to see.",
+       "To locate a yellowjacket nest, Miwok people tracked a wasp carrying bait.",
+       "They tied a dry grass pod to a grasshopper leg so the flying wasp stood out against the trees.",
        "miwokinsects"
       ],
       [
-       "John Lembert turned to collecting insects and plants for a living after his goats died.",
-       "He homesteaded at Soda Springs in 1885 and lost his herd in the winter of 1889–90.",
+       "John Lembert began collecting insects and plants for a living after losing his goats.",
+       "He homesteaded at Soda Springs in 1885 and lost his herd during the severe winter of 1889–90.",
        "nn1950lembert"
       ],
       [
-       "Some of the new finds John Lembert sent to museums were named for him.",
-       "William Colby heard this from Lembert in 1894.",
+       "Several new species that John Lembert sent to museums were named in his honor.",
+       "William Colby recorded hearing this directly from Lembert in 1894.",
        "colby1949"
       ]
      ]

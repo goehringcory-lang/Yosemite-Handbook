@@ -122,26 +122,26 @@ export async function vflood() {
   A.tall(520);
   A.pane(h => {
     g = canvas(h, draw, {
-      'aria-label': 'Yosemite Valley from the air, with the Merced River on a summer day or in one of four floods',
+      'aria-label': 'Aerial view of Yosemite Valley showing the Merced River on a summer day and during four flood levels',
     });
   }, 'opener');
   const say = [
-    ['The Merced in summer', 'The river keeps to its bed and leaves the meadows dry. Slide to let it rise.'],
+    ['Merced River in summer', 'The river stays within its banks, leaving the meadows dry. Move the slider to watch the water rise.'],
     [
-      `Every other year: ${S.acres[0]} acres`,
-      'Snowmelt or a winter storm fills the old channels in the meadows. The meadows need it.',
+      `2-year flood: ${S.acres[0]} acres`,
+      'Snowmelt or a winter storm fills old channels across the meadows. The meadows depend on this periodic flooding.',
     ],
     [
-      `Ten years: ${S.acres[1]} acres`,
-      `The water is among the cabins of Housekeeping Camp. It reaches ${S.houses[1]} of ${S.all.toLocaleString('en-US')} buildings.`,
+      `10-year flood: ${S.acres[1]} acres`,
+      `Water spreads among the cabins of Housekeeping Camp, reaching ${S.houses[1]} of ${S.all.toLocaleString('en-US')} buildings.`,
     ],
     [
-      `Twenty-five years: ${S.acres[2]} acres`,
-      `From here on a bigger flood gets deeper more than wider. This one reaches ${S.houses[2]} of ${S.all.toLocaleString('en-US')} buildings.`,
+      `25-year flood: ${S.acres[2]} acres`,
+      `Beyond this point, larger floods mostly grow deeper rather than wider. This flood reaches ${S.houses[2]} of ${S.all.toLocaleString('en-US')} buildings.`,
     ],
     [
-      `A hundred years: ${S.acres[3]} acres`,
-      `Half of the flooded land lies under more than ${S.deep[3]} feet of water. A study for the park calls the flood of January 1997 a 100-year flood.`,
+      `100-year flood: ${S.acres[3]} acres`,
+      `Half of the flooded area lies beneath more than ${S.deep[3]} feet of water. A park study classifies the January 1997 flood as a 100-year event.`,
     ],
   ];
   let told = -1;
@@ -150,7 +150,7 @@ export async function vflood() {
     max: 4,
     v: 0,
     step: 0.05,
-    label: innerWidth < 700 ? 'Flood' : 'How large a flood',
+    label: innerWidth < 700 ? 'Flood' : 'Flood level',
     f: v => LEVELS[Math.round(v)],
     on: v => {
       level = v;
@@ -159,12 +159,12 @@ export async function vflood() {
       g.redraw();
     },
   });
-  A.legend([{ l: 'A 10-year flood has 1 chance in 10 of coming in any year, a 100-year flood 1 in 100' }]);
+  A.legend([{ l: 'A 10-year flood has a 1-in-10 chance of occurring in any year; a 100-year flood has a 1-in-100 chance' }]);
   A.note(
-    'Rendered in 3D from the park’s flood lines, a laser scan of the ground, satellite color and the park’s maps of roads and buildings. The lines come from a model of 1998. We calculated the water between them, its depth and the counts of buildings ourselves. The trees are drawn. The model covers only the east end of the Valley.',
+    'Rendered in 3D from Yosemite National Park flood lines, airborne laser-scanned terrain, satellite imagery, and park road and building maps. The flood lines come from a 1998 model. Water extent between lines, flood depth, and building counts are this project’s calculations. Trees are illustrated. The model covers only the east end of Yosemite Valley.',
   );
   A.table(
-    ['Flood', 'Acres under water', 'Middle depth in feet', 'Buildings that the water reaches'],
+    ['Flood', 'Flooded area (acres)', 'Median depth (feet)', 'Buildings reached'],
     S.acres.map((a, i) => [LEVELS[i + 1], a, S.deep[i], S.houses[i]]),
     'the four floods',
   );
@@ -176,10 +176,10 @@ export async function vflood() {
     tip(
       e,
       first === 5
-        ? ['The river', 'Water all year']
+        ? ['Merced River', 'Flows year-round']
         : first
           ? [
-              `Under water in a ${LEVELS[first]}`,
+              `Flooded in a ${LEVELS[first]}`,
               `About ${deep < 1 ? 'one foot' : Math.round(deep) + ' feet'} deep in a 100-year flood`,
             ]
           : null,
@@ -285,22 +285,22 @@ export async function squeeze() {
   A.pane(h => {
     g = canvas(h, draw, {
       'aria-label':
-        'The east end of Yosemite Valley from the air, with the rockfall line below the cliffs and the land of a 100-year flood',
+        'Aerial view of eastern Yosemite Valley showing the rockfall hazard line below the cliffs and the 100-year floodplain',
     });
   }, 'opener');
   const n = S.count;
   const say = {
     both: [
-      `${Math.round((n.free / n.all) * 100)} of 100 buildings stand on the ground between`,
-      'Rock can roll in from both sides, and water can rise from the middle. What is left is a narrow strip on each side of the river.',
+      `${Math.round((n.free / n.all) * 100)} of 100 buildings sit on the strip between`,
+      'Falling rock can roll from either cliff wall, and floodwaters can rise from the middle, leaving a narrow corridor on each side of the river.',
     ],
     rock: [
-      `${n.rock} buildings stand on the cliff side of the line`,
-      'In 50 years there is 1 chance in 10 that a boulder rolls past this line. In 2013 the park took down more than 200 buildings in Curry Village.',
+      `${n.rock} buildings sit on the cliff side of the line`,
+      'Over 50 years, there is a 1-in-10 chance that a boulder rolls past this line. In 2013, the park removed more than 200 buildings in Curry Village.',
     ],
     water: [
       `A 100-year flood reaches ${n.water} buildings`,
-      'After the flood of 1997 the park took out two campgrounds beside the river, and 248 rooms and cabins for guests.',
+      'After the 1997 flood, the park removed two riverside campgrounds along with 248 guest rooms and cabins.',
     ],
   };
   A.seg(
@@ -316,21 +316,21 @@ export async function squeeze() {
   A.read(...say.both);
   const legend = () =>
     A.legend([
-      ...(SHOW[show][1] ? [{ c: ROCK, l: 'Where a fallen boulder can come to rest' }] : []),
-      ...(SHOW[show][2] ? [{ c: WATER, l: 'Under water in a 100-year flood' }] : []),
-      { c: FREE, l: show === 'both' ? 'Buildings outside both' : 'Other buildings' },
+      ...(SHOW[show][1] ? [{ c: ROCK, l: 'Where fallen boulders can come to rest' }] : []),
+      ...(SHOW[show][2] ? [{ c: WATER, l: 'Flooded in a 100-year flood' }] : []),
+      { c: FREE, l: show === 'both' ? 'Buildings outside both zones' : 'Other buildings' },
     ]);
   legend();
   A.note(
-    'Lines from the park’s maps: the rockfall hazard line of 2012 and the flood lines of a 1998 model. The counts of buildings are ours, from the park’s building layer. Some of them are storage or stand empty. The picture is rendered in 3D from laser and satellite data. For decisions about a place, ask the park.',
+    'Hazard lines from Yosemite National Park maps: the 2012 rockfall hazard line and flood lines from a 1998 model. Building counts are this project’s analysis from the park’s building layer; some structures are storage or vacant. The 3D view uses lidar and satellite imagery. For site-specific safety or planning decisions, consult Yosemite National Park.',
   );
   A.table(
-    ['Buildings in the east Valley', 'Number'],
+    ['Buildings in eastern Yosemite Valley', 'Count'],
     [
       ['On the cliff side of the rockfall line', n.rock],
       ['Reached by a 100-year flood', n.water],
-      ['Outside both', n.free],
-      ['All', n.all],
+      ['Outside both zones', n.free],
+      ['Total', n.all],
     ],
     'the counts',
   );
@@ -342,13 +342,13 @@ export async function squeeze() {
     tip(
       e,
       rock
-        ? ['Below the cliffs', 'A fallen boulder can come to rest here']
+        ? ['Below the cliffs', 'Fallen boulders can come to rest here']
         : first === 5
-          ? ['The river']
+          ? ['Merced River']
           : first
-            ? ['River land', `Under water in a ${LEVELS[first]}`]
+            ? ['Floodplain', `Flooded in a ${LEVELS[first]}`]
             : c[2] > 40
-              ? ['Outside both']
+              ? ['Outside both zones']
               : null,
     );
   };

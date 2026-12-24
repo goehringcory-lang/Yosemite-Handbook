@@ -12,7 +12,7 @@ const KINDS = [
   ['b', 'Birds'],
   ['m', 'Mammals'],
   ['iw', 'Insects'],
-  ['h', 'Reptiles, frogs'],
+  ['h', 'Reptiles and frogs'],
 ];
 // the belts of the park in feet, as on the Trees page
 const BELTS = [
@@ -161,14 +161,14 @@ export function living() {
     });
   };
   A.pane(h => {
-    g = canvas(h, draw, { 'aria-label': 'Photographs of plants and animals, placed by height and month' });
+    g = canvas(h, draw, { 'aria-label': 'Photographs of Yosemite plants and animals arranged by elevation and peak observation month' });
     card = H('div', { class: 'living-card', hidden: '' }, h);
   }, 'opener');
   const headline = () => {
     const n = kind ? all.filter(s => kind.includes(s.g)).length : all.length;
     A.read(
-      `${n} neighbors on one mountain`,
-      'Higher in the picture is higher in the park. Left to right is January to December.',
+      `${n} species on one mountain`,
+      'Higher on the chart means higher elevation in the park. Left to right runs from January to December.',
     );
   };
   headline();
@@ -183,10 +183,10 @@ export function living() {
     1,
   );
   A.note(
-    'Each photo stands at the middle height and the middle of the season of the records people shared on iNaturalist, moved a little so that all can be seen. It shows when and where people looked, not how many there are. Press a photo to open it.',
+    'Each photo sits at the median elevation and peak season of observations shared on iNaturalist, nudged slightly so all remain visible. The chart reflects when and where visitors look, not actual population size. Select a photo to open its profile.',
   );
   A.table(
-    ['Name', 'Most between, feet', 'and', 'Middle height', 'Month with the most records'],
+    ['Species', 'Typical low elevation (feet)', 'Typical high elevation (feet)', 'Median elevation (feet)', 'Peak observation month'],
     all.map(s => [s.n, s.e[0], s.e[2], s.e[1], MONTH[s.m.indexOf(Math.max(...s.m))]]),
     'the list',
   );
@@ -200,7 +200,7 @@ export function living() {
     H('img', { src: d.s.p, alt: '' }, card);
     H('strong', {}, card, d.s.n);
     H('span', {}, card, `${d.s.e[0].toLocaleString('en-US')} to ${feet(d.s.e[2])}`);
-    H('span', {}, card, `Most records in ${MONTH[d.s.m.indexOf(Math.max(...d.s.m))]}`);
+    H('span', {}, card, `Most observations in ${MONTH[d.s.m.indexOf(Math.max(...d.s.m))]}`);
     H('span', {}, card, `Photo: ${d.s.by}, ${d.s.l.replace(/^CC-/, 'CC ')}`);
     const w = card.offsetWidth,
       h = card.offsetHeight,

@@ -22,8 +22,8 @@ export const ZONES = [
     from: 3000,
     to: 6000,
     color: '#6d9140',
-    text: 'The tall trees begin: ponderosa pine, incense-cedar and black oak, then sugar pine and white fir higher up.',
-    more: 'See it in Yosemite Valley and Wawona. Crews found 26 kinds of trees here, more than in any other zone.',
+    text: 'Tall conifers begin here: ponderosa pine, incense-cedar, and California black oak, with sugar pine and white fir higher up.',
+    more: 'See it in Yosemite Valley and Wawona. Crews recorded 26 tree species here, more than in any other zone.',
   },
   {
     id: 'upper',
@@ -31,8 +31,8 @@ export const ZONES = [
     from: 6000,
     to: 8000,
     color: '#3a7f5b',
-    text: 'The land of deep snow. White fir hands over to red fir near 7,000 feet, and Jeffrey pine takes the warm, rocky ground.',
-    more: 'See it along Glacier Point Road, and on the Tioga Road to White Wolf.',
+    text: 'Deep-snow forest: white fir gives way to red fir near 7,000 feet, and Jeffrey pine occupies warm, rocky ground.',
+    more: 'See it along Glacier Point Road and along Tioga Road to White Wolf.',
   },
   {
     id: 'subalpine',
@@ -40,8 +40,8 @@ export const ZONES = [
     from: 8000,
     to: 10800,
     color: '#4580a8',
-    text: 'Lodgepole pine rules the flats and mountain hemlock the snowy bowls. From about 10,000 feet whitebark pine takes over.',
-    more: 'See it at Tenaya Lake, Tuolumne Meadows and Tioga Pass.',
+    text: 'Lodgepole pine dominates the flats and mountain hemlock fills snowy basins. Above about 10,000 feet, whitebark pine takes over.',
+    more: 'See it at Tenaya Lake, Tuolumne Meadows, and Tioga Pass.',
   },
   {
     id: 'alpine',

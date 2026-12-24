@@ -149,7 +149,7 @@ const dateOf = s =>
   });
 const clock = m => {
   const h = Math.floor(m / 60) % 24;
-  return `${h % 12 || 12}:${String(Math.floor(m % 60)).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
+  return `${h % 12 || 12}:${String(Math.floor(m % 60)).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}`;
 };
 
 export function storm() {
@@ -315,7 +315,7 @@ export function storm() {
     x.globalAlpha = 1;
     x.fillStyle = 'rgba(160,190,195,.35)';
     x.fillRect(p.x0, p.foot, p.x1 - p.x0, 1);
-    words(x, 'Flashes every ten minutes', p.x0, 22, { s: 15, c: '#dfeaf0' });
+    words(x, 'Flashes per ten minutes', p.x0, 22, { s: 15, c: '#dfeaf0' });
     const small = W < 560;
     for (let h = 0; h * 180 < S.end; h++) {
       if (small && h % 2) continue;
@@ -326,7 +326,7 @@ export function storm() {
         c: '#a3b5b2',
       });
     }
-    words(x, 'Fires found', p.x1, Hh - 7, { s: 15, w: 600, a: 'right', c: '#ffb27a' });
+    words(x, 'Fires reported', p.x1, Hh - 7, { s: 15, w: 600, a: 'right', c: '#ffb27a' });
     S.fires.forEach((q, i) => {
       x.fillStyle = now > S.end ? FIRE : 'rgba(255,138,61,.4)';
       x.beginPath();
@@ -338,7 +338,7 @@ export function storm() {
     x.fillStyle = '#ffd98a';
     x.fillRect(X(now) - 1, p.top - 6, 2, p.foot - p.top + 8);
   };
-  g = canvas(box, draw, { 'aria-label': 'Lightning flashes for every ten minutes of the storm' });
+  g = canvas(box, draw, { 'aria-label': 'Lightning flashes per ten minutes during the storm' });
 
   // ---------- what the slider does
   let shownFires = false,
@@ -369,8 +369,8 @@ export function storm() {
       const first = S.fires.filter(q => q[3] === S.fires[0][3]).length,
         more = S.fires.length - first;
       A.read(
-        S === all[0] ? 'Nine fires were found that day' : `${first} fires were found the next day`,
-        `${fmt(count(S.end))} flashes in the park, from ${clock(S.from + S.first / 3)} to ${clock(S.from + S.close / 3)}. ${more === 2 ? 'Two' : 'Four'} more fires were found ${S === all[0] ? 'the day after' : 'by August 2'}.`,
+        S === all[0] ? 'Nine fires reported that day' : `${first} fires reported the next day`,
+        `${fmt(count(S.end))} flashes struck the park from ${clock(S.from + S.first / 3)} to ${clock(S.from + S.close / 3)}. ${more === 2 ? 'Two' : 'Four'} more fires turned up ${S === all[0] ? 'the next day' : 'by August 2'}.`,
       );
     } else
       A.read(
@@ -406,8 +406,8 @@ export function storm() {
       on: show,
     });
     A.table(
-      ['Fire', 'Found', 'First size, acres'],
-      S.fires.map(q => [q[0], dateOf(q[3]), q[4] > 100 ? `${fmt(q[4])} in the end` : q[4]]),
+      ['Fire', 'Reported', 'Initial size (acres)'],
+      S.fires.map(q => [q[0], dateOf(q[3]), q[4] > 100 ? `${fmt(q[4])} final` : q[4]]),
       'the fires',
     );
   };
@@ -423,14 +423,14 @@ export function storm() {
       if (playing || !calm()) el.ctl.querySelector('.play').click();
     },
   );
-  A.btn('The fires it left', () => set(S.end + AFTER));
+  A.btn('Fires that followed', () => set(S.end + AFTER));
   A.legend([
-    { c: INSIDE, l: 'Flash in the park' },
-    { c: AROUND, l: 'Flash around it' },
-    { c: FIRE, l: 'Fire found afterward' },
+    { c: INSIDE, l: 'Flash inside the park' },
+    { c: AROUND, l: 'Flash outside the park' },
+    { c: FIRE, l: 'Fire reported afterward' },
   ]);
   A.note(
-    'Seen by a NOAA weather satellite 22,000 miles up. It catches most flashes and places each within several miles. The bolts are drawn; the times and places are measured. Fires: National Interagency Fire Center.',
+    'Detected by a NOAA weather satellite 22,000 miles above Earth. It captures most flashes and locates each within several miles. The lightning bolts are illustrated; the times and locations are measured. Fire records: National Interagency Fire Center.',
   );
   A.hover(
     p =>
@@ -438,7 +438,7 @@ export function storm() {
         `${p.q[0]} Fire`,
         [
           p.q[4] < 0.5 ? 'Under half an acre' : `${fmt(p.q[4])} ${p.q[4] === 1 ? 'acre' : 'acres'}`,
-          p.q[4] > 100 ? 'in the end' : 'at first',
+          p.q[4] > 100 ? 'final size' : 'initial size',
         ],
       ],
   );

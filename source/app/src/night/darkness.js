@@ -109,7 +109,7 @@ export async function darkness() {
       x.fillStyle = 'rgba(255,255,255,.13)';
       x.fillRect(m.l, Y(v), w, 1);
       say(
-        v === 24 && W > 600 ? 'midnight' : `${v % 12 || 12} ${v < 24 ? 'p.m.' : 'a.m.'}`,
+        v === 24 && W > 600 ? 'midnight' : `${v % 12 || 12} ${v < 24 ? 'pm' : 'am'}`,
         m.l - 8,
         Y(v) + 5,
         soft,
@@ -187,16 +187,16 @@ export async function darkness() {
       luna = !n.moonless.length
         ? `The Moon shines all night (${phase(n.age).toLowerCase()}).`
         : n.hours > n.all - 0.01
-          ? 'No Moon while it is dark.'
+          ? 'No Moon during dark hours.'
           : up && set
-            ? `The Moon sets at ${set}`
+            ? `The Moon sets at ${set.replace(/\.$/, '')}.`
             : rise
-              ? `The Moon rises at ${rise}`
+              ? `The Moon rises at ${rise.replace(/\.$/, '')}.`
               : '';
     A.read(
       `${MONTH[n.month]} ${n.day}: truly dark from ${clock(n.dark)} to ${clock(n.dawn)}`,
-      `Sunset ${clock(n.sunset)}, sunrise ${clock(n.sunrise)} ${luna} Dark with no Moon: ${n.hours ? hours(n.hours) : 'not at all'}.` +
-        (n.shower ? ` The ${n.shower} meteors are at their best.` : ''),
+      `Sunset ${clock(n.sunset)}, sunrise ${clock(n.sunrise).replace(/\.$/, '')}. ${luna} Moonless dark hours: ${n.hours ? hours(n.hours) : 'none'}.` +
+        (n.shower ? ` The ${n.shower} meteor shower peaks tonight.` : ''),
     );
     g.redraw();
   }
@@ -274,7 +274,7 @@ export async function darkness() {
     { c: COLOR.best, l: 'Best nights' },
   ]);
   A.note(
-    'Worked out for Yosemite Valley with a flat horizon. “Truly dark” means that the Sun is 18 degrees or more below it. The steps in March and November are the change of the clocks. The small triangles are meteor showers.',
+    'Calculated for Yosemite Valley assuming a flat horizon. “Truly dark” means the Sun lies 18 degrees or more below the horizon. The steps in March and November mark daylight saving time changes. Small triangles mark meteor shower peaks.',
   );
   open(start);
 }

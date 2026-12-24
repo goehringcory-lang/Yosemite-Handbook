@@ -129,7 +129,7 @@ export async function heat() {
       words(x, f + ' °F', X(f), Hh - 6, { s: 15, w: 500, a: 'center', c: '#a3b5b2' });
     words(
       x,
-      W < 560 ? 'How much of the park was how hot' : 'How much of the park’s ground had each temperature',
+      W < 560 ? 'Park ground by temperature' : 'Share of park ground at each temperature',
       x0,
       18,
       { s: 15, c: '#dfeaf0', halo: 'rgba(6,13,16,.7)' },
@@ -140,7 +140,7 @@ export async function heat() {
     }
   };
   g = canvas(box, draw, {
-    'aria-label': 'How much of the park’s ground had each temperature: most of it between 76 and 104 degrees',
+    'aria-label': 'Share of park ground at each surface temperature, mostly between 76 and 104 °F',
   });
   g.cv.addEventListener('pointermove', e => {
     const { x0, x1 } = lay(g.W),
@@ -148,7 +148,7 @@ export async function heat() {
       q = cells.find(([a]) => f >= a && f < a + S.step);
     tip(
       e,
-      q ? [`${q[0]} to ${q[0] + S.step} °F`, ['of the park’s ground', q[1].toFixed(1) + '%', css(q[0] + 1)]] : null,
+      q ? [`${q[0]} to ${q[0] + S.step} °F`, ['of park ground', q[1].toFixed(1) + '%', css(q[0] + 1)]] : null,
     );
   });
   g.cv.addEventListener('pointerleave', () => tip(null));
@@ -157,20 +157,20 @@ export async function heat() {
     if (least <= A0)
       return A.read(
         'Bare ground bakes. Trees and water stay cool.',
-        'The heat of the ground, not of the air, at 11:34 AM on August 30, 2021.',
+        'Surface temperature of the ground, not air temperature, at 11:34 am on August 30, 2021.',
       );
     const s = S.over[least - S.from];
     A.read(
       `Hotter than ${least} °F`,
-      s < 0.1 ? 'Hardly any ground in the park.' : `${s < 3 ? s.toFixed(1) : Math.round(s)}% of the park’s ground.`,
+      s < 0.1 ? 'Almost no ground in the park.' : `${s < 3 ? s.toFixed(1) : Math.round(s)}% of the park’s ground.`,
     );
   };
   const set = A.slider({
     min: LOW,
     max: 120,
     v: LOW,
-    label: innerWidth < 700 ? 'Hotter than' : 'Show only ground hotter than',
-    f: v => (v <= A0 ? 'All of it' : v + ' °F'),
+    label: innerWidth < 700 ? 'Hotter than' : 'Show ground hotter than',
+    f: v => (v <= A0 ? 'All' : v + ' °F'),
     on: v => {
       least = v;
       U.uMin.value = v <= A0 ? 0 : v;
@@ -186,24 +186,24 @@ export async function heat() {
       TR.view(view);
     });
   go('Whole park', VIEWS.all);
-  go('A fresh burn', VIEWS.burn, [
-    'The hottest ground: a fire one month old',
-    'Ground burned by the Tiltill Fire averaged 100 °F. The park averaged 90 °F. Black soil without shade takes in the sun.',
+  go('Recent burn', VIEWS.burn, [
+    'The hottest ground: a month-old burn',
+    'Ground burned by the Tiltill Fire averaged 100 °F, compared with the park average of 90 °F. Dark, unshaded soil absorbs solar heat.',
   ]);
   go('Yosemite Valley', VIEWS.valley, [
-    'El Capitan Meadow, 111 °F. The forest around it, 94 °F.',
-    'Trees make shade and give off water. In late August the meadow grass is dry.',
+    'El Capitan Meadow, 111 °F. Surrounding forest, 94 °F.',
+    'Trees cast shade and release moisture into the air. By late August, meadow grass has dried out.',
   ]);
   go('Lakes and ice', VIEWS.crest, [
     'Ice stays cold all summer',
-    'The ice below Mount Lyell measured about 42 °F, together with the rock around it.',
+    'Ice below Mount Lyell measured about 42 °F, combined with the surrounding rock.',
   ]);
   A.note(
-    'Measured from 438 miles up by Landsat 8 of NASA and the U.S. Geological Survey, in squares of about 100 feet, drawn here in squares of 300 feet. Our calculation, close but not exact: the air in between was not taken out. It is one morning. The hottest hours came later.',
+    'Measured from 438 miles up by the NASA and US Geological Survey Landsat 8 satellite at about 100-foot resolution and drawn here in 300-foot squares. This project’s calculation is close but not exact because it does not correct for the atmosphere between the ground and the satellite. It captures one morning; the day’s hottest hours came later.',
   );
   A.table(
-    ['Place', 'Ground temperature'],
-    [...known.map(q => q[0].split(/, (?=\d)/)), ['Average of the park', Math.round(S.mean) + ' °F']],
+    ['Place', 'Surface temperature'],
+    [...known.map(q => q[0].split(/, (?=\d)/)), ['Park average', Math.round(S.mean) + ' °F']],
     'the numbers',
   );
   A.click(({ x: a, z: b }) => {
@@ -211,7 +211,7 @@ export async function heat() {
     if (f == null) return;
     A.read(
       `${Math.round(f)} °F here`,
-      `${f > S.mean ? Math.round(f - S.mean) + ' degrees hotter' : Math.round(S.mean - f) + ' degrees cooler'} than the average ground of the park.`,
+      `${f > S.mean ? Math.round(f - S.mean) + ' degrees warmer' : Math.round(S.mean - f) + ' degrees cooler'} than the park’s average surface temperature.`,
     );
   });
 }

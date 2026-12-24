@@ -245,7 +245,7 @@ async function wheel() {
     },
   });
   A.note(
-    `On the 15th of each month of ${YEAR}. Lie on your back with your head to the north, and east is on your left. Stars from the Hipparcos catalog, skyline from elevation data without trees.`,
+    `Sky on the 15th of each month in ${YEAR}. Lie on your back with your head toward the north, and east appears on your left. Star positions come from the Hipparcos catalog; the skyline uses elevation data without trees.`,
   );
   function tell() {
     const t = moment(at(YEAR, month, 15, hour)),
@@ -403,7 +403,7 @@ async function orbit() {
     },
   });
   A.note(
-    'Not to scale: even the nearest star is more than 250,000 times as far away as the Sun. That is why the shapes of the constellations do not change as Earth moves.',
+    'Not to scale: even the nearest star lies more than 250,000 times farther away than the Sun. Because stars are so distant, constellation shapes do not change as Earth orbits.',
   );
   function tell() {
     const E = earthLon(),
@@ -412,7 +412,7 @@ async function orbit() {
     const list = names => new Intl.ListFormat('en-GB').format(names); // a, b and c
     A.read(dayName(day), `At midnight: ${list(by(E))}. Hidden in daylight: ${list(by(S))}.`);
     A.table(
-      ['Constellation', 'When you can see it on this date'],
+      ['Constellation', 'Visibility on this date'],
       figs.map(f => {
         const d = apart(f.lon, E);
         return [f.name, d < 60 ? 'much of the night' : d < 120 ? 'evening or morning' : 'hidden by the Sun’s glare'];
@@ -540,7 +540,7 @@ async function clockFace() {
     },
   });
   A.note(
-    'You stand on the Valley school ball field. Rings mark stars that are behind the wall. From the middle of the field the North Star sits just behind the rim; from parts of the field it clears. Skylines from elevation data, without trees.',
+    'View from the Yosemite Valley school ball field. Rings mark stars hidden behind the valley walls. From the center of the field, the North Star sits just behind the rim; from parts of the field it clears. Skylines use elevation data without trees.',
   );
   function set() {
     const [m, d] = dateOf(day);
@@ -550,10 +550,10 @@ async function clockFace() {
     A.read(
       `${dayName(day)}, ${clock(dome.ms)}`,
       (n === 7
-        ? 'All seven stars of the Dipper are above the walls.'
+        ? 'All seven stars of the Big Dipper are above the valley walls.'
         : n
-          ? `${n} of the Dipper’s 7 stars are above the walls.`
-          : 'The Dipper is behind the walls.') + light,
+          ? `${n} of the Big Dipper’s 7 stars are above the valley walls.`
+          : 'The Big Dipper is behind the valley walls.') + light,
     );
     A.table(
       ['Star', 'Look toward', 'Height', 'Clear of the walls'],
@@ -779,10 +779,10 @@ async function solid() {
     },
   });
   A.note(
-    'Distances from the Hipparcos catalog and motions from published star pages. The motion toward and away from us is left out. Gold: five stars that travel together. Blue: two that go their own way.',
+    'Distances come from the Hipparcos catalog and proper motions from published star data, excluding motion toward or away from Earth. Gold marks five stars traveling together; blue marks two moving independently.',
   );
   A.table(
-    ['Star', 'Light-years', 'Travels with the family', 'Moves in 1,000 years (arc seconds)'],
+    ['Star', 'Light-years', 'Part of the moving group', 'Motion in 1,000 years (arc seconds)'],
     Object.keys(MOVES).map(n => [n, Math.round(stars[n][2]), FAMILY.includes(n) ? 'yes' : 'no', Math.round(Math.hypot(...MOVES[n]))]),
     'the seven stars',
   );
@@ -791,12 +791,12 @@ async function solid() {
     if (years)
       A.read(
         `${fmt(Math.abs(years))} years ${years > 0 ? 'from now' : 'ago'}`,
-        'The five in the middle move together. The two end stars go their own way, and the shape changes. The dashed line is today.',
+        'The five middle stars move together while the two end stars travel independently, gradually reshaping the Dipper. The dashed line shows today’s shape.',
       );
     else
       A.read(
-        side ? 'Seen from the side, it is not flat' : 'From here it makes a dipper',
-        side ? 'The stars lie 80 to 123 light-years from us, at very different depths.' : 'Drag to walk around it.',
+        side ? 'Seen from the side, it is three-dimensional' : 'From Earth it forms a dipper',
+        side ? 'The stars lie 80 to 123 light-years away, at very different depths.' : 'Drag to rotate the view.',
       );
     if (g) g.redraw();
   }
@@ -917,14 +917,14 @@ async function bright() {
     },
   });
   A.note(
-    'Vega and Altair are well measured. Deneb’s distance is uncertain, so it is drawn as a range. Brightness from the Hipparcos catalog; the pale part of a bar shows the doubt.',
+    'Distances to Vega and Altair are well measured. Deneb’s distance remains uncertain and appears as a range. Brightness data come from the Hipparcos catalog; the pale section of a bar shows the uncertainty.',
   );
   function tell() {
     A.read(
-      k < 100 ? 'As they look from here' : 'All three at the same distance',
+      k < 100 ? 'As they appear from Earth' : 'All three at the same distance',
       k < 100
-        ? 'Three bright stars, much alike. Slide them to one distance.'
-        : 'Deneb would outshine every planet. Only the Moon would be brighter.',
+        ? 'Three bright stars that look similar from Earth. Use the slider to place them at equal distance.'
+        : 'Deneb would outshine every planet; only the Moon would appear brighter.',
     );
     if (g) g.redraw();
   }
@@ -1031,7 +1031,7 @@ async function color() {
     },
   });
   A.note(
-    'Colors are computed from the temperature, roughly as the eye sees them. Only bright stars show color: faint light reaches the eye’s night cells, which see none.',
+    'Colors are modeled from surface temperature, roughly as the eye perceives them. Only bright stars show color; faint starlight activates only the eye’s night-vision rod cells, which see no color.',
   );
   A.table(
     ['Class', 'Temperature (K)', 'Color by eye', 'Examples'],
@@ -1175,7 +1175,7 @@ async function pole() {
     },
   });
   A.note(
-    'The axis of Earth wobbles once in about 26,000 years. This picture uses the simplest model of that circle, and leaves out the slow motions of the stars.',
+    'Earth’s axis wobbles once about every 26,000 years. This diagram uses a simplified precession circle and omits the slow individual motions of the stars.',
   );
   function tell() {
     const p = vec(...poleAt(year));
@@ -1313,14 +1313,14 @@ async function algol() {
   });
   A.btn('To the eclipse', () => setHours(PERIOD / 2 - 9), true);
   A.note(
-    'One turn takes 2.87 days, and the deep eclipse lasts about 10 hours. Period and brightness from published work. The stars are drawn to a rough scale: the cool one is the larger.',
+    'One orbit takes 2.87 days, and the primary eclipse lasts about 10 hours. Period and brightness come from published measurements. Star sizes are drawn to approximate scale, with the cooler companion larger.',
   );
   function tell() {
     const m = algolMag(h),
       dt = fromDip(h);
     A.read(
       dt < 5 ? 'In eclipse: the dim star passes in front' : 'Algol at its normal brightness',
-      `Magnitude ${m.toFixed(1)}. ${dt < 5 ? 'It fades to about a third of its usual light.' : `The next deep dip is in about ${Math.round((PERIOD / 2 - h + PERIOD) % PERIOD)} hours.`}`,
+      `Magnitude ${m.toFixed(1)}. ${dt < 5 ? 'It dims to about one-third of its normal brightness.' : `The next deep dip occurs in about ${Math.round((PERIOD / 2 - h + PERIOD) % PERIOD)} hours.`}`,
     );
     if (g) g.redraw();
   }
@@ -1551,15 +1551,15 @@ async function river() {
     },
   });
   A.note(
-    'A Chinese story, celebrated as Qixi, and in Japan as Tanabata. The stars and the Milky Way are drawn from the sky data; the figures are our own drawings.',
+    'A Chinese tradition celebrated as Qixi, and in Japan as Tanabata. Star positions and the Milky Way come from sky data; the figures are original illustrations.',
   );
   function tell() {
     A.read(
-      night === 7 ? 'The magpies make a bridge' : night < 7 ? 'A river keeps them apart' : 'The bridge is gone for a year',
+      night === 7 ? 'The magpies form a bridge' : night < 7 ? 'A river separates them' : 'The bridge vanishes for a year',
       night === 7
-        ? `On the seventh day of the seventh lunar month, August 8 in ${YEAR}, the two can meet.`
+        ? `On the seventh day of the seventh lunar month (August 8 in ${YEAR}), the two can meet.`
         : night < 7
-          ? 'The weaver on one bank, the herdsman on the other.'
+          ? 'The weaver stands on one bank, the herdsman on the other.'
           : 'They will meet again next year.',
     );
     if (g) g.redraw();

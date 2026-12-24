@@ -62,7 +62,7 @@ function index() {
   QA.forEach((q, i) => add('question', 'Visitor question', q[0], q[1], q[2] || '', 'ask.' + (i + 1), 3));
   MYTHS.forEach((m, i) => add('check', 'Common mistake', m[0], `${m[1]}. ${m[2]}`, m[3], 'check.' + (i + 1), 2));
   SAFE.forEach((m, i) =>
-    add('check', 'Sounds wrong, and is true', m[0], m[1], '', 'check.' + (MYTHS.length + i + 1), 2),
+    add('check', 'Sounds wrong, yet true', m[0], m[1], '', 'check.' + (MYTHS.length + i + 1), 2),
   );
   NEWS.forEach(n => add('news', 'What has changed', n[2], 'Before: ' + n[1], n[4], 'news', 2));
   D.names.forEach((n, i) => add('name', 'Place name', n[0], n[4], n[5], 'names.1.' + i, 3));
@@ -141,9 +141,9 @@ export function finder() {
         'p',
         { class: 'dim' },
         list,
-        'Try “bear”, “how tall”, “firefall”, “why is the fall dry”, “Tenaya” or “1872”.',
+        'Try “bear”, “how tall”, “firefall”, “why is the fall dry”, “Tenaya”, or “1872”.',
       );
-    if (!hits.length) H('p', { class: 'dim' }, list, 'Nothing found. Try one plain word.');
+    if (!hits.length) H('p', { class: 'dim' }, list, 'No matches found. Try a single common word.');
     hits.forEach((e, i) => {
       const b = H('button', { type: 'button', class: i ? '' : 'on' }, list);
       H('small', {}, b, e.where);

@@ -9,22 +9,22 @@ import { T, clear, dark, dress, frames, space, whole } from '../gov/ground.js';
 const NAMED = {
   'Soda Springs': [
     'Soda Springs, 8,600 feet',
-    'Cold water with its own bubbles, close to the Tuolumne River. People baked biscuits with it in place of baking powder. In August 1909 it gave one gallon a minute.',
+    'Cold, naturally carbonated water near the Tuolumne River. People once baked biscuits with it in place of baking powder. In August 1909, it flowed at one gallon per minute.',
     [49.36, 35.99, 9, 205, 26],
   ],
   'Fern Spring': [
     'Fern Spring, 3,900 feet',
-    'Drivers stop at this small pool on the way into the Valley. In 1936 local Native people, residents, young men of the Civilian Conservation Corps and the park made its rock garden.',
+    'Drivers stop at this small pool on the way into Yosemite Valley. In 1936, local Native American people, residents, young men of the Civilian Conservation Corps, and the National Park Service built its rock garden.',
     [22.8, 53.2, 7.5, 262, 34],
   ],
   'Black Spring': [
     'Black Spring, 3,920 feet',
-    'One of the best-known springs of the Valley in the early 1900s, for people and their horses. It is really two springs.',
+    'One of Yosemite Valley’s best-known springs in the early 1900s, supplying water for people and horses. It actually consists of two springs.',
     [22.8, 53.2, 7, 285, 38],
   ],
   'Iron Spring': [
     'Iron Spring, 4,000 feet',
-    'Bacteria that live on iron turn it rusty red. The water seeps through old rockfall and glacier rubble below Mirror Lake. A map of 1883 calls it Chalybeate Spring, after an old word for iron water.',
+    'Iron-feeding bacteria stain this spring rusty red as water seeps through old rockfall and glacial debris below Mirror Lake. An 1883 map calls it Chalybeate Spring, an older name for iron-rich water.',
     [32.48, 50.54, 7, 262, 32],
   ],
 };
@@ -132,18 +132,18 @@ export function springs() {
         c: '#a3b5b2',
       });
     });
-    words(x, slim ? 'Springs by height, 1,000 feet' : 'Springs at each height', l, 18, {
+    words(x, slim ? 'Springs by elevation (1,000 ft)' : 'Mapped springs by elevation', l, 18, {
       s: 15,
       c: '#dfeaf0',
       halo: 'rgba(6,13,16,.7)',
     });
   };
-  canvas(box, draw, { 'aria-label': 'Number of mapped springs for each 1,000 feet of height' });
+  canvas(box, draw, { 'aria-label': 'Number of mapped springs for each 1,000-foot elevation band' });
 
   const all = () =>
     A.read(
-      '82 springs on the map, and more than 80 that were missing',
-      'In 2022 the park began its first full search for springs. Water that sank into the ground comes out here, cold and steady, long after the snow is gone.',
+      '82 mapped springs, plus more than 80 once missing',
+      'In 2022, the park began its first comprehensive spring survey. Groundwater emerges here cold and steady long after the snowpack melts.',
     );
   const show = k => {
     if (k === 'all') {
@@ -162,11 +162,11 @@ export function springs() {
   const park = whole(236, 30, 48, 6, box);
   A.legend([]);
   A.note(
-    'Springs from the national water map of the U.S. Geological Survey, as the park shows them. The springs that the park found in 2022 are not on this map, because some of them shelter rare plants. The drops are drawn much larger than the springs.',
+    'Springs from the US Geological Survey national water map as shown by Yosemite National Park. Springs found during the park’s 2022 survey are omitted here because some shelter rare plants. Drops are drawn much larger than actual spring size.',
   );
   A.table(
-    ['Spring', 'Feet above the sea'],
-    S.map(q => [q[3] || 'No name on the map', q[2]]),
+    ['Spring', 'Elevation (feet)'],
+    S.map(q => [q[3] || 'Unnamed on map', q[2]]),
     'the springs',
   );
   const over = e => {
@@ -183,7 +183,7 @@ export function springs() {
         best = i;
       }
     });
-    tip(e, best < 0 ? null : [S[best][3] || 'A spring without a name', `${fmt(S[best][2])} feet above the sea`]);
+    tip(e, best < 0 ? null : [S[best][3] || 'Unnamed spring', `${fmt(S[best][2])} feet above sea level`]);
   };
   const out = () => tip(null);
   TR.host.addEventListener('pointermove', over);

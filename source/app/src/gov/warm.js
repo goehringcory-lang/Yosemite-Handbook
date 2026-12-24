@@ -33,10 +33,10 @@ const PATHS = [
   [
     'highest',
     'Highest',
-    'If the world’s carbon emissions double by 2050. Many scientists now see this path as unlikely.',
+    'If global carbon emissions double by 2050. Many scientists now view this path as unlikely.',
   ],
-  ['high', 'High', 'If the world’s carbon emissions double by 2100.'],
-  ['middle', 'Middle', 'If the world’s carbon emissions stay near today’s level until about 2050, and then fall.'],
+  ['high', 'High', 'If global carbon emissions double by 2100.'],
+  ['middle', 'Middle', 'If global carbon emissions remain near today’s level until about 2050, then decline.'],
 ];
 const MARGIN = 0.012; // of the width, left and right of the years
 
@@ -241,7 +241,7 @@ export async function warm() {
     tags = PATHS.map((_, i) => H('span', { class: i === row ? 'on' : '' }, names));
     g = canvas(H('div', { class: 'under-map low thin' }, h), draw, {
       'aria-label':
-        'The temperature of the park compared with 1961 to 1990: measured until 2025, and three futures until 2099',
+        'Park temperature compared with the 1961 to 1990 average: measured through 2025, with three projected pathways through 2099',
     });
   }, 'opener');
   label();
@@ -256,10 +256,10 @@ export async function warm() {
     const t = value(year),
       by = Math.abs(t).toFixed(1);
     A.read(
-      `${year}: ${Math.abs(t) < 0.05 ? 'an average year' : `${by} °F ${t > 0 ? 'warmer' : 'colder'}`}`,
+      `${year}: ${Math.abs(t) < 0.05 ? 'an average year' : `${by} °F ${t > 0 ? 'warmer' : 'cooler'}`}`,
       year < S.from
-        ? 'Measured, for the whole park, and compared with the average of 1961 to 1990.'
-        : `${PATHS.find(p => p[0] === path)[2]}${path === 'highest' ? '' : ' A calculation, not a measurement.'}`,
+        ? 'Measured across the park and compared with the 1961 to 1990 average.'
+        : `${PATHS.find(p => p[0] === path)[2]}${path === 'highest' ? '' : ' Modeled projection, not a measurement.'}`,
     );
   };
   let ready = false;
@@ -296,20 +296,20 @@ export async function warm() {
     },
   );
   A.read(
-    '131 years measured. Three futures possible.',
+    '131 years measured. Three possible futures.',
     innerWidth < 700
-      ? 'Blue: colder. Red and gold: warmer.'
-      : 'Every stripe of the sky is one year of the park. Blue: colder than usual. Red and gold: warmer. After 2025 the sky splits.',
+      ? 'Blue: cooler. Red and gold: warmer.'
+      : 'Each stripe in the sky represents one year in the park. Blue means cooler than average; red and gold mean warmer. After 2025, the sky splits into three projections.',
   );
   A.legend([
-    { c: css(-2), l: '2 °F colder' },
-    { c: css(0), l: 'Average of 1961 to 1990' },
+    { c: css(-2), l: '2 °F cooler' },
+    { c: css(0), l: '1961 to 1990 average' },
     { c: css(2.5), l: '2.5 °F warmer' },
     { c: css(6), l: '6 °F' },
     { c: css(11), l: '11 °F' },
   ]);
   A.note(
-    'Measured years: NOAA, from weather stations, for every 3 miles of the park. Future years: the average of the climate models California uses, for three paths of greenhouse gases. An average looks smoother than real years will be. Since 2016 the park has warmed a little less than the models say. The Valley is a 3D rendering from a laser scan and satellite pictures. Its sky is a graph in the manner of Ed Hawkins’s warming stripes, not a view of the weather.',
+    'Measured years: NOAA weather station data mapped across every 3 miles of the park. Projected years: the average of California’s climate models across three greenhouse-gas pathways. Model averages look smoother than real years will be. Since 2016, the park has warmed slightly less than the models project. Yosemite Valley is a 3D rendering from lidar and satellite imagery. Its sky is a chart inspired by Ed Hawkins’s warming stripes, not a view of actual weather.',
   );
   A.table(
     ['Years', 'Compared with 1961 to 1990'],

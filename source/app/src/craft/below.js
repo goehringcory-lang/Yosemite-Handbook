@@ -8,64 +8,64 @@ import { sourceOf } from '../facts/sources.js';
 // the themes of the park's Foundation Document (2016), shortened and in our own words: [name, what it says, pages]
 const THIRTEEN = [
   [
-    'Beauty',
-    'People come from all over the world for the beauty of this place, and find peace in it.',
+    'Beauty and renewal',
+    'People travel from around the world to experience Yosemite’s dramatic beauty and find inspiration and renewal.',
     'pictures muir people',
   ],
   [
-    'Rock, water and ice',
-    'The ground here keeps changing, and it shows how mountains are made and worn down.',
+    'Rock, water, and ice',
+    'Yosemite’s evolving landscape visibly reveals the geologic forces that build, sculpt, and wear down mountain ranges.',
     'making rock ice rockfall',
   ],
   [
     'Giant sequoias',
-    'They are so old and so large that people began to protect land because of them.',
+    'The extraordinary age and stature of giant sequoias inspired the world’s earliest legal efforts to protect wild landscapes.',
     'sequoia fire grant',
   ],
   [
     'Wilderness',
-    'Some land is worth most when nature is left to itself. Nearly all of Yosemite is kept that way.',
+    'Some landscapes hold greatest value where natural processes unfold untrammeled; nearly all of Yosemite is protected as designated wilderness.',
     'air night links',
   ],
   [
     'Wild rivers',
-    'The Merced and the Tuolumne carry the history of nature and of people along their banks.',
+    'The Wild and Scenic Merced and Tuolumne Rivers weave together Yosemite’s natural systems and human history along their corridors.',
     'rivers water snow',
   ],
   [
     'Tuolumne Meadows',
-    'People have lived with this river, its meadows and its domes for at least 8,000 years.',
+    'People have lived alongside this subalpine river, its broad meadows, and its granite domes for at least 8,000 years.',
     'plants first club',
   ],
   [
     'A living laboratory',
-    'So many kinds of life at so many heights make this a place where the world can learn.',
+    'Extraordinary species diversity across dramatic elevation zones makes Yosemite a vital outdoor laboratory for scientific discovery.',
     'birds mammals forest papers',
   ],
   [
     'The first people',
-    'Many Native peoples met here, traded, and shared what they knew. They still do.',
+    'Many Native American peoples gathered, traded, and shared knowledge across Yosemite for millennia, and associated Tribes continue those living ties today.',
     'first oak battalion names',
   ],
   [
     'The national park idea',
-    'In 1864 land was set aside for everyone because it was beautiful. That had not happened before.',
+    'In 1864, setting aside Yosemite’s scenery for everyone launched a groundbreaking conservation ethic that reshaped land stewardship worldwide.',
     'grant park timeline',
   ],
   [
     'People and the park since 1850',
-    'Tourists, soldiers, rangers and quarrels over land made the park what it is.',
+    'Visitors, soldiers, rangers, and public debates over conservation and use continually shaped Yosemite into the park it is today.',
     'army hetch mather borders firefall',
   ],
   [
-    'Buildings that fit the land',
-    'Architects of the Park Service first tried out their rustic style of wood and stone here.',
+    'Architecture in harmony with nature',
+    'National Park Service architects pioneered their signature rustic style of native wood and stone right here in Yosemite.',
     'oldvillage people mather',
   ],
-  ['A place for the whole world', 'Since 1984 Yosemite has been a World Heritage Site.', 'numbers people'],
+  ['A shared world heritage', 'Recognized as a World Heritage Site since 1984, Yosemite holds universal significance for humanity.', 'numbers people'],
   [
     'Climbing',
-    'Climbers are tied to this rock by history, by their hands and by what they feel for it.',
+    'Generations of climbers connect to Yosemite’s granite walls through history, physical craft, and enduring stewardship.',
     'climbing rock falcon',
   ],
 ];
@@ -74,37 +74,37 @@ const THIRTEEN = [
 const LESSON = [
   [
     'Engage',
-    'Make them curious.',
-    'Hold up a glass of water. Where was this water last month? Write down every guess.',
+    'Spark curiosity.',
+    'Hold up a glass of water and ask: where was this water one month ago? Record every student hypothesis without correcting.',
   ],
   [
     'Explore',
-    'Let them find out by themselves.',
-    'Everybody crumples a sheet of paper and opens it halfway. Color the ridges with a washable blue marker, spray water on them, and watch where it runs.',
+    'Let students investigate firsthand.',
+    'Give each student a sheet of paper to crumple and partially unfold into ridges and valleys. Trace the high ridges with washable blue marker, mist with water, and observe where streams collect.',
   ],
   [
     'Explain',
-    'Now come the words.',
-    'They say what they saw. Then you add the names: ridge, stream, watershed. Find the Merced and the Tuolumne on a map.',
+    'Connect discovery to vocabulary.',
+    'Invite students to describe what they saw, then introduce the terms ridge, stream, and watershed. Locate the Merced and Tuolumne watersheds on a park map.',
   ],
   [
     'Elaborate',
-    'Use it for something new.',
-    'What happens in the Valley when the snow melts a month early? The pages about snow and rivers have the numbers.',
+    'Apply the concept to a real challenge.',
+    'Ask what changes in Yosemite Valley when high-country snow melts a month early, using data from the Snow and Rivers pages.',
   ],
   [
     'Evaluate',
-    'See what they understood.',
-    'Everybody draws the way of one drop from Mount Lyell to a kitchen tap, and marks three places where people change it.',
+    'Check understanding.',
+    'Have each student sketch the journey of one drop of water from Mount Lyell to a kitchen tap, marking three points where human choices influence it.',
   ],
 ];
 
 export function craftBelow(p) {
   const t = H('section', { id: 'thirteen' }, p);
-  H('h2', {}, t, 'The park’s 13 themes, and where to find the facts');
+  H('h2', {}, t, 'The park’s 13 interpretive themes and where to find the facts');
   para(
     t,
-    'The park’s planners wrote down what the stories of this place are about. This is a short form in our own words.',
+    'Yosemite’s Foundation Document defines the park’s core interpretive stories. Here is a concise summary in plain language.',
     'dim',
   );
   const w = H('ol', { class: 'thirteen' }, t);
@@ -121,7 +121,7 @@ export function craftBelow(p) {
   H('h2', {}, c, 'A school lesson in five steps');
   para(
     c,
-    'Many science lessons in this country follow these five steps. The important part is the order: students explore first, and the explaining comes after. The example is about a watershed, and it fits the standards 5-ESS2-1 and MS-ESS2-4.',
+    'Many US science educators use this five-step inquiry sequence. Order matters: students explore phenomena firsthand before formal terms are introduced. This watershed example aligns with Next Generation Science Standards 5-ESS2-1 and MS-ESS2-4.',
     'dim',
   );
   const s = H('ol', { class: 'lesson' }, c);

@@ -23,21 +23,21 @@ const solid =
 export const GOV_SCENES = {
   storm: solid(
     storm,
-    'Nine fires were found that day',
-    '86 flashes of lightning struck the park before breakfast on August 12, 2026.',
+    'Nine fires reported that day',
+    '86 lightning flashes struck the park before breakfast on August 12, 2026.',
   ),
   smoke: solid(
     smoke,
     'Smoke sinks at night and climbs by day',
-    'So says the weather model for the Washburn Fire of July 2022.',
+    'Modeled smoke movement during the July 2022 Washburn Fire.',
   ),
-  quakes: solid(quakes, 'West: deep. East: shallow.', '11,033 earthquakes since 1970, 2,619 of them inside the park.'),
+  quakes: solid(quakes, 'West: deep. East: shallow.', '11,033 earthquakes since 1970, including 2,619 inside the park.'),
   heat: solid(
     heat,
     'Bare ground bakes. Trees and water stay cool.',
-    'El Capitan Meadow measured 111 °F and Tenaya Lake 69 °F on the morning of August 30, 2021.',
+    'El Capitan Meadow reached 111 °F while Tenaya Lake measured 69 °F on the morning of August 30, 2021.',
   ),
-  lights: solid(lights, 'An island of darkness', 'The satellite sees no lamp over more than 99% of the park.'),
+  lights: solid(lights, 'An island of darkness', 'Satellites detect no artificial light across more than 99% of the park.'),
   domefire,
   rings,
   futures: warm,

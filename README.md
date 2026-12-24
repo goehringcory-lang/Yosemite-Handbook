@@ -1,39 +1,39 @@
 # The Yosemite Handbook
 
-The science and stories of the park, for the people who share it.
+The science and stories of Yosemite National Park, for the people who share it.
 
-A reference on Yosemite National Park for rangers, naturalists and educators: geology and climate, living things, key species, giant sequoias, the night sky, cultural history and ideas for programs. It is a single web page in one file, and it works without the internet.
+A reference on Yosemite National Park for rangers, naturalists, and educators covering geology and climate, ecosystems, key species, giant sequoias, the night sky, cultural history, and interpretive program ideas. It ships as a single self-contained HTML file that works offline.
 
 ## Open it
 
 Online: **https://goehringcory-lang.github.io/Yosemite-Handbook/**
 
-To use it without the internet:
+To use it offline:
 
-1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and use **Download raw file**. It is about 55 MB. GitHub cannot show a file this large on its own page.
-2. Open the downloaded file in a browser.
+1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and select **Download raw file**. The file is about 55 MB, which is too large for GitHub to preview directly.
+2. Open the downloaded file in a web browser.
 
-## This is a draft
+## Draft status
 
-- No subject specialist has reviewed it, and no tribal partner has reviewed the pages on Native history.
-- Findings marked "preliminary" or "not published" are this project's own calculations. Check them before repeating them.
-- Numbers that change, such as road rules, falcon counts and bear incidents, need checking again each spring.
+- No subject-matter specialist has reviewed this draft, and no Tribal partner has reviewed the pages on Native American history.
+- Findings marked "preliminary" or "not published" are this project's own calculations. Verify them before repeating them.
+- Figures that change from year to year, such as road regulations, falcon counts, and bear incidents, require verification each spring.
 
 ## What is here
 
-| Path | What it holds |
+| Path | Contents |
 |---|---|
-| `The_Yosemite_Handbook.html` | The current build |
-| `docs/` | The website version: the same handbook with its pictures in separate files, so that it opens faster |
-| `source/` | The code, data, fonts, scripts and tests behind it. Start with [source/README.md](source/README.md) |
-| `sections/` | Work on single sections, with notes on how each part goes in |
-| `research/` | Research notes behind the species pages and the section introductions |
+| `The_Yosemite_Handbook.html` | The current single-file build |
+| `docs/` | The website build: the same handbook with images stored in separate files so it loads faster |
+| `source/` | The code, data, fonts, scripts, and tests behind the build. Start with [source/README.md](source/README.md) |
+| `sections/` | Work on individual sections, with notes on how each part fits in |
+| `research/` | Research notes behind the species pages and section introductions |
 
-Notes in `sections/` and `research/` use the folder names of the working project: `working_files_v3` and `next_version/source` there are `source/` here.
+Notes in `sections/` and `research/` use the folder names of the working project: `working_files_v3` and `next_version/source` there correspond to `source/` here.
 
 ## Build it
 
-Needs Node 18 or newer and Python 3.9 or newer.
+Requires Node 18 or newer and Python 3.9 or newer.
 
 ```
 cd source/app
@@ -42,7 +42,7 @@ python3 assemble.py ../../The_Yosemite_Handbook.html
 python3 ../../tools/make_website.py
 ```
 
-The last line makes the website in `docs/` from the new file.
+The final command builds the website version in `docs/` from the assembled file.
 
 ## How changes get here
 
@@ -50,8 +50,8 @@ Every change comes as a pull request. The website is published from `main`, so i
 
 ## What is deliberately left out
 
-The handbook is built not to show where sensitive species live or nest, or where village and archaeological sites are. Please keep it that way. The rules are in [source/README.md](source/README.md).
+To protect sensitive resources, this handbook does not publish where sensitive species live or nest, or where Native American village and archaeological sites are located. Keep those exclusions intact; the rules are documented in [source/README.md](source/README.md).
 
 ## Credits and reuse
 
-Sources are linked beside each fact, and photo credits stand beside each picture. Data, photos and typefaces keep their own licenses, which the About page inside the handbook lists. They include OpenStreetMap data (Open Database License), the HYG star catalog (CC BY-SA 4.0) and records shared through GBIF, many of them licensed for noncommercial use. Cliff Stone's photograph of the Firefall is under CC BY-ND 2.0: share it only unchanged, with its credit (`source/scripts/firefall/photo/`). The two typefaces are under the SIL Open Font License (`source/fonts/`). No license has been chosen for the text and code.
+Sources are linked beside each fact, and photo credits appear beside each image. Data, photographs, and typefaces retain their original licenses, listed on the About page inside the handbook. They include OpenStreetMap data (Open Database License), the HYG star catalog (CC BY-SA 4.0), and occurrence records shared through GBIF, many licensed for noncommercial use. Cliff Stone's photograph of the Firefall is licensed under CC BY-ND 2.0: share it only unchanged and with credit (`source/scripts/firefall/photo/`). Both typefaces use the SIL Open Font License (`source/fonts/`). No license has been chosen for the text and code.

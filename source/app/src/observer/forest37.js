@@ -180,17 +180,17 @@ export async function forest37() {
         words(x, n, c, Hh - 10, { s: 15, w: pick === k ? 700 : 500, a: 'center', c: pick === k ? '#fff' : '#b5c4c2' });
       }
     });
-    words(x, slim ? 'Acres: 1930s (pale), 1997' : 'Acres in the park: 1930s (pale) and 1997', l, 18, {
+    words(x, slim ? 'Acres: 1930s (pale), 1997' : 'Park acreage: 1930s (pale) and 1997', l, 18, {
       s: 15,
       c: '#dfeaf0',
       halo: 'rgba(6,13,16,.7)',
     });
   };
-  g = canvas(box, draw, { 'aria-label': 'Acres of each plant group in the 1930s and in 1997' });
+  g = canvas(box, draw, { 'aria-label': 'Acreage of each vegetation type in the 1930s and in 1997' });
   const PART = {
     3: () => [
-      'The ponderosa pine forest shrank by more than a third',
-      `From about ${fmt(then[3])} acres to ${fmt(now[3])}. A fifth turned into forest of white fir, sugar pine and Douglas fir, because young firs grow up in shade when no fire comes. An eighth was brush and grass by 1997, most of it where the large fires of 1990 and 1996 had burned.`,
+      'Ponderosa pine forest shrank by more than a third',
+      `From about ${fmt(then[3])} acres to ${fmt(now[3])}. One-fifth shifted to white fir, sugar pine, and Douglas fir forest, as shade-tolerant young firs grow beneath the canopy when fire is absent. One-eighth had become brush and grass by 1997, largely where the major fires of 1990 and 1996 burned.`,
     ],
   };
   const say = () => {
@@ -198,7 +198,7 @@ export async function forest37() {
     if (pick < 0)
       return A.read(
         'One park, mapped twice',
-        'On the left the 1930s, drawn by hand on foot. On the right 1997, drawn from air photographs.',
+        'Left: the 1930s map, drawn by hand on foot. Right: the 1997 map, interpreted from aerial photographs.',
       );
     const best = S.acres[pick]
         .map((v, i) => [v, i])
@@ -207,8 +207,8 @@ export async function forest37() {
       kept = S.acres[pick][pick] / then[pick],
       other = best.find(([, i]) => i !== pick);
     A.read(
-      `${S.names[pick]}: ${fmt(then[pick])} acres, then ${fmt(now[pick])}`,
-      `${Math.round(kept * 100)}% of the old ground has the same name on the new map. ${Math.round((other[0] / then[pick]) * 100)}% became ${small(S.names[other[1]])}. Much of such a change can come from the way of mapping.`,
+      `${S.names[pick]}: ${fmt(then[pick])} acres in the 1930s, ${fmt(now[pick])} in 1997`,
+      `${Math.round(kept * 100)}% of the 1930s area carries the same classification on the 1997 map, while ${Math.round((other[0] / then[pick]) * 100)}% shifted to ${small(S.names[other[1]])}. Differences in mapping methods can account for much of this shift.`,
     );
   };
   const legend = () =>
@@ -217,7 +217,7 @@ export async function forest37() {
         ? TONE.map((c, i) => ({ c, l: SHORT[i] }))
         : [
             { c: TONE[pick], l: SHORT[pick] },
-            { c: `color-mix(in srgb, ${TONE[pick]} 48%, #4a5254)`, l: 'Grew there in the 1930s, not in 1997' },
+            { c: `color-mix(in srgb, ${TONE[pick]} 48%, #4a5254)`, l: 'Mapped here in the 1930s, not in 1997' },
           ],
     );
   const choose = k => {
@@ -247,13 +247,13 @@ export async function forest37() {
     min: 0,
     max: 100,
     v: 100,
-    label: innerWidth < 1000 ? '1930s left, 1997 right' : 'Move the line: the 1930s on its left, 1997 on its right',
+    label: innerWidth < 1000 ? '1930s left, 1997 right' : 'Slide to compare: 1930s left, 1997 right',
     step: 0.5,
     on: line,
   });
   const list = A.select(
     'Show',
-    [[-1, 'All plants'], ...S.names.map((n, i) => [i, n]).filter(([i]) => i < 10)],
+    [[-1, 'All vegetation'], ...S.names.map((n, i) => [i, n]).filter(([i]) => i < 10)],
     pick,
     v => choose(+v),
   );
@@ -261,10 +261,10 @@ export async function forest37() {
   whole(236, 30, 48, 5, box);
   legend();
   A.note(
-    'The old map: field crews of the Forest Service, 1932 to 1936, led by A. E. Wieslander. The new one: the park, from air photographs of 1997. We sorted both into the same eleven groups. The old crews drew larger patches, so small differences mean little. The loss of pine fits a count of trees across the Sierra: more small trees, fewer big ones.',
+    '1930s map: US Forest Service field crews from 1932 to 1936, led by A. E. Wieslander. 1997 map: National Park Service vegetation map from 1997 aerial photographs. This project grouped both maps into the same eleven categories. Because the 1930s crews mapped broader patches, small differences carry little weight. The decline in ponderosa pine matches Sierra Nevada tree surveys showing more small trees and fewer large ones.',
   );
   A.table(
-    ['Group', 'Acres in the 1930s', 'Acres in 1997', 'Same name on both maps'],
+    ['Vegetation type', '1930s acres', '1997 acres', 'Same classification on both maps'],
     S.names.map((n, i) => [n, then[i], now[i], Math.round((S.acres[i][i] / then[i]) * 100) + '%']),
   );
   const over = e => {

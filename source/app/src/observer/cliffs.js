@@ -73,15 +73,15 @@ export function falconland() {
       return true;
     });
   A.read(
-    'Fifteen of the 21 known pairs live in Yosemite Valley',
-    'No other place in the park has so many high, steep cliffs so close together. The park knows 129 cliffs that would suit a peregrine.',
+    'Fifteen of the 21 known pairs nest in Yosemite Valley',
+    'No other area of the park packs so many tall, steep cliffs so close together. The park identifies 129 cliffs suitable for peregrine falcons.',
   );
-  A.legend([{ c: '#ffb454', l: 'Known pairs of peregrine falcons, 2025' }]);
+  A.legend([{ c: '#ffb454', l: 'Known peregrine falcon pairs, 2025' }]);
   A.note(
-    'Numbers by region from the park’s page on climbing closures. A light stands over the middle of a region. It does not mark a cliff: we never show where falcons nest. Routes near nests close from March 1 to about July 15. Which ones changes through the spring, so look at the park’s own page before you climb.',
+    'Regional counts from Yosemite National Park’s climbing closures page. Each glow marks the center of a broad region, never a specific cliff: we do not show peregrine falcon nest locations. Routes near active nests close from March 1 to about July 15. Closures shift through spring, so check the park’s current closures page before climbing.',
   );
   A.table(
-    ['Region', 'Known pairs, 2025'],
+    ['Region', 'Known pairs (2025)'],
     REGIONS.map(q => [q[0], q[1]]),
   );
   whole(236, 30, 42, 7);

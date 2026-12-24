@@ -65,7 +65,7 @@ export function factsPage(host, arg) {
         }
         factCard(w, f);
       });
-      if (!R.length) para(list, 'Nothing found. Try one plain word.', 'dim');
+      if (!R.length) para(list, 'No matches found. Try a single common word.', 'dim');
       return R.length === LIST.length ? `${fmt(LIST.length)} facts` : `${fmt(R.length)} of ${fmt(LIST.length)} facts`;
     },
   });
@@ -94,7 +94,7 @@ export function askPage(host, arg) {
         const c = chap(q[5]);
         if (c) btn(a, 'More: ' + c.nav, () => A.go(q[5]));
       });
-      if (!R.length) para(list, 'Nothing found. Try one plain word.', 'dim');
+      if (!R.length) para(list, 'No matches found. Try a single common word.', 'dim');
       return R.length === QA.length ? `${QA.length} questions` : `${R.length} of ${QA.length} questions`;
     },
   });
@@ -116,7 +116,7 @@ export function askPractice(h) {
     w.textContent = '';
     H('div', { class: 'bub' }, w, q[0]);
     const r = H('div', { class: 'ak-r', 'aria-live': 'polite' }, w);
-    para(r, 'Say your answer aloud, as if they were standing here. Then compare.');
+    para(r, 'Say your answer aloud as if a visitor were standing in front of you, then compare.');
     btn(
       r,
       'Show one way to say it',
@@ -149,7 +149,7 @@ export function checkPage(host, arg) {
     options: [
       ['', 'Everything'],
       ['m', 'Not quite right'],
-      ['s', 'Sounds wrong, and is true'],
+      ['s', 'Sounds wrong, yet true'],
     ],
     run(W, v) {
       const R = all.filter(
@@ -163,13 +163,13 @@ export function checkPage(host, arg) {
         para(a, m ? m[2] : s[1]);
         if (m) {
           para(a, 'Say it this way: ' + m[3]);
-          para(a, 'How sure we are: ' + m[4].toLowerCase(), 'dim');
+          para(a, 'Scientific confidence: ' + m[4].toLowerCase(), 'dim');
         }
         const id = m ? m[5] : s[2],
           c = chap(id);
         if (c) btn(a, 'More: ' + c.nav, () => A.go(id));
       });
-      return `${R.filter(q => q.m).length} statements that need care, and ${R.filter(q => q.s).length} that sound wrong and are true`;
+      return `${R.filter(q => q.m).length} statements that need care, and ${R.filter(q => q.s).length} that sound wrong yet are true`;
     },
   });
   list = H('div', { class: 'rows' }, host);
@@ -213,7 +213,7 @@ export function checkPractice(h) {
         no: 'Careful with this one.',
         end(m, k, t) {
           H('strong', { class: 'qz-k' }, m, `${k} of ${t}`);
-          para(m, 'Every one of these lines is on this page, with the evidence.');
+          para(m, 'Every statement here appears on this page with its supporting evidence.');
         },
         again: start,
         againText: 'Ten more',
@@ -238,7 +238,7 @@ export function newsPage(host) {
 }
 export function newsPractice(h) {
   H('h3', {}, h, 'Make your own update sheet');
-  para(h, 'Tick the old lines that you still say, or that are still on a sign or a handout. Then print the sheet.');
+  para(h, 'Check any outdated lines you still use or that still appear on a sign or handout, then print your update sheet.');
   const flag = new Set(saved('yg-news', [])),
     l = H('div', { class: 'ticks' }, h);
   NEWS.forEach(n => {

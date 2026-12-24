@@ -6,11 +6,11 @@ import { alive, canvas, words, calm, clamp } from '../kit.js';
 import { A } from '../tool.js';
 
 const CLASSES = [
-  ['Hardly changed', '#a9cf9a', 'The satellite saw almost no difference here. Bare rock looks like this too.'],
-  ['Burned low', '#e9dd84', 'Fire went along the ground. Most trees stay green.'],
+  ['Unchanged', '#a9cf9a', 'Satellite imagery shows almost no change here. Bare rock appears the same.'],
+  ['Low severity', '#e9dd84', 'Fire moved along the ground, leaving most trees green.'],
   ['Low to moderate', '#f2a33a', 'Some trees turned brown.'],
   ['Moderate to high', '#d8502a', 'Many trees turned brown or black.'],
-  ['Burned hard', '#c21f4a', 'Little that is green was left.'],
+  ['High severity', '#c21f4a', 'Little green vegetation remained.'],
 ];
 const HALO = 'rgba(6,13,16,.85)';
 
@@ -79,7 +79,7 @@ export async function domefire() {
         x.fill();
       }
       const l = 'October 2025',
-        r = right === 'hard' ? 'How hard it burned' : 'October 2026';
+        r = right === 'hard' ? 'Burn severity' : 'October 2026';
       if (at > 130) words(x, l, at - 14, H - 14, { s: 16, w: 700, a: 'right', c: '#fff', halo: HALO });
       if (W - at > 170) words(x, r, at + 14, H - 14, { s: 16, w: 700, c: '#fff', halo: HALO });
     }
@@ -87,21 +87,21 @@ export async function domefire() {
   A.pane(h => {
     g = canvas(h, draw, {
       'aria-label':
-        'The land of the Dome Fire from the west, before and after the fire, with every spot colored by how hard it burned',
+        'The Dome Fire area from the west, before and after the fire, colored by burn severity',
     });
   }, 'opener');
   const say = () =>
     right === 'hard'
       ? A.read(
           'A patchwork, not a wasteland',
-          'More than half of the burned ground hardly changed or burned low. One acre in twenty burned hard.',
+          'More than half of the burned area remained unchanged or burned at low severity. Only one acre in twenty burned at high severity.',
         )
       : A.read('One year apart', 'The same slopes on October 12, 2025, and October 17, 2026, after the fire.');
   const set = A.slider({
     min: 0,
     max: 100,
     v: 100,
-    label: innerWidth < 700 ? 'Slide' : 'Slide from before to after',
+    label: innerWidth < 700 ? 'Slide' : 'Compare before and after',
     step: 0.5,
     f: v => (v >= 100 ? 'Before' : v <= 0 ? 'After' : ''),
     on: v => {
@@ -111,8 +111,8 @@ export async function domefire() {
   });
   A.seg(
     [
-      ['hard', 'How hard it burned'],
-      ['after', 'What it looks like'],
+      ['hard', 'Burn severity'],
+      ['after', 'After the fire'],
     ],
     right,
     k => {
@@ -124,10 +124,10 @@ export async function domefire() {
   say();
   A.legend(CLASSES.map(([l, c], i) => ({ c, l: `${l}, ${Math.round(S.shares[i])}%` })));
   A.note(
-    'Rendered in 3D from Sentinel-2 satellite pictures, USGS heights and a map of tree heights. The trees are drawn, a little larger than they are. How hard it burned is our own calculation from the two pictures, not the official map. Heights are drawn 1.5 times.',
+    'Rendered in 3D from Sentinel-2 satellite imagery, USGS elevation data, and a tree-height map. The trees are drawn slightly larger than life. Burn severity is this project’s calculation from the two satellite images, not the official severity map. Vertical elevation is exaggerated 1.5 times.',
   );
   A.table(
-    ['How hard it burned', 'Share of the burned area'],
+    ['Burn severity', 'Share of burned area'],
     CLASSES.map(([l], i) => [l, S.shares[i] + '%']),
   );
 

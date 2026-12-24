@@ -217,23 +217,23 @@ export function lakeall() {
   A.tall(560);
   A.pane(h => {
     g = canvas(h, draw, {
-      'aria-label': 'The outlines of all 383 lakes, ponds and reservoirs of the park at one scale',
+      'aria-label': 'Outlines of all 383 lakes, ponds, and reservoirs in Yosemite National Park at the same scale',
     });
   }, 'opener');
   const say = {
     size: () =>
       A.read(
-        'Two reservoirs, and 381 lakes and ponds',
-        'Hetch Hetchy and Lake Eleanor make up more than a third of all this water. Both stand behind dams. Half of the others you could walk around in about ten minutes.',
+        'Two reservoirs and 381 lakes and ponds',
+        'Hetch Hetchy Reservoir and Lake Eleanor hold more than a third of this surface area behind dams. You could walk around half of the remaining lakes and ponds in about ten minutes.',
       ),
     height: () =>
       A.read(
         'Half of the lakes lie between 9,000 and 11,000 feet',
-        'Glaciers scooped most of these basins out of the rock. Below 7,000 feet there are only ' +
+        'Glaciers carved most of these basins from the rock. Only ' +
           lakes.filter(q => q.high < 7000).length +
-          '.',
+          ' lie below 7,000 feet.',
       ),
-    map: () => A.read('Where they are', 'Each lake is drawn three times larger than it is, so that you can see it.'),
+    map: () => A.read('Where they lie', 'Each lake is drawn three times larger than true scale so it remains visible.'),
   };
   const go = m => {
     if (m === mode) return;
@@ -258,7 +258,7 @@ export function lakeall() {
   A.seg(
     [
       ['size', 'By size'],
-      ['height', 'By height'],
+      ['height', 'By elevation'],
       ['map', 'On the map'],
     ],
     mode,
@@ -271,11 +271,11 @@ export function lakeall() {
     { c: color(11800), l: 'High' },
   ]);
   A.note(
-    'Outlines from the park’s airplane laser scan of 2019, which holds lakes and ponds of about two acres or more. The scan caught the water of that autumn. Names from the national list; most ponds have none there.',
+    'Outlines from the park’s 2019 airborne laser scan, which captures lakes and ponds of about two acres or larger as they stood that autumn. Names come from the national geographic database; most smaller ponds are unnamed there.',
   );
   A.table(
-    ['Name', 'Acres', 'Feet above the sea'],
-    lakes.map(q => [q.name || 'No name on the map', q.acres, q.high]),
+    ['Name', 'Acres', 'Elevation (feet)'],
+    lakes.map(q => [q.name || 'Unnamed on map', q.acres, q.high]),
     'all 383 lakes',
   );
   const under = e => {
@@ -304,7 +304,7 @@ export function lakeall() {
     }
     tip(
       e,
-      q && [q.name || 'A lake without a name on the map', `${fmt(q.acres)} acres, ${fmt(q.high)} feet above the sea`],
+      q && [q.name || 'Unnamed lake', `${fmt(q.acres)} acres, ${fmt(q.high)} feet above sea level`],
     );
   };
   g.cv.addEventListener('pointermove', point);

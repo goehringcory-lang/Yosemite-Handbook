@@ -80,7 +80,7 @@ export function century() {
   };
   A.pane(h => {
     g = canvas(h, draw, {
-      'aria-label': 'The flow of the Merced River in every year since 1916, one ridge for each year',
+      'aria-label': 'Merced River flow for each year since 1916, shown as one ridge per year',
     });
   }, 'opener');
   const set = A.slider({
@@ -93,27 +93,27 @@ export function century() {
     on: v => {
       chosen = v;
       A.read(
-        `${v}: half the water had passed by ${dateOf(r.half[v])}`,
-        `Biggest day: ${fmt(r.peak[v])} cubic feet a second on ${r.peakday[v]}.`,
+        `${v}: half the year’s water passed by ${dateOf(r.half[v])}`,
+        `Peak day: ${fmt(r.peak[v])} cubic feet per second on ${r.peakday[v]}.`,
       );
       g.redraw();
     },
   });
   [
-    [1997, 'The flood of 1997'],
-    [1983, 'The big melt, 1983'],
-    [2026, 'The earliest, 2026'],
+    [1997, '1997 flood'],
+    [1983, '1983 big melt'],
+    [2026, 'Earliest runoff, 2026'],
   ].forEach(([y, label]) => A.btn(label, () => set(y)));
   A.legend([
-    { c: `rgb(${DEEP[0]})`, l: 'Water came early' },
-    { c: `rgb(${DEEP[1]})`, l: 'In between' },
-    { c: `rgb(${DEEP[3]})`, l: 'Water came late' },
+    { c: `rgb(${DEEP[0]})`, l: 'Early runoff' },
+    { c: `rgb(${DEEP[1]})`, l: 'Mid-season' },
+    { c: `rgb(${DEEP[3]})`, l: 'Late runoff' },
   ]);
   A.note(
-    'Merced River at Happy Isles, U.S. Geological Survey. One ridge for each water year, October to September, drawn from a reading every five days. A flood that lasts a day can fall between two readings, so its ridge is lower than the biggest day.',
+    'Merced River at Happy Isles, US Geological Survey. Each ridge represents one water year (October through September), plotted from readings every five days. A single-day flood can peak between readings, so its ridge appears lower than the peak daily flow.',
   );
   A.table(
-    ['Year', 'Half of the water had passed by', 'Biggest day, cubic feet a second', 'Date of the biggest day'],
+    ['Year', 'Date half of flow passed', 'Peak daily flow (cubic feet per second)', 'Peak day'],
     years.map(y => [y, dateOf(r.half[y]), r.peak[y], r.peakday[y]]),
   );
   const pick = e => {
@@ -126,7 +126,7 @@ export function century() {
   g.cv.addEventListener('pointermove', e => {
     const y = pick(e);
     g.cv.style.cursor = y ? 'pointer' : '';
-    tip(e, y ? [String(y), ['Half the water by', dateOf(r.half[y])]] : null);
+    tip(e, y ? [String(y), ['Half of flow passed by', dateOf(r.half[y])]] : null);
   });
   g.cv.addEventListener('pointerleave', () => tip(null));
   g.cv.addEventListener('click', e => {

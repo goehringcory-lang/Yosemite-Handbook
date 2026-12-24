@@ -27,9 +27,9 @@ function papersScene() {
         x: [1968, 2027],
         y: [0, mx + 1],
         m: { l: 34, r: 16, t: 26, b: 34 },
-        yl: 'Studies in our list, by year',
+        yl: 'Studies listed, by year',
         xt: [1970, 1980, 1990, 2000, 2010, 2020],
-        label: 'Number of studies each year',
+        label: 'Number of studies by year',
       }),
       cw = f.X(2001) - f.X(2000),
       rh = f.Y(0) - f.Y(1),
@@ -59,20 +59,20 @@ function papersScene() {
     );
   });
   const wider = D.papers.filter(q => q[7]).length;
-  A.read(`${D.papers.length} studies`, 'Every dot is one. Click it to open the study.');
+  A.read(`${D.papers.length} studies`, 'Each dot represents one study. Click a dot to open it.');
   A.legend([
-    { c: 'var(--c1)', l: `Used Yosemite data (${D.papers.length - wider})` },
-    { c: pale, l: `A wider study, Yosemite sites not confirmed (${wider})` },
+    { c: 'var(--c1)', l: `Uses Yosemite data (${D.papers.length - wider})` },
+    { c: pale, l: `Broader study; Yosemite sites not confirmed (${wider})` },
   ]);
-  A.note('Our list is not complete. It leans toward recent work that is easy to find online.');
+  A.note('This list is not exhaustive. It emphasizes recent studies readily available online.');
 }
 let search = '';
 function papersBelow(p) {
   const D = env.D,
     s0 = H('section', { id: 'facts' }, p);
-  H('h2', {}, s0, 'All the studies');
+  H('h2', {}, s0, 'All studies');
   const w = H('div', { class: 'filters' }, s0),
-    i = H('input', { type: 'search', placeholder: 'Title, author or subject', 'aria-label': 'Search the studies' }, w),
+    i = H('input', { type: 'search', placeholder: 'Title, author, or subject', 'aria-label': 'Search the studies' }, w),
     s = H('select', { 'aria-label': 'Subject' }, w),
     c = para(w, '', 'dim'),
     l = H('div', { class: 'rows' }, s0);
@@ -122,49 +122,49 @@ const LOOK = [
     title: 'Yosemite in numbers',
     kind: 'page',
     below: numbersBelow,
-    jumps: [['All the tables', '#tables']],
-    short: 'Heights, waterfalls, weather by month, distances, dates, and where good sources disagree.',
+    jumps: [['All tables', '#tables']],
+    short: 'Elevations, waterfalls, monthly climate normals, driving distances, key dates, and where authoritative sources differ.',
     words: 'statistics height elevation distance miles weather average temperature size dates records',
     s: [
       {
         k: 'num_tall',
         t: 'How tall is it?',
-        b: ['3,593 feet', 'from the base of El Capitan to its top'],
-        p: 'Cliffs and waterfalls on one scale, with three famous buildings beside them. Choose what to compare.',
+        b: ['3,593 feet', 'from the base of El Capitan to its summit'],
+        p: 'Compare Yosemite’s cliffs and waterfalls on a single scale alongside three famous buildings.',
       },
       {
         k: 'clim_year',
-        t: 'The weather, month by month',
-        b: ['89 °F', 'an average July afternoon in the Valley'],
-        p: 'Average highs, lows, rain and snow for Yosemite Valley and Tuolumne Meadows, from 1991 to 2020.',
+        t: 'Weather, month by month',
+        b: ['89 °F', 'average July afternoon in Yosemite Valley'],
+        p: 'Average highs, lows, and precipitation for Yosemite Valley and Tuolumne Meadows, from 1991 to 2020.',
       },
       {
         k: 'num_far',
-        t: 'How far is it from the Valley?',
-        b: ['1 hour', 'by car from the Valley to Glacier Point'],
-        p: 'Driving times in summer without traffic. Many of these roads close in winter.',
+        t: 'How far is it from Yosemite Valley?',
+        b: ['1 hour', 'by car from Yosemite Valley to Glacier Point'],
+        p: 'Summer driving times without traffic. Several park roads close in winter.',
       },
     ],
-    tile: b => say(b, '3,593 feet', 'El Capitan, from the ground to the top'),
+    tile: b => say(b, '3,593 feet', 'El Capitan, from base to summit'),
   },
   {
     id: 'facts',
     nav: 'All facts',
-    title: 'All the facts',
+    title: 'All facts',
     kind: 'wide',
     wide: factsPage,
-    short: 'Search every fact in the handbook and keep the ones you want.',
+    short: 'Search every fact in the handbook and save the ones you need.',
     words: 'search list everything',
     tile: b => say(b, fmt(LIST.length), 'facts, each with its source'),
   },
   {
     id: 'ask',
     nav: 'Visitor questions',
-    title: 'Questions that visitors ask',
+    title: 'Questions visitors ask',
     kind: 'wide',
     wide: askPage,
     practice: askPractice,
-    short: 'Short answers to the questions that visitors ask.',
+    short: 'Common visitor questions with concise, evidence-based answers.',
     words: 'faq answers practice',
     tile: b => H('span', { class: 't-bub' }, b, '“Where is the tree you can drive through?”'),
   },
@@ -175,7 +175,7 @@ const LOOK = [
     kind: 'wide',
     wide: checkPage,
     practice: checkPractice,
-    short: 'What people often say about Yosemite, and what the evidence shows.',
+    short: 'Common claims about Yosemite, tested against the evidence.',
     words: 'myth talking point claim test wrong true',
     tile: b => {
       const s = H('span', { class: 'tn t-say' }, b);
@@ -188,7 +188,7 @@ const LOOK = [
     kind: 'wide',
     wide: newsPage,
     practice: newsPractice,
-    short: 'Old statements that are out of date, and what replaced them.',
+    short: 'Outdated statements and the current science that replaced them.',
     words: 'update new science',
     tile: b => {
       const s = H('span', { class: 'tn t-news' }, b);
@@ -196,7 +196,7 @@ const LOOK = [
       H('em', {}, s, 'About 3,000');
     },
   },
-  from2('now', { nav: 'Out this month', short: '260 plants and animals, by month and by height.' }),
+  from2('now', { nav: 'Out this month', short: '260 plants and animals, sorted by month and elevation.' }),
   {
     id: 'day',
     nav: 'This day',
@@ -204,7 +204,7 @@ const LOOK = [
     kind: 'fixed',
     k: 'day',
     side: daySide,
-    short: 'Ranger notes and park history for every day of the year.',
+    short: 'Ranger observations and park history for every day of the year.',
     words: 'calendar notebook nature notes history today',
     tile: b => {
       const n = new Date(),
@@ -219,7 +219,7 @@ const LOOK = [
     title: 'Any spot on the map',
     kind: 'fixed',
     side: placeSide,
-    short: 'Click the map and get a report on that piece of ground.',
+    short: 'Click anywhere on the map for a site report on that location.',
     words: 'map location report',
   },
   {
@@ -228,35 +228,35 @@ const LOOK = [
     kind: 'page',
     below: papersBelow,
     open: arg => (search = arg ? decodeURIComponent(arg) : ''),
-    short: 'Search the science by title, author or subject.',
+    short: 'Search scientific studies by title, author, or subject.',
     words: 'papers research sources references',
     s: [
       {
         k: 'papers',
-        t: 'The studies, by year',
-        b: ['since 1970', 'most of the work on this list'],
-        p: 'Each dot is one study. Choose a subject in the list below the picture, and its dots will stand out.',
+        t: 'Studies by year',
+        b: ['since 1970', 'most studies in this collection'],
+        p: 'Each dot represents one study. Select a subject below the chart to highlight its studies.',
       },
     ],
-    tile: (b, D) => say(b, String(D.papers.length), 'studies of Yosemite and its mountains'),
+    tile: (b, D) => say(b, String(D.papers.length), 'studies of Yosemite and the Sierra Nevada'),
   },
 ];
 const PROGRAMS = [
   {
     id: 'kept',
     nav: 'Kept facts',
-    title: 'Facts that you kept',
+    title: 'Kept facts',
     kind: 'wide',
     wide: keptPage,
-    short: 'Your own list, with notes, to print or copy.',
+    short: 'Your saved facts and notes, ready to print or copy.',
     words: 'saved list favorites my facts',
-    tile: b => say(b, 'Kept', 'the facts you chose, with your own notes'),
+    tile: b => say(b, 'Kept', 'facts you saved, with your own notes'),
   },
   ...TOOLS3.map(t => ({ ...t, kind: 'tool' })),
-  from2('props', { short: 'Twenty-three small demonstrations that fit in a daypack.' }),
-  from2('eye', { short: 'A picture quiz on 260 plants and animals.' }),
+  from2('props', { short: 'Twenty-three hands-on demonstrations that fit in a daypack.' }),
+  from2('eye', { short: 'A photo identification quiz covering 260 plants and animals.' }),
   TRIVIA_TOOL,
-  from2('paths', { short: 'Eight routes through this handbook, for different jobs and seasons.' }),
+  from2('paths', { short: 'Eight guided routes through the handbook for different roles and seasons.' }),
 ];
 export const TOOLS = [...LOOK, ...PROGRAMS].map(t => ({ ...t, what: TOOL[t.id].what, tips: TOOL[t.id].tips }));
 export const LOOK_IDS = LOOK.map(t => t.id);

@@ -10,73 +10,73 @@ export const PLANS = [
   [
     'Spring into early summer',
     'May and June',
-    'The Big Dipper is nearly overhead. Leo stands high in the southwest, Arcturus high in the east and Spica in the south. Vega shows late in the evening over the eastern side.',
-    'Jupiter and Mars share the western sky in Leo, and around May 14 Mars passes a little over one degree from Regulus. The darkest evenings run from about April 28 to May 9 and May 28 to June 7. The Moon is full on May 20 and June 18.',
-    'Begin with the Big Dipper and use its bowl to find north. Its handle leads you to Arcturus and on to Spica. Swing west for Leo and the two planets, and finish low in the northeast, where Vega is arriving with summer behind it.',
-    'In June true darkness waits until after ten, so fill the first hour with bright stars and planets and hold the faint sights back.',
+    'The Big Dipper stands nearly overhead. Leo rides high in the southwest, Arcturus shines high in the east, and Spica glows to the south. Vega rises late in the evening over the eastern rim.',
+    'Jupiter and Mars share the western sky in Leo, and around May 14 Mars passes just over one degree from Regulus. The darkest evenings run from about April 28 to May 9 and from May 28 to June 7. The Moon is full on May 20 and June 18.',
+    'Begin with the Big Dipper and use its bowl to locate north. Sweep along the handle to Arcturus and on to Spica. Turn west for Leo and the two planets, then finish low in the northeast where Vega announces the coming summer.',
+    'In June, full darkness waits until after 10 pm. Fill the opening hour with bright stars and planets, and save fainter sights for later.',
     'skynorth skyspring skyplanets',
   ],
   [
     'Summer',
     'July and August',
-    'The Summer Triangle climbs from the east to overhead. Hercules is high. Antares is low in the south. Once it is fully dark the Milky Way runs through the Triangle.',
-    'Jupiter is lost in the western glow by mid-July and Mars fades out, so no bright planet is in the August evening. The darkest evenings run from about June 26 to July 6, July 26 to August 5, and August 24 to September 3. At the Perseid peak on August 12 the Moon is mostly lit and sets about half past two.',
-    'North first, with the Dipper and Polaris. Then work across the top of the sky: Arcturus, the half circle of the Northern Crown, the four stars of Hercules and on to the three corners of the Summer Triangle. Drop south for Antares. Save the Milky Way until it is fully dark.',
-    'From the school field the south wall hides the Teapot on July evenings, and the Scorpion’s stinger never clears it. Smoke and haze are common late in summer, so work overhead. Lying still gets cold.',
+    'The Summer Triangle climbs from the east toward the zenith. Hercules stands high, while Antares glows low in the south. Once full darkness arrives, the Milky Way arches directly through the Triangle.',
+    'Jupiter slips into western twilight by mid-July and Mars fades out, leaving August evenings without a bright planet. The darkest evenings run from about June 26 to July 6, July 26 to August 5, and August 24 to September 3. At the Perseid peak on August 12, a bright Moon stays up until about 2:30 am.',
+    'Start north with the Big Dipper and Polaris. Work across the overhead sky through Arcturus, the curve of the Northern Crown, the keystone of Hercules, and the three stars of the Summer Triangle. Drop south for Antares, and save the Milky Way for full darkness.',
+    'From the Yosemite Valley school ball field, the south wall blocks the Teapot on July evenings, and the Scorpion’s stinger never clears the cliffs. Late-summer smoke and haze often dim the horizon, so focus overhead and dress warmly for lying still.',
     'skysummer skydraco skymeteors',
   ],
   [
     'Fall',
     'September and October',
-    'The Summer Triangle is still high, tipping west. Cassiopeia climbs in the northeast, the Great Square in the east, and the Andromeda Galaxy is well placed. The Big Dipper is very low.',
-    'Saturn rises in the east about half past nine at the start of September and around sunset by mid-October, and is at its best around October 17. The darkest evenings run from about September 23 to October 2 and October 22 to November 1. The Moon is full on September 15 and October 15.',
-    'Open with the Triangle straight above, then run your light along the Milky Way until it reaches the W of Cassiopeia. Use the W to find Polaris, turn east for Saturn and save the Andromeda Galaxy for the finish.',
-    'Dark comes early and the nights turn cold. The Dipper drops behind the walls, so find north with Cassiopeia. From the middle of the school field Polaris itself can hide behind the north wall.',
+    'The Summer Triangle remains high, tilting west. Cassiopeia climbs in the northeast, the Great Square rises in the east, and the Andromeda Galaxy sits high and clear. The Big Dipper drops low along the northern rim.',
+    'Saturn rises in the east around 9:30 pm in early September and near sunset by mid-October, reaching its best viewing around October 17. The darkest evenings run from about September 23 to October 2 and from October 22 to November 1. The Moon is full on September 15 and October 15.',
+    'Open with the Summer Triangle overhead, then trace the Milky Way northeast to the W of Cassiopeia. Use Cassiopeia to find Polaris, turn east for Saturn, and close with the Andromeda Galaxy.',
+    'Darkness arrives early and valley temperatures drop quickly. As the Big Dipper sinks behind the cliffs, switch to Cassiopeia to point north. From the center of the school ball field, Polaris itself can slip behind the north wall.',
     'skyfall skyplanets skydeep',
   ],
 ];
 
 const GENERIC = {
-  one: 'The first stars: the Big Dipper and Polaris, or Cassiopeia in fall. How to find north.',
-  sky: 'The season’s path through the sky, from the plans above. Keep the Little Dipper for a darkness check.',
-  pair: 'The weaver and the herdsman in the Summer Triangle, or early in the season the planets in Leo.',
-  big: 'Arcturus shows a star growing old, Antares one near its end, and the dark clouds in the Milky Way are where new ones form.',
+  one: 'Greet the first stars: find north using the Big Dipper and Polaris, or Cassiopeia in fall.',
+  sky: 'Trace the seasonal path from the plans above, using the Little Dipper to gauge sky darkness.',
+  pair: 'Share the story of the weaver and the herdsman in the Summer Triangle, or highlight the planets in Leo early in the season.',
+  big: 'Compare aging Arcturus, late-stage Antares, and the dark dust clouds of the Milky Way where new stars are born.',
 };
 const WALKS = [
-  ['The 90 minutes', LONG],
-  ['The 60-minute version', SHORT],
+  ['The 90-minute program', LONG],
+  ['The 60-minute program', SHORT],
 ];
 const CLOSE = [
-  'Before we head back, one last look. Travelers have steered by these stars, farmers have planted by them and children all over the world have heard stories about them. Tonight you joined that very long line of people looking up.',
-  'None of this needs a ticket or a telescope. Wherever home is, step outside some clear night, switch off the porch light and wait. The sky will come back to you.',
+  'Before we walk back, take one last look up. Travelers have navigated by these stars, farmers have planted by them, and families around the world have shared stories beneath them. Tonight you joined that unbroken human tradition.',
+  'Experiencing this sky requires no ticket and no telescope. Wherever you live, step outside on a clear night, turn off the porch light, and wait. The stars will come back to meet you.',
 ];
 const KIT = [
-  'Green laser, checked that afternoon and kept warm inside your jacket',
-  'Fresh spare batteries for it',
-  'Headlamp with a red setting, and a white flashlight that stays off unless something is wrong',
-  'Charged phone or radio',
-  'A first aid kit',
-  'More clothing than you think you need: the guide stands still the longest',
-  'Water',
-  'A softball or other marker for the Sun in the solar system model',
-  'A note of tonight’s Moon, planets, Space Station passes and anything unusual',
-  'A daylight walk over the field first, looking for holes, sprinkler heads and stray lights',
+  'Green laser pointer, tested that afternoon and kept warm inside your jacket',
+  'Fresh spare batteries for the laser',
+  'Headlamp with a red-light mode, plus a white flashlight kept off except in an emergency',
+  'Charged phone or park radio',
+  'First aid kit',
+  'Extra warm layers: the guide stands still longer than anyone else',
+  'Drinking water',
+  'A softball or similar object to represent the Sun in the scale solar system walk',
+  'Quick notes on tonight’s Moon, visible planets, International Space Station passes, and special events',
+  'A daylight walk across the viewing field to spot uneven ground, sprinkler heads, and stray lights',
 ];
 
 export function programBelow(p) {
   const s = H('section', { id: 'seasons' }, p);
-  H('h2', {}, s, 'Spring, summer and fall');
-  para(s, 'Three starting plans for the Valley in 2027. Change them for the Moon, the weather and your group.', 'dim');
+  H('h2', {}, s, 'Spring, summer, and fall');
+  para(s, 'Three seasonal starting plans for Yosemite Valley in 2027. Adapt them for moonlight, weather, and your group.', 'dim');
   const w = H('div', { class: 'seasons' }, s);
   PLANS.forEach(([name, months, up, moon, path, hard, pages]) => {
     const c = H('article', {}, w);
     H('h3', {}, c, name);
     para(c, months, 'when');
     [
-      ['What is up', up],
+      ['What is visible', up],
       ['Planets and the Moon', moon],
       ['A path through the sky', path],
-      ['What makes it hard', hard],
+      ['Field challenges', hard],
     ].forEach(([k, v]) => {
       H('h4', {}, c, k);
       para(c, v);
@@ -87,7 +87,7 @@ export function programBelow(p) {
 
   const r = H('section', { id: 'runs' }, p);
   H('h2', {}, r, 'The evening, stop by stop');
-  para(r, 'Minutes from the start. The planner above puts clock times on these for any date.', 'dim');
+  para(r, 'Elapsed minutes from the start. Use the planner above to assign clock times for any date.', 'dim');
   const two = H('div', { class: 'runs' }, r);
   WALKS.forEach(([name, rows]) => {
     const d = H('div', {}, two);
@@ -104,10 +104,10 @@ export function programBelow(p) {
 
   const c = H('section', { id: 'close' }, p);
   H('h2', {}, c, 'Words to close with');
-  para(c, 'Say the walking directions and safety words first. Leave a long quiet. Then something like this, softly:', 'dim');
+  para(c, 'Share walking directions and safety reminders first. Hold a long pause of silence, then speak softly:', 'dim');
   const q = H('blockquote', { class: 'closing' }, c);
   CLOSE.forEach(t => para(q, t));
-  para(c, 'Change it until it sounds like you. Add a line of poetry if you love one, then lead the group back.', 'dim');
+  para(c, 'Adapt these words to your own voice, add a favorite line of poetry if it fits, and guide the group back together.', 'dim');
 
   const k = H('section', { id: 'kit' }, p);
   H('h2', {}, k, 'The field kit');

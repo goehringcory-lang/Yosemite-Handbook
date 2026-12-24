@@ -25,20 +25,20 @@ export const OBS_SCENES = {
   squeeze,
   rfclock,
   lakeall,
-  springs: solid(springs, '82 springs on the map', 'In 2022 the park found more than 80 that were missing.'),
+  springs: solid(springs, '82 mapped springs', 'In 2022, Yosemite National Park located more than 80 additional springs missing from the map.'),
   forest37: solid(
     forest37,
-    'The ponderosa pine forest shrank by more than a third',
-    'Between the map of the 1930s and the map of 1997.',
+    'Ponderosa pine forest shrank by more than a third',
+    'Between the 1930s vegetation map and the 1997 map.',
   ),
   falcon_land: solid(
     falconland,
-    'Fifteen of the 21 known pairs live in Yosemite Valley',
-    'Numbers of 2025 from the park.',
+    'Fifteen of the 21 known pairs nest in Yosemite Valley',
+    '2025 counts from Yosemite National Park.',
   ),
   rules: solid(
     rules,
-    'On 58% of the park you may sleep out and light a fire',
-    'On another 18% you may sleep, but not burn wood. You always need a wilderness permit to stay the night.',
+    'Wilderness camping and campfires are allowed on 58% of the park',
+    'Camping without wood fires is allowed on another 18%. Every overnight wilderness stay requires a wilderness permit.',
   ),
 };

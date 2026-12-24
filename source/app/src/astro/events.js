@@ -21,15 +21,15 @@ const moonUp = (t, spot) => {
 const SHOWERS = [
   ['Quadrantids', 0, 4, 80, 41, 230, 49, 2.1],
   ['Lyrids', 3, 23, 18, 49, 271, 34, 2.1],
-  ['Eta Aquariids', 4, 6, 50, 66, 338, -1, 2.4, 'Dust of Halley’s Comet.'],
+  ['Eta Aquariids', 4, 6, 50, 66, 338, -1, 2.4, 'Dust from Halley’s Comet.'],
   ['Alpha Capricornids', 6, 31, 5, 23, 307, -10, 2.5],
   ['South Delta Aquariids', 6, 31, 25, 41, 340, -16, 2.5],
-  ['Perseids', 7, 13, 110, 59, 48, 58, 2.2, 'Dust of Comet Swift–Tuttle.'],
-  ['Orionids', 9, 22, 20, 66, 95, 16, 2.5, 'Dust of Halley’s Comet.'],
+  ['Perseids', 7, 13, 110, 59, 48, 58, 2.2, 'Dust from Comet Swift–Tuttle.'],
+  ['Orionids', 9, 22, 20, 66, 95, 16, 2.5, 'Dust from Halley’s Comet.'],
   ['Southern Taurids', 10, 6, 7, 27, 52, 15, 2.3],
   ['Northern Taurids', 10, 13, 5, 29, 58, 22, 2.3],
   ['Leonids', 10, 18, 15, 71, 152, 22, 2.5],
-  ['Geminids', 11, 14, 150, 35, 112, 33, 2.6, 'They come from 3200 Phaethon, which looks like an asteroid.'],
+  ['Geminids', 11, 14, 150, 35, 112, 33, 2.6, 'Debris from 3200 Phaethon, an object that resembles an asteroid.'],
   ['Ursids', 11, 23, 10, 33, 217, 76, 2.8],
 ];
 // about how many an hour from here: the listed rate, less for a low radiant, for moonlight and for the walls
@@ -58,11 +58,11 @@ function peakNight(s, spot, ground) {
   return { ...n, best, rises };
 }
 function moonWords(n) {
-  if (n.lit < 0.12) return 'No Moon to speak of.';
+  if (n.lit < 0.12) return 'Virtually no moonlight.';
   const pct = `The Moon is ${Math.round(n.lit * 100)}% lit`;
-  if (n.moonset && n.moonset > n.sunset && n.moonset < n.sunrise) return `${pct} and sets at ${clock(n.moonset)}`;
-  if (n.moonrise && n.moonrise > n.sunset && n.moonrise < n.sunrise) return `${pct} and rises at ${clock(n.moonrise)}`;
-  return n.moonless.length && n.hours > 3 ? 'The Moon is down for most of the night.' : `${pct} and up most of the night.`;
+  if (n.moonset && n.moonset > n.sunset && n.moonset < n.sunrise) return `${pct} and sets at ${clock(n.moonset).replace(/\.$/, '')}.`;
+  if (n.moonrise && n.moonrise > n.sunset && n.moonrise < n.sunrise) return `${pct} and rises at ${clock(n.moonrise).replace(/\.$/, '')}.`;
+  return n.moonless.length && n.hours > 3 ? 'The Moon stays down for most of the night.' : `${pct} and remains up most of the night.`;
 }
 
 async function year() {
@@ -95,10 +95,10 @@ async function year() {
   addEventListener('resize', fit);
   A.on(() => removeEventListener('resize', fit));
   A.note(
-    'Longer bars give more meteors: the rate the International Meteor Organization lists for a perfect sky, in 2027. The small Moon shows how lit it is at the peak.',
+    'Longer bars indicate more meteors, based on the International Meteor Organization’s peak rate under ideal dark skies in 2027. The small Moon icon shows its illumination at the peak.',
   );
   A.table(
-    ['Shower', 'Night of', 'Rate under a perfect sky', 'Moon lit', 'Radiant clears the walls', 'Our estimate at best, an hour'],
+    ['Shower', 'Night of', 'Ideal-sky peak rate', 'Moon lit', 'Radiant clears the walls', 'Estimated peak per hour'],
     SHOWERS.map((s, i) => {
       const n = nights[i],
         [m0, d0] = [new Date(Date.UTC(YEAR, s[1], s[2] - 1)).getUTCMonth(), new Date(Date.UTC(YEAR, s[1], s[2] - 1)).getUTCDate()];
@@ -118,7 +118,7 @@ async function year() {
     const s = SHOWERS[i],
       n = nights[i];
     buttons.forEach((b, j) => b.setAttribute('aria-pressed', j === i));
-    const est = n.best.n >= 1.5 ? `Perhaps ${Math.round(n.best.n)} an hour from the field around ${clock(n.best.ms)}, by our estimate.` : 'Expect very few from the field.';
+    const est = n.best.n >= 1.5 ? `About ${Math.round(n.best.n)} per hour from the field around ${clock(n.best.ms).replace(/\.$/, '')}, by our estimate.` : 'Expect very few from the field.';
     A.read(`${s[0]}: the morning of ${MONTH[s[1]]} ${s[2]}`, `${moonWords(n)} ${est}${s[8] ? ' ' + s[8] : ''}`);
     fit();
   }
@@ -264,7 +264,7 @@ async function watch() {
     },
   });
   A.note(
-    'Playing, one second is two minutes of the night. Paused, the picture holds about ten minutes of meteors. The rate is our rough estimate from the listed peak rate, the height of the radiant, the Moon and the walls. Real showers vary from year to year.',
+    'While playing, one second equals two minutes of real time. When paused, the view shows roughly ten minutes of meteors at once. Rates are rough estimates based on listed peak rates, radiant elevation, moonlight, and valley walls; actual showers vary from year to year.',
   );
   function set(turnToIt) {
     if (!running) list.length = 0;
@@ -418,7 +418,7 @@ async function planets() {
   });
   g.cv.addEventListener('pointermove', e => down && e.buttons && pick(e));
   g.cv.addEventListener('pointerup', () => (down = false));
-  A.note('Filled dots are clear of the walls from the Valley school ball field; rings are behind them. Drag across the picture to choose an evening.');
+  A.note('Filled dots clear the valley walls from the Yosemite Valley school ball field; open rings lie behind them. Drag across the chart to choose an evening.');
   function tell() {
     const q = days[day - 1],
       up = q.list.filter(p => p.clear && p.alt > 0),
@@ -565,7 +565,7 @@ async function month() {
       tell();
     },
   });
-  A.note('The dark plains on the Moon are drawn by eye. Times are for the Valley school ball field, computed for 2027.');
+  A.note('Lunar maria (dark plains) are illustrated by eye. Times are calculated for the Yosemite Valley school ball field in 2027.');
   function tell() {
     const n = nightOf(which, day),
       [m, d] = n.date,
@@ -591,9 +591,9 @@ async function month() {
     A.read(
       `${MONTH[m]} ${d}: ${name.toLowerCase()}`,
       (hours < 0.2
-        ? 'No Moon over the walls tonight. '
-        : `The Moon is over the walls ${n.spans.map(([p, q]) => `${clock(p)} to ${clock(q)}`).join(' and ')} `) +
-        (dark > 3 ? 'A good night for the Milky Way.' : dark > 1 ? 'Some truly dark hours.' : 'A night for the Moon itself.'),
+        ? 'No Moon above the valley walls tonight. '
+        : `The Moon is above the walls ${n.spans.map(([p, q]) => `${clock(p)} to ${clock(q)}`).join(' and ').replace(/\.$/, '')}. `) +
+        (dark > 3 ? 'A good night for the Milky Way.' : dark > 1 ? 'Some truly dark hours.' : 'A bright night for viewing the Moon.'),
     );
     if (g) g.redraw();
   }

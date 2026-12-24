@@ -204,9 +204,9 @@ export function dayScene(arg) {
             { l: 'Dashed line: freezing' },
           ]
         : [
-            { c: 'var(--c1)', l: 'The river on that day, one dot for each year' },
-            { c: 'var(--c2)', l: 'Most and least' },
-            { l: 'Each line on the scale is ten times the one below' },
+            { c: 'var(--c1)', l: 'Daily river flow, one dot per year' },
+            { c: 'var(--c2)', l: 'Highest and lowest' },
+            { l: 'Each grid line represents ten times the flow below it' },
           ],
     );
     const T = new Map();
@@ -222,7 +222,7 @@ export function dayScene(arg) {
       T.set(y, r);
     });
     A.table(
-      ['Year', `Low on ${named(m, d)} (°F)`, 'High (°F)', 'River (cubic feet a second)'],
+      ['Year', `Low on ${named(m, d)} (°F)`, 'High (°F)', 'River (cubic feet per second)'],
       [...T.values()].sort((a, b) => a[0] - b[0]),
     );
   };
@@ -266,7 +266,7 @@ export function dayScene(arg) {
     },
   );
   A.note(
-    'Weather: park headquarters in the Valley, 1907 on. River: Happy Isles, 1915 on. The station is read once a day, so a date can be off by one. A few false readings were left out.',
+    'Weather data: Yosemite Valley park headquarters, 1907 onward. River data: Happy Isles, 1915 onward. Because stations are read once daily, a date may vary by one day. A few erroneous readings were excluded.',
   );
   records().then(r => {
     R = r;
@@ -279,9 +279,9 @@ export function dayScene(arg) {
 export function daySide(p) {
   para(
     p,
-    'Rangers here have been writing down what they saw since 1922. Choose a day to see what happened on it, how hot and cold it has been, and how high the river ran.',
+    'Yosemite rangers have recorded field observations since 1922. Choose any date to see historical entries, temperature extremes, and Merced River flows on record.',
   );
-  para(p, 'Press Play and watch a year go by. The dots are every year on record.');
+  para(p, 'Press Play to watch the year unfold. Each dot represents one year on record.');
   const N = env.D.notes,
     l = H('div', { class: 'toc' }, p);
   let was = 0;
@@ -305,7 +305,7 @@ export function daySide(p) {
   near(new Date().getMonth() + 1);
   para(
     p,
-    'The entries are short retellings of notes in Yosemite Nature Notes and of dated events. Words in quotation marks are the writers’ own.',
+    'Entries summarize historical notes from Yosemite Nature Notes and dated park records. Words in quotation marks are quoted verbatim from the original writers.',
     'dim',
   );
 }

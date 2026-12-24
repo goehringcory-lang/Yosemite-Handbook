@@ -114,7 +114,7 @@ export function winter({ day = 34, play = false } = {}) {
     [...SENSORS].reverse().forEach(([k, , , c]) => area(snow[k].cur[year]?.slice(0, STEPS), up, c + '38', c));
     area(river.cur[year].slice(0, STEPS), down, RIVER + '66', RIVER);
     words(x, 'Water in the snow', p.x0, 20, { s: 15, c: '#dfeaf0', halo: 'rgba(6,13,16,.8)' });
-    words(x, 'The Merced River', p.x0, p.foot - 5, { s: 15, c: '#8fcbff', halo: 'rgba(6,13,16,.8)' });
+    words(x, 'Merced River', p.x0, p.foot - 5, { s: 15, c: '#8fcbff', halo: 'rgba(6,13,16,.8)' });
     MONTHS.forEach((m, i) => {
       if (p.small && i % 2) return;
       words(x, m, X(STARTS[i]), Hh - 6, { s: 15, w: 500, c: '#a3b5b2' });
@@ -124,7 +124,7 @@ export function winter({ day = 34, play = false } = {}) {
     if (p.small) return;
     const n = years.at(-1) - years[0] + 1,
       w = (p.b1 - p.b0) / n;
-    words(x, 'Every winter: its deepest snow', p.b0, 20, { s: 15, c: '#dfeaf0', halo: 'rgba(6,13,16,.8)' });
+    words(x, 'Every winter: deepest snow', p.b0, 20, { s: 15, c: '#dfeaf0', halo: 'rgba(6,13,16,.8)' });
     years.forEach(y => {
       const h = (deepest(y) / most) * (p.foot - p.top - 6);
       x.fillStyle = y === year ? '#ffd98a' : 'rgba(190,215,232,.55)';
@@ -134,7 +134,7 @@ export function winter({ day = 34, play = false } = {}) {
       words(x, y, p.b0 + (y - years[0] + 0.5) * w, Hh - 6, { s: 15, w: 500, a: 'center', c: '#a3b5b2' }),
     );
   };
-  g = canvas(box, draw, { 'aria-label': 'Snow and river through one year, and the deepest snow of every winter' });
+  g = canvas(box, draw, { 'aria-label': 'Snowpack water content and Merced River flow through one water year, beside the peak snowpack of each winter' });
 
   let set = null;
   const show = () => {
@@ -146,13 +146,13 @@ export function winter({ day = 34, play = false } = {}) {
     const [, meadow, pass] = now;
     A.read(
       `${dateOf(day)}, ${day < 18.4 ? year - 1 : year}`,
-      `Water in the snow: ${meadow == null ? 'no reading' : fmt(Math.round(meadow * 10) / 10) + ' inches'} at Tuolumne Meadows, ${pass == null ? 'no reading' : fmt(Math.round(pass * 10) / 10) + ' inches'} at Dana Meadows. River: ${fmt(Math.round(flow))} cubic feet a second.`,
+      `Water in the snow: ${meadow == null ? 'no reading' : fmt(Math.round(meadow * 10) / 10) + ' inches'} at Tuolumne Meadows and ${pass == null ? 'no reading' : fmt(Math.round(pass * 10) / 10) + ' inches'} at Dana Meadows. River flow: ${fmt(Math.round(flow))} cubic feet per second.`,
     );
     g.redraw();
   };
   const table = () =>
     A.table(
-      ['Date', ...SENSORS.map(s => `${s[1]}, inches of water`), 'Merced River, cubic feet a second'],
+      ['Date', ...SENSORS.map(s => `${s[1]} (inches of water)`), 'Merced River (cubic feet per second)'],
       Array.from({ length: STEPS }, (_, i) => [
         dateOf(i),
         ...SENSORS.map(([k]) => snow[k].cur[year]?.[i] ?? null),
@@ -198,7 +198,7 @@ export function winter({ day = 34, play = false } = {}) {
   A.on(() => again.disconnect());
   A.legend([...SENSORS.map(([, n, ft, c]) => ({ c, l: `${n}, ${ft}` })), { c: RIVER, l: 'River at Happy Isles' }]);
   A.note(
-    'Measured at three snow sensors and one river gauge. Between the sensors the snow is our estimate by height and slope, not a satellite picture. The width of every river follows the one gauge at Happy Isles.',
+    'Measured at three automated snow sensors and one river gauge. Snow cover between sensors is this project’s estimate based on elevation and slope, not satellite imagery. River widths throughout the park scale with the single gauge at Happy Isles.',
   );
   // press or drag on the graph
   const at = e => {

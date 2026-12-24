@@ -128,12 +128,12 @@ export function everyDay() {
     A.read(
       which === 'low' ? 'Every night since 1907' : 'Every afternoon since 1907',
       which === 'low'
-        ? 'Blue nights froze: about 164 a year from 1907 to 1936, and about 108 a year from 1996 to 2025.'
-        : 'Each block is the high of one day. White is over 100 °F, blue never got above freezing.',
+        ? 'Blue cells mark freezing nights: about 164 per year from 1907 to 1936, dropping to about 108 per year from 1996 to 2025.'
+        : 'Each cell shows one day’s high temperature. White is above 100 °F; blue stayed below freezing.',
     );
   };
   A.pane(h => {
-    g = canvas(h, draw, { 'aria-label': 'A block of color for every day in Yosemite Valley since 1907' });
+    g = canvas(h, draw, { 'aria-label': 'Daily temperatures in Yosemite Valley since 1907, shown as one color cell per day' });
   }, 'opener');
   A.seg(
     [
@@ -150,14 +150,14 @@ export function everyDay() {
     },
   );
   A.legend([
-    { c: 'linear-gradient(90deg,#f4fbff,#8fd0ff,#3d86d6,#1b3f8f)', l: 'Below freezing, coldest is white' },
+    { c: 'linear-gradient(90deg,#f4fbff,#8fd0ff,#3d86d6,#1b3f8f)', l: 'Below freezing (coldest is white)' },
     { c: '#8e2a5e', l: '45 °F' },
     { c: '#d6483f', l: '60 °F' },
     { c: '#ffcf4d', l: '94 °F' },
     { c: '#101b1e', l: 'No reading' },
   ]);
   A.note(
-    'Weather station at park headquarters in the Valley. The bars allow for days that were missed, and leave out years with fewer than ten readings in any month. The station has moved, and buildings around it can warm the nights.',
+    'Weather station at park headquarters in Yosemite Valley. The bars adjust for missing days and omit years with fewer than ten readings in any month. The station has relocated over time, and nearby buildings can warm nighttime readings.',
   );
   daily().then(d => {
     if (!here()) return;
@@ -165,12 +165,12 @@ export function everyDay() {
     frost = freezing(R);
     paint();
     until = R.y0 + R.ny - 1;
-    A.table(['Year', 'Nights that froze, about'], frost); // before the slider: its button makes the headline narrower
+    A.table(['Year', 'Estimated freezing nights'], frost); // before the slider: its button makes the headline narrower
     A.slider({
       min: 1920,
       max: until,
       v: until,
-      label: 'Up to the year',
+      label: 'Through year',
       play: 70,
       f: v => String(v),
       on: v => {
@@ -195,7 +195,7 @@ export function everyDay() {
     g.redraw();
     const f = frost.find(q => q[0] === y),
       k = (y - R.y0) * 366 + i,
-      count = f ? [`About ${fmt(f[1])}`, 'nights froze that year'] : 'Too few readings to count the frost that year';
+      count = f ? [`About ${fmt(f[1])}`, 'freezing nights that year'] : 'Too few readings to count freezing nights that year';
     if (i > 365) return tip(e, [String(y), count]);
     tip(e, [
       `${dayName(i)}, ${y}`,

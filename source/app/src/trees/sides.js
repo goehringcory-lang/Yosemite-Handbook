@@ -71,7 +71,7 @@ export function sides() {
     if (!k)
       A.read(
         `About ${mean} feet higher in the sun`,
-        'The same kinds of trees stand higher on slopes that face south. Tap one to follow it.',
+        'The same tree species grow higher on south-facing slopes. Tap a species to trace it.',
       );
     else {
       const { mn, ms, cells } = d.face[k],

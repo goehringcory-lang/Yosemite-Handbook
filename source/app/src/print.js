@@ -66,13 +66,13 @@ const facts = c => f => {
     p.append(q.more ? ' ' + q.more : '');
     H('sup', {}, p, q.sources.map(s => names.indexOf(s[0]) + 1).join(','));
   });
-  H('h2', {}, f, 'How sure we are');
+  H('h2', {}, f, 'Scientific confidence');
   const u = H('ul', {}, f);
   c.sure.forEach(([a, b]) => H('li', {}, u, `${a.replace(/:$/, '')}: ${b}`));
   para(f, 'Sources: ' + names.map((n, i) => `${i + 1} ${n}`).join('; ') + '.', 'cs');
   const t = c.tips;
   const b = H('section', { class: 'cst it' }, f);
-  H('h2', {}, b, 'For a program or a class');
+  H('h2', {}, b, 'For a program or class');
   [
     ['Open with', t.fact],
     ['Ask', t.ask || (c.tell && c.tell.ask)],
@@ -103,14 +103,14 @@ export function printTips(c) {
       H('h1', {}, f, c.title || c.nav);
       numbers(f, c.glance.slice(0, 4));
       [
-        ['A fact to open with', t.fact],
-        ['A question to ask', t.ask || tell.ask],
-        ['Something to do together', t.do || tell.act],
-        ['A theme to try', t.theme || c.theme],
-        ['A good place for it', t.where],
+        ['Opening fact', t.fact],
+        ['Question to ask', t.ask || tell.ask],
+        ['Activity to try together', t.do || tell.act],
+        ['Suggested theme', t.theme || c.theme],
+        ['Good location', t.where],
         ['Take care', t.care],
-        ['Tricks that help', (t.tricks || []).join(' ')],
-        ['A two-minute story', [tell.hook, t.story || tell.say, tell.door].filter(Boolean).join(' ')],
+        ['Helpful tips', (t.tricks || []).join(' ')],
+        ['Two-minute story', [tell.hook, t.story || tell.say, tell.door].filter(Boolean).join(' ')],
       ].forEach(([k, v]) => {
         if (!v) return;
         H('h2', {}, f, k);
@@ -122,7 +122,7 @@ export function printTips(c) {
         t.school.forEach(([g, code, what]) => H('li', {}, u, `${g}, ${code}: ${what}`));
       }
       if (c.know) {
-        H('h2', {}, f, 'If someone asks how we know');
+        H('h2', {}, f, 'How we know');
         para(f, c.know);
       }
     },

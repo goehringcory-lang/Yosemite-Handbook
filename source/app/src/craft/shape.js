@@ -25,31 +25,31 @@ const TALK = {
     [
       'Hook',
       0.12,
-      'Open with the place, not with your name. Show or ask something that nobody expects. Your name can wait.',
+      'Open with the place, not your name. Show or ask something unexpected. Your name can wait.',
       '“How much of that dome do you think is missing?”',
     ],
     [
       'Build',
       0.28,
-      'Lay the ground, one idea at a time. Ask what they see before you explain it.',
-      'They find the cracks in the wall. Now you give them the word: joints.',
+      'Build the foundation one idea at a time. Ask what visitors see before you explain it.',
+      'They spot cracks in the cliff face. Now give them the word: joints.',
     ],
     [
       'Go deeper',
       0.3,
-      'This is the heart of it. Stay with one thing, and put something into their hands.',
-      'A piece of granite goes around, and everybody looks for crystals.',
+      'This is the heart of the program. Stay with one focus, and put something tangible into their hands.',
+      'A piece of granite passes around the circle while everyone looks for crystals.',
     ],
     [
       'Turn',
       0.15,
-      'Everything led to this: the moment that changes how they see the place. Say little. Leave a silence.',
+      'Everything leads to this: the moment that shifts how visitors see the place. Say little. Leave room for silence.',
       '“It is not finished. Pieces fall from these walls every year.”',
     ],
     [
       'End',
       0.15,
-      'Say your theme once more, in one sentence. Give them something to look for on the way home.',
+      'Restate your theme in one sentence. Give visitors something to watch for on the way home.',
       '“When you drive out, look for the next crack.”',
     ],
   ],
@@ -74,32 +74,32 @@ const FIRE = {
     [
       'Welcome',
       0.2,
-      'Say who you are, what the rules are and what will happen. Talk with the people who came early.',
+      'Introduce yourself, share safety guidelines, and preview the program. Chat with visitors who arrive early.',
       '“Who is camping here for the first time?”',
     ],
     [
       'Warm up',
       0.25,
-      'Loud and easy: a song, a game, a few questions. Everybody can join in, and nobody has to.',
-      '“Stand up, and make yourself as big as a bear.”',
+      'Keep it lively and accessible: a song, a game, or a few questions. Everyone can join in, and nobody has to.',
+      '“Stand up and make yourself as big as a bear.”',
     ],
     [
       'Quiet',
       0.1,
-      'Slow down. A slow song, or a poem. Lower your voice, and they will lean in.',
+      'Slow the pace with a quiet song or a poem. Lower your voice, and visitors will lean in.',
       '“Listen. Who else is awake?”',
     ],
     [
       'The story',
       0.35,
-      'One story and one theme. No picture stays on the screen for more than 45 seconds.',
+      'Focus on one story and one theme. Keep no slide on screen for more than 45 seconds.',
       'A bear, one open cooler, and a summer that went wrong.',
     ],
     [
       'End',
       0.1,
-      'One last sentence and a calm good night. Stay for the people who have a question.',
-      '“On your way to bed, look at your food locker once more.”',
+      'Close with one final sentence and a calm good night. Stay afterward for anyone with questions.',
+      '“On your way to bed, check your food locker one more time.”',
     ],
   ],
 };
@@ -120,7 +120,7 @@ function walkWith(minutes, stops) {
         ? [
             'Stop 1',
             stop,
-            'Stop within sight of the place where you met, so that late people can catch up. Say where you are going, and ask your first question.',
+            'Pause within sight of the meeting point so latecomers can catch up. Share where you are headed and ask your first question.',
             '“What do you hope to see today?”',
             true,
           ]
@@ -128,22 +128,22 @@ function walkWith(minutes, stops) {
           ? [
               `Stop ${i + 1}`,
               stop,
-              'Say your theme in one sentence. Give them something to look for. Then let them go, or let them stay.',
-              '“What will you tell somebody at home about this?”',
+              'Restate your theme in one sentence and give visitors something to watch for. Then let them leave or linger.',
+              '“What will you tell someone at home about this?”',
               true,
             ]
           : best
             ? [
                 `Stop ${i + 1}`,
                 stop,
-                'This is your best place. Come in quietly and let them look first. Say little.',
+                'This is your strongest stop. Arrive quietly, let visitors look first, and say very little.',
                 'A minute of silence under the oldest tree.',
                 true,
               ]
             : [
                 `Stop ${i + 1}`,
                 stop,
-                'Come in quietly. Ask. Then tell. At the end, point ahead to the next stop.',
+                'Arrive quietly. Ask first, then explain. Before moving on, point ahead to the next stop.',
                 '“What do you notice about this bark?”',
                 true,
               ],
@@ -154,8 +154,8 @@ function walkWith(minutes, stops) {
     parts.push([
       'Walk',
       way,
-      'Give them something to look for before you set off. Do not give a talk while you walk. Chat with the people beside you.',
-      '“On the way, count the trees that have a black scar.”',
+      'Give visitors something to look for before setting off. Avoid lecturing while walking; talk informally with people beside you.',
+      '“Along the way, count the trees with a black char scar.”',
     ]);
     ridge.push([u + way * 0.55, high - 0.14]);
     u += way;
@@ -345,11 +345,11 @@ export function shape() {
     const standing = plan.parts.filter(p => p[4]).reduce((s, p) => s + p[1] * length, 0);
     A.note(
       (kind === 'walk'
-        ? `${stops} stops of about ${minutes(standing / stops)}, and ${minutes((length - standing) / (stops - 1))} of walking between them. `
+        ? `${stops} stops of about ${minutes(standing / stops)}, with ${minutes((length - standing) / (stops - 1))} of walking between stops. `
         : kind === 'fire'
-          ? 'The times follow the advice of California State Parks. '
+          ? 'The timing follows California State Parks campfire guidelines. '
           : '') +
-        'The higher the ridge, the more closely people listen. It is a sketch of an idea and not a measurement.',
+        'A higher ridge represents closer visitor attention. It illustrates the concept rather than a measured curve.',
     );
   }
 

@@ -2,8 +2,8 @@
 // H history, V visitors ask), status st, where, why it matters, how to know it, our own counts, a full page, and facts
 // in the same form as the files in ../facts. el: the names of the tree in trees/zones.js, for its elevation and its drawing.
 export const TREES = {
- "title": "Meet the trees",
- "lede": "These are the trees to know, sorted by the zone where most of them stand, from the foothills to tree line. Press a card for its range of elevation, how to know it and facts to use.",
+ "title": "Trees by elevation zone",
+ "lede": "Explore Yosemite’s key trees, organized by the elevation zone where most grow, from the foothills to tree line. Select a card for elevation range, identification clues, and field facts.",
  "groups": [
   {
    "g": "Foothill woodland, up to about 3,000 feet",
@@ -13,23 +13,23 @@ export const TREES = {
      "s": "Pinus sabiniana",
      "t": "KH",
      "st": "Common.",
-     "where": "Hot, dry foothill slopes and canyons, mostly low, reaching higher on warm canyon sides.",
-     "why": "The signature pine of the foothills and the Merced canyon. Its nuts were a Native food.",
-     "know": "Forked trunk, thin gray-green foliage, three needles 8 to 12 inches long, very big cones with hooked scales.",
+     "where": "Hot, dry foothill slopes and canyons, mostly at lower elevations, reaching higher on warm canyon walls.",
+     "why": "The signature pine of the foothills and the Merced River canyon; its pine nuts provided a traditional Native American food.",
+     "know": "Forked trunk, sparse gray-green foliage, three needles 8 to 12 inches long, and heavy cones with hooked scales.",
      "facts": [
       [
-       "From far off a gray pine can look like an oak.",
-       "Its trunk forks into a round, open crown, and the thin gray needles let the sky show through.",
+       "From a distance, a gray pine can resemble an oak.",
+       "Its trunk forks into a rounded, open crown, and sparse gray needles let the sky show through.",
        "cones"
       ],
       [
-       "Gray pine cones are among the heaviest of any American pine.",
-       "They are 6 to 13 inches long, with hooked scales, and can stay on the tree for years.",
+       "Gray pine cones rank among the heaviest of any American pine.",
+       "They measure 6 to 13 inches long with hooked scales and can stay on the tree for years.",
        "cones"
       ],
       [
-       "Native people gathered gray pine nuts for food.",
-       "The seeds are large and have hard shells.",
+       "Native American peoples gathered gray pine nuts for food.",
+       "The large seeds sit inside hard shells.",
        "cones"
       ]
      ],
@@ -41,14 +41,14 @@ export const TREES = {
      "n": "Interior live oak and blue oak",
      "s": "Quercus wislizeni, Quercus douglasii",
      "t": "K",
-     "st": "Interior live oak is common on the park list and blue oak uncommon.",
+     "st": "Interior live oak is common on the park species list; blue oak is uncommon.",
      "where": "Foothills along the western edge of the park.",
-     "why": "The oaks of the foothill woodland.",
-     "know": "Blue oak has blue-green leaves and drops them in winter. Interior live oak stays green.",
+     "why": "The signature oaks of Yosemite’s foothill woodland.",
+     "know": "Blue oak has blue-green leaves and sheds them in winter; interior live oak stays green year-round.",
      "facts": [
       [
-       "Blue oak grows slowly and can live for centuries.",
-       "One in Sequoia National Park was about 390 years old.",
+       "Blue oaks grow slowly and can live for centuries.",
+       "One tree in Sequoia National Park was about 390 years old.",
        "silvblue"
       ]
      ],
@@ -61,18 +61,18 @@ export const TREES = {
      "n": "California buckeye",
      "s": "Aesculus californica",
      "t": "V",
-     "where": "Foothill slopes and canyons, below about 4,000 feet. In the park: near Arch Rock and the western edge.",
-     "why": "A foothill landmark that is poisonous and keeps an odd calendar.",
-     "know": "Leaves like a hand with usually five leaflets. Upright spikes of white to pale pink flowers. Pear-shaped fruit holding a big glossy seed.",
+     "where": "Foothill slopes and canyons below about 4,000 feet, including near Arch Rock and the park’s western edge.",
+     "why": "A poisonous foothill landmark with an unusual seasonal calendar.",
+     "know": "Hand-shaped leaves with usually five leaflets, upright spikes of white to pale pink flowers, and pear-shaped fruit holding a large glossy seed.",
      "facts": [
       [
-       "In hard years Miwok people ate buckeye nuts after washing out the poison.",
-       "The nuts were roasted or boiled, mashed and leached. They are poisonous, so do not try it.",
+       "During lean years, Miwok people ate buckeye nuts after washing out the toxins.",
+       "They roasted or boiled, mashed, and leached the nuts. Buckeye nuts are poisonous, so never eat them.",
        "plantuse"
       ],
       [
-       "A buckeye leaf is shaped like a hand.",
-       "It usually has five leaflets, but it can have four to seven.",
+       "A California buckeye leaf is shaped like a hand.",
+       "It usually has five leaflets, though it can have four to seven.",
        "broadleaf"
       ]
      ],
@@ -90,18 +90,18 @@ export const TREES = {
      "s": "Pinus ponderosa",
      "t": "KV",
      "st": "Abundant.",
-     "where": "Lower montane forest, including the Valley floor.",
-     "why": "The pine of Yosemite Valley. By our count from the park’s map it leads the forest from about 4,000 to 5,500 feet.",
-     "know": "Three long yellow-green needles. Old bark in big yellow to orange plates. Cones about 5 inches that prick.",
+     "where": "Lower montane forest, including the floor of Yosemite Valley.",
+     "why": "The defining pine of Yosemite Valley. By this project’s count from the park’s vegetation map, it dominates the forest from about 4,000 to 5,500 feet.",
+     "know": "Three long yellow-green needles per bundle, mature bark in large yellow to orange plates, and prickly cones about 5 inches long.",
      "facts": [
       [
-       "Old ponderosa pine bark flakes into jigsaw puzzle pieces.",
-       "Old trees wear big yellow plates. Young ones have dark bark, so many people do not recognize them.",
+       "Mature ponderosa pine bark flakes off in jigsaw-puzzle pieces.",
+       "Older trees develop large yellow plates, while younger trees have dark bark that many visitors fail to recognize.",
        "cones"
       ],
       [
-       "North of the park, the lower edge of the ponderosa pine forest has moved more than 1,700 feet uphill.",
-       "The Park Service gives the years 1850 to 1996.",
+       "North of Yosemite, the lower edge of the ponderosa pine forest shifted more than 1,700 feet uphill.",
+       "The National Park Service cites the period from 1850 to 1996.",
        "cceco"
       ]
      ],
@@ -114,13 +114,13 @@ export const TREES = {
      "s": "Quercus kelloggii",
      "t": "KHV",
      "st": "Common.",
-     "where": "Foothills and lower montane forest, including the Valley floor.",
-     "why": "A food tree for people and wildlife, and central to the Valley’s history.",
-     "know": "Deep lobes ending in bristles.",
+     "where": "Foothills and lower montane forest, including the floor of Yosemite Valley.",
+     "why": "A vital food tree for people and wildlife, and central to Yosemite Valley’s history.",
+     "know": "Deeply lobed leaves ending in bristles.",
      "facts": [
       [
-       "New black oak leaves are pink and velvety.",
-       "They turn glossy green as they grow. In fall they turn tawny yellow to golden brown.",
+       "Emerging California black oak leaves are pink and velvety.",
+       "They turn glossy green as they mature, then shift to tawny yellow and golden brown in fall.",
        "broadleaf"
       ]
      ],
@@ -134,28 +134,28 @@ export const TREES = {
      "s": "Calocedrus decurrens",
      "t": "KV",
      "st": "Abundant.",
-     "where": "Lower montane forest, including the Valley.",
-     "why": "One of the commonest trees in the Valley, and often mistaken for a sequoia.",
-     "know": "Flat, upright sprays of tiny scale leaves. Cinnamon bark with deep furrows. A wide base.",
+     "where": "Lower montane forest, including Yosemite Valley.",
+     "why": "One of the most common trees in Yosemite Valley, often mistaken for a giant sequoia.",
+     "know": "Flat, upright sprays of tiny scale-like leaves, deeply furrowed cinnamon bark, and a wide base.",
      "facts": [
       [
-       "Many visitors take a big incense-cedar for a giant sequoia.",
-       "Both have reddish, furrowed bark and a wide base. The cedar’s flat sprays of leaves hang up and down.",
+       "Many visitors mistake a large incense-cedar for a giant sequoia.",
+       "Both have reddish, furrowed bark and a wide base, but incense-cedar holds its leaves in flat vertical sprays.",
        "cones"
       ],
       [
-       "Incense-cedar lets go of its pollen in February.",
-       "Look for small yellow-green pollen cones on the branch tips along Valley trails.",
+       "Incense-cedar releases its pollen in February.",
+       "Look for small yellow-green pollen cones at branch tips along Yosemite Valley trails.",
        "winterpollen"
       ],
       [
-       "Native people built shelters from slabs of incense-cedar bark.",
-       "The Park Service calls the summer shelter an umacha.",
+       "Native American peoples built shelters from slabs of incense-cedar bark.",
+       "The National Park Service calls this summer shelter an umacha.",
        "plantuse cones"
       ],
       [
-       "The bark of an old incense-cedar can be 6 to 8 inches thick.",
-       "It holds little pitch.",
+       "Mature incense-cedar bark can grow 6 to 8 inches thick.",
+       "It holds very little pitch.",
        "cones"
       ]
      ],
@@ -168,28 +168,28 @@ export const TREES = {
      "s": "Quercus chrysolepis",
      "t": "K",
      "st": "Abundant.",
-     "where": "Rockslides, ledges and canyon walls.",
-     "why": "The most abundant oak. It clothes the rockslides and slopes below the cliffs.",
-     "know": "Thick evergreen leaves. Young leaves spiny like holly. Acorn cups covered in gold fuzz.",
+     "where": "Rockslides, ledges, and canyon walls.",
+     "why": "Yosemite’s most abundant oak, clothing the rockslides and slopes beneath the cliffs.",
+     "know": "Thick evergreen leaves, spiny young leaves resembling holly, and acorn cups coated in golden fuzz.",
      "facts": [
       [
        "Young canyon live oaks are often mistaken for holly.",
-       "Their leaves have spiny edges. Holly is not found in the Yosemite region.",
+       "Their young leaves have spiny edges, though true holly does not grow in the Yosemite region.",
        "broadleaf"
       ],
       [
        "Canyon live oak is also called golden cup oak.",
-       "Its acorn cups are covered in bright yellow wool. The acorns take two years to ripen.",
+       "Bright yellow wool covers its acorn cups, and the acorns take two years to ripen.",
        "broadleaf"
       ],
       [
        "Canyon live oaks grow slowly and can live 200 to 300 years.",
-       "Many grow on the rockslides around Yosemite Valley.",
+       "Many grow across the rockslides around Yosemite Valley.",
        "broadleaf"
       ],
       [
-       "Large canyon live oaks and black oaks became more common from the 1930s to the 1990s.",
-       "Several pines and white fir lost large trees in the same years.",
+       "Large canyon live oaks and California black oaks became more common from the 1930s to the 1990s.",
+       "Several pine species and white fir lost large trees during those same decades.",
        "lutz"
       ]
      ],
@@ -202,23 +202,23 @@ export const TREES = {
      "s": "Pseudotsuga menziesii",
      "t": "V",
      "st": "Abundant.",
-     "where": "Shady canyons and near waterfalls.",
-     "why": "The tree beside the waterfalls, with a cone anyone can learn.",
-     "know": "Hanging cones with three-pointed tongues (bracts) sticking out between the scales.",
+     "where": "Shady canyons and slopes near waterfalls.",
+     "why": "The signature conifer beside Yosemite’s waterfalls, with unmistakable cones.",
+     "know": "Hanging cones with three-pointed bracts protruding between the scales.",
      "facts": [
       [
-       "Douglas-fir cones have little three-pointed tongues sticking out.",
-       "No other conifer in the park has them.",
+       "Douglas-fir cones have three-pointed bracts sticking out between the scales.",
+       "No other conifer in Yosemite has this feature.",
        "cones"
       ],
       [
-       "A Douglas-fir is not a true fir.",
-       "Its cones hang down and fall whole. A true fir’s cones stand up and come apart.",
+       "Douglas-fir is not a true fir.",
+       "Its cones hang downward and fall whole, whereas a true fir’s cones stand upright and break apart on the branch.",
        "cones"
       ],
       [
        "In Yosemite, look for Douglas-firs beside the waterfalls.",
-       "They keep to shady canyons between about 3,500 and 5,500 feet.",
+       "They favor shady canyons between about 3,500 and 5,500 feet.",
        "cones"
       ]
      ],
@@ -230,34 +230,34 @@ export const TREES = {
      "n": "Sugar pine",
      "s": "Pinus lambertiana",
      "t": "KPV",
-     "st": "Abundant here but declining. Not federally listed (IUCN Least Concern).",
+     "st": "Abundant in the park, though declining. Not federally listed (IUCN Least Concern).",
      "where": "Lower montane forest, mixed with other conifers.",
-     "why": "The largest pine. The largest one known grows here. It is losing ground to disease, drought and beetles.",
-     "know": "Five needles in a bundle. Long level branches with very long cones hanging from the tips.",
+     "why": "The world’s largest pine, with the largest known individual growing in Yosemite, now losing ground to disease, drought, and beetles.",
+     "know": "Five needles per bundle and long, level branches with very long cones hanging from the tips.",
      "facts": [
       [
-       "Sugar pine is named for a real sugar.",
-       "Sweet white sap can ooze from a wound in the wood. A 1939 park book says local Native people used it as medicine.",
+       "Sugar pine takes its name from a real sugar in its sap.",
+       "Sweet white sap can ooze from wounded wood; a 1939 park book notes that local Native American peoples used it as medicine.",
        "cones"
       ],
       [
        "Most sugar pine seeds land close to the parent tree.",
-       "About 80 of every 100 fall within 100 feet. One cone can hold up to 150 seeds.",
+       "About 80 of every 100 fall within 100 feet, and a single cone can hold up to 150 seeds.",
        "feispinlam"
       ],
       [
-       "Sugar pines in Yosemite, Sequoia and Kings Canyon have been declining for about 30 years.",
-       "Long-term plots show it. A 2026 study names blister rust and crowding among the main causes.",
+       "Sugar pines in Yosemite, Sequoia, and Kings Canyon have declined for about 30 years.",
+       "Long-term forest plots document the drop, and a 2026 study names blister rust and crowding among the main causes.",
        "battles26"
       ],
       [
-       "The rust that kills sugar pines cannot spread from pine to pine.",
-       "White pine blister rust has to pass through currants, gooseberries or a few other plants first. It came from overseas and reached the southern Sierra by the 1960s.",
+       "The rust that kills sugar pines cannot spread directly from pine to pine.",
+       "White pine blister rust must pass through currants, gooseberries, or a few other plants first. Introduced from overseas, it reached the southern Sierra Nevada by the 1960s.",
        "ucrust"
       ],
       [
-       "Scientists are looking for sugar pines that can fight off blister rust.",
-       "Cones go to genetic centers, where the seedlings are given the disease on purpose. The survivors can be planted back.",
+       "Scientists are searching for sugar pines that can resist blister rust.",
+       "Cones go to genetic centers, where researchers intentionally expose seedlings to the disease so survivors can be planted back.",
        "sugarstudy"
       ]
      ],
@@ -270,23 +270,23 @@ export const TREES = {
      "s": "Abies concolor",
      "t": "K",
      "st": "Abundant.",
-     "where": "Lower and upper montane forest, with some in the Valley.",
-     "why": "One of the most common trees of the middle heights. Old ones make bear dens.",
-     "know": "Flat needles with a half twist at the base. Gray bark. Upright cones 3 to 5 inches long.",
+     "where": "Lower and upper montane forest, with some stands in Yosemite Valley.",
+     "why": "One of the most abundant trees of Yosemite’s middle elevations; old hollow trunks provide bear dens.",
+     "know": "Flat needles with a half twist at the base, gray bark, and upright cones 3 to 5 inches long.",
      "facts": [
       [
        "A white fir needle has a half twist at its base.",
-       "A red fir needle does not twist, and it has four sides.",
+       "A red fir needle has four sides and does not twist.",
        "cones"
       ],
       [
        "Bears have used hollow firs as dens in Yosemite.",
-       "A fungus rots the heart of old firs. A 1939 park book says almost all the bear dens found in trees here were in firs.",
+       "A fungus decays the heartwood of old firs; a 1939 park book reported that nearly all tree dens found in Yosemite were in firs.",
        "cones"
       ],
       [
        "In one forest plot near Crane Flat, about 7 of every 10 tree stems are white fir.",
-       "Scientists tagged 34,458 stems in 63 acres. Of those, 24,481 were white fir.",
+       "Scientists tagged 34,458 stems across 63 acres, and 24,481 of them were white fir.",
        "lutz12"
       ]
      ],
@@ -299,13 +299,13 @@ export const TREES = {
      "s": "Sequoiadendron giganteum",
      "t": "KPSHV",
      "st": "Rare in the park. IUCN Endangered.",
-     "where": "Three groves in the lower montane forest: Mariposa, Tuolumne and Merced.",
-     "why": "The park’s best-known tree. Endangered worldwide, native only to the Sierra Nevada, and central to park history.",
-     "know": "Huge trunk, thick soft cinnamon bark, scale-like leaves, cones the size of a chicken’s egg.",
+     "where": "Three groves in the lower montane forest: Mariposa, Tuolumne, and Merced.",
+     "why": "Yosemite’s best-known tree, endangered worldwide, native only to the Sierra Nevada, and central to park history.",
+     "know": "Massive trunk, thick soft cinnamon bark, scale-like leaves, and cones the size of a chicken’s egg.",
      "facts": [
       [
-       "The giant sequoia grows wild only in the Sierra Nevada, and it is listed as endangered.",
-       "It grows in about 67 groves. Together they cover about 35,000 acres.",
+       "Giant sequoias grow wild only in the Sierra Nevada and are listed as endangered.",
+       "They grow in about 67 groves that together cover about 35,000 acres.",
        "iucnseq"
       ]
      ],
@@ -319,33 +319,33 @@ export const TREES = {
      "s": "Cornus nuttallii",
      "t": "V",
      "st": "Common.",
-     "where": "Moist forest and shade in the lower mountains. In the Valley: Happy Isles, Fern Spring, Pohono Bridge.",
-     "why": "A showy spring bloom and red fall color.",
-     "know": "Big white “flowers,” opposite leaves with deeply pressed veins, clusters of red fruit.",
+     "where": "Moist, shady lower montane forest; in Yosemite Valley, look near Happy Isles, Fern Spring, and Pohono Bridge.",
+     "why": "Brings showy white spring blooms and red fall foliage to the forest understory.",
+     "know": "Large white “flowers,” opposite leaves with deeply pressed veins, and clusters of red fruit.",
      "facts": [
       [
-       "A dogwood “flower” is really a crowd of tiny flowers.",
-       "The white “petals” are four to six bracts. The real flowers are the small greenish ones in the button in the middle.",
+       "A Pacific dogwood “flower” is actually a cluster of tiny blossoms.",
+       "Four to six white leaf-like bracts surround small greenish true flowers in the central button.",
        "broadleaf"
       ],
       [
        "Pacific dogwoods often bloom twice in one year.",
-       "They flower in spring and often again in late summer or early fall.",
+       "They flower in spring and often bloom again in late summer or early fall.",
        "feiscornut"
       ],
       [
-       "Band-tailed pigeons and Pileated Woodpeckers eat dogwood fruit.",
-       "Many other birds do too.",
+       "Band-tailed pigeons and pileated woodpeckers eat Pacific dogwood fruit.",
+       "Many other forest birds feed on the berries as well.",
        "feiscornut"
       ],
       [
-       "The park watches for a disease of dogwoods called anthracnose.",
-       "The fungus came from elsewhere. The park’s forest pest page does not list it as present in Yosemite.",
+       "Park staff watch for a dogwood disease called anthracnose.",
+       "This introduced fungus is not listed as present in Yosemite on the park’s forest pest page.",
        "pests feiscornut"
       ],
       [
-       "In one forest plot near Crane Flat, dogwood was the third most numerous tree.",
-       "Scientists counted 2,368 dogwood stems, after white fir and sugar pine.",
+       "In one forest plot near Crane Flat, Pacific dogwood was the third most numerous tree.",
+       "Scientists counted 2,368 dogwood stems, behind only white fir and sugar pine.",
        "lutz12"
       ]
      ],
@@ -357,18 +357,18 @@ export const TREES = {
      "n": "Bigleaf maple",
      "s": "Acer macrophyllum",
      "t": "V",
-     "where": "Lower forest and shady cliff bases, such as along the south wall of the Valley.",
-     "why": "The big maple of the Valley walls, bright yellow in fall.",
-     "know": "Very large leaves with deep lobes. Winged seeds.",
+     "where": "Lower forest and shady cliff bases, including along the south wall of Yosemite Valley.",
+     "why": "The large maple of Yosemite Valley’s cliff bases, turning bright yellow in fall.",
+     "know": "Very large, deeply lobed leaves and winged seeds.",
      "facts": [
       [
        "Bigleaf maple has the largest leaves of any maple in North America.",
-       "They measure 4 to 10 inches across.",
+       "Individual leaves measure 4 to 10 inches across.",
        "feisacemac"
       ],
       [
-       "Look along the south wall of Yosemite Valley for yellow maples in fall.",
-       "The park’s fall color page points there.",
+       "Look along the south wall of Yosemite Valley for bright yellow bigleaf maples in fall.",
+       "The park’s fall color guide highlights that wall.",
        "fallcolor"
       ]
      ],
@@ -381,13 +381,13 @@ export const TREES = {
      "s": "Umbellularia californica",
      "t": "V",
      "st": "Uncommon.",
-     "where": "Moist, rocky soil at cliff bases, for example above Arch Rock.",
-     "why": "The leaf visitors remember by smell.",
-     "know": "Glossy evergreen leaves 3 to 6 inches long with a camphor smell when crushed.",
+     "where": "Moist, rocky soil at cliff bases, such as above Arch Rock.",
+     "why": "An aromatic broadleaf tree visitors remember by smell.",
+     "know": "Glossy evergreen leaves 3 to 6 inches long that smell strongly of camphor when crushed.",
      "facts": [
       [
        "A crushed California bay leaf smells sharply of camphor.",
-       "The tree is also called pepperwood and Oregon myrtle.",
+       "The tree is also known as pepperwood and Oregon myrtle.",
        "broadleaf"
       ]
      ],
@@ -399,19 +399,19 @@ export const TREES = {
      "n": "White alder",
      "s": "Alnus rhombifolia",
      "t": "",
-     "st": "Uncommon on the park list.",
-     "where": "Moist sandy stream banks up to about 4,500 feet: the Merced River, Happy Isles, Mirror Lake.",
-     "why": "A main streamside tree of the lower park.",
-     "know": "Toothed oval leaves, small woody cone-like seed cases, smooth steel-gray young bark.",
+     "st": "Uncommon on the park species list.",
+     "where": "Moist, sandy streambanks up to about 4,500 feet, including the Merced River, Happy Isles, and Mirror Lake.",
+     "why": "A key streamside tree of Yosemite’s lower elevations.",
+     "know": "Toothed oval leaves, small woody cone-like seed cases, and smooth steel-gray young bark.",
      "facts": [
       [
-       "White alders carry little woody “cones,” but they are not conifers.",
-       "These seed cases are a quarter to half an inch long.",
+       "White alders carry small woody “cones,” though they are not conifers.",
+       "These seed cases measure a quarter to half an inch long.",
        "broadleaf"
       ],
       [
-       "Alder Creek near Wawona is named for its white alders.",
-       "They grow thickly along parts of it.",
+       "Alder Creek near Wawona takes its name from its white alders.",
+       "They grow thickly along stretches of the creek.",
        "broadleaf"
       ]
      ],
@@ -424,18 +424,18 @@ export const TREES = {
      "s": "Populus trichocarpa",
      "t": "",
      "st": "Common.",
-     "where": "Stream banks and moist meadows, rarely above 4,500 feet.",
-     "why": "The big riverside tree of the Valley, Wawona and Hetch Hetchy.",
-     "know": "Smooth pale gray young bark, dark ridged old bark, yellow fall leaves.",
+     "where": "Streambanks and moist meadows, rarely above 4,500 feet.",
+     "why": "The tall riverside tree of Yosemite Valley, Wawona, and Hetch Hetchy.",
+     "know": "Smooth pale gray young bark, dark ridged mature bark, and yellow fall foliage.",
      "facts": [
       [
-       "In midsummer the cottonwoods fill the air with “cotton.”",
-       "Their seed capsules split and release tiny seeds on soft white threads.",
+       "In midsummer, black cottonwoods fill the air with drifting “cotton.”",
+       "Splitting seed capsules release tiny seeds on soft white threads.",
        "broadleaf"
       ],
       [
-       "A black cottonwood is either male or female.",
-       "Pollen and seeds grow on separate trees, so only some trees shed cotton.",
+       "Each black cottonwood is either male or female.",
+       "Pollen and seeds develop on separate trees, so only some trees shed cotton.",
        "broadleaf"
       ]
      ],
@@ -452,24 +452,24 @@ export const TREES = {
      "n": "Red fir",
      "s": "Abies magnifica",
      "t": "KH",
-     "st": "Abundant (the list has two varieties).",
-     "where": "Upper montane forest, where the snow lies deep.",
-     "why": "The main tree of the deep-snow forest. Its bark fed the old Firefall.",
-     "know": "Four-sided needles with no twist. Thick bark with zigzag furrows, bright red inside. Level tiers of branches. Upright cones 5 to 8 inches.",
+     "st": "Abundant (the park species list includes two varieties).",
+     "where": "Upper montane forest, where winter snow lies deep.",
+     "why": "The dominant tree of the deep-snow forest; its bark once fed Yosemite’s historic Firefall.",
+     "know": "Four-sided untwisted needles, thick bark with zigzag furrows that is bright red inside, level tiers of branches, and upright cones 5 to 8 inches long.",
      "facts": [
       [
-       "Fir cones stand up on the branch and come apart there.",
-       "The scales and seeds drop one by one and leave a bare stalk, like a candle.",
+       "True fir cones stand upright on the branch and break apart there.",
+       "Scales and seeds drop one by one, leaving a bare upright stalk like a candle.",
        "cones"
       ],
       [
        "Red fir bark is bright red inside.",
-       "White fir bark is yellowish and corky inside. Look where bark has already broken off.",
+       "White fir bark is yellowish and corky inside. Inspect pieces where bark has already broken off.",
        "cones"
       ],
       [
-       "You can estimate the age of a young red fir by its tiers.",
-       "Branches grow in rings around the trunk, and counting the rings gives a close answer.",
+       "You can estimate a young red fir’s age by its branch tiers.",
+       "Branches grow in rings around the trunk, and counting those rings gives a close estimate.",
        "cones"
       ]
      ],
@@ -482,18 +482,18 @@ export const TREES = {
      "s": "Pinus jeffreyi",
      "t": "KV",
      "st": "Abundant.",
-     "where": "Dry, rocky, sunny ground, around Tuolumne Meadows, and on some high summits.",
-     "why": "The pine of hard, rocky, high ground, and the tree of a famous Yosemite photograph.",
-     "know": "Like ponderosa, but bark crevices smell of vanilla or pineapple. Big cones whose prickles point in. Bluish-green needles.",
+     "where": "Dry, rocky, sunlit ground, around Tuolumne Meadows, and on some high summits.",
+     "why": "The pine of rugged high granite slopes and the subject of a famous Yosemite photograph.",
+     "know": "Resembles ponderosa pine, but bark crevices smell of vanilla or pineapple; large cones have inward-pointing prickles; needles are bluish green.",
      "facts": [
       [
        "A Jeffrey pine keeps each needle for five to nine years.",
-       "A ponderosa keeps them about three, so a Jeffrey often looks fuller.",
+       "Ponderosa pines keep theirs for about three years, so Jeffrey pine crowns often look fuller.",
        "cones"
       ],
       [
-       "The lone pine on top of Sentinel Dome was a Jeffrey pine.",
-       "Carleton Watkins photographed it in 1867. It died in the drought of 1976 and 1977 and fell in 2003.",
+       "The lone pine atop Sentinel Dome was a Jeffrey pine.",
+       "Carleton Watkins photographed it in 1867. It died during the drought of 1976 and 1977 and fell in 2003.",
        "sentinelpine motherlode"
       ]
      ],
@@ -507,27 +507,27 @@ export const TREES = {
      "t": "V",
      "st": "Common.",
      "where": "Bare granite, such as along Tioga Road past Tenaya Lake.",
-     "why": "Ancient, twisted trees on bare granite.",
-     "know": "Thick twisted trunk, cinnamon bark that tears in ribbons, tiny scale leaves, blue-black berries.",
+     "why": "Ancient, wind-sculpted trees rooted directly in bare granite.",
+     "know": "Thick twisted trunk, cinnamon bark that shreds in ribbons, tiny scale-like leaves, and blue-black berries.",
      "facts": [
       [
-       "A juniper berry is really a cone.",
-       "Its scales have turned soft. Animals eat them, and Native people once did too.",
+       "A juniper berry is actually a cone.",
+       "Its scales have turned soft; wildlife eat them, and Native American peoples once gathered them too.",
        "cones"
       ],
       [
-       "One Sierra juniper has been dated at 2,675 years old.",
-       "It is known as the Scofield Juniper. Its age comes from matching its growth rings.",
+       "One Sierra juniper has been dated to 2,675 years old.",
+       "Known as the Scofield Juniper, its age comes from matching its growth rings.",
        "gymnojun"
       ],
       [
-       "The largest known juniper grows next door, in the Stanislaus National Forest.",
-       "The Bennett Juniper is about 12.7 feet thick and 85 feet tall.",
+       "The largest known Sierra juniper grows just outside the park in the Stanislaus National Forest.",
+       "The Bennett Juniper measures about 12.7 feet thick and 85 feet tall.",
        "gymnojun"
       ],
       [
        "John Muir counted 1,140 rings in a juniper stump less than 3 feet thick.",
-       "He thought some of the biggest junipers were 2,000 years old or more.",
+       "He estimated that some of the largest junipers were 2,000 years old or more.",
        "cones"
       ]
      ],
@@ -541,27 +541,27 @@ export const TREES = {
      "t": "V",
      "st": "Common.",
      "where": "Moist ground, rarely below 5,000 feet.",
-     "why": "Not much of the forest, but many animals use it. Bright fall color.",
-     "know": "Small, nearly round leaves on flat stalks. Smooth whitish bark that scars dark.",
+     "why": "Covers only a small share of the forest yet supports many wildlife species and brings bright fall color.",
+     "know": "Small, nearly round leaves on flat stalks and smooth whitish bark that scars dark.",
      "facts": [
       [
-       "Aspen leaves tremble because their stalks are flat.",
-       "The long stalk is flattened from the sides, so the leaf twists in a light breeze.",
+       "Quaking aspen leaves tremble because their stalks are flattened.",
+       "The long stalk is flattened from the sides, letting the leaf twist in a light breeze.",
        "broadleaf aspenblog"
       ],
       [
-       "A whole aspen grove can be one living thing.",
-       "Stands are often clones of a single tree, joined by their roots.",
+       "An entire aspen grove can be a single living organism.",
+       "Stands are often clones of one tree, connected by shared roots.",
        "aspenblog"
       ],
       [
-       "Bears sometimes mark aspen trunks by scratching them.",
-       "Aspen bark scars easily.",
+       "Bears sometimes mark quaking aspen trunks by scratching them.",
+       "Smooth aspen bark scars easily.",
        "aspenblog"
       ],
       [
-       "Aspen is a small part of Sierra forests, but many kinds of life depend on it.",
-       "A scientific review says so. How much aspen has declined is still debated.",
+       "Quaking aspen makes up a small part of Sierra Nevada forests, yet many species depend on it.",
+       "A scientific review confirms its importance, though the extent of aspen decline remains debated.",
        "rogers07"
       ]
      ],
@@ -579,18 +579,18 @@ export const TREES = {
      "s": "Pinus contorta",
      "t": "K",
      "st": "Abundant.",
-     "where": "Subalpine forest, with some along the Merced River in the Valley.",
-     "why": "The tree of meadow edges and much of the high forest. Needleminer outbreaks happen in it.",
-     "know": "Two needles in a bundle (the only pine here with two). Thin, scaly, grayish bark. Small cones.",
+     "where": "Subalpine forest, with some stands along the Merced River in Yosemite Valley.",
+     "why": "The tree of high meadow edges and much of the subalpine forest, shaped by lodgepole needle miner outbreaks.",
+     "know": "Two needles per bundle (Yosemite’s only two-needle pine), thin scaly grayish bark, and small cones.",
      "facts": [
       [
-       "Lodgepole pines grow in Yosemite Valley too.",
-       "It is a high mountain tree, but some stand along the Merced River at about 4,000 feet.",
+       "Lodgepole pines also grow in Yosemite Valley.",
+       "Though primarily a high-mountain tree, some stand along the Merced River at about 4,000 feet.",
        "cones"
       ],
       [
-       "Old photographs show young trees moving into Tuolumne Meadows.",
-       "The Park Service says sheep grazing and the building of Tioga Road are likely causes of some of it.",
+       "Historic photographs show young lodgepole pines moving into Tuolumne Meadows.",
+       "The National Park Service cites past sheep grazing and construction of Tioga Road as likely causes of some of this shift.",
        "cceco"
       ]
      ],
@@ -603,23 +603,23 @@ export const TREES = {
      "s": "Pinus monticola",
      "t": "K",
      "st": "Abundant.",
-     "where": "Subalpine forest, up to just below tree line.",
-     "why": "A main tree of the high forest, and another victim of blister rust.",
-     "know": "Five needles. Bark in small square plates. Narrow curved cones 6 to 8 inches long.",
+     "where": "Subalpine forest, reaching just below tree line.",
+     "why": "A dominant tree of the subalpine forest, also threatened by white pine blister rust.",
+     "know": "Five needles per bundle, bark in small square plates, and narrow curved cones 6 to 8 inches long.",
      "facts": [
       [
-       "Western white pine bark looks like a checkerboard.",
-       "It breaks into small, nearly square plates. No other Yosemite conifer has that pattern.",
+       "Western white pine bark resembles a checkerboard.",
+       "It breaks into small, nearly square plates, a pattern no other Yosemite conifer shares.",
        "cones"
       ],
       [
        "Use elevation to tell a young western white pine from a young sugar pine.",
-       "Their needles look alike. Sugar pine seldom grows above 7,500 feet, and western white pine rarely grows below 8,000.",
+       "Their needles look alike, but sugar pine seldom grows above 7,500 feet and western white pine rarely grows below 8,000 feet.",
        "cones"
       ],
       [
-       "Blister rust is spreading in western white pines next door to Yosemite.",
-       "In Sequoia and Kings Canyon the share of infected trees rose from 3% to more than 8% in about 20 years.",
+       "Blister rust is spreading among western white pines next door to Yosemite.",
+       "In Sequoia and Kings Canyon, the share of infected trees rose from 3% to more than 8% in about 20 years.",
        "whitepines"
       ]
      ],
@@ -633,21 +633,21 @@ export const TREES = {
      "t": "K",
      "st": "Abundant.",
      "where": "Shaded, snowy slopes, such as along Tioga Road between Tenaya Lake and Tuolumne Meadows.",
-     "why": "The signature tree of high, snowy north slopes.",
-     "know": "Drooping tip. Short needles all around the twig. Cones about 2 inches, bluish-purple when young.",
+     "why": "The signature tree of high, snowy north-facing slopes.",
+     "know": "Drooping treetop, short needles radiating all around the twig, and cones about 2 inches long that appear bluish purple when young.",
      "facts": [
       [
-       "You can spot a mountain hemlock by its drooping top.",
-       "The tip bends over, and it shows from far away.",
+       "You can spot a mountain hemlock by its drooping treetop.",
+       "The tip bends over and stands out from far away.",
        "cones"
       ],
       [
-       "Many mountain hemlock trunks are bent at the bottom.",
-       "Heavy snow pushed them over when they were saplings, and they never fully straightened.",
+       "Many mountain hemlock trunks curve at the base.",
+       "Heavy snow pushed them over as saplings, and they never fully straightened.",
        "cones"
       ],
       [
-       "John Muir thought mountain hemlock the most beautiful of California’s conifers.",
+       "John Muir considered mountain hemlock the most beautiful of California’s conifers.",
        "He called it “the most singularly beautiful of all the California coniferae.”",
        "cones"
       ]
@@ -660,34 +660,34 @@ export const TREES = {
      "n": "Whitebark pine",
      "s": "Pinus albicaulis",
      "t": "KPV",
-     "st": "Abundant in the park. Threatened under the Endangered Species Act since December 2022.",
-     "where": "The highest forest and tree line, for example around Tioga Pass.",
-     "why": "The tree at tree line. Clark’s Nutcracker plants it. Federally threatened.",
-     "know": "Five needles clustered at branch tips. Pale smooth young bark. Low mats at the highest elevations. Purple cones that break apart on the tree.",
+     "st": "Abundant in the park. Listed as federally threatened under the Endangered Species Act since December 2022.",
+     "where": "The highest subalpine forest and tree line, such as around Tioga Pass.",
+     "why": "A federally threatened tree-line specialist planted by Clark’s nutcrackers.",
+     "know": "Five needles clustered at branch tips, smooth pale young bark, low mats at the highest elevations, and purple cones that break apart on the tree.",
      "facts": [
       [
-       "A tiny whitebark pine can be very old.",
-       "John Muir counted 255 rings in one that was not three feet tall and only 3.5 inches thick.",
+       "A tiny whitebark pine can be centuries old.",
+       "John Muir counted 255 rings in one less than three feet tall and only 3.5 inches thick.",
        "cones"
       ],
       [
-       "Yosemite’s whitebark pines are far healthier than most.",
-       "A study of national parks found blister rust on 29 to 54 of every 100 whitebarks in most parks, and on fewer than 1 in 100 in Yosemite.",
+       "Yosemite’s whitebark pines remain far healthier than most.",
+       "A study of national parks found blister rust on 29 to 54 of every 100 whitebark pines in most parks, compared with fewer than 1 in 100 in Yosemite.",
        "jules20"
       ],
       [
-       "Only about 1 whitebark pine in 1,000 in Yosemite had blister rust when scientists checked.",
-       "They measured 35 plots, using data from 2012 to 2017, and found sick trees in only one plot.",
+       "Only about 1 whitebark pine in 1,000 in Yosemite had blister rust during park monitoring.",
+       "Scientists measured 35 plots using data from 2012 to 2017 and found infected trees in only one plot.",
        "nesmith19"
       ],
       [
        "Large whitebark pines became more common in Yosemite from the 1930s to the 1990s.",
-       "Ponderosa, Jeffrey, sugar and lodgepole pines lost large trees in the same years.",
+       "Ponderosa, Jeffrey, sugar, and lodgepole pines lost large trees during those same decades.",
        "lutz"
       ],
       [
-       "It is against the law to damage a whitebark pine on federal land.",
-       "It is a threatened species. By 2016 about half of all standing whitebark pines, across its whole range, were dead.",
+       "Federal law prohibits damaging a whitebark pine on federal land.",
+       "It is a threatened species; by 2016, about half of all standing whitebark pines across its entire range were dead.",
        "fwswbp"
       ]
      ],
@@ -707,17 +707,17 @@ export const TREES = {
      "t": "",
      "st": "Uncommon.",
      "where": "A few separate spots on low, warm slopes.",
-     "why": "One of the least common pines in the park, and easy to know by its cones.",
-     "know": "Rings of small closed cones stuck around the trunk and branches. Three short needles, 3 to 5 inches.",
+     "why": "One of the park’s least common pines, easily identified by its persistent cones.",
+     "know": "Rings of small closed cones clinging around the trunk and branches, and three short needles 3 to 5 inches long.",
      "facts": [
       [
        "A knobcone pine wears its cones in rings around the trunk.",
-       "They stay shut and cling to the tree for years.",
+       "The cones stay tightly shut and cling to the tree for years.",
        "cones"
       ],
       [
-       "A knobcone pine can make cones when it is only 2 or 3 feet tall.",
-       "It may be just 3 to 8 years old. Some old cones end up buried inside the growing trunk.",
+       "A knobcone pine can produce cones when it is only 2 or 3 feet tall.",
+       "It may be just 3 to 8 years old, and some older cones become buried inside the growing trunk.",
        "cones"
       ]
      ],
@@ -730,23 +730,23 @@ export const TREES = {
      "s": "Torreya californica",
      "t": "",
      "st": "Uncommon.",
-     "where": "Shady canyons at low and middle elevations, such as the Merced canyon.",
-     "why": "An ancient kind of conifer that grows only in California, and is uncommon here.",
-     "know": "Flat sprays of stiff, very sharp needles. Green plum-like seeds in fall. A strong smell when crushed.",
+     "where": "Shady canyons at low and middle elevations, such as the Merced River canyon.",
+     "why": "An ancient conifer species native only to California, uncommon in Yosemite.",
+     "know": "Flat sprays of stiff, very sharp needles, green plum-like seeds in fall, and a sharp smell when crushed.",
      "facts": [
       [
        "California nutmeg is not the nutmeg in your kitchen.",
-       "Its seed only looks like one. Kitchen nutmeg comes from an unrelated tropical tree.",
+       "Its seed merely resembles kitchen nutmeg, which comes from an unrelated tropical tree.",
        "cones"
       ],
       [
-       "California nutmeg has been nicknamed the stinking yew.",
-       "Its crushed leaves give off a sharp smell.",
+       "California nutmeg has earned the nickname stinking yew.",
+       "Its crushed leaves release a sharp odor.",
        "cones"
       ],
       [
-       "Native people made bows from nutmeg and incense-cedar wood.",
-       "A 1939 park book records it.",
+       "Native American peoples made bows from California nutmeg and incense-cedar wood.",
+       "A 1939 park book records this practice.",
        "cones"
       ]
      ],
@@ -759,18 +759,18 @@ export const TREES = {
      "s": "Pinus monophylla",
      "t": "H",
      "st": "Uncommon.",
-     "where": "Mostly east of the Sierra crest. Only a few places in the park.",
-     "why": "The only pine with single needles. Its nuts were an important Native food.",
-     "know": "Stiff, curved, single needles about 1.5 inches long. A short, round tree that looks like an old apple tree.",
+     "where": "Mostly east of the Sierra Nevada crest, with only a few places inside the park.",
+     "why": "The only US pine with single needles; its pine nuts provided an important Native American food.",
+     "know": "Stiff, curved, single needles about 1.5 inches long on a short, rounded tree resembling an old apple tree.",
      "facts": [
       [
-       "The single-leaf pinyon is a pine with its needles one at a time.",
+       "Single-leaf pinyon grows its needles one at a time instead of in bundles.",
        "No other pine in the United States has single needles.",
        "cones"
       ],
       [
-       "Single-leaf pinyon nuts were an important food for Native people.",
-       "The seeds are plentiful and good to eat.",
+       "Single-leaf pinyon nuts provided an important food for Native American peoples.",
+       "The trees yield plentiful, edible seeds.",
        "cones"
       ]
      ],

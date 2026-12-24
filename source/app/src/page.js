@@ -145,7 +145,7 @@ function facts(p, c) {
 function questions(p, c) {
   const L = about(QA, 5, c.id);
   if (!L.length) return;
-  const w = H('div', { class: 'cols' }, section(p, 'Questions people ask', 'qna', 'questions'));
+  const w = H('div', { class: 'cols' }, section(p, 'Questions visitors ask', 'qna', 'questions'));
   L.forEach(q => {
     const a = H('article', { class: 'fact' }, w);
     H('h4', {}, a, q[0]);
@@ -158,7 +158,7 @@ function corrections(p, c) {
     N = about(NEWS, 3, c.id),
     S = about(SAFE, 2, c.id);
   if (!M.length && !N.length && !S.length) return;
-  const w = H('div', { class: 'cols' }, section(p, 'Often said, and what the evidence shows', 'fix', 'fix'));
+  const w = H('div', { class: 'cols' }, section(p, 'Commonly heard, and what the evidence shows', 'fix', 'fix'));
   M.forEach(m => {
     const a = H('article', { class: 'fact' }, w);
     para(a, m[0], 'said');
@@ -174,7 +174,7 @@ function corrections(p, c) {
   S.forEach(m => {
     const a = H('article', { class: 'fact' }, w);
     para(a, m[0], 'said true');
-    H('h4', {}, a, 'This one is true.');
+    H('h4', {}, a, 'This claim is true.');
     para(a, m[1]);
   });
 }
@@ -200,9 +200,9 @@ function voices(p, c) {
 }
 function evidence(p, c) {
   const w = H('div', { class: 'three' }, p);
-  if (c.know) para(section(w, 'How we know this'), c.know);
+  if (c.know) para(section(w, 'How we know'), c.know);
   if (c.sure) {
-    const u = H('ul', { class: 'sure' }, section(w, 'How sure we are'));
+    const u = H('ul', { class: 'sure' }, section(w, 'Scientific confidence'));
     c.sure.forEach(([a, b]) => {
       const l = H('li', {}, u);
       H('b', {}, l, a);
@@ -222,7 +222,7 @@ function evidence(p, c) {
 function neighbors(p, c) {
   const i = ALL.indexOf(c),
     f = H('nav', { class: 'pn', 'aria-label': 'Other pages' }, p);
-  if (i > 0) btn(f, 'Back: ' + ALL[i - 1].nav, () => A.go(ALL[i - 1].id));
+  if (i > 0) btn(f, 'Previous: ' + ALL[i - 1].nav, () => A.go(ALL[i - 1].id));
   if (i < ALL.length - 1) btn(f, 'Next: ' + ALL[i + 1].nav, () => A.go(ALL[i + 1].id), true);
 }
 export function below(p, c) {
@@ -244,7 +244,7 @@ export const jumpsFor = c => {
   if (cards) o.push([`${cards} species cards`, '#species']);
   if (n) o.push([`${n} facts`, '#facts']);
   if (c.jumps) o.push(...c.jumps);
-  if (about(QA, 5, c.id).length) o.push(['Questions people ask', '#questions']);
+  if (about(QA, 5, c.id).length) o.push(['Questions visitors ask', '#questions']);
   if (n) o.push(['Sources', '#sources']);
   o.push(['Program tips', '#tips']);
   return o;
@@ -254,9 +254,9 @@ export const jumpsFor = c => {
 const EPC = {
   I: 'People depend on natural systems',
   II: 'People influence natural systems',
-  III: 'Nature moves in cycles that people depend on and can change',
-  IV: 'Matter moves between nature and people, and no boundary stops it',
-  V: 'Decisions about nature have to weigh many different things',
+  III: 'Natural systems move in cycles that people depend on and can alter',
+  IV: 'Matter moves between natural systems and human communities without respecting boundaries',
+  V: 'Decisions about natural resources require weighing many competing factors',
 };
 const box = (w, title, cl) => {
   const s = H('section', { class: 'tip-b ' + (cl || '') }, w);
@@ -277,32 +277,32 @@ export function tips(p, c) {
   para(
     p,
     c.kind === 'page' && FACTS[c.id]
-      ? 'Ideas for using the facts on this page with a group.'
+      ? 'Ideas for sharing the facts on this page with a group.'
       : 'Ideas for using this page with a group.',
     'lede',
   );
   const w = H('div', { class: 'tipg' }, p);
   if (t.fact) para(box(w, 'A fact to open with', 'lead'), t.fact);
   if (ask) para(box(w, 'A question to ask', 'lead'), ask);
-  if (act) para(box(w, 'Something to do together', 'wide'), act);
+  if (act) para(box(w, 'Activity to try together', 'wide'), act);
   if (t.tricks) {
     const u = H(
       'ul',
       {},
-      box(w, t.tricks.length > 1 ? 'Tricks that help' : 'A trick that helps', t.tricks.length > 2 ? 'wide' : ''),
+      box(w, t.tricks.length > 1 ? 'Interpretive tips' : 'Interpretive tip', t.tricks.length > 2 ? 'wide' : ''),
     );
     t.tricks.forEach(q => H('li', {}, u, q));
   }
-  if (t.where) para(box(w, 'A good place for it'), t.where);
-  if (t.props) para(box(w, 'Worth packing'), t.props);
+  if (t.where) para(box(w, 'Where to share it'), t.where);
+  if (t.props) para(box(w, 'Suggested props'), t.props);
   if (t.care) para(box(w, 'Take care'), t.care);
-  if (theme) para(box(w, 'A theme to try'), theme);
+  if (theme) para(box(w, 'Interpretive theme'), theme);
   if (props.length) {
-    const b = box(w, 'Something to carry and show');
+    const b = box(w, 'Hands-on demonstrations');
     props.forEach(q => btn(b, q.t, () => A.go('props.' + q.id)));
   }
   if (back.length) {
-    const b = box(w, 'Questions to hand back');
+    const b = box(w, 'Questions to turn back to visitors');
     back.slice(0, 3).forEach(q => {
       const d = para(b, '');
       H('strong', {}, d, q[0]);
@@ -320,7 +320,7 @@ export function tips(p, c) {
     });
     para(
       b,
-      `The codes are California science and history standards. We wrote the tasks ourselves.${t.epc ? ` California’s environmental principle ${t.epc} fits here: ${EPC[t.epc].toLowerCase()}.` : ''}`,
+      `These codes reference California science and history standards; the suggested activities are original to this handbook.${t.epc ? ` California’s Environmental Principle ${t.epc} applies here: ${EPC[t.epc].toLowerCase()}.` : ''}`,
       'dim',
     );
   }
@@ -331,7 +331,7 @@ export function tips(p, c) {
   }
   if (story) {
     const d = H('details', { class: 'tip-b wide story' }, w);
-    H('summary', {}, d, 'A two-minute story that you can borrow');
+    H('summary', {}, d, 'A two-minute interpretive story');
     if (tell.hook) para(d, tell.hook);
     para(d, story);
     if (tell.door) para(d, tell.door);
@@ -340,7 +340,7 @@ export function tips(p, c) {
   const b = H('div', { class: 'bar' }, p);
   if (FACTS[c.id]) {
     btn(b, 'Print the facts on this page', () => printFacts(c), true);
-    btn(b, photo(c) ? 'Print these tips, with a picture on the back' : 'Print these tips', () => printTips(c));
+    btn(b, photo(c) ? 'Print these tips, with an image on the back' : 'Print these tips', () => printTips(c));
   }
-  if (c.tell && c.id !== 'numbers') btn(b, 'Build a program with this subject', () => A.go('build.with.' + c.id));
+  if (c.tell && c.id !== 'numbers') btn(b, 'Build a program on this topic', () => A.go('build.with.' + c.id));
 }

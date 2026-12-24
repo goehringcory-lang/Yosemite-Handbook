@@ -12,15 +12,15 @@ import { chips, filters, nothing, pageName, photoOf, shelf } from './cards.js';
 // The groups: address, name, the card whose photograph stands for it, the page that holds its cards, which parts of
 // that page, one line about it, and a shorter name where the first one is long
 export const KINDS = [
-  ['mammals', 'Mammals', 'Coyote', 'mammals', /./, 'About 90 kinds live in the park, and 17 of them are bats.'],
-  ['birds', 'Birds', 'Steller’s Jay', 'birds', /./, 'People have recorded 262 kinds of birds in the park.'],
+  ['mammals', 'Mammals', 'Coyote', 'mammals', /./, 'About 90 mammal species live in Yosemite, including 17 species of bats.'],
+  ['birds', 'Birds', 'Steller’s Jay', 'birds', /./, 'Observers have recorded 262 bird species in Yosemite.'],
   [
     'amphibians',
     'Amphibians',
     'Yosemite toad',
     'water',
     /^(Frogs|Salamanders)/,
-    'The park counts 11 native kinds of frogs, toads and salamanders, and the bullfrog, which people brought in.',
+    'Yosemite has 11 native species of frogs, toads, and salamanders, plus the introduced American bullfrog.',
   ],
   [
     'reptiles',
@@ -28,7 +28,7 @@ export const KINDS = [
     'Sierra mountain kingsnake',
     'small',
     /^(Snakes|Turtle)/,
-    'The park has 22 kinds: 13 snakes, 8 lizards and 1 turtle.',
+    'Yosemite has 22 reptile species: 13 snakes, 8 lizards, and 1 turtle.',
   ],
   [
     'fish',
@@ -36,7 +36,7 @@ export const KINDS = [
     'Rainbow trout',
     'water',
     /fish$/,
-    'Six kinds are native, and none of them lived in the high lakes. People brought the others.',
+    'Six fish species are native, and none lived naturally in the high lakes. People introduced the rest.',
   ],
   [
     'insects',
@@ -44,7 +44,7 @@ export const KINDS = [
     'Edith’s checkerspot',
     'small',
     /^(?!Snakes|Turtle)/,
-    'Nobody has counted all the insects. Of butterflies alone, 134 kinds are on record.',
+    'No complete count of Yosemite’s insects exists, though 134 butterfly species are on record.',
     'Insects and more',
   ],
   [
@@ -53,7 +53,7 @@ export const KINDS = [
     'Sierra juniper',
     'forest',
     /./,
-    'About 35 kinds grow wild here, and each keeps to its own range of elevation.',
+    'About 35 tree species grow wild here, each within its own elevation range.',
   ],
   [
     'shrubs',
@@ -61,7 +61,7 @@ export const KINDS = [
     'Western redbud',
     'plants',
     /^Shrubs/,
-    'From the hot foothills up to the last bushes near tree line.',
+    'Shrubs span every zone, from hot foothills to the last low bushes near tree line.',
   ],
   [
     'flowers',
@@ -69,15 +69,15 @@ export const KINDS = [
     'Mariposa lilies',
     'plants',
     /^(Wildflowers|Flowers|Forest plants|Rare)/,
-    'The park has about 1,500 kinds of flowering plants. We give no places for the rare ones.',
+    'Yosemite has about 1,500 species of flowering plants. Locations of rare species are omitted to protect them.',
   ],
   [
     'grasses',
-    'Grasses, ferns, mosses and weeds',
+    'Grasses, ferns, mosses, and weeds',
     'Giant chain fern',
     'plants',
     /^(Grasses|Ferns|Mosses|Weeds)/,
-    'Plants of meadows, shade and wet ground, and then the weeds. In all, 275 kinds of plants here came from elsewhere.',
+    'Plants of meadows, shade, and wet ground, along with non-native weeds. In total, 275 plant species in Yosemite are non-native.',
     'Grasses and ferns',
   ],
   [
@@ -86,7 +86,7 @@ export const KINDS = [
     'Wolf lichen',
     'plants',
     /^(Fungi|Lichens)/,
-    'A count in 2013 recorded 562 kinds of lichens in the park.',
+    'A 2013 survey recorded 562 lichen species in Yosemite.',
   ],
 ].map(([id, name, face, page, mine, line, short = name]) => {
   const groups = FIELD[page].groups.filter(g => mine.test(g.g)),

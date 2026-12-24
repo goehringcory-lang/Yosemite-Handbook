@@ -14,43 +14,43 @@ export const GEAR = [
   {
     id: 'chock',
     name: 'Chockstone',
-    when: 'The oldest kind',
-    p: 'A stone wedged where a crack narrows. Climbers tied loops around the chockstones they found, and then carried small stones of their own to push into cracks.',
+    when: 'The oldest type',
+    p: 'A stone wedged where a crack narrows. Early climbers tied loops around chockstones they found in place, then began carrying small stones of their own to wedge into cracks.',
     src: 'nutw',
   },
   {
     id: 'nut',
     name: 'Nut',
     when: 'Britain, 1950s and 1960s',
-    p: 'A metal wedge on a wire, also called a stopper. The first ones were machine nuts picked up beside railway tracks, with the threads drilled out and cord run through. Royal Robbins brought the idea to Yosemite and climbed the Nutcracker with nuts alone in 1967.',
+    p: 'A metal wedge on a wire, also called a stopper. Early climbers made them from machine nuts found beside railroad tracks, drilling out the threads and threading cord through them. Royal Robbins brought the idea to Yosemite and climbed the Nutcracker using only nuts in 1967.',
     src: 'cleanw',
   },
   {
     id: 'hex',
     name: 'Hex',
     when: 'Chouinard and Frost',
-    p: 'A six-sided metal tube, lopsided on purpose. One way round it is a wedge. In a straight crack a pull makes it try to turn, which jams it tighter. Yvon Chouinard designed the Hexentric with Tom Frost.',
+    p: 'A six-sided, intentionally asymmetric metal tube. Oriented one way, it acts as a simple wedge. In a straight crack, a downward pull twists it so it locks tighter against the rock. Yvon Chouinard designed the Hexentric with Tom Frost.',
     src: 'nutw',
   },
   {
     id: 'cam',
     name: 'Cam',
     when: 'Friends, 1978',
-    p: 'Spring-loaded curved blades. Pull the trigger, slide them in and let go. A pull on the stem tries to turn the blades and drives them harder into the walls. Their curve meets the rock at about 14 degrees, so each wall is pushed about twice as hard as the pull, and friction holds. Ray Jardine’s “Friends” made straight cracks easy to protect.',
+    p: 'Spring-loaded curved lobes. Pull the trigger, slide the unit into a crack, and release. A pull on the stem tries to rotate the lobes, driving them harder into the walls. Their curve meets the rock at about 14 degrees, pushing each wall about twice as hard as the pull so friction holds. Ray Jardine’s “Friends” made straight cracks far easier to protect.',
     src: 'camw',
   },
   {
     id: 'piton',
     name: 'Piton',
     when: 'Hammered in',
-    p: 'A steel spike hammered into a crack, with an eye to clip. John Salathé, a blacksmith, forged hard steel ones in the 1940s. Hammering them in and out chips the rock, and the scars grow each time.',
+    p: 'A steel spike with an eye for clipping, hammered directly into a crack. Blacksmith John Salathé forged hardened steel pitons in the 1940s. Repeatedly driving and removing pitons chips the rock, leaving scars that widen each time.',
     src: 'salathe',
   },
   {
     id: 'bolt',
     name: 'Bolt',
     when: 'Drilled into blank rock',
-    p: 'Where there is no crack, a climber drills a hole and sets a bolt with a metal hanger. It stays for good. Harding’s first team placed about 125 on the Nose. In Yosemite, drills with motors are not allowed.',
+    p: 'Where no crack exists, a climber drills a hole and sets a permanent bolt with a metal hanger. Harding’s first team placed about 125 on the Nose. Power drills are prohibited in Yosemite.',
     src: 'cleanw',
   },
 ];
@@ -62,34 +62,34 @@ const CRACKS = [
 // what happens: 'holds', 'slips', or 'maybe' (holds a gentle pull only)
 export const RESULT = {
   chock: {
-    narrow: ['holds', 'The stone cannot pass the narrow part below it.'],
-    straight: ['slips', 'Nothing below it is narrower than it is.'],
-    flare: ['slips', 'The crack only gets wider below it.'],
+    narrow: ['holds', 'The stone cannot slip past the constriction below it.'],
+    straight: ['slips', 'Nothing below it narrows enough to catch the stone.'],
+    flare: ['slips', 'The crack only widens below it.'],
   },
   nut: {
-    narrow: ['holds', 'The wedge cannot slide down past the narrow part.'],
-    straight: ['slips', 'With straight sides there is nothing to wedge against.'],
-    flare: ['slips', 'The crack only gets wider below it.'],
+    narrow: ['holds', 'The wedge cannot slide past the narrow section below it.'],
+    straight: ['slips', 'Straight sides offer nothing for a wedge to catch against.'],
+    flare: ['slips', 'The crack only widens below it.'],
   },
   hex: {
-    narrow: ['holds', 'It sits there as a wedge.'],
-    straight: ['holds', 'Its lopsided shape twists and locks between the two walls.'],
-    flare: ['slips', 'The walls open below it.'],
+    narrow: ['holds', 'It holds passively as a wedge.'],
+    straight: ['holds', 'Its asymmetric shape twists and locks between the two walls.'],
+    flare: ['slips', 'The walls widen below it.'],
   },
   cam: {
-    narrow: ['holds', 'The blades open to fit and push on both walls.'],
-    straight: ['holds', 'This is what cams are made for.'],
-    flare: ['maybe', 'Flaring cracks are hard for cams. A hard pull may bring it out.'],
+    narrow: ['holds', 'The lobes open to fit and press outward against both walls.'],
+    straight: ['holds', 'Cams are built for straight-sided cracks like this.'],
+    flare: ['maybe', 'Flaring cracks challenge cams; a hard pull may bring the unit out.'],
   },
   piton: {
-    narrow: ['holds', 'It was hammered in until the rock gripped it.'],
-    straight: ['holds', 'Driven in tight, the rock grips it.'],
-    flare: ['maybe', 'It grips only where it was hammered, and may pull out.'],
+    narrow: ['holds', 'Driven in tightly, the rock grips the spike.'],
+    straight: ['holds', 'Driven in tightly, the rock grips the spike.'],
+    flare: ['maybe', 'It grips only where driven and may pull out.'],
   },
   bolt: {
-    narrow: ['holds', 'A bolt does not need a crack at all.'],
-    straight: ['holds', 'A bolt does not need a crack at all.'],
-    flare: ['holds', 'A bolt does not need a crack at all.'],
+    narrow: ['holds', 'A bolt anchors directly into solid rock and needs no crack.'],
+    straight: ['holds', 'A bolt anchors directly into solid rock and needs no crack.'],
+    flare: ['holds', 'A bolt anchors directly into solid rock and needs no crack.'],
   },
 };
 // a real one of each, where there is a photograph
@@ -153,7 +153,7 @@ export function gear() {
       write();
     },
   });
-  A.note('A drawing to show the idea. It is not instruction in how to climb.');
+  A.note('Conceptual illustration only. This diagram is not climbing instruction.');
   A.table(
     ['Gear', 'Crack narrows downward', 'Straight sides', 'Crack widens downward'],
     GEAR.map(q => [q.name, ...CRACKS.map(([c]) => WORD[RESULT[q.id][c][0]])]),
@@ -180,7 +180,7 @@ export function gear() {
     H('strong', {}, res, `In a crack that ${shape === 'narrow' ? 'narrows' : shape === 'flare' ? 'widens' : 'has straight sides'}: ${WORD[r].toLowerCase()}.`);
     H('span', {}, res, ' ' + why);
     if (piece === 'cam' && r === 'holds' && pull)
-      H('p', { class: 'cl-ft' }, box, `Pull ${pull}: each wall is pushed with about ${Math.round(pull / (2 * Math.tan(CAM)))}.`);
+      H('p', { class: 'cl-ft' }, box, `Pull ${pull}: the cam pushes each wall with about ${Math.round(pull / (2 * Math.tan(CAM)))}.`);
     const s = H('p', { class: 'al-cr' }, box, 'Source: ');
     H('a', { href: SRC[q.src][1], target: '_blank', rel: 'noopener' }, s, SRC[q.src][0]);
   }

@@ -293,7 +293,7 @@ export async function lights() {
     }
     words(
       x,
-      W < 560 ? 'Light from the ocean to Nevada' : 'The light along one line, from the ocean to Nevada',
+      W < 560 ? 'Light from ocean to Nevada' : 'Night light along one line from the ocean to Nevada',
       14,
       17,
       { s: 15, c: '#dfeaf0', halo: 'rgba(6,13,16,.8)' },
@@ -301,14 +301,14 @@ export async function lights() {
   };
   const g = canvas(box, draw, {
     'aria-label':
-      'Light along a line from San Francisco to Nevada: bright at the coast and in the Central Valley, dark in the mountains',
+      'Night light along a line from San Francisco to Nevada: bright along the coast and in the Central Valley, dark in the mountains',
   });
   g.cv.addEventListener('pointermove', e => {
     const i = clamp(Math.floor((U0 + (g.pos(e)[0] / g.W) * (U1 - U0)) * S.gw), 0, S.gw - 1),
       [l, h] = line[i];
     tip(e, [
-      `${Math.round((h * 3.28084) / 100) * 100} feet above the sea`,
-      ['compared with the dark of the park', l < 0.6 ? 'no lamps' : `${Math.round(l / 0.42)} times brighter`],
+      `${Math.round((h * 3.28084) / 100) * 100} feet above sea level`,
+      ['compared with the park’s darkest ground', l < 0.6 ? 'no artificial light' : `${Math.round(l / 0.42)} times brighter`],
     ]);
   });
   g.cv.addEventListener('pointerleave', () => tip(null));
@@ -317,8 +317,8 @@ export async function lights() {
   const say = () =>
     A.read(
       'An island of darkness',
-      'The satellite sees no lamp over more than 99% of the park.' +
-        (few ? '' : ' San Francisco is more than 100 times brighter than Wawona, the brightest place in the park.'),
+      'Satellites detect no artificial light across more than 99% of the park.' +
+        (few ? '' : ' San Francisco shines more than 100 times brighter than Wawona, the brightest spot inside the park.'),
     );
   let quiet = true;
   const set = A.slider({
@@ -352,10 +352,10 @@ export async function lights() {
   });
   say();
   A.note(
-    'One month of clear, moonless nights in October 2024, measured by the VIIRS camera of NOAA and prepared by the World Bank. It shows lamps seen from above, not the glow in the sky. The stars and the moonlight on the land are drawn. Heights are drawn 2.7 times.',
+    'One month of clear, moonless nights in October 2024, measured by NOAA’s VIIRS satellite sensor and processed by the World Bank. It shows upward light seen from space, not skyglow viewed from the ground. The stars and moonlight on the terrain are illustrated. Vertical elevation is exaggerated 2.7 times.',
   );
   A.table(
-    ['Brightest spot of', 'Compared with the darkest ground'],
+    ['Brightest spot in', 'Compared with darkest ground'],
     [
       ['San Francisco', '540 times'],
       ['Reno', '430 times'],

@@ -62,13 +62,13 @@ const TIMES = [
   [
     'big',
     'About 900,000 years ago',
-    'The largest glacier rose almost to the top of Half Dome and lay over Glacier Point.',
+    'The largest glacier rose nearly to the summit of Half Dome and buried Glacier Point.',
   ],
-  ['t0', 'About 20,000 years ago', 'The last great glacier, at its largest. It ended near Bridalveil Meadow.'],
-  ['t1', 'About 18,000 years ago', 'The climate warms, and the low end of the glacier melts first.'],
-  ['t2', 'About 17,000 years ago', 'The ice draws back up the Valley.'],
-  ['t3', 'About 16,000 years ago', 'Ice is left in the high canyons.'],
-  ['now', 'Today', 'Forest and meadow cover the floor. The walls still show how high the ice stood.'],
+  ['t0', 'About 20,000 years ago', 'The last major glacier reached its maximum extent near Bridalveil Meadow.'],
+  ['t1', 'About 18,000 years ago', 'As the climate warms, the lower end of the glacier melts first.'],
+  ['t2', 'About 17,000 years ago', 'The glacier retreats up the valley.'],
+  ['t3', 'About 16,000 years ago', 'Ice remains only in the high canyons.'],
+  ['now', 'Today', 'Forest and meadow cover the valley floor, while the walls still show how high the ice stood.'],
 ];
 export async function iceValley() {
   const open = alive(),
@@ -108,7 +108,7 @@ export async function iceValley() {
   A.pane(h => {
     g = canvas(h, draw, {
       'aria-label':
-        'Yosemite Valley from the west, with El Capitan on the left and Half Dome at the back, under its glaciers and today',
+        'Yosemite Valley from the west, showing El Capitan on the left and Half Dome in the distance, under past glaciers and today',
     });
   }, 'opener');
   const show = v => {
@@ -127,14 +127,14 @@ export async function iceValley() {
     f: v => TIMES[Math.round(v / 100)][1].replace('About ', '').replace(' ago', ''),
     on: show,
   });
-  A.btn('The largest glacier', () => set(0));
-  A.btn('The last one', () => set(100));
+  A.btn('Largest glacier', () => set(0));
+  A.btn('Last major glacier', () => set(100));
   A.btn('Today', () => set(500));
   A.note(
-    'A 3D rendering, not a photograph: laser-scanned ground from 2019, colors from a satellite picture of July 2025. The edge of the last glacier is mapped and its depth is our estimate. The height of the largest one follows published levels. The order of melting and the look of the ice are an illustration.',
+    'A 3D rendering, not a photograph: 2019 airborne laser-scanned terrain draped with July 2025 satellite imagery. The extent of the last glacier follows mapped limits; its depth is this project’s estimate. The height of the largest glacier follows published elevations. The melting sequence and ice appearance are illustrated.',
   );
   A.table(
-    ['When', 'Ice in the picture'],
+    ['Period', 'Glacier extent shown'],
     TIMES.map(t => [t[1], t[2]]),
   );
   const ask = e => {
@@ -213,14 +213,14 @@ export async function rockBlock() {
   };
   A.pane(h => {
     g = canvas(h, draw, {
-      'aria-label': 'The park cut out as a block of rock, seen from the southwest. Each color is one family of rock.',
+      'aria-label': 'Yosemite National Park cut out as a 3D rock block, viewed from the southwest. Each color represents one rock group.',
     });
   }, 'opener');
   const show = i => {
     on = AGES[i];
     const r = ROCK[on];
     if (r) A.read(r[0], `${r[2][0].toUpperCase() + r[2].slice(1)}. ${R.share[on]}% of the park’s surface.`);
-    else A.read('What the park is made of', 'Point at a rock to name it. Click it to see all of it.');
+    else A.read('What makes up the park', 'Point to any rock to identify it. Select it to highlight its full extent.');
     g.redraw();
   };
   const set = A.slider({
@@ -238,10 +238,10 @@ export async function rockBlock() {
     1,
   );
   A.note(
-    'A 3D rendering from the National Park Service geologic map and measured heights, drawn twice as tall as they are. The map shows the surface only: the cut sides repeat the rock at the edge and are not a survey of what lies below.',
+    'A 3D rendering from the National Park Service geologic map and measured elevation data, exaggerated twice vertically. The map shows surface geology only: the cut sides simply extend the surface rock downward and are not a survey of underground geology.',
   );
   A.table(
-    ['Rock', 'Age', 'Share of the park’s surface'],
+    ['Rock group', 'Age', 'Share of park surface'],
     ORDER.map(k => [ROCK[k][0], ROCK[k][2], R.share[k] + '%']),
   );
   const under = e => {

@@ -122,17 +122,17 @@ export const SLICE_SCENES = {
     const words = () => {
       const a = animal();
       if (!a) {
-        A.read('Grinnell’s slice across the Sierra', 'From 1914 to 1920 his team worked at 40 stations in a strip 89 miles long and 17 miles wide. Pick an animal to see how high it lived.');
+        A.read('Grinnell’s slice across the Sierra', 'From 1914 to 1920, Joseph Grinnell’s team surveyed 40 stations along a transect 89 miles long and 17 miles wide. Pick a species to see how its elevation range shifted.');
         A.legend([
           { c: ROCK, l: 'The ground along one line' },
           { c: 'var(--ink)', l: 'A station of the survey' },
         ]);
-        A.note('16 of the stations are shown, in approximate places. Heights are stretched to show the shape. The side view follows one line, so some stations sit above or below it.');
+        A.note('Sixteen survey stations are shown in approximate positions. Elevations are vertically exaggerated to show terrain shape; because this profile follows a single line, some stations sit above or below the ridge line.');
         return;
       }
       const [, name, then, , change] = a;
       if (view === 'then') {
-        A.read(`${name}: how high it lived then`, `From 1914 to 1920 it was found from about ${fmt(then[0])} to ${fmt(then[1])} feet on the west side.`);
+        A.read(`${name}: how high it lived then`, `From 1914 to 1920, surveys recorded it from about ${fmt(then[0])} to ${fmt(then[1])} feet on the west slope.`);
         A.legend([{ c: THEN, l: 'Its heights then' }]);
       } else {
         A.read(`${name}: then and now`, change);
@@ -142,8 +142,8 @@ export const SLICE_SCENES = {
           { c: GAINED, l: 'Striped: gained' },
         ]);
       }
-      const park = a[0] === 'alch' ? ' The park’s website gives about 7,800 and 9,800 feet for its lower edge.' : '';
-      A.note(`Elevation only, not habitat. West side only, from Moritz and others 2008.${park}`);
+      const park = a[0] === 'alch' ? ' Yosemite National Park’s website cites about 7,800 and 9,800 feet for its lower edge.' : '';
+      A.note(`Elevation only, not habitat. West slope only, from Moritz and others (2008).${park}`);
     };
 
     const draw = host => {
@@ -154,9 +154,9 @@ export const SLICE_SCENES = {
         y: [0, 12000],
         yt: [0, 2000, 4000, 6000, 8000, 10000, 12000],
         noX: true,
-        yl: 'Feet above the sea',
+        yl: 'Elevation (feet)',
         m: { l: 56, r: 10, t: 26, b: 28 },
-        label: 'Side view of the Sierra from Snelling to Mono Lake, with the stations of the Grinnell survey',
+        label: 'Cross-section of the Sierra Nevada from Snelling to Mono Lake, showing Grinnell survey stations',
       });
       const d = ground(f),
         a = animal(),

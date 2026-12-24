@@ -29,11 +29,11 @@ const A_YEAR = 12, // pixels for one year, but never less than a step and never 
 
 export function dragline(page, first) {
   page.classList.add('dl-page');
-  const root = H('section', { class: 'dl', 'aria-label': 'Yosemite history on one line' });
+  const root = H('section', { class: 'dl', 'aria-label': 'Yosemite history timeline' });
   page.querySelector('.wtop').after(root);
 
   // ---------- the parts, from the top
-  const eras = H('div', { class: 'dl-eras', role: 'group', 'aria-label': 'Go to a time' }, root),
+  const eras = H('div', { class: 'dl-eras', role: 'group', 'aria-label': 'Jump to an era' }, root),
     read = H('div', { class: 'dl-read' }, root),
     pic = H('div', { class: 'dl-pic' }, read),
     vis = H('div', { class: 'tl-vis' }, pic),
@@ -47,7 +47,7 @@ export function dragline(page, first) {
     stage = H('div', { class: 'dl-stage' }, root),
     track = H(
       'div',
-      { class: 'dl-track', tabindex: 0, role: 'group', 'aria-label': 'The dates. Drag sideways, or use the arrow keys' },
+      { class: 'dl-track', tabindex: 0, role: 'group', 'aria-label': 'Timeline dates. Drag sideways or use the arrow keys' },
       stage,
     ),
     world = H('div', { class: 'dl-world' }, track);
@@ -55,13 +55,13 @@ export function dragline(page, first) {
   const over = H('div', { class: 'dl-over' }, root),
     canvas = H('canvas', { 'aria-hidden': 'true' }, over),
     frame = H('i', { class: 'dl-frame', 'aria-hidden': 'true' }, over),
-    range = H('input', { type: 'range', min: 0, step: 1, 'aria-label': 'Move anywhere in time' }, over),
+    range = H('input', { type: 'range', min: 0, step: 1, 'aria-label': 'Scroll across the timeline' }, over),
     bar = H('div', { class: 'dl-bar' }, root),
     steps = H('div', { class: 'dl-steps' }, bar);
   const back = btn(steps, '‹ Back', () => jump(at - 1)),
     next = btn(steps, 'Next ›', () => jump(at + 1), true),
     count = H('span', {}, steps),
-    stories = H('div', { class: 'dl-lanes', role: 'group', 'aria-label': 'Show one story' }, bar);
+    stories = H('div', { class: 'dl-lanes', role: 'group', 'aria-label': 'Filter by topic' }, bar);
 
   // ---------- what is showing
   const small = LZ('thumb');
@@ -161,7 +161,7 @@ export function dragline(page, first) {
     if (room > 200) {
       const start = H('div', { class: 'dl-end', style: `left:${pad - cw / 2 - 28 - 270}px` }, world);
       H('strong', {}, start, 'Drag sideways');
-      H('span', {}, start, `from ${list[0].y < 0 ? 'the first people' : Math.floor(list[0].y)} to today →`);
+      H('span', {}, start, `from ${list[0].y < 0 ? 'the first peoples' : Math.floor(list[0].y)} to today →`);
       const stop = H('div', { class: 'dl-end last', style: `left:${pad + end + cw / 2 + 28}px` }, world);
       H('strong', {}, stop, 'Today');
       H('span', {}, stop, '← drag back into the past');

@@ -15,8 +15,8 @@ const STORIES = [
     to: 1598,
     year: 1580,
     t: [
-      '1580: one tenth of a river',
-      'The narrowest ring of all. The trees say that only about 10% of a normal year’s water came down.',
+      '1580: one-tenth of a river',
+      'The narrowest ring in the record. Tree rings indicate the river carried only about 10% of its normal annual flow.',
     ],
   },
   {
@@ -29,7 +29,7 @@ const STORIES = [
     up: 34,
     t: [
       '1450 to 1461: twelve dry years in a row',
-      'Not one of these years reached the middle value. On average the river carried 69% of its normal water.',
+      'Not one year reached the median. On average, the river carried 69% of its normal flow.',
     ],
   },
   {
@@ -40,7 +40,7 @@ const STORIES = [
     mark: [1322, 1341],
     tag: '1322 to 1341: wet',
     up: 0,
-    t: ['1322 to 1341: the wettest twenty years', 'On average the river carried 130% of its normal water.'],
+    t: ['1322 to 1341: the wettest twenty years', 'On average, the river carried 130% of its normal flow.'],
   },
   {
     name: 'Muir’s first visit',
@@ -49,7 +49,7 @@ const STORIES = [
     year: 1868,
     t: [
       '1864 and 1868',
-      'The Yosemite Grant was signed in the eighth driest year of the eleven centuries. John Muir first came in the second wettest.',
+      'The Yosemite Grant became law in the eighth driest year of these eleven centuries. John Muir first visited in the second wettest.',
     ],
   },
   {
@@ -61,8 +61,8 @@ const STORIES = [
     tag: '1924 to 1933: the driest ten',
     up: 38,
     t: [
-      '1924 to 1933: the driest ten years of all',
-      'The river carried 64% of its normal water. No other ten years in the record were as dry.',
+      '1924 to 1933: the driest ten years',
+      'The river carried 64% of its normal flow. No other ten-year span in the record was as dry.',
     ],
   },
 ];
@@ -349,7 +349,7 @@ export async function rings() {
       if (b <= w - 8) x.lineTo(z, Y + hook);
       x.stroke();
       const text =
-        w < 700 ? 'Measured' : z - q < 220 ? `Measured since ${GAUGE}` : `Measured by a gauge since ${GAUGE}`;
+        w < 700 ? 'Measured' : z - q < 220 ? `Measured since ${GAUGE}` : `Measured by stream gauge since ${GAUGE}`;
       plate(x, text, (q + z) / 2, Y - 4, '#bfeaf6', w);
     }
     // the periods of the buttons, on a wide stage
@@ -424,7 +424,7 @@ export async function rings() {
     wood = glass(h, WOOD, { tCum: cum, tIdx: idx, tTone: tone, tRiver: river });
     g = canvas(h, marks, {
       'aria-label':
-        'A slab of wood with one ring for each year from 900 to 2012. A wide ring is a year with much water in the Merced River',
+        'A cross-section of wood with one ring for each year from 900 to 2012. Wider rings represent wetter years on the Merced River',
     });
     g.cv.style.position = 'relative';
     g.cv.style.touchAction = 'pan-y';
@@ -436,18 +436,18 @@ export async function rings() {
     if (story) return A.read(...story.t);
     if (whole)
       return A.read(
-        `${n.toLocaleString('en-US')} years. We measured the last ${last - GAUGE + 1}.`,
-        'Each ring is a year of the Merced River. Wide means wet. Narrow and dark means drought.',
+        `${n.toLocaleString('en-US')} years. Gauges measured the last ${last - GAUGE + 1}.`,
+        'Each ring represents one year on the Merced River. Wide rings mark wet years; narrow, dark rings mark drought.',
       );
     const i = year - y0,
       place = order.indexOf(i) + 1;
     A.read(
-      `${year}: ${flow[i] < 60 ? 'a dry year' : flow[i] < 85 ? 'drier than usual' : flow[i] < 116 ? 'a normal river' : flow[i] < 150 ? 'wetter than usual' : 'a very wet year'}`,
+      `${year}: ${flow[i] < 60 ? 'a dry year' : flow[i] < 85 ? 'drier than usual' : flow[i] < 116 ? 'a typical river year' : flow[i] < 150 ? 'wetter than usual' : 'a very wet year'}`,
       place <= 100
-        ? `Number ${place} among the driest of ${n.toLocaleString('en-US')} years.`
+        ? `Ranked #${place} driest of ${n.toLocaleString('en-US')} years.`
         : n - place < 100
-          ? `Number ${n - place + 1} among the wettest of ${n.toLocaleString('en-US')} years.`
-          : 'The river carried about ' + flow[i] + '% of its normal water.',
+          ? `Ranked #${n - place + 1} wettest of ${n.toLocaleString('en-US')} years.`
+          : 'The river carried about ' + flow[i] + '% of its average flow.',
     );
   };
   const travel = (ms = 1900) => {
@@ -517,10 +517,10 @@ export async function rings() {
   quiet = false;
   say();
   A.note(
-    'The slab is drawn. Its ring widths are the yearly flow of the whole Merced where it leaves the foothills, at Lake McClure, worked out from many real trees by the California Department of Water Resources and the University of Arizona. The trees explain about three quarters of the ups and downs of the measured river. The record ends in 2012.',
+    'The wood slab is illustrated. Its ring widths show annual flow of the entire Merced River where it leaves the foothills at Lake McClure, reconstructed from tree rings by the California Department of Water Resources and the University of Arizona. The tree-ring record accounts for about three-quarters of the variation in gauged river flow. The record ends in 2012.',
   );
   A.table(
-    ['Years', 'Water, compared with the average'],
+    ['Years', 'Flow compared with average'],
     [
       ['1580, the driest year', '10%'],
       ['1924, the second driest', '18%'],
@@ -542,7 +542,7 @@ export async function rings() {
     const y = yearAt(e);
     if (!y || e.pointerType !== 'mouse') return tip(null);
     const i = y - y0;
-    tip(e, [y, ['of the average river', flow[i] + '%'], ['likely between', `${low[i]}% and ${high[i]}%`]]);
+    tip(e, [y, ['of average flow', flow[i] + '%'], ['likely range', `${low[i]}% to ${high[i]}%`]]);
   });
   g.cv.addEventListener('pointerleave', () => tip(null));
   g.cv.addEventListener('click', e => {

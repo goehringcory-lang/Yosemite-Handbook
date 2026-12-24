@@ -6,17 +6,17 @@ import { A } from '../tool.js';
 
 const HALO = 'rgba(6,10,16,.85)',
   KINDS = [
-    ['Rain, snow or ice', '#7fd4ff'],
-    ['Frost and thaw', '#e9f3ff'],
+    ['Rain, snow, or ice', '#7fd4ff'],
+    ['Freeze and thaw', '#e9f3ff'],
     ['Heat', '#ff9b45'],
     ['Earthquake', '#ff6f91'],
-    ['Something else', '#c9b8ff'],
-    ['Not known', '#f3e6c4'],
+    ['Other cause', '#c9b8ff'],
+    ['Unknown', '#f3e6c4'],
   ],
   GROUPS = {
     all: ['All', () => true],
-    wet: ['Rain, snow and ice', k => k === 0],
-    frost: ['Frost and thaw', k => k === 1],
+    wet: ['Rain, snow, and ice', k => k === 0],
+    frost: ['Freeze and thaw', k => k === 1],
     heat: ['Heat', k => k === 2],
     none: ['No known cause', k => k === 5],
   };
@@ -51,7 +51,7 @@ const light = a => {
 const clock = t => {
   const h = Math.floor(t / 60),
     m = t % 60;
-  return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`;
+  return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'am' : 'pm'}`;
 };
 const START = MO.map((_, i) => Math.round((Date.UTC(2001, i, 1) - Date.UTC(2001, 0, 1)) / 864e5));
 const dateOf = d => {
@@ -182,8 +182,8 @@ export function rfclock() {
       x.fill();
     });
     const names = p.slim
-      ? { 0: '12 AM', 6: '6 AM', 12: 'Noon', 18: '6 PM' }
-      : { 0: 'Midnight', 3: '3 AM', 6: '6 AM', 9: '9 AM', 12: 'Noon', 15: '3 PM', 18: '6 PM', 21: '9 PM' };
+      ? { 0: '12 am', 6: '6 am', 12: 'Noon', 18: '6 pm' }
+      : { 0: 'Midnight', 3: '3 am', 6: '6 am', 9: '9 am', 12: 'Noon', 15: '3 pm', 18: '6 pm', 21: '9 pm' };
     Object.entries(names).forEach(([h, n]) =>
       words(x, n, p.l + (h / 24) * (p.r - p.l) + (+h ? 0 : 1), Hh - 6, {
         s: 15,
@@ -192,7 +192,7 @@ export function rfclock() {
         c: '#b9c8c8',
       }),
     );
-    if (!p.slim) words(x, 'Falls in each hour', p.l + 6, p.b + 18, { s: 15, c: '#dfeaf0', halo: HALO });
+    if (!p.slim) words(x, 'Rockfalls per hour', p.l + 6, p.b + 18, { s: 15, c: '#dfeaf0', halo: HALO });
     place();
   };
   // the card with an account stands beside its fall, on the side with more room
@@ -226,7 +226,7 @@ export function rfclock() {
   A.tall(560);
   A.pane(h => {
     g = canvas(h, draw, {
-      'aria-label': 'Rockfalls by hour of the day and day of the year, over the light of the sky at that time',
+      'aria-label': 'Rockfalls plotted by time of day and day of year against daylight and darkness',
     });
     box = H('div', { class: 'ob-told', hidden: '' }, h);
     box.hidden = true;
@@ -234,23 +234,23 @@ export function rfclock() {
   const say = {
     all: [
       'Rock falls at every hour',
-      'The most reports come in the afternoon, when the most people are looking. Those at night were heard, felt or found in the morning.',
+      'Most reports occur in the afternoon, when the most visitors are watching. Nighttime falls were heard, felt, or discovered the next morning.',
     ],
     wet: [
       'Rain and melting snow: winter and spring',
-      'Water gets into the cracks and pushes. These falls keep no hours.',
+      'Water seeps into cracks and builds pressure. These falls happen at any hour.',
     ],
     frost: [
-      'Frost and thaw: the cold half of the year',
-      'Ice needs more room than water. It opens cracks at night and lets go when it melts.',
+      'Freeze and thaw: the cold half of the year',
+      'Water expands as it freezes, prying cracks open overnight and releasing rock when ice melts.',
     ],
     heat: [
-      'Heat: hot afternoons, most of all in July',
-      'The sun warms the outer sheet of rock. It swells, bows out from the cliff and can break off, with no rain at all.',
+      'Heat: hot afternoons, peaking in July',
+      'Sunlight warms the outer sheet of rock, causing it to expand, bow outward from the cliff, and break free without a drop of rain.',
     ],
     none: [
-      'More than a third have no cause that anyone could name',
-      'Rock can stand for thousands of years and then let go on a calm, dry day.',
+      'More than a third have no identified trigger',
+      'Rock can hold fast for thousands of years before giving way on a calm, dry day.',
     ],
   };
   let turn = 0;
@@ -277,7 +277,7 @@ export function rfclock() {
     pick,
   );
   let next = 0;
-  A.btn('Read what people saw', () => {
+  A.btn('Read eyewitness accounts', () => {
     const list = stories.filter(q => GROUPS[group][1](q.kind));
     if (!list.length) return;
     const i = now ? list.indexOf(now) + 1 : next;
@@ -285,16 +285,16 @@ export function rfclock() {
     next = (i + 1) % list.length;
   });
   A.read(...say.all);
-  A.legend([...KINDS.map(([l, c]) => ({ c, l })), { l: 'Ring: somebody told what they saw or heard' }]);
+  A.legend([...KINDS.map(([l, c]) => ({ c, l })), { l: 'Ring: eyewitness account' }]);
   A.note(
-    `From the park’s list of ${fmt(S.all)} rockfalls and other slope movements since 1857. ${fmt(falls.length)} of them have a clock time, in Pacific Standard Time all year. Some times are guesses. The larger the dot, the more rock. We shortened the accounts. Falls that hurt people are not told here.`,
+    `From the park’s inventory of ${fmt(S.all)} rockfalls and other slope movements since 1857. ${fmt(falls.length)} have a recorded clock time, shown in Pacific Standard Time year-round; some times are estimates. Larger dots represent larger volumes of rock. Eyewitness accounts are shortened, and falls that injured people are omitted.`,
   );
   A.table(
     ['Hour', 'All', ...KINDS.map(k => k[0])],
     Array.from({ length: 24 }, (_, i) => {
       const h = falls.filter(q => Math.floor(q.t / 60) === i);
       return [
-        `${i % 12 || 12} ${i < 12 ? 'AM' : 'PM'}`,
+        `${i % 12 || 12} ${i < 12 ? 'am' : 'pm'}`,
         h.length,
         ...KINDS.map((_, k) => h.filter(q => q.kind === k).length),
       ];
@@ -327,11 +327,11 @@ export function rfclock() {
     if (!q) return tip(null);
     const [m, d] = dateOf(q.day);
     tip(e, [
-      q.place === 'n/a' ? 'Place not known' : q.place,
+      q.place === 'n/a' ? 'Location unknown' : q.place,
       `${MO[m]} ${d}, ${q.year}, ${clock(q.t)}`,
       q.size ? `About ${fmt(q.size)} cubic meter${q.size === 1 ? '' : 's'}` : 'Less than a cubic meter',
-      ['Set off by:', KINDS[q.kind][0].toLowerCase(), KINDS[q.kind][1]],
-      ...(q.told ? ['Click to read what people saw'] : []),
+      ['Trigger:', KINDS[q.kind][0].toLowerCase(), KINDS[q.kind][1]],
+      ...(q.told ? ['Select to read eyewitness account'] : []),
     ]);
   });
   g.cv.addEventListener('pointerleave', () => {

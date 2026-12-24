@@ -39,7 +39,7 @@ export function home({ panel, below, band, find }) {
   const o = H('div', { class: 'over' }, el.bar);
   H('h1', { class: 'hero' }, o, name);
   para(o, line, 'under');
-  const down = H('button', { type: 'button', class: 'down' }, panel, 'The park in numbers, facts and stories');
+  const down = H('button', { type: 'button', class: 'down' }, panel, 'The park in numbers, facts, and stories');
   const t = H('div', { class: 'ptop' }, panel);
   down.addEventListener('click', () => t.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' }));
   para(t, HOME.what, 'lede');
@@ -62,7 +62,7 @@ export function home({ panel, below, band, find }) {
   glance(t, HOME.glance);
 
   someFacts(below, 'Facts to start with', HOME.top.map(factNamed));
-  const s = section(below, 'Choose a subject', 'subjects');
+  const s = section(below, 'Explore by subject', 'subjects');
   const w = H('div', { class: 'subj' }, s);
   GR.forEach(g => {
     const d = H('div', {}, w),
@@ -97,7 +97,7 @@ export function home({ panel, below, band, find }) {
     btn(a, 'Open this day in history', () => A.go('day'));
   }
   const f = H('div', { class: 'pn' }, below);
-  btn(f, 'About this handbook, its data and its limits', () => A.go('about'));
+  btn(f, 'About this handbook, its data, and its limits', () => A.go('about'));
   tips(band, { nav: 'Yosemite', tips: HOME.tips });
 }
 
@@ -109,7 +109,7 @@ export function group(g, { below, band, rest }) {
     jump(heading(below, g), [
       ['Overview', '#overview'],
       ['Facts to start with', '#facts'],
-      ['Tips for programs', '#tips'],
+      ['Program tips', '#tips'],
     ]);
     allSpecies(below, words, rest);
   } else {

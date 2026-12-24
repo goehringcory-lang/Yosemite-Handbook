@@ -10,22 +10,22 @@ const CARDS = {
     [
       [
         'They are standing on a tree.',
-        'The upper row is mounted on the Fallen Monarch, a giant sequoia. Nobody knows when it fell. It is still there.',
+        'The upper row is mounted on the Fallen Monarch, a giant sequoia. Nobody knows when it fell, and it still lies there today.',
       ],
       [
         'Two women are riding with them.',
-        'Look at the near end of the front row. The museum has not been able to name them.',
+        'Look at the near end of the front row. The museum has not been able to identify them.',
       ],
-      ['Look at the hats.', 'Pinching the crown was an Army habit. Park rangers still wear it.'],
+      ['Look at the hats.', 'Pinching the crown was a US Army habit. Park rangers still wear the crease today.'],
     ],
   ],
   studio: [
     'The Flying Studio',
     'Eadweard Muybridge, 1868. National Museum of American History',
     [
-      ['The tent is a darkroom.', 'A glass plate had to be coated, exposed and developed while it was still wet.'],
-      ['The bottles hold his chemicals.', 'He carried all of this up the trail, with his bed and his food.'],
-      ['Find the word HELIOS.', 'It is on the log at the bottom. Muybridge signed his early pictures that way.'],
+      ['The tent is a darkroom.', 'A glass plate had to be coated, exposed, and developed while still wet.'],
+      ['The bottles hold his chemicals.', 'Muybridge carried all of this gear up the trail alongside his bedding and food.'],
+      ['Find the word HELIOS.', 'Look on the log at the bottom. Muybridge signed his early photographs with that name.'],
     ],
   ],
   nevada: [
@@ -34,10 +34,10 @@ const CARDS = {
     [
       [
         'Watch the water turn.',
-        'Partway down it hits a ledge and slides sideways. The name written down for this fall in 1851 was Yo-wy-we, explained as “the twist” of the falling water.',
+        'Partway down, the water strikes a ledge and shoots sideways. The name recorded for this waterfall in 1851 was Yo-wy-we, explained as “the twist” of the falling water.',
       ],
-      ['The card says 700 feet.', 'The park gives 594. Early numbers were often generous.'],
-      ['Find the single tree on the skyline.', 'Use it as a ruler, and measure the fall with your eye.'],
+      ['The card says 700 feet.', 'The park lists 594 feet. Early height estimates were often generous.'],
+      ['Find the single tree on the skyline.', 'Use it as a ruler to judge the height of the waterfall by eye.'],
     ],
   ],
 };
@@ -146,10 +146,10 @@ export function stereo(keys) {
       { class: 'dim' },
       tx,
       mode === 'look'
-        ? 'Move across the picture or use the slider. The near things slide past the far ones, as they do when you move your head.'
+        ? 'Move across the image or drag the slider. Nearby objects shift past distant ones, just as they do when you move your head.'
         : mode === 'red'
-          ? 'Put the red lens over your left eye. Close one eye, then the other, to see the two photographs.'
-          : 'Look past the screen, as if at something far away, until two pictures become three. Look at the middle one.',
+          ? 'Place the red lens over your left eye. Close one eye, then the other, to compare the two photographs.'
+          : 'Look past the screen, as if focusing on a distant point, until two images merge into three. Focus on the center image.',
     );
     if (V)
       Promise.all([p.l, p.r, p.d].map(img)).then(i => {
@@ -239,7 +239,7 @@ export function stereo(keys) {
   if (live) raf = requestAnimationFrame(sway);
   show();
   A.note(
-    'Stereo cards are free of rights at the Smithsonian. The movement is made by a computer that compared the two photographs, so thin things such as branches can bend a little.',
+    'These Smithsonian stereo cards are in the public domain. A computer algorithm compared the left and right photographs to estimate depth, so slender details such as branches may bend slightly.',
   );
 }
 
@@ -247,47 +247,47 @@ export function stereo(keys) {
 const GAL = [
   [
     'grizzly',
-    'Watkins photographed this tree in 1861. Most people back East did not believe in it until they saw the print.',
+    'Carleton Watkins photographed this tree in 1861. Many people in the East doubted giant sequoias were real until they saw his prints.',
     [
       [
         46,
         89.4,
         'A person at the foot of the tree',
-        'Someone in a pale shirt stands by the roots. Photographers put a person in the picture because nobody would have believed the size.',
+        'Someone in a pale shirt stands by the roots. Photographers placed a person in the frame because few viewers would otherwise believe the tree’s scale.',
         4,
       ],
       [
         38,
         49,
         'One limb',
-        'This single branch is thicker than most trees in the forest behind it. It is still up there. Climbers visited in 2026 and found two small sugar pines growing on the branches.',
+        'This single branch is thicker than most trees in the forest behind it, and it remains intact today. Climbers visited in 2026 and found two small sugar pines growing on its branches.',
         3,
       ],
       [
         42,
         98.6,
         'The label',
-        '“33 feet diameter, nearly 300 feet high.” The tree measures about 209 feet. The label also says Taber, who took over the negatives when Watkins lost his gallery, and sold the prints under his own name.',
+        '“33 feet diameter, nearly 300 feet high.” The tree actually measures about 209 feet tall. The label also credits Taber, who acquired Watkins’s negatives after Watkins lost his gallery and sold the prints under his own name.',
         2.4,
       ],
     ],
   ],
   [
     'elcap',
-    'A hand-made print from one of the giant glass plates.',
+    'A handmade print from one of the giant glass plates.',
     [
       [
         53,
         44,
         'The pines give the scale',
-        'The tall pines at the foot of the wall could be 150 feet high. The rock behind them rises about 3,000. Cover the trees with your thumb and the cliff shrinks.',
+        'The tall pines at the foot of the wall may reach 150 feet high, while the granite behind them rises about 3,000 feet. Cover the trees with your thumb and the cliff seems to shrink.',
         2.6,
       ],
       [
         60,
         84,
         'A slow river',
-        'Still water, and a reflection. A fast river would have turned to white fog in a long exposure.',
+        'Still water holds a crisp reflection. A fast current would have blurred into white mist during a long exposure.',
         2.4,
       ],
     ],
@@ -300,83 +300,83 @@ const GAL = [
         60,
         20,
         'Water that turned to silk',
-        'The plate needed so much light that the water moved while the picture was being made. You are looking at many moments of falling water at once.',
+        'The glass plate needed so much light that the water fell far during the exposure, blending many moments of falling water into one.',
         3,
       ],
-      [28, 98.8, 'The label says 2,550 feet', 'The park’s figure today is 2,425 feet.', 2.4],
+      [28, 98.8, 'The label says 2,550 feet', 'The park’s current measurement is 2,425 feet.', 2.4],
       [
         52,
         60,
         'The line in the middle',
-        'Half of this picture is water. Turn your head upside down and try to say which half is real.',
+        'Half of this photograph is a reflection on water. Turn your head upside down and try to tell which half is real.',
         2,
       ],
     ],
   ],
   [
     'mirror',
-    'Charles Weed took the first photographs of the Valley in 1859. He came back with a bigger camera and made this in 1865.',
+    'Charles Weed took the first photographs of Yosemite Valley in 1859. He returned with a larger camera to make this view in 1865.',
     [
       [
         66,
         57,
         'Sand on the far shore',
-        'The creek carries sand into this pool every spring. It has been filling in ever since, and it is turning into a meadow.',
+        'The creek carries sand into this pool every spring. The lake has been filling in ever since and is gradually turning into a meadow.',
         2.6,
       ],
       [
         46,
         15,
         'The mountain in the mirror',
-        'This is Mount Watkins. It was named for Weed’s rival. Popular pictures of this view helped to fix the name.',
+        'This peak is Mount Watkins, named for Weed’s rival. Popular photographs of this view helped fix the name.',
         2.2,
       ],
     ],
   ],
   [
     'union',
-    'Muybridge, 1872. He is said to have cut down trees that stood in his way.',
+    'Eadweard Muybridge, 1872. Accounts say he cut down trees that stood in his way.',
     [
       [
         67.5,
         79,
         'Open ground',
-        'Look at how much of the floor is open. Stand at Union Point on the Four Mile Trail and compare it with what you see today.',
+        'Notice how open the valley floor appears. Stand at Union Point on the Four Mile Trail and compare it with today’s view.',
         3.2,
       ],
       [
         32,
         22,
         'A tower in the way',
-        'Most people would have stepped around Sentinel Rock. He put it in front, so that you feel the drop. Cover it with your hand and the picture goes flat.',
+        'Most photographers would have stepped around Sentinel Rock. Muybridge placed it in the foreground so viewers feel the drop; cover it with your hand and the image flattens.',
         1.8,
       ],
-      [59.5, 70, 'The river', 'Follow the bright line. That is the Merced.', 3.4],
+      [59.5, 70, 'The river', 'Follow the bright line: that is the Merced River.', 3.4],
     ],
   ],
   [
     'council',
-    '“Indians in Council, California,” by Albert Bierstadt, about 1872. Few painters of the time showed the people who lived here at all.',
+    '“Indians in Council, California,” by Albert Bierstadt, about 1872. Few painters of the era depicted the Indigenous people who lived here at all.',
     [
       [
         51,
         69,
         'Houses of bark',
-        'Slabs of bark leaned together. The park’s pages call this kind of house an umacha and say it was covered with bark from the incense cedar.',
+        'Slabs of bark leaned together into a conical shelter. Park materials call this structure an umacha, covered with incense-cedar bark.',
         2.8,
       ],
       [
         61,
         71.5,
         'The only person standing',
-        'She wears red, and everyone else is seated. The painter called it a council. We do not know what the people themselves would have called it.',
+        'She wears red while everyone else sits. Bierstadt titled the painting a council, though we do not know what the people themselves would have called the gathering.',
         4,
       ],
       [
         77,
         87,
         'The fire',
-        'Bierstadt wrote that Native life was “rapidly passing away.” He was wrong. Seven tribes are tied to this place today.',
+        'Bierstadt wrote that Native life was “rapidly passing away.” He was wrong. Seven Tribes remain traditionally associated with Yosemite today.',
         3.4,
       ],
     ],
@@ -389,14 +389,14 @@ const GAL = [
         66,
         38,
         'Would you know where to stand?',
-        'Bierstadt sketched outdoors and painted in a studio far away. He moved mountains when it helped the picture. In another painting he moved the foot of Yosemite Falls well to the south. Mark Twain said that one had “more the atmosphere of Kingdom Come than of California.”',
+        'Bierstadt sketched outdoors and painted in a distant studio, shifting mountains when it helped the composition. In another painting, he moved the foot of Yosemite Falls far to the south. Mark Twain wrote that painting had “more the atmosphere of Kingdom Come than of California.”',
         2,
       ],
       [
         62,
         76,
         'The light does the work',
-        'Follow the light from the water to the cliffs. What does it make you feel, before you have thought about it?',
+        'Follow the light from the water up to the cliffs. What does it make you feel before you even analyze it?',
         2.4,
       ],
     ],
@@ -409,10 +409,10 @@ const GAL = [
         30,
         63,
         'Snow on the ledges',
-        'It is winter. Most visitors came only in summer. Fiske lived here all year, so he could wait for a sky like this.',
+        'It is winter, a season few early visitors saw. George Fiske lived here year-round, allowing him to wait for skies like this.',
         2.8,
       ],
-      [3.6, 95, 'Number 371', 'Every view had a number, so that a buyer could order it.', 4],
+      [3.6, 95, 'Number 371', 'Every view carried a catalog number so buyers could order prints.', 4],
     ],
   ],
   [
@@ -423,34 +423,34 @@ const GAL = [
         33,
         40,
         'Sidesaddle',
-        'Myra Fiske rides sidesaddle, in a long skirt and a good hat. That was how women were expected to travel these trails.',
+        'Myra Fiske rides sidesaddle in a long skirt and hat, following the custom expected of women traveling these trails.',
         2.8,
       ],
       [
         65,
         42,
         'The photographer',
-        'He made a living from pictures of this valley and stayed through the winters.',
+        'George Fiske made his living photographing Yosemite Valley and stayed through the winters.',
         2.8,
       ],
     ],
   ],
   [
     'muybridge',
-    'Eadweard Muybridge made this picture of himself in 1872.',
+    'Eadweard Muybridge photographed himself in 1872.',
     [
       [
         48,
         92,
         'Cones from another tree',
-        'These long cones did not fall from the giant above them. A sequoia cone is the size of an egg. Cones like these come from a sugar pine.',
+        'These long cones did not drop from the giant sequoia above them. A sequoia cone is the size of an egg; these large cones come from a sugar pine.',
         3.2,
       ],
       [
         61,
         70,
         'The photographer',
-        'He sits in his own picture to give the tree a size. Cover him with your thumb and the tree shrinks.',
+        'Muybridge sits in his own frame to show scale. Cover him with your thumb and the trunk seems to shrink.',
         3,
       ],
     ],
@@ -463,54 +463,54 @@ const GAL = [
         14,
         38,
         'The color was added later',
-        'The camera recorded only light and dark. Printers added color in layers of ink. That orange was somebody’s choice.',
+        'The camera recorded only light and dark. Printers added color afterward in layers of ink, making that orange an artistic choice.',
         2.2,
       ],
       [
         78,
         78,
         'Bridalveil Fall',
-        'You know this view. It is close to Tunnel View, more than thirty years before there was a tunnel.',
+        'You recognize this view: it lies close to Tunnel View, photographed more than thirty years before the tunnel existed.',
         2.8,
       ],
     ],
   ],
   [
     'vernal',
-    'Watkins stood at Glacier Point, about 1870.',
+    'Carleton Watkins stood at Glacier Point, about 1870.',
     [
       [
         44,
         51,
         'Two giant steps',
-        'The river comes down over Nevada Fall and then Vernal Fall, lower on the page. Glaciers tore blocks from the rock here and left a staircase.',
+        'The river drops over Nevada Fall and then Vernal Fall below. Glaciers quarried blocks from the granite here, leaving a staircase.',
         2.6,
       ],
       [
         85,
         19,
         'Mount Starr King',
-        'The round dome is named for a minister. His letters about Yosemite, printed in a Boston newspaper in 1860 and 1861, were many people’s first news of this place.',
+        'This rounded dome honors a minister whose Yosemite letters, published in a Boston newspaper in 1860 and 1861, introduced many readers to the valley.',
         2.8,
       ],
     ],
   ],
   [
     'navy',
-    'An envelope from the hospital at the Ahwahnee Hotel, 1945.',
+    'An envelope from the US Navy hospital at the Ahwahnee Hotel, 1945.',
     [
       [
         82,
         10,
         'One word in place of a stamp',
-        'In wartime, people in uniform could write “Free” in the corner and mail a letter without a stamp.',
+        'In wartime, service members in uniform could write “Free” in the corner and mail a letter without postage.',
         2.6,
       ],
       [
         27,
         17,
         'The return address',
-        'U.S.N. Convalescent Hospital, Yosemite. The Navy ran the Ahwahnee Hotel as a hospital from June 1943 to December 1945 and treated 6,752 patients.',
+        'U.S.N. Convalescent Hospital, Yosemite. The US Navy operated the Ahwahnee Hotel as a hospital from June 1943 to December 1945 and treated 6,752 patients.',
         2.2,
       ],
     ],
@@ -522,8 +522,8 @@ const GAL = [
       [
         44,
         30,
-        'Painted after he died',
-        'Muir died in December 1914. The painter made this about 1917, from a photograph taken in 1909. A picture can keep someone in the room.',
+        'Painted after his death',
+        'Muir died in December 1914. Rouland painted this portrait about 1917 from a 1909 photograph. A portrait can keep someone present in the room.',
         2,
       ],
     ],
@@ -631,5 +631,5 @@ export function gallery() {
   }, 'duo');
   A.btn('Back', () => set((k + GAL.length - 1) % GAL.length));
   A.btn('Next picture', () => set((k + 1) % GAL.length), true);
-  A.note('Choose a dot, or click anywhere in the picture to zoom in. All from Smithsonian museums, free of rights.');
+  A.note('Select a dot, or click anywhere on the image to zoom in. All images are public-domain holdings from Smithsonian museums.');
 }
