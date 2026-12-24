@@ -2,14 +2,21 @@ import * as T from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 export const EX = 1.35,
   KM = 1000; // height exaggeration
+// in a narrow picture the map stands farther away, so that its whole width can be seen
+export const stepBack = aspect => Math.max(1, 1.35 / Math.max(0.55, aspect));
 const VS = `varying vec2 vUv;varying float vE;varying vec3 vN;varying vec3 vW;
 void main(){vUv=uv;vE=position.y/${EX.toFixed(3)}*1000.;vN=normal;vW=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
 const FS = `precision highp float;varying vec2 vUv;varying float vE;varying vec3 vN;varying vec3 vW;
-uniform sampler2D tA,tB,tH,tOv,tMask;uniform float uWipe,uRelief,uOv,uHi,uMaskOn,uDim,uBandOp,uDark;uniform vec4 uBox;uniform vec2 uRes;uniform int uNB;uniform vec2 uBR[6];uniform vec4 uBC[6];uniform vec3 uFog;uniform float uFogD;uniform int uCut;
+uniform sampler2D tA,tB,tH,tOv,tMask;uniform float uWipe,uRelief,uOv,uHi,uMaskOn,uDim,uBandOp,uDark;uniform vec4 uBox;uniform vec2 uRes;uniform int uNB;uniform vec2 uBR[6];uniform vec4 uBC[6];uniform vec3 uFog;uniform float uFogD;uniform float uSnow,uRiv;uniform vec3 uSwe;uniform int uCut;uniform float uOnly;
+float hash(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1.,0.)),f.x),mix(hash(i+vec2(0.,1.)),hash(i+vec2(1.,1.)),f.x),f.y);}
+// inches of water in the snow at a height, between the three sensors at 7,050, 8,600 and 9,800 feet
+float swe(float ft){return ft<7050.?uSwe.x*clamp((ft-4200.)/2850.,0.,1.):ft<8600.?mix(uSwe.x,uSwe.y,(ft-7050.)/1550.):mix(uSwe.y,uSwe.z,min(1.,(ft-8600.)/1200.));}
 vec3 relief(float e){vec3 a=vec3(.50,.56,.50),b=vec3(.68,.70,.66),c=vec3(.90,.90,.89);float t=clamp((e-600.)/3000.,0.,1.);return t<.5?mix(a,b,t*2.):mix(b,c,t*2.-1.);}
 void main(){vec2 k=vec2(vUv.x*62.,(1.-vUv.y)*81.);
- bool inBox=k.x>uBox.x&&k.x<uBox.z&&k.y>uBox.y&&k.y<uBox.w;
- if(uCut==1&&inBox)discard;
+ // the coarse ground goes on a little below the fine ground of the Valley, so that no gap opens between them
+ bool inBox=k.x>uBox.x+.12&&k.x<uBox.z-.12&&k.y>uBox.y+.12&&k.y<uBox.w-.12;
+ if(uCut==1&&inBox)discard;if(uOnly>.5&&texture2D(tMask,vUv).r<.5)discard;
  vec3 n=normalize(vN);float l=dot(n,normalize(vec3(-.55,.62,-.55)));float am=.5+.5*n.y;
  vec3 im;if(uHi>.5){im=texture2D(tH,vec2((k.x-uBox.x)/(uBox.z-uBox.x),1.-(k.y-uBox.y)/(uBox.w-uBox.y))).rgb;}else im=texture2D(tA,vUv).rgb;
  float sx=gl_FragCoord.x/uRes.x;if(uWipe>=0.&&sx>uWipe)im=texture2D(tB,vUv).rgb;
@@ -18,7 +25,12 @@ void main(){vec2 k=vec2(vUv.x*62.,(1.-vUv.y)*81.);
  vec3 c=mix(im,re,uRelief);
  for(int i=0;i<6;i++){if(i>=uNB)break;if(vE>=uBR[i].x&&vE<uBR[i].y){float a=uBC[i].a;if(a>1.){a-=1.;float s=step(.5,fract((vW.x+vW.z)*2.2));a*=mix(.35,1.,s);}
    vec3 bc=uBC[i].rgb*(.50+.72*clamp(l,0.,1.));c=mix(c,bc,a*uBandOp);}}
- vec4 o=texture2D(tOv,vUv);vec3 oc=o.a>0.?o.rgb/max(o.a,.004):vec3(0.);c=mix(c,oc*(.55+.62*clamp(l,0.,1.)),o.a*uOv);
+ if(uSnow>.5){float s=swe(vE*3.28084);s*=1.-.45*n.z;s+=(noise(vUv*vec2(620.,810.))-.5)*min(s,5.)*1.3;
+   float cover=smoothstep(.25,2.6,s)*smoothstep(.22,.5,n.y);
+   vec3 white=mix(vec3(.56,.70,.86),vec3(1.),clamp(l*1.15,0.,1.));c=mix(c,white*(.72+.30*clamp(l,0.,1.)),cover*.96);}
+ vec4 o=texture2D(tOv,vUv);vec3 oc=o.a>0.?o.rgb/max(o.a,.004):vec3(0.);
+ if(uRiv>=0.){float t=mix(.80,.06,uRiv);c=mix(c,mix(vec3(.20,.50,.86),vec3(.52,.86,1.),uRiv),smoothstep(t,t+.10,o.a));}
+ else c=mix(c,oc*(.55+.62*clamp(l,0.,1.)),o.a*uOv);
  float m=texture2D(tMask,vUv).r;if(uMaskOn>.5){float g=dot(c,vec3(.3,.59,.11));c=mix(mix(vec3(g),uFog,uDim),c,smoothstep(.35,.65,m)*1.);
    float e=1.-smoothstep(.0,.16,abs(m-.5));c=mix(c,uDark>.5?vec3(1.,.93,.70):vec3(.10,.16,.17),e*.85);}
  float d=gl_FragCoord.z/gl_FragCoord.w;c=mix(c,uFog,smoothstep(uFogD,uFogD*2.6,d));
@@ -56,6 +68,8 @@ export class Terrain {
     this.wheel();
     c.addEventListener('start', () => {
       this.fly = null;
+      this.leave(true);
+      this.turn(false);
     });
     const tex = im => {
       const t = new T.Texture(im);
@@ -101,6 +115,10 @@ export class Terrain {
       uBC: { value: Array.from({ length: 6 }, () => new T.Vector4()) },
       uFog: { value: new T.Color() },
       uFogD: { value: 95 },
+      uSnow: { value: 0 }, // 1: snow by height, from the inches of water in uSwe
+      uSwe: { value: new T.Vector3() },
+      uOnly: { value: 0 }, // 1: the park alone, without the land around it
+      uRiv: { value: -1 }, // 0 to 1: how full the rivers are that riverLines() has drawn
     };
     const mk = cut =>
       new T.ShaderMaterial({
@@ -208,6 +226,9 @@ export class Terrain {
     this.lab = document.createElement('div');
     this.lab.className = 'labels';
     host.appendChild(this.lab);
+    // a map that has been scrolled away does not have to be drawn
+    this.inView = true;
+    new IntersectionObserver(([e]) => (this.inView = e.isIntersecting)).observe(host);
     this.view('park', true);
     new ResizeObserver(() => this.size()).observe(host);
     this.size();
@@ -253,6 +274,7 @@ export class Terrain {
   }
   // closer or farther by a factor, from the zoom buttons
   zoom(by) {
+    this.leave(true);
     const t = this.c.target,
       d = this.cam.position.clone().sub(t),
       far = Math.min(this.c.maxDistance, Math.max(this.c.minDistance, d.length() * by));
@@ -399,21 +421,44 @@ export class Terrain {
       h = this.host.clientHeight;
     if (!w || !h) return;
     this.r.setSize(w, h);
+    this.drawn = [w, h];
+    const k = stepBack(w / h) / stepBack(this.cam.aspect);
+    if (k !== 1) {
+      const from = (eye, target) => eye.sub(target).multiplyScalar(k).add(target),
+        fly = this.fly;
+      from(this.cam.position, this.c.target);
+      if (fly) {
+        from(fly.a, fly.ta);
+        from(fly.b, fly.tb);
+      }
+      this.U.uFogD.value = Math.max(60, this.U.uFogD.value * k);
+    }
     this.cam.aspect = w / h;
     this.cam.updateProjectionMatrix();
+    if (this.fitted && !this.moved) this.refit(!!this.fly);
     this.r.getDrawingBufferSize(this.U.uRes.value);
     this.dirty = true;
   }
   tick() {
-    if (this.host.offsetParent === null) return;
+    // A page change can measure the map halfway through its layout. When the frame then goes back to its old height,
+    // the ResizeObserver sees no change, so compare here as well.
+    const { clientWidth: w, clientHeight: h } = this.host;
+    if (this.drawn && w && h && (w !== this.drawn[0] || h !== this.drawn[1])) this.size();
+    if (this.host.offsetParent === null || !this.inView) return;
     if (this.fly) {
       const f = this.fly;
       f.t = Math.min(1, (performance.now() - f.s) / f.d);
       const k = f.t < 0.5 ? 4 * f.t ** 3 : 1 - (-2 * f.t + 2) ** 3 / 2;
       this.cam.position.lerpVectors(f.a, f.b, k);
       this.c.target.lerpVectors(f.ta, f.tb, k);
+      if (f.off) this.aside(...f.off[0].map((v, i) => v + (f.off[1][i] - v) * k));
       if (f.t >= 1) this.fly = null;
       this.dirty = true;
+    }
+    // a fitted map swings to and fro
+    if (this.swing && this.c.autoRotate) {
+      const off = this.c.getAzimuthalAngle() - this.swing.at;
+      if (Math.abs(off) > this.swing.far) this.c.autoRotateSpeed = Math.sign(off) * Math.abs(this.c.autoRotateSpeed);
     }
     this.c.update();
     if (!this.dirty) return;
@@ -440,7 +485,128 @@ export class Terrain {
   P(x, z, up = 0) {
     return new T.Vector3(x - 31, ((this.h(x, z) + up) / 1000) * EX, z - 40.5);
   }
+  // Shows the whole park, as large as the free part of the picture allows. The land around the park is left out.
+  // room: gives that free part as [left, top, right, bottom] in pixels of the map. az, el: where the camera stands, in
+  // degrees; el can also be a function of the room's width and height. sway: how far the map swings to either side; the
+  // park stays inside the room at both ends of the swing. fly: go there from where the camera is now
+  fit(room, az, el, sway = 0, fly = false) {
+    this.fitted = { room, az, el, sway };
+    this.U.uOnly.value = 1;
+    this.refit(fly);
+  }
+  // Has the reader left the view of the whole park? Then the ground can lie behind the words of the page, and they get
+  // a dark background (.near in page.css).
+  leave(yes) {
+    this.moved = yes;
+    this.host.classList.toggle('near', yes);
+  }
+  unfit() {
+    this.fitted = this.swing = null;
+    this.leave(false);
+    this.c.maxDistance = 150;
+    this.cam.clearViewOffset();
+  }
+  // the picture stands to the side of the middle by so many pixels
+  aside(x, y) {
+    const w = this.host.clientWidth,
+      h = this.host.clientHeight;
+    x || y ? this.cam.setViewOffset(w, h, x, y, w, h) : this.cam.clearViewOffset();
+  }
+  asideNow() {
+    const v = this.cam.view;
+    return v?.enabled ? [v.offsetX, v.offsetY] : [0, 0];
+  }
+  // from the middle of the stage to the middle of the room that the words and the buttons leave free
+  free([x0, y0, x1, y1]) {
+    this.room = [x0, y0, x1, y1];
+    return [this.host.clientWidth / 2 - (x0 + x1) / 2, this.host.clientHeight / 2 - (y0 + y1) / 2];
+  }
+  refit(fly = false) {
+    const { room, az, el, sway } = this.fitted,
+      w = this.host.clientWidth,
+      h = this.host.clientHeight;
+    if (!w || !h) return;
+    const free = room(w, h),
+      [x0, y0, x1, y1] = free,
+      lift = typeof el === 'function' ? el(x1 - x0, y1 - y0) : el,
+      rad = Math.PI / 180;
+    // the border: its points count meters from the southwest corner, the map counts from the north
+    this.rim ||= this.bnd.flatMap(b => {
+      const L = [];
+      for (let i = 0; i < b.length; i += 4) L.push(this.P(b[i] / 1000, 81 - b[i + 1] / 1000));
+      return L;
+    });
+    const turns = (sway ? [-sway, 0, sway] : [0]).map(s => {
+      const a = (az + s) * rad,
+        e = lift * rad,
+        back = new T.Vector3(Math.cos(e) * Math.sin(a), Math.sin(e), -Math.cos(e) * Math.cos(a)),
+        right = new T.Vector3(0, 1, 0).cross(back).normalize();
+      return { back, right, up: back.clone().cross(right) };
+    });
+    const k = h / 2 / Math.tan((this.cam.fov * rad) / 2),
+      target = this.P(31, 42),
+      v = new T.Vector3();
+    let d = 90;
+    for (let n = 0; n < 24; n++) {
+      let [l, r, b, t] = [1e9, -1e9, 1e9, -1e9];
+      for (const { back, right, up } of turns)
+        for (const p of this.rim) {
+          v.subVectors(p, target);
+          const s = k / (d - v.dot(back)),
+            x = v.dot(right) * s,
+            y = v.dot(up) * s;
+          l = Math.min(l, x);
+          r = Math.max(r, x);
+          b = Math.min(b, y);
+          t = Math.max(t, y);
+        }
+      const m = turns[(turns.length - 1) / 2];
+      target.addScaledVector(m.right, (((l + r) / 2) * d) / k).addScaledVector(m.up, (((b + t) / 2) * d) / k);
+      d *= Math.max((r - l) / (x1 - x0), (t - b) / (y1 - y0)) ** 0.8;
+    }
+    const front = turns[(turns.length - 1) / 2].back,
+      at = Math.atan2(front.x, front.z);
+    // a map that is swinging goes on from where it is
+    if (sway && this.swing && !this.moved) {
+      const eye = this.cam.position.clone().sub(this.c.target),
+        far = sway * rad;
+      front.applyAxisAngle(this.cam.up, T.MathUtils.clamp(Math.atan2(eye.x, eye.z) - at, -far, far));
+    }
+    const eye = target.clone().addScaledVector(front, d),
+      off = this.free(free);
+    this.c.maxDistance = Math.max(150, d * 1.3);
+    this.cam.far = Math.max(400, d + 200);
+    if (fly && !this.reduced) this.flyTo(eye, target, [this.asideNow(), off]);
+    else {
+      this.fly = null;
+      this.aside(...off);
+      this.c.target.copy(target);
+      this.cam.position.copy(eye);
+    }
+    this.U.uFogD.value = Math.max(60, d * 1.5);
+    this.leave(false);
+    this.swing = sway ? { at, far: sway * rad } : null;
+    this.dirty = true;
+  }
+  // off: where the picture stands beside the middle, before and after
+  flyTo(eye, target, off = null) {
+    this.fly = {
+      a: this.cam.position.clone(),
+      b: eye,
+      ta: this.c.target.clone(),
+      tb: target,
+      off,
+      s: performance.now(),
+      d: 1700,
+    };
+  }
   view(v, now) {
+    let off = null;
+    if (this.fitted) {
+      if (v === 'park') return this.refit(true);
+      off = [this.asideNow(), this.free(this.fitted.room(this.host.clientWidth, this.host.clientHeight))];
+      this.leave(true);
+    }
     const W =
       {
         park: [31.5, 42, 97, 180, 50],
@@ -458,7 +624,7 @@ export class Terrain {
         high: [40, 41, 62, 190, 40],
       }[v] || v;
     let [x, z, d, az, el] = W;
-    if (this.cam.aspect < 1.05) d *= 1.35 / Math.max(0.55, this.cam.aspect);
+    d *= stepBack(this.cam.aspect);
     const t = this.P(x, z),
       a = (az * Math.PI) / 180,
       e = (el * Math.PI) / 180,
@@ -469,18 +635,11 @@ export class Terrain {
       );
     this.U.uFogD.value = Math.max(60, d * 1.5);
     if (now || this.reduced) {
+      if (off) this.aside(...off[1]);
       this.cam.position.copy(p);
       this.c.target.copy(t);
       this.fly = null;
-    } else
-      this.fly = {
-        a: this.cam.position.clone(),
-        b: p,
-        ta: this.c.target.clone(),
-        tb: t,
-        s: performance.now(),
-        d: 1700,
-      };
+    } else this.flyTo(p, t, off);
     this.dirty = true;
   }
   set(o = {}) {
@@ -492,6 +651,11 @@ export class Terrain {
     this.mVal.uniforms.uHi.value = o.a && o.a !== 'summer' ? 0 : 1;
     u.uMaskOn.value = o.mask === false ? 0 : 1;
     this.bands(o.bands || []);
+    u.uSnow.value = 0;
+    u.uOnly.value = 0;
+    this.unfit();
+    u.uRiv.value = -1;
+    this.turn(false);
     this.ice.visible = !!o.ice;
     this.ly.visible = !!o.lyell;
     this.lidar(false);
@@ -522,6 +686,33 @@ export class Terrain {
     fn(x);
     this.ovt.needsUpdate = true;
     this.dirty = true;
+  }
+  // the snow on one day: inches of water at Gin Flat, Tuolumne Meadows and Dana Meadows. river: how full, 0 to 1
+  season(inches, river) {
+    this.U.uSnow.value = 1;
+    this.U.uSwe.value.set(...inches);
+    this.U.uRiv.value = river;
+    this.dirty = true;
+  }
+  // rivers as soft bands, so that season() can make them wider and narrower. Each is a flat list x, z, x, z in km
+  riverLines(rivers) {
+    this.draw(x => {
+      x.lineJoin = x.lineCap = 'round';
+      x.strokeStyle = 'rgba(120,200,255,.2)';
+      for (let w = 17; w > 0; w -= 2) {
+        x.lineWidth = w;
+        for (const L of rivers) {
+          x.beginPath();
+          for (let i = 0; i < L.length; i += 2) x.lineTo(L[i] * 25, L[i + 1] * 25);
+          x.stroke();
+        }
+      }
+    });
+  }
+  // turn slowly until somebody touches the map
+  turn(on) {
+    this.c.autoRotate = on && !this.reduced;
+    this.c.autoRotateSpeed = 0.22;
   }
   iceLine(m) {
     this.ice.material.uniforms.uLine.value = m;
@@ -640,10 +831,18 @@ export class Terrain {
     const W = this.host.clientWidth,
       H = this.host.clientHeight,
       used = [];
+    // names stay clear of the headline, unless the map does so itself, and of a graph that lies over the map
+    let [left, top, right, foot] = [0, this.host.offsetTop || this.fitted ? 26 : 90, W, H - 30];
+    if (this.fitted) {
+      const [x0, y0, x1, y1] = this.room;
+      foot = Math.min(foot, y1);
+      // close to the ground the words and the buttons lie over the map, and names stand only between them
+      if (this.moved) [left, top, right] = [x0 - 14, Math.max(top, y0 + 8), x1 + 14];
+    }
     for (const l of this.labels) {
       const s = this.scr(l.v);
       const w = l.e.offsetWidth || 90;
-      let ok = s[2] < 1 && s[0] > w / 2 && s[0] < W - w / 2 && s[1] > 90 && s[1] < H - 30;
+      let ok = s[2] < 1 && s[0] - w / 2 > left && s[0] + w / 2 < right && s[1] > top && s[1] < foot;
       if (ok)
         for (const u of used)
           if (Math.abs(u[0] - s[0]) < (u[2] + w) / 2 + 4 && Math.abs(u[1] - s[1]) < 24) {

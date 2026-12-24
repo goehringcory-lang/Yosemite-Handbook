@@ -186,6 +186,21 @@ export const LIFE = {
           ],
         ],
       ],
+      [
+        'Restoring a meadow',
+        [
+          [
+            'In 2021, erosion gullies in one Tuolumne meadow cut up to 5 feet deep and 15 feet wide.',
+            'The meadow below Pothole Dome covers only 5.65 acres. Those gullies drained it like a bathtub, allowing dry-site plants and pines to move in.',
+            'ob_thumb',
+          ],
+          [
+            'In 2022 and 2023, park crews and volunteers filled the Pothole Dome meadow gullies.',
+            'Now water can spread across the entire meadow again.',
+            'ob_thumb',
+          ],
+        ],
+      ],
     ],
     tips: {
       fact: 'Meadows cover only 3% of Yosemite, yet they may shelter a third of the park’s plant species.',
@@ -695,7 +710,11 @@ export const LIFE = {
       ['98%', 'fewer mayflies in lakes containing trout'],
       ['11% a year', 'growth rate of yellow-legged frogs from 1993 to 2012'],
     ],
-    scenes: ['Where fish and frogs live across Yosemite', 'Frog recovery across the park and in one meadow'],
+    scenes: [
+      'Where fish and frogs live across Yosemite',
+      'Frog recovery across the park and in one meadow',
+      'Yosemite’s lakes at one scale',
+    ],
     facts: [
       [
         'Fish',
@@ -831,6 +850,26 @@ export const LIFE = {
             'Invasive New Zealand mud snails can carpet an entire streambed.',
             'Clean and completely dry boots, boats, and fishing gear between watersheds to stop their spread.',
             'invasive',
+          ],
+        ],
+      ],
+      [
+        'The lakes in numbers',
+        [
+          [
+            'Half of Yosemite’s larger lakes lie between 9,000 and 11,000 feet.',
+            'This project counted 383 lakes, ponds, and reservoirs of about two acres or more in the park’s 2019 laser scan; only 20 lie below 7,000 feet.',
+            'ob_lakes',
+          ],
+          [
+            'Two reservoirs account for more than a third of Yosemite’s mapped lake surface area.',
+            'Hetch Hetchy Reservoir and Lake Eleanor cover about 2,900 of 8,100 acres, according to this project’s count.',
+            'ob_lakes',
+          ],
+          [
+            'Tenaya Lake is Yosemite’s largest natural lake without a dam.',
+            'It covered about 180 acres on the day of the 2019 laser scan.',
+            'ob_lakes',
           ],
         ],
       ],

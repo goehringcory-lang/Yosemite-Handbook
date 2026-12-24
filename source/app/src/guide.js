@@ -88,6 +88,8 @@ const by = {};
 TOOLS.forEach(c => (by[c.id] = c));
 by.timeline = { ...TIMELINE, ...FACTS.timeline };
 
+// the sections that open with one large picture
+const HERO = { life: 'living', astro: 'sky_live' };
 export const GR = [
   ['land', 'Geology and climate', 'making rock ice rockfall climate snow rivers air'.split(' ')],
   ['life', 'Living park', 'fire forest plants birds mammals small water links'.split(' ')],
@@ -109,7 +111,7 @@ export const GR = [
   ['time', 'Time machine', 'sat oldmap lidar line'.split(' ')],
   ['look', 'Look it up', LOOK_IDS],
   ['prog', 'Program development', ['craft', ...PROGRAM_IDS]],
-].map(([id, nav, ch]) => ({ id, nav, ch, ...GROUP[id] }));
+].map(([id, nav, ch]) => ({ id, nav, ch, hero: HERO[id], ...GROUP[id] }));
 GR.forEach(g => g.ch.forEach(id => (by[id].g = g.id)));
 
 // Sections that were joined to another one. An old address still opens the right section.

@@ -21,6 +21,7 @@ export function ranges() {
   env.tree = null;
   const phone = () => innerWidth <= 700;
   if (phone()) A.tall(860);
+  A.room(470);
 
   let g;
   A.pane(host => {

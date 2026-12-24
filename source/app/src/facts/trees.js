@@ -17,6 +17,7 @@ export const TREES_PAGE = {
     'Every tree’s elevation range, side by side',
     'Two sides of one mountain',
     'Which tree leads each forest zone',
+    'Yosemite’s forest in the 1930s and 1997',
     'What tree is this?',
   ],
   facts: [
@@ -285,6 +286,26 @@ export const TREES_PAGE = {
         ],
       ],
     ],
+    [
+      'The 1930s forest map',
+      [
+        [
+          'In the 1930s, survey crews mapped Yosemite’s forests on foot.',
+          'Working from 1932 to 1936 under Albert Wieslander of the US Forest Service, they created one of the best baseline records of the forest before decades of fire suppression reshaped it.',
+          'ob_veg37',
+        ],
+        [
+          'Ponderosa pine dominated about 63,000 acres in the 1930s, compared with about 39,000 acres in 1997.',
+          'A fifth of that former pine forest shifted to white fir, sugar pine, and Douglas-fir, while another eighth became brush and grass, mostly where large fires burned in 1990 and 1996. Because the two maps used different methods, these figures from this project’s comparison are rough estimates.',
+          'ob_veg37 treemap',
+        ],
+        [
+          'West-slope Sierra Nevada forests now hold fewer large trees and more small trees than in the 1930s.',
+          'Across most elevation zones, large trees declined by 41% to 60%, while small trees 4 to 12 inches in diameter increased by 20% to 148%, according to scientists comparing historic and modern surveys in the central and northern Sierra Nevada.',
+          'ob_dolanc',
+        ],
+      ],
+    ],
   ],
   tips: {
     fact: 'Tell me your elevation and I can narrow down the tree. A pine with three needles per bundle is most likely a ponderosa pine at 4,000 feet and a Jeffrey pine at 7,000 feet.',
@@ -383,7 +404,7 @@ export const TREE_MYTHS = [
     'Yosemite has 17 native conifer species bearing needles or scales, and only nine are true pines. The rest are firs, Douglas-fir, mountain hemlock, incense-cedar, giant sequoia, juniper, and California nutmeg.',
     '“Check a fallen needle. If it grew in a bundle, it came from a pine.”',
     'High',
-    'forest.5',
+    'forest.6',
   ],
   [
     '“Trees stop at 9,500 feet.”',

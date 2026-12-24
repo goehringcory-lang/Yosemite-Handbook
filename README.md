@@ -10,7 +10,7 @@ Online: **https://goehringcory-lang.github.io/Yosemite-Handbook/**
 
 To use it offline:
 
-1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and select **Download raw file**. The file is about 50 MB, which is too large for GitHub to preview directly.
+1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and select **Download raw file**. The file is about 55 MB, which is too large for GitHub to preview directly.
 2. Open the downloaded file in a web browser.
 
 ## Draft status
@@ -29,7 +29,7 @@ To use it offline:
 | `sections/` | Work on individual sections, with notes on how each part fits in |
 | `research/` | Research notes behind the species pages and section introductions |
 
-Notes in `sections/` and `research/` use the folder names of the working project: `working_files_v3` there corresponds to `source/` here.
+Notes in `sections/` and `research/` use the folder names of the working project: `working_files_v3` and `next_version/source` there correspond to `source/` here.
 
 ## Build it
 
@@ -43,6 +43,10 @@ python3 ../../tools/make_website.py
 ```
 
 The final command builds the website version in `docs/` from the assembled file.
+
+## How changes get here
+
+Every change comes as a pull request. The website is published from `main`, so it changes when a pull request is merged.
 
 ## What is deliberately left out
 

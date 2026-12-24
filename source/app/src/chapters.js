@@ -9,6 +9,12 @@ export const CH = [
       'Yosemite’s granite is not a single slab, but dozens of separate magma batches that cooled miles underground over millions of years.',
     s: [
       {
+        k: 'rockblock',
+        t: 'The park as a cutaway block',
+        b: ['11 types', 'of rock and surficial deposits, each in its own color'],
+        p: 'Yosemite’s geologic map drapes over real topography and slices along the park boundary. Spot the blue bullseye in the east: the Tuolumne Intrusive Suite beneath Tuolumne Meadows, darker and older along its rim, paler and younger inside, with a small pink intrusion arriving last. Orange marks El Capitan and related granites, while purple marks the oldest metamorphic rocks, ancient seafloor and volcanic layers intruded by rising magma. Press Play to watch each family appear in order of age.',
+      },
+      {
         k: 'rockmap',
         t: 'A puzzle of buried chambers',
         b: ['About 35', 'separate bodies of granite across the park'],
@@ -67,6 +73,12 @@ export const CH = [
     nav: 'Ice',
     theme: 'Only 20,000 years ago, glacial ice nearly 4,000 feet thick filled canyons you can walk through today.',
     s: [
+      {
+        k: 'icevalley',
+        t: 'Yosemite Valley under ice',
+        b: ['Halfway up', 'the walls: how high the last glacier filled Yosemite Valley'],
+        p: 'Look eastward up Yosemite Valley from the air above its west end. Roughly 900,000 years ago, the largest glacier rose nearly to the summit of Half Dome. The last major glacier, about 20,000 years ago, was far smaller, filling the valley roughly halfway to the rim and ending near Bridalveil Meadow. Drag the slider to melt the ice and reveal today’s valley, or point at the ice to read its estimated depth.',
+      },
       {
         k: 'ice',
         t: 'Put the glaciers back',
@@ -137,6 +149,12 @@ export const CH = [
         p: 'Each dot marks a documented event, scaled by the volume of rock that fell. Play through the years. The surge after 2000 reflects closer observation rather than faster cliff erosion, a vital point to share with visitors: rising counts often mean more attentive watchers.',
       },
       {
+        k: 'rfclock',
+        t: 'A year of falling rock, hour by hour',
+        b: ['1,176', 'rockfalls with a recorded hour'],
+        p: 'Midnight sits at both edges and noon runs down the center, with January at the top. Background colors trace daylight and darkness so you can see which falls struck at night. Filter by thermal stress (“heat”) and dots cluster on hot summer afternoons after hours of sunlight have warmed the cliffs. Select any ring to read an eyewitness report.',
+      },
+      {
         k: 'rfmonth',
         t: 'Large falls favor winter storms',
         b: ['56%', 'of large rockfalls occur from December through April'],
@@ -147,6 +165,18 @@ export const CH = [
         t: 'The cliff that breathes',
         b: ['Nearly ½ inch', 'how far one granite sheet flexed open in a single day'],
         p: 'Scientists wired sensors onto a 20-ton flake of granite and monitored it for years. Every hot afternoon it bowed away from the cliff, and every night it closed back in, slowly prying the crack wider across seasons. That thermal wedging helps explain rockfalls with no obvious storm trigger. The chart shows the recorded causes.',
+      },
+      {
+        k: 'squeeze',
+        t: 'The ground in between',
+        b: ['1 in 10', 'chance over 50 years that a boulder rolls past the orange hazard line'],
+        p: 'Yosemite Valley is a narrow floor between steep granite walls, with a river winding down its center. In most places it spans less than a mile wide: rock can fall from either cliff, and floodwaters can rise from the middle. The orange line marks where the National Park Service and US Geological Survey calculate that boulder hazard becomes low; blue shading marks the 100-year floodplain. Each dot represents a building. Following the 1997 flood and major 2008 rockfalls, the park relocated housing, tent cabins, and campsites out of both hazard zones.',
+      },
+      {
+        k: 'quakes',
+        t: 'The ground beneath your feet',
+        b: ['2,619', 'earthquakes located inside the park since 1977'],
+        p: 'Each light marks an earthquake at the depth where rock fractured. Rotate the block to view it from the south. Beneath the western foothills, cold rock remains brittle enough to snap more than 20 miles underground. Beneath Mammoth Lakes, beside an ancient volcanic system, warmer, softer crust keeps quakes shallow. Inside Yosemite, three out of four quakes cluster near Merced Peak. Most are too small to feel, though the strong earthquakes of May 1980 shook rockfalls from Yosemite’s cliffs.',
       },
     ],
     tell: {
@@ -180,6 +210,11 @@ export const CH = [
       ['Stock and others 2013, USGS Data Series 746', 'https://pubs.usgs.gov/ds/746/'],
       ['NPS: Rockfall', 'https://www.nps.gov/yose/learn/nature/rockfall.htm'],
       ['Data: NPS rockfall database, 1857–2025', ''],
+      ['Data: Northern California Earthquake Data Center', 'https://registry.opendata.aws/northern-california-earthquakes/'],
+      ['USGS Open-File Report 92-387, earthquakes and rockfall', 'https://pubs.usgs.gov/of/1992/0387/report.pdf'],
+      ['Ryan and others 2020, Geosphere', 'https://experts.arizona.edu/en/publications/unusually-deep-earthquakes-in-the-central-sierra-nevada-californi/'],
+      ['Eos 2024: the lithosphere below the Sierra may be peeling away', 'https://eos.org/research-spotlights/deep-beneath-californias-sierra-nevada-earths-lithosphere-may-be-peeling-away'],
+      ['Eos: Reducing rockfall risk in Yosemite National Park', 'https://eos.org/science-updates/reducing-rockfall-risk-yosemite-national-park'],
     ],
   },
 
@@ -189,10 +224,28 @@ export const CH = [
     theme: 'Yosemite is warming fastest after dark, reshaping snow and mountain life from the ground up.',
     s: [
       {
+        k: 'everyday',
+        t: 'More than a century of nights',
+        b: ['164 to 108', 'nights with frost per year, a century ago and now'],
+        p: 'Each colored block represents one night in Yosemite Valley, with every row tracing a calendar year from January to December and the oldest records at the top. Blue marks nights below freezing. Watch the blue margins shrink: spring frost ends earlier and autumn frost arrives later. Switch to “Afternoons” to watch hot days cluster in July.',
+      },
+      {
+        k: 'futures',
+        t: 'The sky of two centuries',
+        b: ['+2.3 °F', 'the past ten years compared with 1895 to 1924'],
+        p: 'Each vertical stripe in this sky represents one year of park temperatures, shifting from cooler blues in the 1890s to deeper reds in recent decades. After 2025, the sky splits into three climate pathways because future fossil-fuel emissions remain a human choice. Drag the slider to step into any year. By the 2090s, Yosemite could average 6 to 12 °F warmer than in the 1970s.',
+      },
+      {
         k: 'clim_year',
         t: 'A typical year, month by month',
         b: ['89 °F and 29 °F', 'an average July afternoon and January night in Yosemite Valley'],
         p: 'Each bar spans from the average low to the average high for that month, paired below with rain and melted snow. Winter storms deliver nearly all of Yosemite’s precipitation, leaving summers almost dry.',
+      },
+      {
+        k: 'heat',
+        t: 'One hot morning, seen from space',
+        b: ['111 °F and 69 °F', 'ground surface at El Capitan Meadow versus water at Tenaya Lake, at the same moment'],
+        p: 'A satellite measured land-surface temperature at 11:34 am on an August morning. This shows ground heat rather than air temperature, capturing what a lizard feels underfoot. Dry meadows, bare granite, and burned slopes glow hot, while dense forest measured 11 to 18 °F cooler than open ground at the same elevation thanks to shade and moisture released by trees. High lakes and remnant ice stay coolest of all. Move the slider to highlight the hottest ground, or select any spot to read its temperature.',
       },
       {
         k: 'temp',
@@ -237,6 +290,10 @@ export const CH = [
         'Data: NOAA GHCN-Daily, stations USC00049855 and USC00043939',
         'https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily',
       ],
+      ['Data: NOAA monthly temperature maps since 1895', 'https://registry.opendata.aws/noaa-nclimgrid/'],
+      ['Data: LOCA2 climate models for California', 'https://loca.ucsd.edu/loca-version-2-for-california-ca-may-2023/'],
+      ['IPCC 2021, summary: the paths of future emissions', 'https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/'],
+      ['Eos 2026: the highest path now looks unlikely', 'https://eos.org/research-and-developments/why-the-ipcc-seems-poised-to-eliminate-its-most-extreme-emissions-scenario'],
     ],
   },
 
@@ -245,6 +302,12 @@ export const CH = [
     nav: 'Snow',
     theme: 'Snow acts as Yosemite’s largest reservoir, and it now swings sharply between feast and famine.',
     s: [
+      {
+        k: 'winter',
+        t: 'One winter across the park',
+        b: ['61 inches', 'of water stored in snow at Dana Meadows in early April 2023'],
+        p: 'Drag through the year to watch the snow line descend each autumn and retreat up the Sierra each spring, swelling park rivers as it melts. The chart below pairs those records: snowpack water above the line and river flow below. Switch to 2026 to compare a sparse snow year, when half of the year’s river flow had already passed by April 12.',
+      },
       {
         k: 'snowsat',
         t: 'Same week, two different worlds',
@@ -302,6 +365,24 @@ export const CH = [
     theme: 'The Merced River keeps Yosemite’s seasonal clock, and it is running early.',
     s: [
       {
+        k: 'century',
+        t: 'A mountain range made of floods',
+        b: ['111 years', 'of Merced River flow, one ridge per year'],
+        p: 'Each ridge traces one year of Merced River flow, peaking during spring snowmelt. Blue ridges mark late-runoff years and orange ridges mark early ones; notice how orange clusters in recent decades. Sharp winter spikes mark rain-on-snow floods, including the historic January 1997 flood.',
+      },
+      {
+        k: 'rings',
+        t: 'What the trees remember',
+        b: ['1,113 years', 'of Merced River history, one ring per year'],
+        p: 'Gauges have measured the lower Merced River since 1901, while trees recorded it for centuries earlier. Trees grow wide rings in wet years and narrow rings in dry ones; by calibrating tree-ring records against river gauges, scientists reconstructed annual flow back to AD 900. Each ring’s width reflects how full the river ran that year. Trace the flow outward from the center to the bark: the driest decade in eleven centuries occurred recently, from 1924 to 1933.',
+      },
+      {
+        k: 'vflood',
+        t: 'When the river reclaims the valley',
+        b: ['545 acres', 'of east Yosemite Valley inundated in a 100-year flood'],
+        p: 'Look across Yosemite Valley from above Eagle Peak on a summer day. Move the slider as the Merced River rises through floods returning roughly every other year, every 10 years, every 25 years, and every 100 years. Rising water first fills old meadow channels barely visible in August, then spreads from meadow to meadow. The river built this flat valley floor, and during major floods it briefly reclaims it.',
+      },
+      {
         k: 'hydro',
         t: 'A century of river flow',
         b: ['April 12', 'the date when half of 2026’s water had passed Happy Isles'],
@@ -318,6 +399,12 @@ export const CH = [
         t: 'Warmer summer water',
         b: ['+0.3 °F', 'per decade in late-summer water temperature'],
         p: 'Trout, aquatic insects, and frogs depend on cool water. Average July to September afternoon river temperatures have crept upward even after accounting for flow volume. Treat this chart with caution, however: a 20-year gap separates the record, and a sensor change could mimic the same trend.',
+      },
+      {
+        k: 'springs',
+        t: 'The hidden water',
+        b: ['82', 'springs mapped nationally; in 2022, park crews documented more than 80 additional springs'],
+        p: 'Rain and snowmelt seep into granite fractures and glacial gravel, travel underground, and emerge again as springs. Because springs stay cold in August and wet through drought, plants and wildlife cluster around them. Select a name to explore three examples: a bubbling spring, an iron-rich rust-red spring, and a roadside spring passed by thousands of visitors entering Yosemite Valley.',
       },
     ],
     tell: {
@@ -348,6 +435,11 @@ export const CH = [
         'https://waterdata.usgs.gov/monitoring-location/11264500/',
       ],
       ['Stewart, Cayan & Dettinger 2005, Journal of Climate', DOI + '10.1175/JCLI3321.1'],
+      ['Data: tree ring study for the California Department of Water Resources', 'https://catalog.data.gov/dataset/paleo-dendrochronological-tree-ring-hydroclimatic-reconstructions-for-northern-and-souther'],
+      ['TreeFlow: the Merced River from tree rings, 900 to 2012', 'https://www.treeflow.info/node/140'],
+      ['Yosemite National Park map data: floodplains, springs', 'https://yose-nps.opendata.arcgis.com/'],
+      ['Yosemite National Park: Springs of Yosemite', 'https://storymaps.arcgis.com/stories/ac1a8e17fbab46daa2d5e365be40d4c9'],
+      ['NPS: Studies of the Merced River and its floods, 2013', 'https://www.nps.gov/yose/learn/management/upload/mrp-hydro-geo-research-2013.pdf'],
     ],
   },
 
@@ -404,10 +496,28 @@ export const CH = [
     theme: 'Yosemite’s forests evolved to burn regularly; the unusual century was the one when people stopped the flames.',
     s: [
       {
+        k: 'storm',
+        t: 'A night of lightning',
+        b: ['86 flashes', 'detected inside the park before breakfast on August 12, 2026'],
+        p: 'Press Play. Each flash of light marks an actual lightning strike detected from orbit as a storm crossed Yosemite in the predawn hours, igniting nine fires discovered that day. Most lightning ignitions stay small. Switch to July 30, 2021, when ten times as many flashes struck in a single afternoon and sparked fires including the 2,323-acre Tiltill Fire.',
+      },
+      {
         k: 'firemap',
         t: 'Ninety-seven years of fire',
         b: ['1930 to 2026', 'every mapped fire of about 5 acres or larger'],
         p: 'Press Play. For four decades the map stays nearly blank as crews suppress every fire. Starting in the 1970s, managers let selected lightning fires burn and set prescribed fires on purpose, followed later by megafires such as Ackerson in 1996 and the Rim Fire in 2013. Switch to “Times burned” to see how much ground still awaits fire.',
+      },
+      {
+        k: 'domefire',
+        t: 'What the Dome Fire left behind',
+        b: ['54%', 'of the burned area barely changed or burned at low severity'],
+        p: 'In September 2026, the Dome Fire burned 6,788 acres northeast of Wawona, and two pilots died fighting it. Slide the divider across the slopes. Rather than leaving a uniform black scar, wildfire creates a mosaic: green forest alongside scorched patches and smaller pockets where few trees survived. Open patches soon fill with wildflowers, shrubs, and woodpeckers, while surviving green stands supply seed for the next forest.',
+      },
+      {
+        k: 'smoke',
+        t: 'Smoke follows the mountain’s daily rhythm',
+        b: ['8 of 8 nights', 'Washburn Fire smoke drained downhill after dark in weather-model runs'],
+        p: 'Daytime sun warms mountain slopes, lifting air and smoke up toward the Sierra crest. After sunset, cooling air grows denser and drains back down the canyons, carrying smoke with it. Press Play to watch Yosemite’s daily airflow cycle, explaining why a clear evening in the high country often precedes a smoky morning in Yosemite Valley.',
       },
       {
         k: 'fireint',
@@ -494,6 +604,12 @@ export const CH = [
       ['Boisramé and others 2017, Forest Ecology and Management', DOI + '10.1016/j.foreco.2017.07.034'],
       ['N. D. Chamberlain 1936, The Call of Gold', 'https://www.yosemite.ca.us/library/call_of_gold/indian_anecdotes.html'],
       ['Data: NPS Yosemite fire history', 'https://irma.nps.gov/'],
+      ['Data: NOAA GOES satellites, lightning', 'https://registry.opendata.aws/noaa-goes/'],
+      ['NPS fire update, August 13, 2026', 'https://www.nps.gov/yose/learn/news/fire-update-for-august-13-2026.htm'],
+      ['NPS fire update, October 2, 2021 (Tiltill Fire)', 'https://www.nps.gov/yose/blogs/fire-update-october-2-2021.htm'],
+      ['Data: NOAA smoke and weather model (HRRR)', 'https://registry.opendata.aws/noaa-hrrr-pds/'],
+      ['Data: Copernicus Sentinel-2, the Dome Fire', 'https://registry.opendata.aws/sentinel-2-l2a-cogs/'],
+      ['CAL FIRE: Dome Fire', 'https://www.fire.ca.gov/incidents/2026/9/15/dome-fire/'],
     ],
   },
 
@@ -525,6 +641,12 @@ export const CH = [
         t: 'Which tree dominates where',
         b: ['111,000 acres', 'dominated by red fir, more than any other tree in the park'],
         p: 'Explore the entire park colored by the dominant tree species in each forest stand. Rotate and zoom the map, pick a color to isolate one species, or tap any spot to see what grows there.',
+      },
+      {
+        k: 'forest37',
+        t: 'The same forest, sixty years apart',
+        b: ['More than a third', 'less area dominated by ponderosa pine than in the 1930s'],
+        p: 'In the 1930s, US Forest Service crews walked these mountains to map every forest stand by hand. Sixty years later, National Park Service specialists remapped them from aerial photographs. Slide the divider and select a species. The orange belt of ponderosa pine on the west slope has shrunk as decades of fire exclusion allowed shade-tolerant trees to take over, while parts of the 1990 and 1996 wildfires appear on the 1997 map as shrubland and grass.',
       },
       {
         k: 'trees_key',
@@ -572,6 +694,7 @@ export const CH = [
       ],
       ['Data: SIEN sugar pine inventory 2023', 'https://irma.nps.gov/'],
       ['Data: USGS 3D Elevation Program', 'https://www.usgs.gov/3d-elevation-program'],
+      ['Dolanc and others 2014, Changing forest structure of the Sierra Nevada since the 1930s', 'https://doi.org/10.1890/ES14-00103.1'],
     ],
   },
 
@@ -786,6 +909,12 @@ export const CH = [
         b: ['+11% a year', 'Sierra Nevada yellow-legged frog growth across the park, 1993 to 2012'],
         p: 'Parkwide, frogs increased roughly sevenfold over twenty years as biologists removed introduced trout and some populations evolved resistance to deadly chytrid fungus. Yet one intensively studied meadow tells a starker tale: counts climbed and then collapsed during drought years. Broad parkwide recovery can mask local peril.',
       },
+      {
+        k: 'lakeall',
+        t: 'The lakes, side by side',
+        b: ['383', 'lakes, ponds, and reservoirs of about two acres or larger'],
+        p: 'Yosemite holds about 3,200 lakes and ponds, most of them small. Here the true shorelines of the larger waterbodies appear at a single scale. Lift them to their elevations above sea level: most cluster in one high-elevation band where glaciers scoured basins directly into granite bedrock. That alpine zone remained naturally fishless until people stocked trout there.',
+      },
     ],
     tell: {
       hook: 'For ten thousand years, nearly every high-country lake in Yosemite held no fish at all.',
@@ -823,6 +952,7 @@ export const CH = [
         'Data: USGS frog demography, Yosemite 2003–2022',
         'https://www.sciencebase.gov/catalog/item/66be9541d34e0338828296e3',
       ],
+      ['Yosemite National Park map data: waterbodies from the 2019 laser scan', 'https://yose-nps.opendata.arcgis.com/'],
     ],
   },
 

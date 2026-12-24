@@ -272,6 +272,26 @@ export const HUMAN = {
           ],
         ],
       ],
+      [
+        'Studios in Yosemite Valley',
+        [
+          [
+            'By 1876, so many photographers worked in Yosemite Valley that they required a license.',
+            'John James Reilly had opened the first studio in a large white tent in a meadow, selling photographs for a viewer that gave scenes depth.',
+            'ob_art',
+          ],
+          [
+            'George Fiske became the first Yosemite Valley photographer to stay all year.',
+            'Moving in about 1880, he made snow photographs that drew visitors in winter. A 1904 fire destroyed his cameras and most of his negatives.',
+            'ob_art',
+          ],
+          [
+            'Painter Thomas Hill worked in a pink cottage at Wawona.',
+            'Today that building serves as the Wawona Visitor Center, having previously operated as an ice cream parlor and a dance hall.',
+            'ob_art',
+          ],
+        ],
+      ],
     ],
     tips: {
       fact: 'Most lawmakers who voted to protect Yosemite Valley in 1864 had never seen it; glass-plate photographs stood in for the granite walls.',
@@ -419,6 +439,31 @@ export const HUMAN = {
             'Today Yosemite maintains four highway tunnels and 29 vehicle bridges.',
             'Visitors also explore roughly 800 miles of trails linked by 102 footbridges.',
             'stats',
+          ],
+        ],
+      ],
+      [
+        'Stages, a train, and the first car',
+        [
+          [
+            'The first automobile needed three hours to travel from Wawona to Yosemite Valley.',
+            'The steam-powered Locomobile belonged to the owner of a Los Angeles photography business.',
+            'ob_move',
+          ],
+          [
+            'By stagecoach, the 27 miles from Wawona to Yosemite Valley took six hours.',
+            'The 44 miles from the railhead at Raymond to Wawona took ten hours. A fast six-horse stage called the Cannonball covered the entire route in 12 hours, swapping horses every 10 to 15 miles.',
+            'ob_move',
+          ],
+          [
+            'The Yosemite Valley Railroad turned two grueling days of travel into four hours.',
+            'Trains ran from Merced to El Portal at the park’s boundary.',
+            'ob_move',
+          ],
+          [
+            'Early Yosemite stagecoach drivers sometimes asked everyone to step out and walk.',
+            'Where two wagons met on narrow grades, one had to edge past right along the rim of the road.',
+            'ob_move',
           ],
         ],
       ],
@@ -1227,7 +1272,12 @@ export const HUMAN = {
       ['617,000', 'visits in July 2025, the busiest month'],
       ['7 square miles', 'area of Yosemite Valley, where most visitors concentrate'],
     ],
-    scenes: ['Comparing Yosemite’s first tourists with today’s crowds', 'Annual park visits since 1906', 'Monthly visitation patterns, 1979 to 2025'],
+    scenes: [
+      'Comparing Yosemite’s first tourists with today’s crowds',
+      'Annual park visits since 1906',
+      'Monthly visitation patterns, 1979 to 2025',
+      'Where you may camp and build a fire',
+    ],
     facts: [
       [
         'Visitation numbers',
@@ -1317,6 +1367,41 @@ export const HUMAN = {
             'landmarks',
           ],
           ['Yosemite National Park has been a World Heritage Site since 1984.', '', 'nature'],
+        ],
+      ],
+      [
+        'One night in the wilderness',
+        [
+          [
+            'Yosemite’s wilderness recorded its busiest year in 1975.',
+            'Backcountry visitors spent nearly 219,000 nights in the wilderness that year, roughly twice as many as in 2022.',
+            'ob_wild22',
+          ],
+          [
+            'In 2002, 42 of every 100 Yosemite wilderness campsites stood too close to water; by 2020, that fell to 20.',
+            'Too close means within 100 feet of water. Wilderness crews dismantle misplaced sites so plants can grow back.',
+            'ob_wild20',
+          ],
+          [
+            'In 2023, a Yosemite park crew worked on 519 wilderness campsites and hiked 169 miles.',
+            'On a single eight-day trip far from any road, they also collected six shiny party balloons.',
+            'ob_wild23',
+          ],
+          [
+            'Half of the Yosemite backcountry fire rings crews inspected in 2021 stood in prohibited locations.',
+            'They sat too close to water or a trail, or above 9,600 feet.',
+            'ob_wild21',
+          ],
+        ],
+      ],
+      [
+        'What happens when you flush',
+        [
+          [
+            'During peak season, Yosemite’s wastewater treatment plant in El Portal cleans about half a million gallons of water a day.',
+            'That volume fills about three-quarters of an Olympic swimming pool, and the plant operates 24 hours a day all year.',
+            'ob_waste',
+          ],
         ],
       ],
     ],

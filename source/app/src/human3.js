@@ -1,6 +1,6 @@
 // Scenes for the second half of the human story: names, Muir's ice, Hetch Hetchy, rangers, changed minds and crowds
 import { H, S, fmt, frame, mark } from './chart.js';
-import { env, canvas, css, clamp, rng, disc, words, steps, quote, num, MONTH, MO } from './kit.js';
+import { env, canvas, css, clamp, rng, disc, words, steps, quote, num, headRoom, MONTH, MO } from './kit.js';
 import { LZ, img } from './data.js';
 import { quiz } from './quiz.js';
 import { get } from './guide.js';
@@ -416,6 +416,7 @@ export const HS3 = {
                 : 'One stake near the middle of the ice, 140 years later. Press Play.',
       );
     };
+    A.tall(470);
     A.pane(h => {
       g = canvas(
         h,
@@ -424,7 +425,8 @@ export const HS3 = {
             cx = W / 2,
             half = Math.min(W * 0.4, 560) * q.w,
             R = rng(7),
-            dk = document.documentElement.dataset.theme === 'dark',
+            dk = document.querySelector('#stage').dataset.theme === 'dark',
+            narrow = W < 620,
             top = 0,
             edge = (t, s) => cx + s * (half * (1.02 - 0.34 * Math.pow(t, 2.2)) + Math.sin(t * 9 + s) * half * 0.035);
           const G = x.createLinearGradient(0, 0, 0, Hh);
@@ -487,7 +489,9 @@ export const HS3 = {
             x.fillRect(a, b, 1 + R() * 3, 1 + R() * 2);
           }
           x.restore();
-          const at = s => [cx - half * 0.98 + s[0] * half * 1.96, Hh * (0.12 + s[1] * 0.62)],
+          // on a phone the headline is as wide as the glacier, and the stakes stand below it
+          const down = narrow && k === 'a' ? Math.max(0, headRoom() + 36 - Hh * 0.219) : 0,
+            at = s => [cx - half * 0.98 + s[0] * half * 1.96, down + Hh * (0.12 + s[1] * 0.62)],
             ln = q.s.filter(s => s[1] === 0.4).map(at),
             y0 = ln[0][1],
             ink = '#13282e';
@@ -570,7 +574,7 @@ export const HS3 = {
               c: '#34525c',
             });
           }
-          words(x, 'East bank', Math.max(8, edge(0.45, -1) - 12), y0 - 14, {
+          words(x, 'East bank', Math.max(8, edge(0.45, -1) - 12), y0 - (narrow ? 44 : 14), {
             s: 16,
             w: 600,
             a: W < 760 ? 'left' : 'right',
@@ -812,7 +816,7 @@ export const HS3 = {
         }
       };
       draw();
-    }, 'votep');
+    }, 'votep grow');
     A.note(
       'Source: 1913 congressional hearings and debates, except John Muir, from The Yosemite (1912). Downstream farmers in two counties also protested, fearing for their own water.',
     );

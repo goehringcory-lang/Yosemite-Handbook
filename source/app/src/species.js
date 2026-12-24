@@ -380,6 +380,12 @@ export const SPC = [
         p: 'The pesticide DDT thinned eggshells so severely that they broke beneath brooding parents, and peregrines stopped nesting in Yosemite in the early 1940s. After DDT was banned in 1972, climbers spotted a pair on a big wall in 1978. Since 2009, climbers and biologists have worked together to give nests space each spring, and nesting pairs have more than doubled.',
       },
       {
+        k: 'falcon_land',
+        t: 'Twenty-one pairs',
+        b: ['15 of 21', 'known pairs live in Yosemite Valley'],
+        p: 'The first returning pair in 1978 nested on El Capitan. Each marker represents an entire region rather than a specific cliff, protecting active nest sites. In 2026, park biologists counted 18 breeding pairs and 20 young. From 2009 to 2026, they documented 428 young peregrines on Yosemite’s cliffs.',
+      },
+      {
         k: 'falcon_spring',
         t: 'One spring on the wall',
         b: ['June 16', 'average day of first flight in 2025'],
@@ -427,6 +433,8 @@ export const SPC = [
       ],
       ['Terminal speeds: HyperPhysics', 'https://hyperphysics.gsu.edu/hbase/airfri2.html'],
       ['Grinnell & Storer 1924', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
+      ['NPS: Climbing closures today', 'https://www.nps.gov/yose/planyourvisit/climbingclosures.htm'],
+      ['Yosemite National Park: Cliffside raptors dashboard', 'https://experience.arcgis.com/experience/d7de797c2c7941a6bb2ae466c69445b9'],
     ],
     arrive: 'Tilt your head back. The next story unfolds high on the cliffs and finishes in 16 seconds.',
     leave: 'This bird returned because someone paid close attention. What subtle changes have we stopped noticing?',

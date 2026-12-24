@@ -693,6 +693,12 @@ export const HUM = [
         b: ['136,000', 'visits in January 2025, double January 1980'],
         p: 'Slide across the decades to watch monthly visitation reshape itself. Summer still brings the peak, but spring, autumn, and winter have filled in. Rangers experience a busy season that rarely ends, and so do bears, meadows, and roads.',
       },
+      {
+        k: 'rules',
+        t: 'One night in the wilderness',
+        b: ['58%', 'of the park allows overnight camping with a permit and campfires in existing rings'],
+        p: 'Nearly all of Yosemite is designated wilderness, yet regulations vary by elevation and setting. Overnight backcountry camping is prohibited near roads and Yosemite Valley. At higher elevations, you may camp with a permit, but campfires are prohibited because wood regrows slowly in short alpine seasons. Throughout the wilderness, store all food in an approved bear-resistant canister. Rotate the map to see where overnight camping and campfires are allowed.',
+      },
     ],
     tell: {
       hook: 'During Yosemite’s entire first ten years of tourism, 653 visitors arrived. Today, that many visits occur about every 80 minutes.',
@@ -726,6 +732,8 @@ export const HUM = [
       ['J. M. Hutchings, In the Heart of the Sierras (1886)', LIB + 'in_the_heart_of_the_sierras/'],
       ['Data: NPS visitor use statistics 1979–2025', 'https://irma.nps.gov/Stats/'],
       ['Visits 1906–1978, compiled list', 'https://nationalparked.com/yosemite/visitation-statistics'],
+      ['Yosemite National Park map data: no-camping areas, no-campfire zone', 'https://yose-nps.opendata.arcgis.com/'],
+      ['NPS: Wilderness regulations', 'https://www.nps.gov/yose/planyourvisit/wildregs.htm'],
     ],
     arrive: 'Take a moment to count the people visible from where you stand, and hold that number in mind.',
     leave: 'Millions of visitors arrive each year, each carrying questions of their own. Let us prepare to answer them well.',

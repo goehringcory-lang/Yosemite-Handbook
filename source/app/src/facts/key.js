@@ -163,6 +163,7 @@ export const KEY = {
       'Inspect a peregrine falcon',
       'Race a falcon down El Capitan',
       'Nesting pairs in Yosemite, year by year',
+      'Where peregrines breed across the park',
       'One spring on the cliff wall',
     ],
     facts: [
@@ -274,6 +275,36 @@ export const KEY = {
             'Ravens, helicopters, and avian influenza pose emerging threats to Yosemite’s peregrines.',
             'In spring, park helicopters stay half a mile from active nests, and bird flu has appeared in peregrines in neighboring counties.',
             'ys26',
+          ],
+        ],
+      ],
+      [
+        'Climbers carried the chicks',
+        [
+          [
+            'In the 1980s, rock climbers swapped fragile peregrine falcon eggs for healthy chicks on El Capitan.',
+            'The shells were so thin they would have broken, so climbers lowered the eggs for laboratory hatching and placed a chick in the nest.',
+            'ob_climbers',
+          ],
+          [
+            'Within half an hour of a nest swap on El Capitan, the peregrine parents began feeding the new chick.',
+            'Moments earlier, one adult falcon had struck a climber’s pack.',
+            'ob_climbers',
+          ],
+          [
+            'Biologists fed lab-hatched peregrine chicks with a puppet shaped like an adult falcon.',
+            'Using the puppet taught young birds to recognize a falcon rather than a person as a parent.',
+            'ob_climbers',
+          ],
+          [
+            'Since 2009, Yosemite biologists have documented 64 new peregrine falcon nest sites.',
+            'The park has identified 129 cliffs with suitable nesting habitat.',
+            'ob_closures',
+          ],
+          [
+            'Climbing routes closed for nesting peregrines can reopen early.',
+            'Yosemite adapts its seasonal cliff closures one to six times each season as soon as biologists confirm which cliffs falcons are using.',
+            'ob_closures',
           ],
         ],
       ],

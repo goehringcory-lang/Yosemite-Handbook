@@ -4,6 +4,7 @@
 import { H } from '../chart.js';
 import { canvas, calm, clamp, rng, words as label } from '../kit.js';
 import { A } from '../tool.js';
+import { photoBeside } from './common.js';
 import { CLIMB_SOURCES, OLD } from './sources.js';
 
 const SRC = { ...OLD, ...CLIMB_SOURCES };
@@ -91,6 +92,13 @@ export const RESULT = {
     flare: ['holds', 'A bolt does not need a crack at all.'],
   },
 };
+// a real one of each, where there is a photograph
+const REAL = {
+  nut: ['cl_nut', 'A real nut'],
+  hex: ['cl_tf_chouinard', 'Real hexes'],
+  cam: ['cl_cam', 'A real cam'],
+  piton: ['cl_pitons34', 'Real pitons'],
+};
 const WORD = { holds: 'It holds', slips: 'It slips out', maybe: 'It may slip' };
 
 let piece = 'cam',
@@ -100,22 +108,27 @@ export function gear() {
   let pull = 0,
     g,
     box,
+    real, // the photograph in the corner
     fall = null; // when the piece began to slip
   A.pane(host => {
     const v = H('div', { class: 'v cl-gear' }, host);
     box = H('div', { class: 't al-t cl-tbl' }, host);
     g = canvas(v, draw, { 'aria-label': 'A crack in granite with a piece of climbing gear in it' });
+    real = photoBeside(v);
+    real.show(...(REAL[piece] || []));
   }, 'duo story');
   A.seg(
     GEAR.map(q => [q.id, q.name]),
     piece,
     v => {
       piece = v;
+      real.show(...(REAL[piece] || []));
       reset();
     },
   );
   A.seg(CRACKS, shape, v => {
     shape = v;
+    real.close();
     reset();
   });
   const set = A.slider({
@@ -126,6 +139,7 @@ export function gear() {
     f: v => (v ? String(v) : 'no pull'),
     on: v => {
       pull = v;
+      if (v) real.close();
       const out = slipping();
       if (out && !fall) {
         fall = performance.now();

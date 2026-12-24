@@ -2,6 +2,7 @@
 import { H, S, frame, nice } from '../chart.js';
 import { un } from '../data.js';
 import { env, css } from '../kit.js';
+import { stepBack } from '../terrain.js';
 import { data, nameOf, soft, feet, about } from './zones.js';
 
 // color, and the trees that share it
@@ -33,6 +34,7 @@ const PLACES = [
   ['Tower Peak', 34.2, 6.1],
   ['Crane Flat', 6.9, 47.6],
   ['Mount Hoffmann', 36.6, 39.2],
+  ['Mariposa Grove', 27.4, 75.8],
 ];
 const W = 1550,
   HIGH = 2025; // cells of 40 meters
@@ -199,7 +201,7 @@ export async function leaders() {
     cam.setViewOffset(w, h, (l + r - room.l - room.r) / 2, (a + b - room.t - room.b) / 2, w, h);
     TR.c.maxDistance = Math.max(150, best.far);
     // on a narrow picture the map steps back by itself, so that much less is asked for
-    TR.view([x, z, best.far / (w / h < 1.05 ? 1.35 / Math.max(0.55, w / h) : 1), 180, best.tilt]);
+    TR.view([x, z, best.far / stepBack(w / h), 180, best.tilt]);
   }
   // what stands around a spot: every cell within a quarter mile
   function look(q) {

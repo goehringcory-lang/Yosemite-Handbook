@@ -1,6 +1,6 @@
 # Every fact in The Yosemite Handbook, with its sources
 
-2,267 facts on 73 pages. This list is made by `scripts/facts_list.mjs`.
+2,308 facts on 73 pages. This list is made by `scripts/facts_list.mjs`.
 A source that says “our count” or “our calculation” is this project’s own arithmetic on public data. It has not been published.
 
 ## The seasons of the stars
@@ -492,6 +492,19 @@ Rock falls from Yosemite’s cliffs roughly once a week. Most falls are small an
 - **The National Park Service moved buildings out of high-hazard zones.** Following a detailed hazard study, the park closed or removed structures closest to cliffs, cutting rockfall risk in Yosemite Valley by 95%. ([NPS: Rockfall](https://www.nps.gov/yose/learn/nature/rockfall.htm))
 - **Visitors help build the park’s rockfall record.** If you see or hear a rockfall, report it to the park at 209-379-1420. ([NPS: Rockfall](https://www.nps.gov/yose/learn/nature/rockfall.htm))
 
+### What people saw and heard
+
+- **Falling rock can light up the night.** In 2009, a climber watched a block slide down Ahwiyah Point beside Half Dome as a long orange streak as rock struck sparks from rock. ([Yosemite National Park map data: rockfalls with accounts](https://experience.arcgis.com/experience/03e5fb490eaf4bef92494923a99c4fa0))
+- **A rockfall’s wind blast can knock down a power line.** On January 3, 1923, a rush of air below Middle Brother flattened 500 feet of power line and whipped the tops off trees. The rock itself toppled 500 to 600 trees. ([Yosemite National Park map data: rockfalls with accounts](https://experience.arcgis.com/experience/03e5fb490eaf4bef92494923a99c4fa0))
+- **In 1872, an earthquake and the rockfall that followed shifted an inn by two inches.** Thousands of tons of rock broke off Liberty Cap above the building, and the rush of air likely threw the innkeeper to the ground. ([Yosemite National Park map data: rockfalls with accounts](https://experience.arcgis.com/experience/03e5fb490eaf4bef92494923a99c4fa0))
+- **An entire climbing ledge on Half Dome vanished in 2015.** Two climbers looked for it in July and found fresh, bare rock. The ledge had fallen days earlier without anyone noticing. ([Yosemite National Park map data: rockfalls with accounts](https://experience.arcgis.com/experience/03e5fb490eaf4bef92494923a99c4fa0))
+- **Heat-triggered rockfalls strike late in the day.** Of 68 falls with a known hour, 42 occurred between noon and 7 pm, and 30 occurred in July, according to this project’s count. ([Yosemite National Park map data: rockfalls with accounts](https://experience.arcgis.com/experience/03e5fb490eaf4bef92494923a99c4fa0))
+
+### Making room
+
+- **The National Park Service mapped a boundary where falling-boulder danger drops low.** Over 50 years, a boulder has a 1-in-10 chance of rolling past that line. ([Eos: Reducing rockfall risk in Yosemite National Park](https://eos.org/science-updates/reducing-rockfall-risk-yosemite-national-park))
+- **In 2013, the park removed more than 200 buildings from Curry Village.** Those structures stood on the cliff side of the hazard line. Combined with other measures, removing them cut rockfall risk to people by 95% compared with 2008. ([Eos: Reducing rockfall risk in Yosemite National Park](https://eos.org/science-updates/reducing-rockfall-risk-yosemite-national-park))
+
 ## Weather and climate
 
 Yosemite swings between wet winters and dry summers. Weather observers have tracked temperatures in Yosemite Valley since 1905, revealing that nights have warmed faster than days.
@@ -519,7 +532,7 @@ Yosemite swings between wet winters and dry summers. Weather observers have trac
 
 ### What has changed
 
-- **Yosemite Valley has about 65 fewer freezing nights a year than it did a century ago.** Freezing nights averaged 164 per year from 1907 to 1936, dropping to 99 per year from 1996 to 2025. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
+- **Yosemite Valley has about 55 fewer freezing nights a year than it did a century ago.** Freezing nights averaged about 164 per year from 1907 to 1936 and about 108 per year from 1996 to 2025, according to this project’s count of daily readings adjusted for days without a reading. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
 - **Hot daytime highs have not shifted in the same way.** Across those same periods, days reaching 90 °F or higher stayed close to 45 per year. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
 - **At Hetch Hetchy, nighttime lows have warmed by about 0.8 °F per decade since 1950.** Afternoon highs scarcely shifted until about 1990. ([NOAA daily weather records since 1905, our count](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily))
 - **Yosemite as a whole warmed at a rate of 3.4 °F per century from 1950 to 2010.** Measured from 1895 to 2016, the rate is 1.6 °F per century, showing that warming has accelerated. ([NPS: Climate change](https://www.nps.gov/yose/learn/nature/climate-change.htm))
@@ -588,6 +601,21 @@ Two snow-fed rivers carry nearly all of Yosemite’s water west. The Merced Rive
 - **In 2026, half of the year’s water had already passed Happy Isles by April 12.** That marks the earliest midpoint in 110 measured years, surpassing 2022. ([USGS gauge at Happy Isles, our count](https://waterdata.usgs.gov/monitoring-location/11264500/))
 - **The Merced River’s annual midpoint now arrives about 11 days earlier than it did 110 years ago.** This project’s estimate adjusts for wet and dry years. ([USGS gauge at Happy Isles, our count](https://waterdata.usgs.gov/monitoring-location/11264500/))
 - **Swift, cold water is one of Yosemite’s greatest hazards.** From 2002 to 2011, sixteen people died in the park’s creeks and rivers. ([NPS: Water safety](https://www.nps.gov/yose/planyourvisit/watersafety.htm))
+
+### When the river leaves its bed
+
+- **A flood returning about every other year covers roughly 135 acres of eastern Yosemite Valley.** A 100-year flood covers about 545 acres, based on this project’s measurement of the park’s 1998 flood-model lines. ([Yosemite National Park map data: floodplains, our calculation](https://yose-nps.opendata.arcgis.com/))
+- **Beyond a certain point, a Yosemite Valley flood grows deeper rather than wider.** From a 25-year to a 100-year flood, the water spreads across only about 55 additional acres but rises about a foot deeper, according to this project’s calculation. ([Yosemite National Park map data: floodplains, our calculation](https://yose-nps.opendata.arcgis.com/))
+- **In January 1997, floodwater stood in every campsite of Upper River and Lower River Campgrounds.** The National Park Service removed both campgrounds and returned the ground to the river. ([NPS: 1997 flood recovery, final report](https://www.nps.gov/yose/learn/management/upload/2013-07-02-Final-YOSE-1997-Flood-Recovery-Final-Report.pdf))
+- **The January 1997 flood floated 80 tent cabins at a worker camp.** Floodwater also filled 189 cabins at the lodge, some up to eight feet deep. ([NPS: 1997 flood recovery, final report](https://www.nps.gov/yose/learn/management/upload/2013-07-02-Final-YOSE-1997-Flood-Recovery-Final-Report.pdf))
+- **A “100-year flood” can strike two years in a row.** The name describes a 1-in-100 chance in any given year. Over an 80-year lifetime, those odds exceed 50%. ([USGS: The 100-year flood](https://www.usgs.gov/water-science-school/science/100-year-flood))
+
+### Springs
+
+- **In 2022, Yosemite began its first comprehensive inventory of springs.** Guided by a computer model, field crews added more than 80 springs that no previous map had shown. ([Yosemite National Park: Springs of Yosemite](https://storymaps.arcgis.com/stories/ac1a8e17fbab46daa2d5e365be40d4c9))
+- **Soda Springs bubbles naturally with carbonated water.** People once used the water in place of baking powder for biscuits and pancakes. It emerges at about 46 °F. ([Yosemite National Park: Springs of Yosemite](https://storymaps.arcgis.com/stories/ac1a8e17fbab46daa2d5e365be40d4c9))
+- **Bacteria stain Iron Spring rusty red.** These microbes live on dissolved iron in the water. The spring lies below Mirror Lake. ([Yosemite National Park: Springs of Yosemite](https://storymaps.arcgis.com/stories/ac1a8e17fbab46daa2d5e365be40d4c9))
+- **The Sierra Club once owned Soda Springs.** The club bought the land in 1912 and sold it to the National Park Service in 1973. ([Yosemite National Park: Springs of Yosemite](https://storymaps.arcgis.com/stories/ac1a8e17fbab46daa2d5e365be40d4c9))
 
 ## Air and sound
 
@@ -888,6 +916,12 @@ About 35 native tree species grow in Yosemite, arranged in distinct bands across
 - **Forest ecologists revisit and remeasure the same tagged trees every five years.** Crews tag every stem down to saplings as thin as a finger in permanent plots established in the early 1990s. ([USGS forest plots, our count](https://www.sciencebase.gov/catalog/item/6941c550d4be0266e9e22fa7))
 - **Field crews mapped and measured Yosemite’s forests systematically during the 1930s.** Their detailed survey records remain thorough enough to compare directly with modern forests. ([Lutz, van Wagtendonk & Franklin 2009](https://doi.org/10.1016/j.foreco.2009.03.009))
 
+### The 1930s forest map
+
+- **In the 1930s, survey crews mapped Yosemite’s forests on foot.** Working from 1932 to 1936 under Albert Wieslander of the US Forest Service, they created one of the best baseline records of the forest before decades of fire suppression reshaped it. ([Yosemite National Park map data: vegetation map of 1937 (Wieslander), our count](https://yose-nps.opendata.arcgis.com/))
+- **Ponderosa pine dominated about 63,000 acres in the 1930s, compared with about 39,000 acres in 1997.** A fifth of that former pine forest shifted to white fir, sugar pine, and Douglas-fir, while another eighth became brush and grass, mostly where large fires burned in 1990 and 1996. Because the two maps used different methods, these figures from this project’s comparison are rough estimates. ([Yosemite National Park map data: vegetation map of 1937 (Wieslander), our count](https://yose-nps.opendata.arcgis.com/); [Park vegetation map, 1997, our count](https://irma.nps.gov/DataStore/Reference/Profile/1047770))
+- **West-slope Sierra Nevada forests now hold fewer large trees and more small trees than in the 1930s.** Across most elevation zones, large trees declined by 41% to 60%, while small trees 4 to 12 inches in diameter increased by 20% to 148%, according to scientists comparing historic and modern surveys in the central and northern Sierra Nevada. ([Dolanc and others 2014, Ecosphere](https://doi.org/10.1890/ES14-00103.1))
+
 ### Gray pine (foothill pine)
 
 - **From a distance, a gray pine can resemble an oak.** Its trunk forks into a rounded, open crown, and sparse gray needles let the sky show through. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
@@ -1091,6 +1125,11 @@ Climbing from Yosemite’s hot foothills to its windswept alpine summits takes y
 - **Yosemite probably supports more than 500 lichen species.** Fewer than 100 were documented until lichenologists and rock climbers began surveying high cliff faces in 2007. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
 - **Lichens reveal subtle shifts in air chemistry.** Species that thrive on excess nitrogen are growing more common along the Merced River corridor. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
 - **Some of Yosemite’s most damaging invasive weeds have showy blooms.** Himalayan blackberry, oxeye daisy, bull thistle, and velvet grass all crowd out native plants. ([NPS: Invasive species](https://www.nps.gov/yose/learn/nature/invasive-species.htm); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+
+### Restoring a meadow
+
+- **In 2021, erosion gullies in one Tuolumne meadow cut up to 5 feet deep and 15 feet wide.** The meadow below Pothole Dome covers only 5.65 acres. Those gullies drained it like a bathtub, allowing dry-site plants and pines to move in. ([Yosemite National Park: Pothole Thumb meadow restoration](https://storymaps.arcgis.com/stories/68f5ed6441f040fd980f42d791b61211))
+- **In 2022 and 2023, park crews and volunteers filled the Pothole Dome meadow gullies.** Now water can spread across the entire meadow again. ([Yosemite National Park: Pothole Thumb meadow restoration](https://storymaps.arcgis.com/stories/68f5ed6441f040fd980f42d791b61211))
 
 ### Chamise
 
@@ -2768,6 +2807,12 @@ Nearly all of Yosemite’s high-country lakes were naturally fishless until peop
 - **Clear mountain water is not automatically safe to drink.** Boil or filter all backcountry water before drinking. ([NPS: Water safety](https://www.nps.gov/yose/planyourvisit/watersafety.htm))
 - **Invasive New Zealand mud snails can carpet an entire streambed.** Clean and completely dry boots, boats, and fishing gear between watersheds to stop their spread. ([NPS: Invasive species](https://www.nps.gov/yose/learn/nature/invasive-species.htm))
 
+### The lakes in numbers
+
+- **Half of Yosemite’s larger lakes lie between 9,000 and 11,000 feet.** This project counted 383 lakes, ponds, and reservoirs of about two acres or more in the park’s 2019 laser scan; only 20 lie below 7,000 feet. ([Yosemite National Park map data: waterbodies from the 2019 laser scan, our count](https://yose-nps.opendata.arcgis.com/))
+- **Two reservoirs account for more than a third of Yosemite’s mapped lake surface area.** Hetch Hetchy Reservoir and Lake Eleanor cover about 2,900 of 8,100 acres, according to this project’s count. ([Yosemite National Park map data: waterbodies from the 2019 laser scan, our count](https://yose-nps.opendata.arcgis.com/))
+- **Tenaya Lake is Yosemite’s largest natural lake without a dam.** It covered about 180 acres on the day of the 2019 laser scan. ([Yosemite National Park map data: waterbodies from the 2019 laser scan, our count](https://yose-nps.opendata.arcgis.com/))
+
 ### Sierra Nevada yellow-legged frog
 
 - **In 1924, Joseph Grinnell and Tracy Storer called the yellow-legged frog the most common amphibian across most of the Yosemite region.** They wrote that at high elevations its numbers “far exceed” those of the treefrog. ([Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
@@ -3156,6 +3201,14 @@ The peregrine falcon, the fastest animal on Earth, nests high on Yosemite’s gr
 - **Yosemite’s breeding peregrine numbers fluctuate from year to year.** Biologists recorded 14 breeding pairs in 2012, 12 in 2020, 18 in 2023, and 15 in 2025. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
 - **Ravens, helicopters, and avian influenza pose emerging threats to Yosemite’s peregrines.** In spring, park helicopters stay half a mile from active nests, and bird flu has appeared in peregrines in neighboring counties. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
 
+### Climbers carried the chicks
+
+- **In the 1980s, rock climbers swapped fragile peregrine falcon eggs for healthy chicks on El Capitan.** The shells were so thin they would have broken, so climbers lowered the eggs for laboratory hatching and placed a chick in the nest. ([Yosemite National Park: Climbers and peregrines](https://storymaps.arcgis.com/stories/f710dcdd415246559bf63e7b1911152b))
+- **Within half an hour of a nest swap on El Capitan, the peregrine parents began feeding the new chick.** Moments earlier, one adult falcon had struck a climber’s pack. ([Yosemite National Park: Climbers and peregrines](https://storymaps.arcgis.com/stories/f710dcdd415246559bf63e7b1911152b))
+- **Biologists fed lab-hatched peregrine chicks with a puppet shaped like an adult falcon.** Using the puppet taught young birds to recognize a falcon rather than a person as a parent. ([Yosemite National Park: Climbers and peregrines](https://storymaps.arcgis.com/stories/f710dcdd415246559bf63e7b1911152b))
+- **Since 2009, Yosemite biologists have documented 64 new peregrine falcon nest sites.** The park has identified 129 cliffs with suitable nesting habitat. ([NPS: How the park closes cliffs for peregrines](https://www.nps.gov/yose/planyourvisit/climbingclosureprocess.htm))
+- **Climbing routes closed for nesting peregrines can reopen early.** Yosemite adapts its seasonal cliff closures one to six times each season as soon as biologists confirm which cliffs falcons are using. ([NPS: How the park closes cliffs for peregrines](https://www.nps.gov/yose/planyourvisit/climbingclosureprocess.htm))
+
 ## Great Gray Owl
 
 The great gray owl ranks among North America’s largest owls, yet California holds only 200 to 300 individuals. About two-thirds live in or near Yosemite, where the state lists the species as endangered.
@@ -3484,6 +3537,12 @@ Drawings, paintings, and mammoth glass-plate photographs carried Yosemite’s gr
 - **Ansel Adams got his first camera in 1916 at age 14, the same year he first visited Yosemite.** Inspired by an early guidebook, he returned to stay and created his iconic 1927 photograph of Half Dome using a deep red filter to darken the sky. ([NPS: Ansel Adams](https://www.nps.gov/yose/learn/historyculture/ansel-adams.htm))
 - **Before becoming Yosemite’s most famous photographer, Ansel Adams helped maintain the Half Dome cables.** He tended the route for the Sierra Club starting in 1919, the year the cables first went up. ([NPS: Ansel Adams](https://www.nps.gov/yose/learn/historyculture/ansel-adams.htm))
 
+### Studios in Yosemite Valley
+
+- **By 1876, so many photographers worked in Yosemite Valley that they required a license.** John James Reilly had opened the first studio in a large white tent in a meadow, selling photographs for a viewer that gave scenes depth. ([Yosemite National Park: History of art](https://storymaps.arcgis.com/stories/06e31a00799643ada4b90e6c3b003135))
+- **George Fiske became the first Yosemite Valley photographer to stay all year.** Moving in about 1880, he made snow photographs that drew visitors in winter. A 1904 fire destroyed his cameras and most of his negatives. ([Yosemite National Park: History of art](https://storymaps.arcgis.com/stories/06e31a00799643ada4b90e6c3b003135))
+- **Painter Thomas Hill worked in a pink cottage at Wawona.** Today that building serves as the Wawona Visitor Center, having previously operated as an ice cream parlor and a dance hall. ([Yosemite National Park: History of art](https://storymaps.arcgis.com/stories/06e31a00799643ada4b90e6c3b003135))
+
 ## Roads, stagecoaches and trains
 
 Early travelers reached Yosemite Valley on horseback and mule trains along steep toll trails. Wagon roads descended the granite walls in 1874, a railroad arrived near the park boundary in 1907, and the all-year Merced River highway opened in 1926. Much of Yosemite’s early road network was carved by hand by Chinese laborers.
@@ -3522,6 +3581,13 @@ Early travelers reached Yosemite Valley on horseback and mule trains along steep
 - **Opening the all-year Merced River highway in 1926 nearly doubled annual park visitation in a single year.** Recorded visits leaped from 274,000 to 490,000. ([Visits 1906–1978, compiled list](https://nationalparked.com/yosemite/visitation-statistics))
 - **The first airplane landed in Yosemite Valley on May 27, 1919.** The pilot touched down in Leidig Meadow. ([NPS: Early roads and trails](https://www.nps.gov/yose/learn/historyculture/early-tourism-roads-and-trails.htm))
 - **Today Yosemite maintains four highway tunnels and 29 vehicle bridges.** Visitors also explore roughly 800 miles of trails linked by 102 footbridges. ([NPS: Park statistics](https://www.nps.gov/yose/learn/management/statistics.htm))
+
+### Stages, a train, and the first car
+
+- **The first automobile needed three hours to travel from Wawona to Yosemite Valley.** The steam-powered Locomobile belonged to the owner of a Los Angeles photography business. ([Yosemite National Park: History of transportation](https://storymaps.arcgis.com/stories/17252f74041648f5977a227dfddee871))
+- **By stagecoach, the 27 miles from Wawona to Yosemite Valley took six hours.** The 44 miles from the railhead at Raymond to Wawona took ten hours. A fast six-horse stage called the Cannonball covered the entire route in 12 hours, swapping horses every 10 to 15 miles. ([Yosemite National Park: History of transportation](https://storymaps.arcgis.com/stories/17252f74041648f5977a227dfddee871))
+- **The Yosemite Valley Railroad turned two grueling days of travel into four hours.** Trains ran from Merced to El Portal at the park’s boundary. ([Yosemite National Park: History of transportation](https://storymaps.arcgis.com/stories/17252f74041648f5977a227dfddee871))
+- **Early Yosemite stagecoach drivers sometimes asked everyone to step out and walk.** Where two wagons met on narrow grades, one had to edge past right along the rim of the road. ([Yosemite National Park: History of transportation](https://storymaps.arcgis.com/stories/17252f74041648f5977a227dfddee871))
 
 ## The Army and the Buffalo Soldiers
 
@@ -3742,6 +3808,17 @@ Yosemite recorded about 4.3 million visits in 2025. By contrast, only 653 touris
 - **During World War II, the US Navy operated the Ahwahnee as a hospital.** Equipped with a bowling alley and a beer hall, it received its first patients in July 1943. ([NPS: Navy hospital](https://www.nps.gov/yose/learn/historyculture/navy-hospital.htm))
 - **Five properties in Yosemite are designated National Historic Landmarks.** They are the Ahwahnee, the Wawona Hotel with Thomas Hill’s studio, the Rangers’ Club, Parsons Memorial Lodge, and the historic LeConte Memorial Lodge. ([NPS: National Historic Landmarks](https://home.nps.gov/yose/learn/historyculture/nhl-yose.htm))
 - **Yosemite National Park has been a World Heritage Site since 1984.** ([NPS: Nature](https://www.nps.gov/yose/learn/nature/index.htm))
+
+### One night in the wilderness
+
+- **Yosemite’s wilderness recorded its busiest year in 1975.** Backcountry visitors spent nearly 219,000 nights in the wilderness that year, roughly twice as many as in 2022. ([Yosemite wilderness restoration, report for 2022](https://storymaps.arcgis.com/stories/37ca9acba5184e1885dee42cf83abb24))
+- **In 2002, 42 of every 100 Yosemite wilderness campsites stood too close to water; by 2020, that fell to 20.** Too close means within 100 feet of water. Wilderness crews dismantle misplaced sites so plants can grow back. ([Yosemite wilderness restoration, report for 2020](https://storymaps.arcgis.com/stories/79bd012583f0427b867eb8452c22ecf4))
+- **In 2023, a Yosemite park crew worked on 519 wilderness campsites and hiked 169 miles.** On a single eight-day trip far from any road, they also collected six shiny party balloons. ([Yosemite wilderness restoration, report for 2023](https://storymaps.arcgis.com/stories/ff8a76ca66df47adb7925cae181224cc))
+- **Half of the Yosemite backcountry fire rings crews inspected in 2021 stood in prohibited locations.** They sat too close to water or a trail, or above 9,600 feet. ([Yosemite wilderness restoration, report for 2021](https://storymaps.arcgis.com/stories/e059f1c1f0d144de960d9a64f56ddec0))
+
+### What happens when you flush
+
+- **During peak season, Yosemite’s wastewater treatment plant in El Portal cleans about half a million gallons of water a day.** That volume fills about three-quarters of an Olympic swimming pool, and the plant operates 24 hours a day all year. ([Yosemite National Park: El Portal wastewater treatment plant](https://storymaps.arcgis.com/stories/aa768965fb6542f7873dde367a1a6175))
 
 ## Climbing
 

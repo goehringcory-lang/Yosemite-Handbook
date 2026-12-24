@@ -54,6 +54,10 @@ input {
   font: inherit;
   color: inherit;
 }
+/* Safari counts the cut-off words of a closed list as part of the page's width */
+select {
+  contain: paint;
+}
 button {
   cursor: pointer;
 }
@@ -689,15 +693,16 @@ td {
   font: 600 22px var(--disp);
   text-align: center;
 }
+/* what a browser without 3D graphics says stands beside the words on the picture, not under them */
 #map .nogl {
   position: absolute;
-  inset: 0;
+  inset: 0 190px auto 40%;
   margin: 0;
-  padding: 140px 190px 0 26px;
+  padding: 130px 0 0;
   white-space: normal;
   font-size: 19px;
   line-height: 1.45;
-  max-width: 70ch;
+  max-width: 46ch;
 }
 /* ---- second version: groups of tabs, photographs, games and tools */
 #pane {
@@ -1373,7 +1378,11 @@ details ul {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 16px;
+  /* in sight while the words above scroll */
+  position: sticky;
+  bottom: 0;
+  padding: 12px 0;
+  background: var(--panel);
 }
 .vb .btn {
   font-size: 18px;
@@ -2949,6 +2958,20 @@ details ul {
   }
   .tile.num .tx span {
     -webkit-line-clamp: 3;
+  }
+  .t-news s {
+    font-size: 16px;
+  }
+  .t-news em {
+    font-size: 23px;
+    margin-top: 2px;
+  }
+  .t-bub {
+    left: 10px;
+    right: 10px;
+    top: 11px;
+    padding: 8px 11px 9px;
+    font-size: 16px;
   }
   .t-tl i {
     font-size: 15px;

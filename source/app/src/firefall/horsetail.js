@@ -196,7 +196,9 @@ export function horsetail() {
     ridge('line', '#33343c', true);
     const name = { s: 15, c: '#fff', halo: 'rgba(20,28,44,.75)' },
       wallAt = X(259.4);
-    if (wallAt < left + W - 30) words(x, 'El Capitan', Math.min(wallAt + 34, left + W - 78), top + H - 16, name);
+    // in a narrow picture the button for the numbers stands under this name
+    if (wallAt < left + W - 30)
+      words(x, 'El Capitan', Math.min(wallAt + 34, left + W - 78), top + H - (W < 520 ? 54 : 16), name);
     if (X(247) > left + 30) words(x, 'Ridge south of the river', left + 12, top + H - 16, name);
     x.restore();
   }

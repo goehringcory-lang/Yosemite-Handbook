@@ -254,7 +254,7 @@ async def keys(page, say):
     await page.click("#theme")
     if await page.evaluate("document.documentElement.dataset.theme") == before:
         say("keys: theme")
-    await go(page, "night.1")
+    await go(page, "night.2")
     await page.evaluate("[...document.querySelectorAll('#ctl .btn')].find(b => b.textContent === 'Red light').click()")
     await go(page, "bear")
     red = await page.evaluate("document.documentElement.classList.contains('red')")

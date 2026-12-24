@@ -1,6 +1,7 @@
 // The history of climbing as a story in pictures (the viewer is history/album.js).
 // Every statement here is backed by a source listed on the page. People who died in accidents are not named.
 import { album } from '../history/album.js';
+import { A } from '../tool.js';
 import { lend, shot } from './common.js';
 import { CLIMB_SOURCES, OLD } from './sources.js';
 
@@ -31,6 +32,9 @@ export function cards() {
       tab: '1875',
       t: 'George Anderson drills to the top',
       p: 'George Anderson, a Scottish blacksmith and trail builder, hand-drilled holes up Half Dome’s smooth east shoulder, set forged iron bolts, and stood on each bolt to drill the next. From the summit he waved a flag, and others soon climbed a rope fixed to his bolts.',
+      spots: [
+        [26, 21, 'George Anderson', 'Photographed a few years later on the tip of the brow. The book that published this view called it “a precipice of 5,000 feet.”', 3],
+      ],
       link: link('anderson'),
     },
     {
@@ -49,23 +53,23 @@ export function cards() {
       link: link('halfdome'),
     },
     {
-      show: ['num', '1934', 'Ropes arrive: Higher Cathedral Spire'],
+      show: shot(['cl_pitons34'], ['num', '1934', 'Ropes arrive: Higher Cathedral Spire']),
       when: '1931 to 1934',
       tab: '1934',
       t: 'Ropes and pitons',
-      p: 'In 1931, Harvard professor Robert Underhill introduced European rope techniques in the Sierra Club Bulletin. Three years later, Jules Eichorn, Bestor Robinson, and Dick Leonard used ropes and pitons to climb Higher Cathedral Spire, Yosemite Valley’s first major technical ascent.',
+      p: 'In 1931, Harvard professor Robert Underhill introduced European rope techniques in the Sierra Club Bulletin. Three years later, Jules Eichorn, Bestor Robinson, and Dick Leonard used ropes and pitons to climb Higher Cathedral Spire, Yosemite Valley’s first major technical ascent. The pitons and carabiner shown here went up with them.',
       link: link('eichorn'),
     },
     {
-      show: ['num', '1947', 'Forged steel pitons on Lost Arrow Chimney'],
+      show: shot(['cl_tf_salathe'], ['num', '1947', 'Forged steel pitons on Lost Arrow Chimney']),
       when: 'September 1947',
       tab: '1947',
       t: 'A blacksmith forges tougher pitons',
-      p: 'Swiss-born blacksmith John Salathé forged pitons from tough alloy steel, similar to car axles, that could be hammered in and removed repeatedly. With Anton Nelson, Salathé climbed Lost Arrow Chimney from the ground up in five days.',
+      p: 'Swiss-born blacksmith John Salathé forged pitons from tough alloy steel, similar to car axles, that could be hammered in and removed repeatedly. With Anton Nelson, Salathé climbed Lost Arrow Chimney from the ground up in five days. Shown here on the left in Camp 4 in 1964 with Yvon Chouinard, who taught himself to forge pitons.',
       link: link('salathe'),
     },
     {
-      show: shot(['cl_hd_northwest', 'cl_robbins'], ['num', '5 days', 'on the northwest face of Half Dome']),
+      show: shot(['cl_tf_robbins'], ['num', '5 days', 'on the northwest face of Half Dome']),
       when: 'June 1957',
       tab: '1957',
       t: 'Robbins climbs the face of Half Dome',
@@ -73,24 +77,27 @@ export function cards() {
       link: link('nwface'),
     },
     {
-      show: shot(['cl_harding', 'cl_nose_1958'], ['hist', 'w_capitan']),
+      show: shot(['cl_tf_elcap'], ['hist', 'w_capitan']),
       when: 'July 1957 to November 1958',
       tab: '1958',
       t: 'Harding climbs the Nose',
       p: 'Harding’s team fixed ropes and established wall camps as if besieging a Himalayan peak. Worried about roadside traffic jams of onlookers, rangers asked them to stay off the wall during summer. After 45 days of climbing over 18 months, Harding drilled through the final night and topped out at 6 am on November 12, 1958.',
+      spots: [
+        [34, 44, 'The Nose', 'The prow where sunlight meets shadow. The route climbs it for about 2,900 feet.', 2.6],
+        [21, 36, 'The Salathé Wall', 'The sunlit face. Robbins, Chuck Pratt, and Tom Frost climbed it in 1961.', 2.6],
+        [50, 40, 'The North America Wall', 'In shadow here. A team of four completed its first ascent in 1964.', 2.6],
+      ],
       link: link('harding59'),
-      more: ['Walk up the route', 'climbing.2'],
+      more: ['Walk up the route', 'climbing.3'],
     },
     {
-      show: shot(
-        ['cl_frost_salathe', 'cl_frost_spire', 'cl_frost_team', 'cl_frost_robbins'],
-        ['num', '1960s', 'The golden age'],
-      ),
+      show: shot(['cl_tf_team'], ['num', '1960s', 'The golden age']),
       when: '1960 to 1964',
       tab: '1960s',
       t: 'The golden age',
-      p: 'In 1960, Royal Robbins, Joe Fitschen, Chuck Pratt, and Tom Frost completed the second ascent of the Nose in a single weeklong push. Iconic new routes followed, including the Salathé Wall in 1961 and the North America Wall in 1964. Frost’s black-and-white photographs remain among the finest records of that era.',
-      link: link('frostCommons'),
+      p: 'In 1960, Royal Robbins, Joe Fitschen, Chuck Pratt, and Tom Frost completed the second ascent of the Nose in a single weeklong push. Iconic new routes followed, including the Salathé Wall in 1961 and the North America Wall in 1964. Here Frost, Robbins, Pratt, and Yvon Chouinard, from left, stand on the summit after climbing the North America Wall. Frost’s black-and-white photographs remain among the finest records of that era.',
+      link: link('naWall'),
+      more: ['See Tom Frost’s photographs', 'climbing.2'],
     },
     {
       show: [
@@ -121,13 +128,17 @@ export function cards() {
       link: link('hardingw'),
     },
     {
-      show: shot(['cl_nuts', 'cl_rack'], ['num', '1972', 'Climb, and leave no scar']),
+      show: shot(['cl_tf_chouinard'], ['num', '1972', 'Climb, and leave no scar']),
       when: '1967 to 1972',
       tab: '1972',
       t: '“Clean” climbing',
-      p: 'Repeatedly hammering pitons in and out was scarring Yosemite’s cracks. Robbins brought removable metal nuts back from Britain and used them exclusively to climb the Nutcracker in 1967. In 1972, the Chouinard Equipment catalog, featuring essays by Yvon Chouinard, Tom Frost, and Doug Robinson, urged climbers to leave hammers behind. Robinson’s manifesto was titled “The Whole Natural Art of Protection.”',
+      p: 'Repeatedly hammering pitons in and out was scarring Yosemite’s cracks. Robbins brought removable metal nuts back from Britain and used them exclusively to climb the Nutcracker in 1967. In 1972, the Chouinard Equipment catalog, featuring essays by Yvon Chouinard, Tom Frost, and Doug Robinson, urged climbers to leave hammers behind. Robinson’s manifesto was titled “The Whole Natural Art of Protection.” Here Yvon Chouinard wears the new gear.',
+      spots: [
+        [54, 54, 'Hexes', 'Six-sided tubes that jam securely in a crack without a hammer.', 2.6],
+        [63, 81, 'Stoppers', 'Small metal wedges on wires, designed for thin cracks.', 2.6],
+      ],
       link: link('cleanw'),
-      more: ['See how the gear works', 'climbing.3'],
+      more: ['See how the gear works', 'climbing.4'],
     },
     {
       show: ['num', '1973', 'First all-women team on El Capitan'],
@@ -159,11 +170,15 @@ export function cards() {
       link: link('goes'),
     },
     {
-      show: ['num', '19 days', 'on the Dawn Wall, 2015'],
+      show: shot(['cl_dawnwall'], ['num', '19 days', 'on the Dawn Wall, 2015']),
       when: 'January 2015',
       tab: '2015',
       t: 'The Dawn Wall goes free',
       p: 'Tommy Caldwell and Kevin Jorgeson free-climbed the glassy southeast face of El Capitan, living on portaledges for 19 days. Climbers hailed it as the longest and hardest free climb in the world.',
+      spots: [
+        [52, 42, 'The Dawn Wall', 'The pale, smooth granite face, also known as the Wall of Early Morning Light.', 2.2],
+        [79, 36, 'A map of North America', 'Dark diorite contrasting with lighter granite, giving the North America Wall its name.', 2.2],
+      ],
       link: link('dawn15'),
     },
     {
@@ -181,10 +196,24 @@ export function cards() {
       t: 'Under two hours',
       p: 'Honnold and Tommy Caldwell sped up the Nose in 1 hour, 58 minutes, and 7 seconds, their third speed record in eight days.',
       link: link('honnoldw'),
-      more: ['See how the times fell', 'climbing.5'],
+      more: ['See how the times fell', 'climbing.6'],
     },
     {
-      show: shot(['cl_camp4', 'cl_portaledge', 'cl_lights'], ['num', '2003', 'Camp 4 joins the National Register']),
+      show: shot(['cl_count'], ['num', 'Look', 'Follow the cracks and find the climbers']),
+      when: 'From the Yosemite Valley floor',
+      tab: 'Find them',
+      t: 'Find the climbers',
+      p: 'Through a telephoto lens, at least five climbers appear on El Capitan’s face. To spot people on a big wall, trace the long vertical cracks and watch for bright helmets, haul bags hanging below, and tiny figures that shift between glances.',
+      spots: [
+        [75, 9, 'At the top right', 'Wearing orange on a crack as thin as a pencil line from the valley floor.', 3.4],
+        [79, 20, 'Just below', 'The second climber on the team, with a dark haul bag hanging underneath.', 3.4],
+        [41, 63, 'In the long crack', 'A white helmet catching the light along the edge of shadow.', 3.4],
+        [29, 91, 'On the ledge', 'Two more climbers resting at the foot of the same crack.', 3.4],
+      ],
+      link: link('stewardship'),
+    },
+    {
+      show: shot(['cl_camp4'], ['num', '2003', 'Camp 4 joins the National Register']),
       when: 'Today',
       t: 'A community on the granite',
       p: 'Camp 4, the walk-in campground home to generations of climbers, was officially named Sunnyside from about 1970 to 1999. After Tom Frost and fellow advocates opposed development plans beside it, Camp 4 joined the National Register of Historic Places in 2003. Climbing rangers greet visitors and answer questions at El Capitan Bridge on many afternoons in season.',
@@ -195,6 +224,7 @@ export function cards() {
 
 export function climbStory() {
   lend();
+  A.room(450); // many of these pictures are upright
   return album(cards(), {
     next: 'Next',
     note: 'From early scrambles to modern big-wall climbs. Each card links to its source.',

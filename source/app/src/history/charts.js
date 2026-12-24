@@ -474,7 +474,7 @@ export function insideOut() {
       return tr;
     });
     words = H('div', { class: 't al-t' }, host);
-  }, 'duo');
+  }, 'duo grow');
   A.note('Compiled from the boundary maps on this page. A place counts as inside when its center lay within the boundary.');
   function set(i) {
     rows.forEach((r, j) => r.classList.toggle('on', j === i));

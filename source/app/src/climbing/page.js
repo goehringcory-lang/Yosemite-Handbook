@@ -5,13 +5,19 @@ import { climbingBelow } from './below.js';
 export const CLIMBING = {
   id: 'climbing',
   nav: 'Climbing',
-  short: 'The story of Yosemite climbing from 1869 to today, and how to read the action on the granite walls.',
+  short: 'The story of Yosemite climbing from 1865 to today, and how to read the action on the granite walls.',
   s: [
     {
       k: 'climb_story',
-      t: 'The story, 1869 to today',
+      t: 'The story, 1865 to today',
       b: ['150 years', 'of milestones in pictures'],
       p: 'Step through Yosemite climbing history card by card: early scrambles, Half Dome, El Capitan, the golden age, the bolt debate, Lynn Hill, the Dawn Wall, and Alex Honnold.',
+    },
+    {
+      k: 'climb_frost',
+      t: 'Tom Frost’s photographs',
+      b: ['A roll of film a day', 'for seven days on the Nose in 1960'],
+      p: 'The golden age of the 1960s in black and white, photographed by a climber on the rope. Inspect the gear, wall camps, and climbers, and spot figures tucked into the granite.',
     },
     {
       k: 'climb_nose',
@@ -60,5 +66,5 @@ export const CLIMBING = {
     ['Photographs', '#photos'],
   ],
   below: climbingBelow,
-  src: ['climbing', 'halfdome', 'elcap', 'nose', 'walls', 'adventurers'].map(sourceOf).filter(Boolean),
+  src: ['climbing', 'halfdome', 'elcap', 'nose', 'walls', 'adventurers', 'frostCollection'].map(sourceOf).filter(Boolean),
 };

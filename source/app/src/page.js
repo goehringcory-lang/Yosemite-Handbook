@@ -3,6 +3,7 @@
 import { H } from './chart.js';
 import { get, ALL } from './guide.js';
 import { env, calm } from './kit.js';
+import { el } from './picture.js';
 import { A, para, btn } from './tool.js';
 import { FACTS, factsOf } from './facts/index.js';
 import { INTRO } from './facts/intros.js';
@@ -67,7 +68,8 @@ export function glance(parent, rows, wide) {
 }
 export function top(panel, c, jumps) {
   const t = H('div', { class: 'ptop' }, panel);
-  H('h1', {}, t, c.title || c.nav);
+  // a subject page has its name in the bar over the picture
+  if (c.kind !== 'page') H('h1', {}, t, c.title || c.nav);
   if (c.sci) para(t, c.sci, 'sci');
   para(t, c.what, 'lede');
   if (c.glance) glance(t, c.glance);
@@ -85,22 +87,42 @@ export function jump(parent, targets) {
     ),
   );
 }
-export function scenes(panel, c, at, open) {
-  const w = H('div', { class: 'pscn' }, panel);
-  H('h2', {}, w, c.s.length > 1 ? 'See it for yourself' : 'See it');
-  const list = H('div', { class: 'scenes' }, w);
-  c.s.forEach((s, i) => {
-    const a = H('article', { class: i === at ? 'on' : '' }, list),
-      b = H('button', { type: 'button', class: 'sh', 'aria-expanded': i === at }, a);
-    H('span', {}, b, s.t);
-    const d = H('div', { class: 'sb' }, a),
-      g = H('p', { class: 'big' }, d);
+// The bar over the picture: the name of the page, and a button for each of its pictures. Under the picture stands what
+// the open one shows. shows(i) marks the button and changes those words.
+export function scenes(panel, c, open) {
+  H('h1', {}, el.bar, c.title || c.nav);
+  const row = H('nav', { class: 'picks', 'aria-label': 'Pictures on this page' }, el.bar);
+  const picks = c.s.map((s, i) => {
+    const b = H('button', { type: 'button' }, row, s.t);
+    b.addEventListener('click', () => open(i));
+    return b;
+  });
+  row.hidden = c.s.length < 2;
+  // The names stand in full where the row has room for them. Where it has not, long ones are cut short, but never the
+  // open one, which is brought to the middle of the row without moving the page
+  let now = 0;
+  const fit = () => {
+    row.classList.remove('tight');
+    row.classList.toggle('tight', row.scrollWidth > row.clientWidth);
+    const b = picks[now];
+    row.scrollLeft = b.offsetLeft - (row.clientWidth - b.offsetWidth) / 2;
+  };
+  new ResizeObserver(fit).observe(row);
+  const down = H('button', { type: 'button', class: 'down' }, panel, 'Read about this picture, then the facts');
+  const w = H('div', { class: 'shown', 'aria-live': 'polite' }, panel);
+  down.addEventListener('click', () => w.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' }));
+  return i => {
+    const s = c.s[(now = i)];
+    picks.forEach((b, j) => b.setAttribute('aria-pressed', i === j));
+    fit();
+    w.textContent = '';
+    const g = H('p', { class: 'big' }, w);
     H('strong', {}, g, s.b[0]);
     H('span', {}, g, s.b[1]);
+    const d = H('div', {}, w);
+    H('h2', {}, d, s.t);
     para(d, s.p);
-    b.addEventListener('click', () => open(i));
-  });
-  return w;
+  };
 }
 
 // ---------- everything below the picture

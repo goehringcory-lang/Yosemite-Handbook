@@ -1,7 +1,8 @@
 // The front page, and the opening page of each group of tabs.
 import { H, fmt } from './chart.js';
 import { GR, get } from './guide.js';
-import { env } from './kit.js';
+import { env, calm } from './kit.js';
+import { el } from './picture.js';
 import { A, para, btn, heading } from './tool.js';
 import { HOME } from './facts/tools.js';
 import { OVERVIEW } from './facts/overviews.js';
@@ -35,9 +36,12 @@ function someFacts(p, title, all, n = 6) {
 }
 
 export function home({ panel, below, band, find }) {
+  const o = H('div', { class: 'over' }, el.bar);
+  H('h1', { class: 'hero' }, o, name);
+  para(o, line, 'under');
+  const down = H('button', { type: 'button', class: 'down' }, panel, 'The park in numbers, facts, and stories');
   const t = H('div', { class: 'ptop' }, panel);
-  H('h1', { class: 'hero' }, t, name);
-  para(t, line, 'under');
+  down.addEventListener('click', () => t.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' }));
   para(t, HOME.what, 'lede');
   const i = H(
     'input',
@@ -47,7 +51,7 @@ export function home({ panel, below, band, find }) {
       placeholder: 'Search: bears, Half Dome, snow, 1997',
       'aria-label': 'Search the handbook',
     },
-    t,
+    o,
   );
   i.addEventListener('input', () => {
     find(i.value);
@@ -110,6 +114,12 @@ export function group(g, { below, band, rest }) {
     allSpecies(below, words, rest);
   } else {
     const w = H('div', { class: 'wallp' }, below);
+    // a section that opens with a large picture has its name over that picture
+    if (g.hero) {
+      const o = H('div', { class: 'over' }, el.bar);
+      H('h1', { class: 'hero' }, o, g.title || g.nav);
+      para(o, g.what, 'under');
+    }
     wall(w, g, A, env.D);
     if (g.id === 'time') dragline(w, rest); // the Time machine page opens with its line of dates
     words(below);

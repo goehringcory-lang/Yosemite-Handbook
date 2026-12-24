@@ -12,7 +12,10 @@ export const FIRE = {
     ['0', 'mature giant sequoias lost in the 2022 Washburn Fire'],
   ],
   scenes: [
+    'One lightning storm, flash by flash',
     'Every mapped fire since 1930',
+    'How severely the Dome Fire burned',
+    'Nine days of wildfire smoke',
     'Four centuries of fire scars',
     'How overdue each forest type is',
     'The Washburn Fire at the Mariposa Grove',
@@ -801,7 +804,7 @@ export const FIRE_QA = [
     'What other natural features in Yosemite record their own history?',
     'In one old-growth Yosemite stand, tree rings show fire returning about every ten years before 1905 and almost never afterward.',
     'trees',
-    'fire.2',
+    'fire.5',
     'Scholl & Taylor 2010',
     'https://doi.org/10.1890/08-2324.1',
   ],
@@ -839,7 +842,7 @@ export const FIRE_MYTHS = [
     'Among fires with a known cause from 1980 to 2019, lightning ignited 1,550, people ignited 825, and crews lit 215 prescribed fires. This count is ours and is not published.',
     '“Lightning starts most fires in Yosemite. People start many others, usually closer to roads and at lower elevations.”',
     'High',
-    'fire.7',
+    'fire.10',
   ],
 ];
 
@@ -848,7 +851,7 @@ export const FIRE_SAFE = [
   [
     '“Lightning starts fires here every summer.”',
     'Yes. Lightning strikes Yosemite thousands of times each year, and most lightning fires ignite in July, August, and September.',
-    'fire.7',
+    'fire.10',
   ],
   [
     '“Fire can open the cones of giant sequoias.”',

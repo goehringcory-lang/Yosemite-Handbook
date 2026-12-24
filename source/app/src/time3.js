@@ -708,6 +708,7 @@ export const T3 = {
 
   line_year() {
     A.tall(470);
+    A.room(420);
     let i = 0;
     A.pane(h => {
       const card = H('div', { class: 'st-card' }, h),

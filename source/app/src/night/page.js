@@ -8,6 +8,12 @@ export const NIGHT_PAGE = {
   short: 'Explore the real night sky for any date and hour above the measured skylines of five Yosemite viewpoints.',
   s: [
     {
+      k: 'lights',
+      t: 'An island of darkness',
+      b: ['Over 99%', 'of Yosemite’s landscape free of satellite-detected artificial light'],
+      p: 'A satellite captures this view on a clear, moonless night. Gold glows mark cities and towns across the San Francisco Bay, the Central Valley, Fresno, and Reno. The dark expanse between them is the Sierra Nevada, with Yosemite at its heart. Descend from orbit and look west across the park. That darkness lets visitors see the Milky Way from Yosemite Valley and sustains nocturnal wildlife such as owls, bats, and moths.',
+    },
+    {
       k: 'sky_live',
       t: 'The sky over Yosemite on any night',
       b: ['5 places', 'and every hour of the year'],
@@ -61,5 +67,10 @@ export const NIGHT_PAGE = {
     ],
     ['Limits', 'Smoke, haze, trees, and distant urban skyglow are not modeled in these sky charts.'],
   ],
-  src: 'stargaze night adapt skycalc falchi kyba'.split(' ').map(sourceOf),
+  src: 'stargaze night adapt skycalc falchi kyba'
+    .split(' ')
+    .map(sourceOf)
+    .concat([
+      ['Data: Light Every Night, NOAA and the World Bank', 'https://registry.opendata.aws/wb-light-every-night/'],
+    ]),
 };

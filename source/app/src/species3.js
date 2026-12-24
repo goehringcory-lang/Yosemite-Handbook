@@ -303,6 +303,7 @@ export const S3 = {
   },
   // ---- cause and effect
   deer_web() {
+    A.room(430);
     const N = {
         lion: ['Mountain lion', 15, 20],
         deer: ['Mule deer', 47, 17],

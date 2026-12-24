@@ -16,6 +16,7 @@ const DATA = [
       'Elevation: AWS Terrain Tiles, built from the USGS 3D Elevation Program (3DEP) and other sources. The 3D park model is exaggerated vertically by about one-third so slopes read clearly.',
       'Laser scan of Yosemite Valley: USGS 3D Elevation Program lidar survey, flown in October 2019. Displayed at about 16 feet per grid square, covering Yosemite Valley only.',
       'Tree canopy heights: Meta and World Resources Institute canopy height map, derived from satellite imagery and verified against lidar scans.',
+      '3D renderings on the Ice and Rock pages: Created for this handbook in Blender from the datasets above. Ground colors beneath the ice come from a Copernicus Sentinel-2 image from July 6, 2025.',
     ],
   ],
   [
@@ -41,6 +42,29 @@ const DATA = [
       'Snow: California Data Exchange Center automated snow sensors (snow pillows).',
       'River: USGS stream gauge on the Merced River at Happy Isles. Figures for 2026 are provisional.',
       'Air quality: US Environmental Protection Agency monitors at Turtleback Dome.',
+    ],
+  ],
+  [
+    'Visuals built from government data',
+    [
+      'Lightning: NOAA and NASA GOES-17 and GOES-18 satellites. Satellites detect most flashes, not all, and locate each within several miles. Subsequent fires: National Interagency Fire Center.',
+      'Smoke: NOAA High-Resolution Rapid Refresh (HRRR) weather model. Smoke levels are modeled, not directly measured.',
+      'Dome Fire: Burn severity is this project’s own calculation from Copernicus Sentinel-2 imagery from October 2025 and October 2026. It is not the official severity map. The view is a 3D rendering.',
+      'Earthquakes: Northern California Earthquake Data Center (NCEDC, 2014), UC Berkeley Seismological Laboratory, doi:10.7932/NCEDC.',
+      'Merced River flow from tree rings, 900 to 2012: University of Arizona for the California Department of Water Resources.',
+      'Ground temperature: This project’s own calculation from NASA and USGS Landsat 8 imagery from August 30, 2021. It is not corrected for atmospheric effects.',
+      'Temperature since 1895: NOAA nClimGrid. Climate projections: Average of the LOCA2 climate models for California, via Cal-Adapt. Yosemite Valley below is a 3D rendering built from the 2019 USGS lidar scan, Sentinel-2 imagery, and the canopy height map.',
+      'City lights: NOAA VIIRS satellite imagery from October 2024, via the World Bank’s Light Every Night.',
+    ],
+  ],
+  [
+    'The park’s own maps',
+    [
+      'Yosemite National Park GIS public map data, copied December 23, 2026: floodplains, buildings, roads, springs, camping and campfire regulations, and waterbodies from the 2019 lidar scan. The park provides these data as is, without warranty.',
+      'Rockfalls and hazard line: National Park Service, Yosemite National Park, and US Geological Survey.',
+      'Vegetation maps of 1937 and 1997: National Park Service, Yosemite National Park, Vegetation and Restoration Branch, Resources Management and Science Division. The 1937 map builds on the survey by A. E. Wieslander, US Forest Service.',
+      'Yosemite Valley from above Eagle Peak: Rendered in Blender for this handbook from the park’s lidar scan, GIS data, and Sentinel-2 imagery (contains modified Copernicus Sentinel data).',
+      'Deliberately omitted: Nest sites and viewsheds of falcons and eagles, springs located in 2022, and all data the park excludes from its public maps.',
     ],
   ],
   [
@@ -71,6 +95,7 @@ const DATA = [
     'People and history',
     [
       'Climbing times: Records maintained by the climbing community.',
+      'Climbing photographs: Tom Frost and other photographers via Wikimedia Commons and Flickr under Creative Commons licenses, and public-domain images from the National Park Service. Images were resized for this handbook. The Climbing page lists the photographer, license, and source for each image.',
       '1890s maps: USGS Historical Topographic Map Collection.',
       'Paintings, photographs, and stereo cards: Smithsonian Institution museums, released into the public domain.',
       'Firefall photograph: “Firefall - The real one!” by Cliff Stone, 1962, via Flickr under a Creative Commons license that prohibits derivatives (CC BY-ND 2.0). Shown unaltered as published.',

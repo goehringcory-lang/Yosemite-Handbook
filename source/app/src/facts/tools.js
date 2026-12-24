@@ -20,7 +20,7 @@ export const HOME = {
     'ice|Tuolumne Meadows lay under',
     'rockfall|The park records about 57',
     'rockfall|The 1996 fall at Happy Isles',
-    'climate|Yosemite Valley has about',
+    'climate|Yosemite Valley has about 55 fewer',
     'snow|Yosemite Valley’s snowiest winter',
     'snow|Wolf lichen marks',
     'rivers|In spring the river is highest',

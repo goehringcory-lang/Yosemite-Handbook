@@ -409,7 +409,7 @@ export const SAFE = [
   [
     '“This forest once burned roughly every ten years.”',
     'Fire scars in an old-growth Yosemite forest show fires returning to the same spot about every ten years before 1900.',
-    'fire.2',
+    'fire.5',
   ],
   [
     '“Summer air here carries far less smog than it did twenty years ago.”',
@@ -434,7 +434,7 @@ export const SAFE = [
   [
     '“Some rockfalls break loose on hot, clear afternoons.”',
     'Solar heating causes granite slabs to expand outward from the cliff face, triggering occasional rockfalls.',
-    'rockfall.3',
+    'rockfall.4',
   ],
   [
     '“More than half of California’s bat species live in this park.”',

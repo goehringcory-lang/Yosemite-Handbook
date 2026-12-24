@@ -88,6 +88,7 @@ const section = (p, title, id) => {
 
 // photographs that are not copied into the handbook: links only
 export const ELSEWHERE = [
+  ['The Tom Frost Collection on Wikimedia Commons, all of the pictures in full size', CLIMB_SOURCES.frostCollection[1]],
   ['Alex Honnold on Freerider, photographs by Jimmy Chin (National Geographic)', CLIMB_SOURCES.natgeo[1]],
   ['Yosemite Climbing Association: the museum in Mariposa', CLIMB_SOURCES.museum[1]],
 ];
@@ -111,26 +112,41 @@ export function climbingBelow(p) {
   photographs(p);
 }
 
-// the photographs of the data file, each with who made it, the license and where it came from
+// the photographs of the data file by group, each with who made it, the license and where it came from.
+// On a phone the groups are closed, because what comes after them would be far away.
 function photographs(p) {
-  const list = Object.entries(LZ('climb').photos);
+  const list = Object.values(LZ('climb').photos);
   if (!list.length && !ELSEWHERE.length) return;
   lend();
   const s = section(p, 'Photographs', 'photos'),
-    w = H('div', { class: 'cl-gal' }, s);
-  list.forEach(([, q]) => {
-    const f = H('figure', {}, w),
-      b = H('button', { type: 'button', 'aria-label': 'See larger: ' + q.t, 'aria-expanded': 'false' }, f);
-    H('img', { src: q.u, alt: q.alt || q.t, loading: 'lazy', width: q.w, height: q.h }, b);
+    groups = {};
+  H(
+    'p',
+    {},
+    s,
+    'Choose a picture to see it larger. All were made smaller for this handbook, and one is a part of a book page. The title under each picture leads to the original.',
+  );
+  list.forEach(q => {
+    if (!groups[q.g]) {
+      const d = H('details', { class: 'cl-set' }, s),
+        h = H('summary', {}, d);
+      d.open = innerWidth > 900;
+      H('h3', {}, h, q.g);
+      H('span', {}, h, String(list.filter(o => o.g === q.g).length));
+      groups[q.g] = H('div', { class: 'cl-gal' }, d);
+    }
+    const f = H('figure', {}, groups[q.g]),
+      b = H('button', { type: 'button', 'aria-label': 'See larger: ' + q.cap, 'aria-expanded': 'false' }, f),
+      im = H('img', { src: q.u, alt: q.alt, loading: 'lazy', width: q.w, height: q.h }, b);
+    if (q.at) im.style.objectPosition = q.at;
     b.addEventListener('click', () => b.setAttribute('aria-expanded', f.classList.toggle('big')));
     const c = H('figcaption', {}, f);
-    H('strong', {}, c, q.cap || q.t);
-    H('span', {}, c, [q.cap ? `“${q.t}” by ${q.a}` : q.a, q.d].filter(Boolean).join(', '));
+    H('strong', {}, c, q.cap);
     const l = H('span', {}, c);
-    if (q.licUrl) H('a', { href: q.licUrl, target: '_blank', rel: 'noopener' }, l, q.lic);
+    H('a', { href: q.page, target: '_blank', rel: 'noopener', title: 'The original: ' + q.from }, l, q.t);
+    l.append(`. ${[q.a, q.d].filter(Boolean).join(', ')}. `);
+    if (q.licUrl) H('a', { class: 'lic', href: q.licUrl, target: '_blank', rel: 'noopener' }, l, q.lic);
     else l.append(q.lic);
-    l.append(' · ');
-    H('a', { href: q.page, target: '_blank', rel: 'noopener' }, l, q.from || 'Original');
   });
   if (ELSEWHERE.length) {
     H('h3', {}, s, 'Photographs elsewhere (linked, not copied)');

@@ -57,7 +57,7 @@ export const S1 = {
         l,
         (x, W, Hh) => {
           const t = sum(),
-            w = Math.min(W * 0.86, (Hh - 150) * 1.42, 620),
+            w = Math.min(W * 0.86, (Hh - 150) * 1.12, 620),
             x0 = (W - w) / 2,
             ty = Math.max(88, Hh * 0.46 - w * 0.42),
             k = w / 100,
@@ -70,7 +70,7 @@ export const S1 = {
           x.save();
           x.translate(x0, ty);
           x.scale(k, k);
-          x.fillStyle = dark() ? '#2b3a38' : '#d9e0de';
+          x.fillStyle = dark() ? '#4a5f5b' : '#d9e0de';
           x.fill(bear);
           x.clip(bear);
           const y = 96 - at * 72;

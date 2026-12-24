@@ -172,6 +172,7 @@ export const LAND = {
       ['3,593 feet', 'from El Capitan’s base to its summit'],
     ],
     scenes: [
+      'The park as a cutaway block',
       'What the park is made of',
       'Granite in the order it formed',
       'Half Dome’s rock took 4 million years to assemble',
@@ -322,7 +323,12 @@ export const LAND = {
       ['2', 'glaciers remaining: Lyell and Maclure'],
       ['¾ inch a day', 'Maclure Glacier’s flow speed in 2022'],
     ],
-    scenes: ['Ice cover 20,000 years ago', 'A young valley carved in ancient rock', 'Yosemite’s last two glaciers'],
+    scenes: [
+      'Yosemite Valley under ice',
+      'Ice cover 20,000 years ago',
+      'A young valley carved in ancient rock',
+      'Yosemite’s last two glaciers',
+    ],
     facts: [
       [
         'The last ice age in Yosemite',
@@ -444,7 +450,14 @@ export const LAND = {
       ['Nearly ½ inch', 'how far one granite slab swings open on a hot afternoon'],
       ['95%', 'reduction in rockfall risk after moving valley buildings'],
     ],
-    scenes: ['Every recorded rockfall', 'When rock falls', 'What triggers a rockfall'],
+    scenes: [
+      'Every recorded rockfall',
+      'What time of day rock falls',
+      'When rock falls',
+      'What triggers a rockfall',
+      'Between the cliffs and the river',
+      'Earthquakes beneath the park',
+    ],
     facts: [
       [
         'How often and how large',
@@ -534,6 +547,51 @@ export const LAND = {
           ['Visitors help build the park’s rockfall record.', 'If you see or hear a rockfall, report it to the park at 209-379-1420.', 'rockfall'],
         ],
       ],
+      [
+        'What people saw and heard',
+        [
+          [
+            'Falling rock can light up the night.',
+            'In 2009, a climber watched a block slide down Ahwiyah Point beside Half Dome as a long orange streak as rock struck sparks from rock.',
+            'ob_falls',
+          ],
+          [
+            'A rockfall’s wind blast can knock down a power line.',
+            'On January 3, 1923, a rush of air below Middle Brother flattened 500 feet of power line and whipped the tops off trees. The rock itself toppled 500 to 600 trees.',
+            'ob_falls',
+          ],
+          [
+            'In 1872, an earthquake and the rockfall that followed shifted an inn by two inches.',
+            'Thousands of tons of rock broke off Liberty Cap above the building, and the rush of air likely threw the innkeeper to the ground.',
+            'ob_falls',
+          ],
+          [
+            'An entire climbing ledge on Half Dome vanished in 2015.',
+            'Two climbers looked for it in July and found fresh, bare rock. The ledge had fallen days earlier without anyone noticing.',
+            'ob_falls',
+          ],
+          [
+            'Heat-triggered rockfalls strike late in the day.',
+            'Of 68 falls with a known hour, 42 occurred between noon and 7 pm, and 30 occurred in July, according to this project’s count.',
+            'ob_falls',
+          ],
+        ],
+      ],
+      [
+        'Making room',
+        [
+          [
+            'The National Park Service mapped a boundary where falling-boulder danger drops low.',
+            'Over 50 years, a boulder has a 1-in-10 chance of rolling past that line.',
+            'ob_eos',
+          ],
+          [
+            'In 2013, the park removed more than 200 buildings from Curry Village.',
+            'Those structures stood on the cliff side of the hazard line. Combined with other measures, removing them cut rockfall risk to people by 95% compared with 2008.',
+            'ob_eos',
+          ],
+        ],
+      ],
     ],
     tips: {
       fact: 'Somewhere in Yosemite, a cliff will likely shed rock this week.',
@@ -558,11 +616,18 @@ export const LAND = {
       ['106 °F', 'hottest verified reading in Yosemite Valley, 1933'],
       ['−6 °F', 'coldest valley reading, in 1924 and 1937'],
       ['35.6 inches', 'average annual precipitation in Yosemite Valley'],
-      ['164 to 99', 'freezing nights per year, a century ago versus today'],
+      ['164 to 108', 'freezing nights per year, a century ago versus today'],
       ['3.5 °F', 'cooler for every 1,000 feet gained in elevation'],
       ['146 days', 'without measurable rain in Yosemite Valley in 2026'],
     ],
-    scenes: ['A typical year, month by month', 'Nights warmed first', 'How warming could shift elevation zones'],
+    scenes: [
+      'Every night since 1907',
+      'Temperatures since 1895, and three climate futures',
+      'A typical year, month by month',
+      'How hot the ground gets',
+      'Nights warmed first',
+      'How warming could shift elevation zones',
+    ],
     facts: [
       [
         'A typical year',
@@ -639,8 +704,8 @@ export const LAND = {
         'What has changed',
         [
           [
-            'Yosemite Valley has about 65 fewer freezing nights a year than it did a century ago.',
-            'Freezing nights averaged 164 per year from 1907 to 1936, dropping to 99 per year from 1996 to 2025.',
+            'Yosemite Valley has about 55 fewer freezing nights a year than it did a century ago.',
+            'Freezing nights averaged about 164 per year from 1907 to 1936 and about 108 per year from 1996 to 2025, according to this project’s count of daily readings adjusted for days without a reading.',
             'noaa',
           ],
           [
@@ -667,7 +732,7 @@ export const LAND = {
       ],
     ],
     tips: {
-      fact: 'A century ago, Yosemite Valley froze on about 164 nights a year. Today it freezes on about 99.',
+      fact: 'A century ago, Yosemite Valley froze on about 164 nights a year. Today it freezes on about 108.',
       where:
         'Any viewpoint on a crisp morning or warm evening lets visitors feel temperature directly. Olmsted Point and Tioga Pass also let them feel the drop with elevation.',
       care: 'Distinguish a single hot day (weather) from the century-long record (climate). Note that the valley station has data gaps, and nearby buildings may slightly warm nighttime readings.',
@@ -691,7 +756,12 @@ export const LAND = {
       ['87% or 33%', 'of the park receiving snow in a cold versus a warm storm'],
       ['60%', 'of California’s developed fresh water from Sierra snow'],
     ],
-    scenes: ['The same spring week in two winters', 'Every winter snowpack since 1980', 'Trends at each snow station'],
+    scenes: [
+      'One winter across the entire park',
+      'The same spring week in two winters',
+      'Every winter snowpack since 1980',
+      'Trends at each snow station',
+    ],
     facts: [
       [
         'How much snow falls',
@@ -822,7 +892,15 @@ export const LAND = {
       ['January 2, 1997', 'largest flood on record in Yosemite Valley'],
       ['11 days', 'earlier: midpoint of annual Merced River flow since 1915'],
     ],
-    scenes: ['A century of the Merced River', 'Spring melt arrives earlier', 'Summer river water is warming'],
+    scenes: [
+      'A century of the river, ridge by ridge',
+      'Eleven centuries in one piece of wood',
+      'Yosemite Valley in flood, from above',
+      'A century of the Merced River',
+      'Spring melt arrives earlier',
+      'Summer river water is warming',
+      'Where water leaves the ground',
+    ],
     facts: [
       [
         'The waterfalls',
@@ -900,6 +978,61 @@ export const LAND = {
             'Swift, cold water is one of Yosemite’s greatest hazards.',
             'From 2002 to 2011, sixteen people died in the park’s creeks and rivers.',
             'drown',
+          ],
+        ],
+      ],
+      [
+        'When the river leaves its bed',
+        [
+          [
+            'A flood returning about every other year covers roughly 135 acres of eastern Yosemite Valley.',
+            'A 100-year flood covers about 545 acres, based on this project’s measurement of the park’s 1998 flood-model lines.',
+            'ob_flood',
+          ],
+          [
+            'Beyond a certain point, a Yosemite Valley flood grows deeper rather than wider.',
+            'From a 25-year to a 100-year flood, the water spreads across only about 55 additional acres but rises about a foot deeper, according to this project’s calculation.',
+            'ob_flood',
+          ],
+          [
+            'In January 1997, floodwater stood in every campsite of Upper River and Lower River Campgrounds.',
+            'The National Park Service removed both campgrounds and returned the ground to the river.',
+            'ob_recovery',
+          ],
+          [
+            'The January 1997 flood floated 80 tent cabins at a worker camp.',
+            'Floodwater also filled 189 cabins at the lodge, some up to eight feet deep.',
+            'ob_recovery',
+          ],
+          [
+            'A “100-year flood” can strike two years in a row.',
+            'The name describes a 1-in-100 chance in any given year. Over an 80-year lifetime, those odds exceed 50%.',
+            'ob_floododds',
+          ],
+        ],
+      ],
+      [
+        'Springs',
+        [
+          [
+            'In 2022, Yosemite began its first comprehensive inventory of springs.',
+            'Guided by a computer model, field crews added more than 80 springs that no previous map had shown.',
+            'ob_springs',
+          ],
+          [
+            'Soda Springs bubbles naturally with carbonated water.',
+            'People once used the water in place of baking powder for biscuits and pancakes. It emerges at about 46 °F.',
+            'ob_springs',
+          ],
+          [
+            'Bacteria stain Iron Spring rusty red.',
+            'These microbes live on dissolved iron in the water. The spring lies below Mirror Lake.',
+            'ob_springs',
+          ],
+          [
+            'The Sierra Club once owned Soda Springs.',
+            'The club bought the land in 1912 and sold it to the National Park Service in 1973.',
+            'ob_springs',
           ],
         ],
       ],

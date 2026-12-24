@@ -265,7 +265,7 @@ export async function darkness() {
     wish.month = n.month;
     wish.day = n.day;
     wish.hour = Math.min(LAST, Math.ceil(level(n, n.dark) + FIRST));
-    A.go('night.1');
+    A.go('night.2');
   });
   A.legend([
     { c: COLOR.twilight[1], l: 'Twilight' },
