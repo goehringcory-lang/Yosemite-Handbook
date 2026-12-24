@@ -155,6 +155,7 @@ export const KEY = {
       'Look closely at a peregrine',
       'Race a falcon down El Capitan',
       'Pairs in the park, year by year',
+      'Where in the park they breed',
       'One spring on the wall',
     ],
     facts: [
@@ -258,6 +259,36 @@ export const KEY = {
             'Ravens, helicopters and bird flu are the new worries.',
             'In spring the park’s helicopters stay half a mile away from nests. Bird flu has been found in peregrines in counties next to the park.',
             'ys26',
+          ],
+        ],
+      ],
+      [
+        'Climbers carried the chicks',
+        [
+          [
+            'In the 1980s climbers swapped falcon eggs for chicks on El Capitan.',
+            'The shells were so thin that they would have broken. Climbers took the eggs down to hatch in a laboratory, and put a chick in the nest.',
+            'ob_climbers',
+          ],
+          [
+            'Within half an hour the parents were feeding the new chick.',
+            'Before that, one of them had hit a climber’s pack.',
+            'ob_climbers',
+          ],
+          [
+            'The chicks were fed with a puppet that looked like a grown peregrine.',
+            'That way they learned to know a falcon and not a person as a parent.',
+            'ob_climbers',
+          ],
+          [
+            'Since 2009 the park has found 64 new nests.',
+            'It knows 129 cliffs that would suit a peregrine.',
+            'ob_closures',
+          ],
+          [
+            'A closed route can open early.',
+            'The park adapts its closures one to six times in a season, as soon as it knows which cliffs are in use.',
+            'ob_closures',
           ],
         ],
       ],

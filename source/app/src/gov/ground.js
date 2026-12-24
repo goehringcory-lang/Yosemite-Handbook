@@ -4,6 +4,7 @@ import * as T from 'three';
 import { EX } from '../terrain.js';
 import { env, calm } from '../kit.js';
 import { A } from '../tool.js';
+import { el } from '../picture.js';
 
 export { T, EX };
 export const VS = `varying vec2 vUv;varying vec3 vN;varying vec3 vW;
@@ -17,7 +18,8 @@ float cloud(vec2 p){float a=.5,s=0.;for(int i=0;i<5;i++){s+=a*noise(p);p=p*2.03+
 const HEAD = `precision highp float;varying vec2 vUv;varying vec3 vN;varying vec3 vW;
 uniform sampler2D tMask,tSee;uniform vec4 uBox;uniform int uCut;
 vec2 km(){return vec2(vUv.x*62.,(1.-vUv.y)*81.);}
-bool hidden(){vec2 k=km();return uCut==1&&k.x>uBox.x&&k.x<uBox.z&&k.y>uBox.y&&k.y<uBox.w;}
+// the coarse ground goes on a little below the fine ground of the Valley, so that no gap opens between them
+bool hidden(){vec2 k=km();return uCut==1&&k.x>uBox.x+.12&&k.x<uBox.z-.12&&k.y>uBox.y+.12&&k.y<uBox.w-.12;}
 float inPark(){return smoothstep(.35,.65,texture2D(tMask,vUv).r);}
 float border(){return 1.-smoothstep(.0,.16,abs(texture2D(tMask,vUv).r-.5));}
 float height(){return vW.y/${EX.toFixed(3)}*1000.;}
@@ -102,6 +104,40 @@ export function shift(at) {
   go();
   ro.observe(host);
   A.on(() => (ro.disconnect(), cam.clearViewOffset()));
+}
+// The whole park, as large as the headline, the buttons and the strip below leave room for it: beside the headline or under
+// it. az: from where the camera looks, in degrees. flat, steep: how high it stands at least and at most, in degrees; in
+// between it takes the height that fills the room best. sway: how far the map swings to either side.
+// Call it after TR.set(). It gives back a function that flies back to the whole park
+export function whole(az, flat, steep, sway = 0, strip = null) {
+  const TR = env.TR,
+    // the park lies on the ground about nine tenths as deep as wide, seen from the southwest
+    lift = (w, h) => Math.min(steep, Math.max(flat, (Math.asin(Math.min(1, h / w / 0.9)) * 180) / Math.PI)),
+    wide = ([l, t, r, b]) => Math.min(r - l, (b - t) / 0.9 / Math.sin((lift(r - l, b - t) * Math.PI) / 180)),
+    seen = e => (e?.offsetWidth ? e.getBoundingClientRect() : null),
+    room = (W, H) => {
+      const m = TR.host.getBoundingClientRect(),
+        head = seen(el.read),
+        side = seen(el.mapbtns),
+        numbers = seen(el.tblbtn),
+        low = seen(strip),
+        right = side ? Math.min(side.left, numbers?.left ?? side.left) - m.left - 16 : W - 12,
+        // on a phone the button for the numbers stands at the lower edge of the map
+        foot = Math.min(low ? low.top - m.top - 2 : H - 14, side || !numbers ? H : numbers.top - m.top - 4),
+        beside = [(head ? head.right - m.left : 0) + 20, 18, right, foot],
+        below = [14, (head ? head.bottom - m.top : 0) + 16, right, foot];
+      return wide(beside) > wide(below) * 0.9 ? beside : below;
+    },
+    show = fly => {
+      TR.fit(room, az, lift, sway, fly);
+      TR.turn(sway > 0);
+    };
+  show(false);
+  // the headline and the strip can still change their size
+  const again = new ResizeObserver(() => TR.fitted && !TR.moved && TR.refit(!!TR.fly));
+  [el.read, el.mapbtns, el.tblbtn, strip].forEach(e => e && again.observe(e));
+  A.on(() => again.disconnect());
+  return () => show(true);
 }
 // the names of places stay away from the headline, the buttons and the strip below the map
 export function clear() {

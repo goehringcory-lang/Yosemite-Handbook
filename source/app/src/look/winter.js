@@ -48,6 +48,7 @@ export function winter({ day = 34, play = false } = {}) {
       ['Hetch Hetchy', 17, 27.7],
       ['Mount Lyell', 57.3, 51.7],
       ['Wawona', 22.8, 73.3],
+      ['Mariposa Grove', 27.4, 75.8],
     ],
   });
   TR.riverLines(['merced', 'tuolumne', 'sfork', 'tenaya', 'ycreek'].flatMap(k => lines[k]));
@@ -72,13 +73,13 @@ export function winter({ day = 34, play = false } = {}) {
       foot = box.getBoundingClientRect().top - at.top - 2;
     if (matchMedia('(max-width: 900px)').matches)
       return [16, Math.min(foot - 120, Math.max(0, ...words.map(b => b.bottom - at.top)) + 34), W - 16, foot];
-    const side = el.mapbtns.getBoundingClientRect();
-    return [
-      Math.max(0, ...words.map(b => b.right - at.left)) + 24,
-      30,
-      (side.width ? side.left - at.left : W) - 24,
-      foot,
-    ];
+    // beside the buttons or, on a tablet, under them: where the park gets larger. It is about twice as wide as high here.
+    const side = el.mapbtns.getBoundingClientRect(),
+      left = Math.max(0, ...words.map(b => b.right - at.left)) + 24,
+      beside = [left, 30, (side.width ? side.left - at.left : W) - 24, foot],
+      under = [left, side.bottom - at.top + 12, W - 20, foot],
+      wide = ([l, t, r, b]) => Math.min(r - l, (b - t) * 2.1);
+    return side.width && wide(under) > wide(beside) ? under : beside;
   };
   // the graph: snow up, river down, and at the right one bar for every winter
   let g = null;
@@ -112,7 +113,7 @@ export function winter({ day = 34, play = false } = {}) {
     };
     [...SENSORS].reverse().forEach(([k, , , c]) => area(snow[k].cur[year]?.slice(0, STEPS), up, c + '38', c));
     area(river.cur[year].slice(0, STEPS), down, RIVER + '66', RIVER);
-    words(x, 'Water in the snow', p.x0, 20, { s: 15, c: '#dfeaf0' });
+    words(x, 'Water in the snow', p.x0, 20, { s: 15, c: '#dfeaf0', halo: 'rgba(6,13,16,.8)' });
     words(x, 'The Merced River', p.x0, p.foot - 5, { s: 15, c: '#8fcbff', halo: 'rgba(6,13,16,.8)' });
     MONTHS.forEach((m, i) => {
       if (p.small && i % 2) return;
@@ -123,7 +124,7 @@ export function winter({ day = 34, play = false } = {}) {
     if (p.small) return;
     const n = years.at(-1) - years[0] + 1,
       w = (p.b1 - p.b0) / n;
-    words(x, 'Every winter: its deepest snow', p.b0, 20, { s: 15, c: '#dfeaf0' });
+    words(x, 'Every winter: its deepest snow', p.b0, 20, { s: 15, c: '#dfeaf0', halo: 'rgba(6,13,16,.8)' });
     years.forEach(y => {
       const h = (deepest(y) / most) * (p.foot - p.top - 6);
       x.fillStyle = y === year ? '#ffd98a' : 'rgba(190,215,232,.55)';
@@ -192,7 +193,7 @@ export function winter({ day = 34, play = false } = {}) {
   TR.fit(room, 236, 32, 7);
   TR.turn(true);
   // the words and the graph can still change their size
-  const again = new ResizeObserver(() => TR.fitted && !TR.moved && TR.refit());
+  const again = new ResizeObserver(() => TR.fitted && !TR.moved && TR.refit(!!TR.fly));
   [box, el.read, el.mapbtns, ...el.bar.children].forEach(e => again.observe(e));
   A.on(() => again.disconnect());
   A.legend([...SENSORS.map(([, n, ft, c]) => ({ c, l: `${n}, ${ft}` })), { c: RIVER, l: 'River at Happy Isles' }]);

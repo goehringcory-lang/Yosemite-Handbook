@@ -13,12 +13,13 @@ export const TREES_PAGE = {
     ['5, 3 or 2', 'needles in a bundle: count them to sort most pines'],
   ],
   scenes: [
-    'Climb from the oaks to the last trees',
-    'Every tree’s range, side by side',
-    'Two sides of one mountain',
-    'Which tree leads where',
-    'What tree is this?',
-  ],
+      'Climb from the oaks to the last trees',
+      'Every tree’s range, side by side',
+      'Two sides of one mountain',
+      'Which tree leads where',
+      'The forest of the 1930s and of 1997',
+      'What tree is this?',
+    ],
   facts: [
     [
       'The zones, from the bottom up',
@@ -281,6 +282,26 @@ export const TREES_PAGE = {
         ],
       ],
     ],
+    [
+      'The map of the 1930s',
+      [
+        [
+          'In the 1930s crews mapped the trees of the park on foot.',
+          'They worked here from 1932 to 1936 under Albert Wieslander of the Forest Service. Their map is one of the best records of the forest before the long years without fire did their work.',
+          'ob_veg37',
+        ],
+        [
+          'Ponderosa pine led on about 63,000 acres then, and on about 39,000 in 1997.',
+          'A fifth of the old pine forest had turned into forest of white fir, sugar pine and Douglas fir. Another eighth was brush and grass, most of it where the large fires of 1990 and 1996 had burned. The two maps were made in different ways, so take the numbers as rough. The comparison is ours.',
+          'ob_veg37 treemap',
+        ],
+        [
+          'On the west side of the Sierra there are fewer big trees and more small ones than in the 1930s.',
+          'In most zones big trees are 41 to 60 percent fewer. Small trees, 4 to 12 inches thick, are 20 to 148 percent more. Scientists compared old and new counts from the central and northern Sierra.',
+          'ob_dolanc',
+        ],
+      ],
+    ],
   ],
   tips: {
     fact: 'Tell me how high we are and I can guess the tree. With three needles in a bundle it is most likely a ponderosa at 4,000 feet and a Jeffrey at 7,000.',
@@ -379,7 +400,7 @@ export const TREE_MYTHS = [
     'The park has 17 kinds of trees with needles or scales. Nine are pines. The others are firs, Douglas-fir, hemlock, incense-cedar, giant sequoia, juniper and California nutmeg.',
     '“Pick up a needle. If it came in a bundle, it is a pine.”',
     'High',
-    'forest.5',
+    'forest.6',
   ],
   [
     '“The trees stop at 9,500 feet.”',

@@ -1,11 +1,11 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 54 MB that needs no internet. Last updated December 23, 2026.
-Until that evening it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
+Result: `../The_Yosemite_Handbook.html`, one file of about 55 MB that needs no internet. Last updated December 23, 2026.
+Until December 22 it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 88 pages in 9 groups of tabs. 2,267 facts, each with a link to its source, 812 of them on 364 species cards.
+What it holds: 88 pages in 9 groups of tabs. 2,308 facts, each with a link to its source, 812 of them on 364 species cards.
 122 visitor questions, 58 lines that need care and 20 that only sound wrong, 33 "what has changed" lines, a timeline of
 86 dates, a drag-across timeline of 257 dates, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
@@ -79,6 +79,7 @@ The moving pictures have their own folders:
 | `app/src/firefall/` | The photograph of the Firefall, visits by year, and the light on Horsetail Fall |
 | `app/src/look/` | The large opening pictures: a winter over the park, every night since 1907, a century of the river, the living park, and the two pictures rendered in Blender (the Valley under ice, the park as a block of rock) |
 | `app/src/gov/` | The pictures made from government data: a lightning storm, the smoke of the Washburn Fire, the Dome Fire, earthquakes below the park, the Merced in tree rings, the heat of the ground, two centuries of temperature, the city lights. Their data are `d_domefire`, `d_heat`, `d_nightlights`, `d_quakes`, `d_rings`, `d_smoke`, `d_storms`, `d_valley`, `d_warm`, made by `scripts/gov/` |
+| `app/src/observer/` | The pictures made from the park's own maps: the Valley in flood and between cliffs and river (rendered in Blender), the hour of rockfalls, springs, all lakes at one scale, the forest of the 1930s and of 1997, falcon regions, wilderness rules. A map in these pictures always shows the whole park (`whole()` in `gov/ground.js`). Their data are `d_lakeall`, `d_rockclock`, `d_rules`, `d_springs`, `d_squeeze`, `d_veg37`, `d_vflood`, made by `scripts/observer/` from copies of the park's map layers. The script that made the copies is not in this folder |
 | `app/src/trees/` | The Trees page: the climb, the ranges, the two sides of a mountain, the map, the leaf key, and the drawings on the tree cards |
 | `app/src/counts/` | Falcon pairs, spotted owls after the Rim Fire, a falcon's spring, and songbirds in nets |
 | `app/src/craft/` | How to run a program: its shape, where to stand, asking and waiting |
@@ -165,12 +166,12 @@ The other files came with version 2, which is not in this repository.
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Version of December 23, 2026 (picture-first layout, government data pictures, new photographs on the Climbing page): 252 pages and pictures.
+Version of December 23, 2026, evening (eight pictures from the park's own maps): 260 pages and pictures.
 
-- Chrome: all of them at 1366 x 768 and 1366 x 650 (light), 1024 x 768 (light) and 390 x 780 (dark), no errors. `monkey.py`: 6,509 presses,
+- Chrome: all of them at 1366 x 768 and 1366 x 650 (light), 1024 x 768 (light) and 390 x 780 (dark), no errors. `monkey.py`: 7,114 presses,
   no errors. `cards.py`: 364 cards in 11 groups, all open, the numbers add up. `tools.py`, `content.py`, `no_3d.py`: no troubles.
-  `late.py`: no troubles in its four ways.
-- WebKitGTK 2.52: all of them at 1366 x 768 and 390 x 780, no errors, and 6,528 presses without an error. The relief maps are drawn there.
+  `late.py`: no troubles in its four ways (this time only on the pages that changed).
+- WebKitGTK 2.52: all of them at 1366 x 768 and 390 x 780, no errors, and 7,115 presses without an error. The relief maps are drawn there.
   Safari itself, on an iPhone or a Mac, has not been tried.
 - Firefox 162: all of them, no errors. It had no 3D graphics on the test machine, so the relief maps have not been seen there.
 - `monkey.py` and `late.py` need more than the 170 seconds that `four.sh` gives: run them in 6 parts with a longer limit.

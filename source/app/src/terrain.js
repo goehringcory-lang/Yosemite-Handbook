@@ -14,7 +14,8 @@ float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(ha
 float swe(float ft){return ft<7050.?uSwe.x*clamp((ft-4200.)/2850.,0.,1.):ft<8600.?mix(uSwe.x,uSwe.y,(ft-7050.)/1550.):mix(uSwe.y,uSwe.z,min(1.,(ft-8600.)/1200.));}
 vec3 relief(float e){vec3 a=vec3(.50,.56,.50),b=vec3(.68,.70,.66),c=vec3(.90,.90,.89);float t=clamp((e-600.)/3000.,0.,1.);return t<.5?mix(a,b,t*2.):mix(b,c,t*2.-1.);}
 void main(){vec2 k=vec2(vUv.x*62.,(1.-vUv.y)*81.);
- bool inBox=k.x>uBox.x&&k.x<uBox.z&&k.y>uBox.y&&k.y<uBox.w;
+ // the coarse ground goes on a little below the fine ground of the Valley, so that no gap opens between them
+ bool inBox=k.x>uBox.x+.12&&k.x<uBox.z-.12&&k.y>uBox.y+.12&&k.y<uBox.w-.12;
  if(uCut==1&&inBox)discard;if(uOnly>.5&&texture2D(tMask,vUv).r<.5)discard;
  vec3 n=normalize(vN);float l=dot(n,normalize(vec3(-.55,.62,-.55)));float am=.5+.5*n.y;
  vec3 im;if(uHi>.5){im=texture2D(tH,vec2((k.x-uBox.x)/(uBox.z-uBox.x),1.-(k.y-uBox.y)/(uBox.w-uBox.y))).rgb;}else im=texture2D(tA,vUv).rgb;
@@ -67,7 +68,7 @@ export class Terrain {
     this.wheel();
     c.addEventListener('start', () => {
       this.fly = null;
-      this.moved = true;
+      this.leave(true);
       this.turn(false);
     });
     const tex = im => {
@@ -273,6 +274,7 @@ export class Terrain {
   }
   // closer or farther by a factor, from the zoom buttons
   zoom(by) {
+    this.leave(true);
     const t = this.c.target,
       d = this.cam.position.clone().sub(t),
       far = Math.min(this.c.maxDistance, Math.max(this.c.minDistance, d.length() * by));
@@ -433,7 +435,7 @@ export class Terrain {
     }
     this.cam.aspect = w / h;
     this.cam.updateProjectionMatrix();
-    if (this.fitted && !this.moved) this.refit();
+    if (this.fitted && !this.moved) this.refit(!!this.fly);
     this.r.getDrawingBufferSize(this.U.uRes.value);
     this.dirty = true;
   }
@@ -449,6 +451,7 @@ export class Terrain {
       const k = f.t < 0.5 ? 4 * f.t ** 3 : 1 - (-2 * f.t + 2) ** 3 / 2;
       this.cam.position.lerpVectors(f.a, f.b, k);
       this.c.target.lerpVectors(f.ta, f.tb, k);
+      if (f.off) this.aside(...f.off[0].map((v, i) => v + (f.off[1][i] - v) * k));
       if (f.t >= 1) this.fly = null;
       this.dirty = true;
     }
@@ -484,24 +487,48 @@ export class Terrain {
   }
   // Shows the whole park, as large as the free part of the picture allows. The land around the park is left out.
   // room: gives that free part as [left, top, right, bottom] in pixels of the map. az, el: where the camera stands, in
-  // degrees. sway: how far the map swings to either side; the park stays inside the room at both ends of the swing.
-  fit(room, az, el, sway = 0) {
+  // degrees; el can also be a function of the room's width and height. sway: how far the map swings to either side; the
+  // park stays inside the room at both ends of the swing. fly: go there from where the camera is now
+  fit(room, az, el, sway = 0, fly = false) {
     this.fitted = { room, az, el, sway };
-    this.moved = false;
     this.U.uOnly.value = 1;
-    this.refit();
+    this.refit(fly);
+  }
+  // Has the reader left the view of the whole park? Then the ground can lie behind the words of the page, and they get
+  // a dark background (.near in page.css).
+  leave(yes) {
+    this.moved = yes;
+    this.host.classList.toggle('near', yes);
   }
   unfit() {
     this.fitted = this.swing = null;
+    this.leave(false);
     this.c.maxDistance = 150;
     this.cam.clearViewOffset();
   }
-  refit() {
+  // the picture stands to the side of the middle by so many pixels
+  aside(x, y) {
+    const w = this.host.clientWidth,
+      h = this.host.clientHeight;
+    x || y ? this.cam.setViewOffset(w, h, x, y, w, h) : this.cam.clearViewOffset();
+  }
+  asideNow() {
+    const v = this.cam.view;
+    return v?.enabled ? [v.offsetX, v.offsetY] : [0, 0];
+  }
+  // from the middle of the stage to the middle of the room that the words and the buttons leave free
+  free([x0, y0, x1, y1]) {
+    this.room = [x0, y0, x1, y1];
+    return [this.host.clientWidth / 2 - (x0 + x1) / 2, this.host.clientHeight / 2 - (y0 + y1) / 2];
+  }
+  refit(fly = false) {
     const { room, az, el, sway } = this.fitted,
       w = this.host.clientWidth,
       h = this.host.clientHeight;
     if (!w || !h) return;
-    const [x0, y0, x1, y1] = room(w, h),
+    const free = room(w, h),
+      [x0, y0, x1, y1] = free,
+      lift = typeof el === 'function' ? el(x1 - x0, y1 - y0) : el,
       rad = Math.PI / 180;
     // the border: its points count meters from the southwest corner, the map counts from the north
     this.rim ||= this.bnd.flatMap(b => {
@@ -511,7 +538,7 @@ export class Terrain {
     });
     const turns = (sway ? [-sway, 0, sway] : [0]).map(s => {
       const a = (az + s) * rad,
-        e = el * rad,
+        e = lift * rad,
         back = new T.Vector3(Math.cos(e) * Math.sin(a), Math.sin(e), -Math.cos(e) * Math.cos(a)),
         right = new T.Vector3(0, 1, 0).cross(back).normalize();
       return { back, right, up: back.clone().cross(right) };
@@ -537,23 +564,48 @@ export class Terrain {
       target.addScaledVector(m.right, (((l + r) / 2) * d) / k).addScaledVector(m.up, (((b + t) / 2) * d) / k);
       d *= Math.max((r - l) / (x1 - x0), (t - b) / (y1 - y0)) ** 0.8;
     }
-    const front = turns[(turns.length - 1) / 2].back;
+    const front = turns[(turns.length - 1) / 2].back,
+      at = Math.atan2(front.x, front.z);
+    // a map that is swinging goes on from where it is
+    if (sway && this.swing && !this.moved) {
+      const eye = this.cam.position.clone().sub(this.c.target),
+        far = sway * rad;
+      front.applyAxisAngle(this.cam.up, T.MathUtils.clamp(Math.atan2(eye.x, eye.z) - at, -far, far));
+    }
+    const eye = target.clone().addScaledVector(front, d),
+      off = this.free(free);
     this.c.maxDistance = Math.max(150, d * 1.3);
     this.cam.far = Math.max(400, d + 200);
-    this.cam.setViewOffset(w, h, w / 2 - (x0 + x1) / 2, h / 2 - (y0 + y1) / 2, w, h);
-    this.fly = null;
-    this.c.target.copy(target);
-    this.cam.position.copy(target).addScaledVector(front, d);
+    if (fly && !this.reduced) this.flyTo(eye, target, [this.asideNow(), off]);
+    else {
+      this.fly = null;
+      this.aside(...off);
+      this.c.target.copy(target);
+      this.cam.position.copy(eye);
+    }
     this.U.uFogD.value = Math.max(60, d * 1.5);
-    this.moved = false;
-    this.swing = sway ? { at: Math.atan2(front.x, front.z), far: sway * rad } : null;
+    this.leave(false);
+    this.swing = sway ? { at, far: sway * rad } : null;
     this.dirty = true;
   }
+  // off: where the picture stands beside the middle, before and after
+  flyTo(eye, target, off = null) {
+    this.fly = {
+      a: this.cam.position.clone(),
+      b: eye,
+      ta: this.c.target.clone(),
+      tb: target,
+      off,
+      s: performance.now(),
+      d: 1700,
+    };
+  }
   view(v, now) {
+    let off = null;
     if (this.fitted) {
-      if (v === 'park') return this.refit();
-      this.cam.clearViewOffset();
-      this.moved = true;
+      if (v === 'park') return this.refit(true);
+      off = [this.asideNow(), this.free(this.fitted.room(this.host.clientWidth, this.host.clientHeight))];
+      this.leave(true);
     }
     const W =
       {
@@ -583,18 +635,11 @@ export class Terrain {
       );
     this.U.uFogD.value = Math.max(60, d * 1.5);
     if (now || this.reduced) {
+      if (off) this.aside(...off[1]);
       this.cam.position.copy(p);
       this.c.target.copy(t);
       this.fly = null;
-    } else
-      this.fly = {
-        a: this.cam.position.clone(),
-        b: p,
-        ta: this.c.target.clone(),
-        tb: t,
-        s: performance.now(),
-        d: 1700,
-      };
+    } else this.flyTo(p, t, off);
     this.dirty = true;
   }
   set(o = {}) {
@@ -785,12 +830,19 @@ export class Terrain {
   place() {
     const W = this.host.clientWidth,
       H = this.host.clientHeight,
-      top = this.host.offsetTop ? 26 : 90, // names stay clear of the headline, unless the map begins under it
       used = [];
+    // names stay clear of the headline, unless the map does so itself, and of a graph that lies over the map
+    let [left, top, right, foot] = [0, this.host.offsetTop || this.fitted ? 26 : 90, W, H - 30];
+    if (this.fitted) {
+      const [x0, y0, x1, y1] = this.room;
+      foot = Math.min(foot, y1);
+      // close to the ground the words and the buttons lie over the map, and names stand only between them
+      if (this.moved) [left, top, right] = [x0 - 14, Math.max(top, y0 + 8), x1 + 14];
+    }
     for (const l of this.labels) {
       const s = this.scr(l.v);
       const w = l.e.offsetWidth || 90;
-      let ok = s[2] < 1 && s[0] > w / 2 && s[0] < W - w / 2 && s[1] > top && s[1] < H - 30;
+      let ok = s[2] < 1 && s[0] - w / 2 > left && s[0] + w / 2 < right && s[1] > top && s[1] < foot;
       if (ok)
         for (const u of used)
           if (Math.abs(u[0] - s[0]) < (u[2] + w) / 2 + 4 && Math.abs(u[1] - s[1]) < 24) {

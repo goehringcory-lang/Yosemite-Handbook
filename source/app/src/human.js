@@ -694,6 +694,12 @@ export const HUM = [
         b: ['136,000', 'visits in January 2025, twice the January of 1980'],
         p: 'Slide through the years and watch the shape. Summer is still the peak, but spring and autumn have filled in. Rangers feel this as the season that no longer ends. So do bears, meadows and roads.',
       },
+      {
+        k: 'rules',
+        t: 'One night in the wild',
+        b: ['58%', 'of the park: sleep out with a permit, and a fire in an old ring'],
+        p: 'Almost all of Yosemite is wilderness, but the rules are not the same everywhere. Close to roads and to the Valley nobody may camp in the wild. High up you may sleep, but not burn wood, because wood grows back so slowly up there. Everywhere in the wilderness, food goes into a bear canister. Turn the map and find a place where you could spend the night.',
+      },
     ],
     tell: {
       hook: 'In its first ten years as a place for tourists, Yosemite had 653 visitors. That many now arrive about every 80 minutes.',
@@ -727,6 +733,8 @@ export const HUM = [
       ['J. M. Hutchings, In the Heart of the Sierras (1886)', LIB + 'in_the_heart_of_the_sierras/'],
       ['Data: NPS visitor use statistics 1979–2025', 'https://irma.nps.gov/Stats/'],
       ['Visits 1906–1978, compiled list', 'https://nationalparked.com/yosemite/visitation-statistics'],
+      ['Yosemite National Park map data: no-camping areas, no-campfire zone', 'https://yose-nps.opendata.arcgis.com/'],
+      ['NPS: Wilderness regulations', 'https://www.nps.gov/yose/planyourvisit/wildregs.htm'],
     ],
     arrive: 'Count the people you can see from here. Then keep that number in your head.',
     leave: 'Millions of people, and each of them has a question. Let us get ready for them.',
