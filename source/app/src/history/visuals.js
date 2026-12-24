@@ -87,11 +87,13 @@ export const pictureOf = (kind, key) =>
       ? LZ('lives')[key]
     : kind === 'stereo'
       ? { ...LZ('pics').stereo[key], ...CARDS[key] }
-      : LZ('pics')[kind][key];
+      : kind === 'nps' // from the park archives: app/src/archive/
+        ? LZ('nps')[key]
+        : LZ('pics')[kind][key];
 export const creditOf = (kind, key, title = true) => {
   const p = pictureOf(kind, key);
   if (kind === 'hero') return credit(p, key);
-  return `${title ? p.t + '. ' : ''}${[p.a, p.d].filter(Boolean).join(', ')}. ${p.s}`;
+  return `${title && p.t ? p.t + '. ' : ''}${[p.a, p.d].filter(Boolean).join(', ')}. ${p.s}`;
 };
 // one picture as large as its box allows, with a caption below it, or beside it when that leaves more room for the picture
 export function photo(kind, key, caption) {
@@ -481,6 +483,7 @@ const KINDS = {
   pics: (...q) => photo('pics', ...q),
   hero: (...q) => photo('hero', ...q),
   stereo: (...q) => photo('stereo', ...q),
+  nps: (...q) => photo('nps', ...q),
   words: quotation,
   num: number,
   sides,
@@ -498,7 +501,10 @@ export const visual = async ([kind, ...rest]) => {
 
 // ---------- the small picture on the filmstrip
 export const thumbKey = e =>
-  e.pic || (['hist', 'pics', 'hero', 'stereo', 'lives'].includes(e.show[0]) ? `${e.show[0]}.${e.show[1]}` : null);
+  e.pic || (['hist', 'pics', 'hero', 'stereo', 'lives', 'nps'].includes(e.show[0]) ? `${e.show[0]}.${e.show[1]}` : null);
+// the picture that belongs to such a key
+export const thumbOf = key =>
+  key && (key.startsWith('nps.') ? LZ('npsthumb')[key.slice(4)] : LZ('thumb')[key]);
 const MINI = {
   map: (x, v, im, now, before) =>
     protectedLand(x, v, im, { now, before, state: +now < 1906 ? '1864' : null, year: +now || 2026 }),

@@ -16,6 +16,8 @@ import { TOOLS, LOOK_IDS, PROGRAM_IDS } from './learn.js';
 import { ECOLOGY_PAGE } from './ecology/page.js';
 import { SEQ_PAGES } from './sequoia/pages.js';
 import { LIVES_PAGE } from './lives/page.js';
+import { ARCHIVE_PAGE } from './archive/page.js';
+import { ARCHIVE_PICTURES } from './archive/scenes.js';
 import { STOPS } from './stops.js';
 import { FACTS } from './facts/index.js';
 import { GROUP } from './facts/tools.js';
@@ -63,7 +65,8 @@ function subject(c) {
     glance: f.glance,
     tips: f.tips,
     theme: c.theme || f.tips.theme,
-    s: c.s.map((s, i) => ({ ...s, t: f.scenes ? f.scenes[i] : s.t })),
+    // the last picture on many pages of Cultural history: photographs from the park archives
+    s: c.s.map((s, i) => ({ ...s, t: f.scenes ? f.scenes[i] : s.t })).concat(ARCHIVE_PICTURES[c.id] || []),
     tell: stop.act ? { ...tell, act: stop.act } : tell,
     arrive: stop.arrive || c.arrive,
     leave: stop.leave || c.leave,
@@ -89,6 +92,7 @@ const by = {};
   ...SEQ_PAGES,
 ].forEach(c => (by[c.id] = subject(c)));
 TOOLS.forEach(c => (by[c.id] = c));
+by.archive = ARCHIVE_PAGE;
 by.timeline = { ...TIMELINE, ...FACTS.timeline };
 
 // The sections, in the order of the tabs: address, name, and the pages in parts, each part with a heading over its tiles.
@@ -129,7 +133,7 @@ const SECTIONS = [
         'First Peoples, conflict, and protection',
         'first lives battalion grant muir park army club borders hetch mather',
       ],
-      ['Life in the park', 'rangers roads pictures oldvillage firefall climbing names minds people'],
+      ['Life in the park', 'archive rangers roads pictures oldvillage firefall climbing names minds people'],
       ['The same ground through time', 'oldmap sat lidar line'],
     ],
   },

@@ -38,6 +38,7 @@ DATA_KEYS.extend("domefire heat nightlights quakes rings smoke storms valley war
 DATA_KEYS.extend("campers deer quiet sounds stands wall winters".split())  # government data, second set, app/src/gov/
 DATA_KEYS.append("inat")  # sightings on the species cards, app/src/field/sightings.js
 DATA_KEYS.append("lives")  # portraits on the cards of people, app/src/lives/
+DATA_KEYS.extend(["nps", "npsthumb"])  # photographs from the park archives, app/src/archive/
 
 TYPEFACES = [
     ("National Park", "national-park-latin-wght-normal.woff2", "200 800"),

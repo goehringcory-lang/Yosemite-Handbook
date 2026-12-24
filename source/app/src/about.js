@@ -105,6 +105,7 @@ const DATA = [
     [
       'Climbing times: Records maintained by the climbing community.',
       'Climbing photographs: Tom Frost and other photographers via Wikimedia Commons and Flickr under Creative Commons licenses, and public-domain images from the National Park Service. Images were resized for this handbook. The Climbing page lists the photographer, license, and source for each image.',
+      'Photo archive: NPGallery, the digital archive of the National Park Service, and nps.gov, public domain. Images were cropped, turned upright, and resized for this handbook. Each one names its photographer, where known, and links to its original.',
       '1890s maps: USGS Historical Topographic Map Collection.',
       'Paintings, photographs, and stereo cards: Smithsonian Institution museums, released into the public domain.',
       'Firefall photograph: “Firefall - The real one!” by Cliff Stone, 1962, via Flickr under a Creative Commons license that prohibits derivatives (CC BY-ND 2.0). Shown unaltered as published.',

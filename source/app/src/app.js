@@ -11,6 +11,7 @@ import { LS } from './learn.js';
 import { FACTS } from './facts/index.js';
 import { MS } from './making/film.js';
 import { HISTORY_SCENES } from './history/scenes.js';
+import { ARCHIVE_SCENES } from './archive/scenes.js';
 import { LIVES_SCENES } from './lives/page.js';
 import { CRAFT_SCENES } from './craft/scenes.js';
 import { kit } from './kit.js';
@@ -52,6 +53,7 @@ Object.assign(
   S4,
   MS,
   HISTORY_SCENES,
+  ARCHIVE_SCENES,
   LIVES_SCENES,
   NIGHT_SCENES,
   ASTRO_SCENES,

@@ -1,11 +1,11 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 69 MB that needs no internet. Last updated December 24, 2026.
+Result: `../The_Yosemite_Handbook.html`, one file of about 81 MB that needs no internet. Last updated December 24, 2026.
 Until December 22 it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 90 pages in 6 sections. 2,464 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
+What it holds: 91 pages in 6 sections. 2,464 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
 cards of climbers.
 122 visitor questions, 58 lines that need care and 20 that only sound wrong, 33 "what has changed" lines, a timeline of
 257 dates to drag across, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
@@ -147,6 +147,7 @@ The other files came with version 2, which is not in this repository.
 | Astronomy pages beside Night sky | `app/src/astro/`, and the block between two marker comments in `app/page.css` |
 | Timeline at the head of Cultural history | `app/src/history/dragline.js`, `dragline_dates.js` |
 | Films to watch on the pages, and the Films page | `app/src/films/`: `list.js` says which film stands on which page |
+| Photo archive, and the album of archive photographs at the end of ten pages of Cultural history | `app/src/archive/`, `data/d_nps.json`, `data/d_npsthumb.json`, made by `scripts/archive/make_data.py` from the captions beside it. The titles in the archive can hold slurs: never show them |
 | Trivia quiz | `app/src/trivia*.js`. After a fact is rewritten, run `node scripts/trivia_snapshots.mjs` |
 
 ## Rules built into the data. Please keep them.
@@ -195,7 +196,16 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Newest version, December 24, 2026: the People page (`app/src/lives/`, `data/d_lives.json`), 58 cards of people with 39 public domain
+Newest version, December 24, 2026: 354 photographs from the park archives (`app/src/archive/`, `data/d_nps.json`,
+`data/d_npsthumb.json`), with a page of their own and an album at the end of ten pages of Cultural history. Ten classroom tasks and three
+tips that were lost when the sections were joined are back. 279 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `archive.py` (every photograph, in the albums and in the
+  large view) at three sizes, `late.py` on seven of these pages, `content.py`, `tools.py`, `no_3d.py`: no troubles.
+- The archive page and the ten pages with an album in WebKit (laptop and phone) and Firefox, with every control used: no troubles.
+- The titles in the archive can hold slurs. They are not in this folder and must not be shown.
+
+The version before it: the People page (`app/src/lives/`, `data/d_lives.json`), 58 cards of people with 39 public domain
 portraits, and 13 portraits on the climber cards. 268 pages and pictures.
 
 - Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `people.py` at three sizes, `climbers.py`, `content.py`,

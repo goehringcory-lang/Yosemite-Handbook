@@ -202,7 +202,7 @@ export const GROUP = {
     tips: {
       where:
         'A meadow edge brings grasses, trees, insects, birds, and often mule deer together in a single view. The Mariposa Grove has accessible trails among the largest sequoias; the Tuolumne and Merced Groves are smaller and quieter.',
-      care: 'Never feed, chase, or call animals closer for a group, and never reveal the location of a nest, den, or rare species, even when visitors ask politely. Stay on trails and boardwalks to protect meadow soils and shallow sequoia roots, and leave cones on the ground.',
+      care: 'Never feed, chase, or call animals closer for a group, and never reveal the location of a nest, den, or rare species, even when visitors ask politely. Stay on trails and boardwalks to protect meadow soils and shallow sequoia roots, and leave cones on the ground. Distinguish clearly between beneficial low-intensity fire and high-severity wildfire.',
       ask: 'What does a giant sequoia need that fire provides?',
       tricks: [
         'Walk down the tree of life together. Ask what a chipmunk shares with a bear (hair and milk), with a frog (a backbone), and with a pine (cells with a nucleus).',
@@ -223,6 +223,32 @@ export const GROUP = {
         ],
         ['Grade 1', '1-LS1-1', 'Choose one animal’s specialized body part. What human tool could mimic how it works?'],
         ['Grade 2', '2-LS4-1', 'Compare a giant sequoia cone with a pine cone. How does each tree disperse its seeds?'],
+        ['Grade 3', '3-LS4-3', 'Why can one species survive in a high mountain habitat while another cannot?'],
+        [
+          'Grade 4',
+          '4-LS1-1',
+          'Explain how two physical structures help a Yosemite plant or animal survive in its habitat.',
+        ],
+        [
+          'Grade 4',
+          '4-LS1-1',
+          'Explain how thick, fire-resistant bark and heat-opened cones help giant sequoias thrive with fire.',
+        ],
+        [
+          'Grade 5',
+          '5-LS2-1',
+          'Diagram how matter cycles from a plant to an animal, into the soil, and back to new growth.',
+        ],
+        [
+          'Middle school',
+          'MS-LS1-5',
+          'What enables one tiny seed to grow into Earth’s most massive tree? Separate genetic traits from environmental conditions.',
+        ],
+        [
+          'Middle school',
+          'MS-LS2-4',
+          'Select a species that declined or recovered in Yosemite. What evidence explains the change?',
+        ],
       ],
       epc: 'I',
     },

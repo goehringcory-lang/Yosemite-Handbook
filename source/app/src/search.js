@@ -11,6 +11,7 @@ import { MYTHS, SAFE } from './myths.js';
 import { QA } from './questions.js';
 import { NEWS, PROPS, PROGS, PATHS } from './teach.js';
 import { MORE } from './history/dragline_dates.js';
+import { PHOTOS } from './archive/page.js';
 import { CLIMBERS } from './climbing/climbers.js';
 import { PEOPLE } from './lives/people.js';
 
@@ -95,6 +96,9 @@ function index() {
   PROGS.forEach(q => add('program', 'Ready-made program', q.t, q.th, q.w || '', 'build.' + q.id, 1));
   PATHS.forEach(q => add('path', 'Learning path', q.t, q.p, q.nav, 'paths.' + q.id, 1));
   MORE.forEach(d => add('date', 'Date in history', `${d.t} (${d.when})`, d.p, d.mark || '', 'human.' + d.id, 4));
+  PHOTOS.forEach(q =>
+    add('photo', `Photo archive: ${q.s.nav}`, q.when ? `${q.t} (${q.when})` : q.t, q.p, '', 'archive.' + q.key, 1),
+  );
   // spots on the map and studies come last, unless the name fits exactly
   D.places.forEach(p =>
     add('place', 'Spot on the map', p[0], p[1] || '', '', () => A.place({ x: p[2] / 1000, z: 81 - p[3] / 1000 }), -60),
