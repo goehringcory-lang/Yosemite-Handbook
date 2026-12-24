@@ -15,6 +15,7 @@ export const ECOLOGY = {
       'One year in a Mediterranean mountain climate',
       'What the glaciers left behind',
       'Compare two annual park records',
+      'Species by height and season',
     ],
     facts: [
       [

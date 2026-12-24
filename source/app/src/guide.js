@@ -15,6 +15,7 @@ import { HISTORY_PAGES } from './history/pages.js';
 import { TOOLS, LOOK_IDS, PROGRAM_IDS } from './learn.js';
 import { ECOLOGY_PAGE } from './ecology/page.js';
 import { SEQ_PAGES } from './sequoia/pages.js';
+import { LIVES_PAGE } from './lives/page.js';
 import { STOPS } from './stops.js';
 import { FACTS } from './facts/index.js';
 import { GROUP } from './facts/tools.js';
@@ -23,6 +24,7 @@ import { GROUP } from './facts/tools.js';
 const NAMES = {
   ice: ['Ice', 'Ice and glaciers'],
   climate: ['Weather', 'Weather and climate'],
+  snow: ['Snow', 'Snow in Yosemite'],
   rivers: ['Rivers', 'Rivers and waterfalls'],
   air: ['Air and sound', 'Air and sound'],
   forest: ['Trees', 'Trees of Yosemite'],
@@ -30,7 +32,7 @@ const NAMES = {
   small: ['Reptiles and insects', 'Reptiles, butterflies, and other small animals'],
   water: ['Fish and frogs', 'Lakes, fish, and frogs'],
   links: ['Ecology', 'Ecology'],
-  sequoia: ['The tree', 'Giant sequoia'],
+  sequoia: ['Giant sequoia', 'Giant sequoia'],
   first: ['First Peoples', 'Yosemite’s First Peoples'],
   pictures: ['Art and photos', 'Painters and photographers'],
   roads: ['Roads', 'Roads, stagecoaches, and trains'],
@@ -75,6 +77,7 @@ const by = {};
   ...ASTRO_PAGES,
   ...SPC,
   ...HUM,
+  LIVES_PAGE,
   ...HISTORY_PAGES,
   ...TIM,
   SMALL,
@@ -88,35 +91,63 @@ const by = {};
 TOOLS.forEach(c => (by[c.id] = c));
 by.timeline = { ...TIMELINE, ...FACTS.timeline };
 
-// the sections that open with one large picture
-const HERO = { life: 'living', astro: 'sky_live' };
-export const GR = [
-  ['land', 'Geology and climate', 'making rock ice rockfall climate snow rivers air'.split(' ')],
-  ['life', 'Living park', 'fire forest plants birds mammals small water links'.split(' ')],
-  [
-    'key',
-    'Key species',
-    'bear deer bighorn fisher pika bats falcon owl nutcracker dipper frog oak snowplant'.split(' '),
-  ],
-  ['seq', 'Sequoias', 'sequoia seq_clark seq_emblem seq_cone seq_fire seq_groves seq_future'.split(' ')],
-  ['astro', 'Astronomy', ['night', ...ASTRO_IDS]],
-  [
-    'human',
-    'Cultural history',
-    (
-      'timeline first battalion grant muir park army club borders hetch mather ' +
-      'rangers roads pictures oldvillage firefall climbing names minds people'
-    ).split(' '),
-  ],
-  ['time', 'Time machine', 'sat oldmap lidar line'.split(' ')],
-  ['look', 'Look it up', LOOK_IDS],
-  ['prog', 'Program development', ['craft', ...PROGRAM_IDS]],
-].map(([id, nav, ch]) => ({ id, nav, ch, hero: HERO[id], ...GROUP[id] }));
-GR.forEach(g => g.ch.forEach(id => (by[id].g = g.id)));
+// The sections, in the order of the tabs: address, name, and the pages in parts, each part with a heading over its tiles.
+// hero: a section that opens with one large picture. home: a page that is itself the opening of its section.
+// folds: pages that show in the row of tabs only while the first one of them, or one of its own, is open
+const SECTIONS = [
+  { id: 'land', nav: 'Geology and climate', parts: [['', 'making rock ice rockfall climate snow rivers air']] },
+  {
+    id: 'key',
+    nav: 'Plants and animals',
+    parts: [
+      ['Explore by group', 'mammals birds water small forest plants fire links'],
+      [
+        'Species with a page of their own',
+        'bear deer bighorn fisher pika bats falcon owl nutcracker dipper frog oak snowplant sequoia',
+      ],
+      ['More about the giant sequoias', 'seq_clark seq_emblem seq_cone seq_fire seq_groves seq_future'],
+    ],
+    folds: [
+      'mammals bear deer bighorn fisher pika bats',
+      'birds falcon owl nutcracker dipper',
+      'water frog',
+      'small',
+      'forest oak',
+      'sequoia seq_clark seq_emblem seq_cone seq_fire seq_groves seq_future',
+      'plants snowplant',
+      'fire',
+      'links',
+    ],
+  },
+  { id: 'astro', nav: 'Astronomy', hero: 'sky_live', parts: [['', ['night', ...ASTRO_IDS].join(' ')]] },
+  {
+    id: 'human',
+    nav: 'Cultural history',
+    home: 'timeline',
+    parts: [
+      [
+        'First Peoples, conflict, and protection',
+        'first lives battalion grant muir park army club borders hetch mather',
+      ],
+      ['Life in the park', 'rangers roads pictures oldvillage firefall climbing names minds people'],
+      ['The same ground through time', 'oldmap sat lidar line'],
+    ],
+  },
+  { id: 'look', nav: 'Look it up', parts: [['', LOOK_IDS.join(' ')]] },
+  { id: 'prog', nav: 'Program development', parts: [['', ['craft', ...PROGRAM_IDS].join(' ')]] },
+];
+// ch: the pages with a tab. pages: these, and the one that opens the section
+export const GR = SECTIONS.map(q => {
+  const folds = q.folds && q.folds.map(f => f.split(' ')),
+    parts = q.parts.map(([title, ids]) => [title, ids.split(' ')]),
+    ch = (folds || parts.map(p => p[1])).flat();
+  return { ...q, folds, parts, ch, pages: q.home ? [q.home, ...ch] : ch, ...GROUP[q.id] };
+});
+GR.forEach(g => g.pages.forEach(id => (by[id].g = g.id)));
 
 // Sections that were joined to another one. An old address still opens the right section.
-export const JOINED = { parklife: 'human' };
-export const ALL = GR.flatMap(g => g.ch.map(id => by[id]));
+export const JOINED = { parklife: 'human', time: 'human', life: 'key', seq: 'key' };
+export const ALL = GR.flatMap(g => g.pages.map(id => by[id]));
 export const get = id => by[id];
 // the pages that are about one subject of the park (the tools are not)
 export const STORY = ALL.filter(c => c.tell);

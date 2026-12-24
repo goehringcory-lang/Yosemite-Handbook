@@ -1,4 +1,4 @@
-// Facts, quick numbers and program tips for "Time machine". The format is described in land.js.
+// Facts, quick numbers and program tips for the pages about the same ground through time. The format is described in land.js.
 export const TIME = {
   sat: {
     what: 'Earth-observing satellites have imaged Yosemite every summer since 1984. Explore 42 late-summer snapshots to watch wildfires sweep across ridges, droughts stress pine forests, and green vegetation return.',

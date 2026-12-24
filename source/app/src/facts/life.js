@@ -1,4 +1,4 @@
-// Facts, quick numbers, and program tips for "Living park". The format is described in land.js.
+// Facts, quick numbers, and program tips for the general pages of "Plants and animals". The format is described in land.js.
 import { FIRE } from './fire.js';
 import { TREES_PAGE } from './trees.js';
 

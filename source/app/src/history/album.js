@@ -11,7 +11,7 @@ import { calm, clamp } from '../kit.js';
 import { A } from '../tool.js';
 import { pictureOf, creditOf, visual, miniature, board, thumbKey } from './visuals.js';
 
-const PHOTO = ['hist', 'pics', 'stereo', 'hero'],
+const PHOTO = ['hist', 'pics', 'stereo', 'hero', 'lives'],
   isPhoto = c => PHOTO.includes(c.show[0]),
   // what stands on the strip for a card without a picture: [class, text, ground]
   SIGN = {

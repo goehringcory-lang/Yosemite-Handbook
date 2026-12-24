@@ -27,7 +27,7 @@ from pathlib import Path
 
 from PIL import Image, ImageOps
 
-ALLOWED = re.compile(r"^(public domain|cc0|cc by(-sa)? \d(\.\d)?)$", re.I)
+ALLOWED = re.compile(r"^(public domain|cc0|cc by(-sa)? \d(\.\d)?( [a-z]{2})?)$", re.I)
 NEEDED = "id file t a holder page lic alt cap g kb px at".split()
 LOWEST, HIGHEST = 24, 72  # quality: below 24 the grain of the rock turns to blocks
 

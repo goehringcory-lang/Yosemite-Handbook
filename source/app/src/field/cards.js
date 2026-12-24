@@ -1,5 +1,5 @@
 // The species cards: a row of filters, one card for each kind of animal or plant, and under a pressed card all that is
-// known about it. A subject page shows its own cards. The “Key species” page shows all of them (all.js).
+// known about it. A subject page shows its own cards. The opening of “Plants and animals” shows all of them (all.js).
 // An address such as mammals.sp-mountain-lion, or one of a fact that stands on a card, opens that card.
 // The cards themselves are in the files beside this one.
 import { H, fmt } from '../chart.js';
@@ -36,6 +36,8 @@ export const slug = name =>
 // what opens a card, by the addresses that name it. Made anew for each page that is drawn.
 let openers = new Map();
 export const reveal = h => openers.get(h)?.();
+// a page with cards of its own (lives/cards.js) hands in what opens them
+export const adopt = own => (openers = own);
 
 let pictured = null;
 export function photoOf(k) {

@@ -1,18 +1,26 @@
-// The “Key species” page: every species card of the handbook, in groups.
-// It opens with a picture for each group, a few words, and then all the cards. When a group, a tag or a word is chosen,
-// only the cards that fit are left. An address such as key.birds opens one group.
+// The opening of “Plants and animals”: the tree of life (life/tree.js), and every species card of the handbook in groups.
+// When a branch, a group, a tag or a word is chosen, only the cards that fit are left, and their leaves on the tree stay
+// bright. An address such as key.birds opens one group, and one such as key.carnivora one branch.
 import { H } from '../chart.js';
 import { get } from '../guide.js';
 import { env } from '../kit.js';
 import { A, para, btn } from '../tool.js';
 import { art } from '../wall.js';
+import { ROOT, lifeTree, branchNamed, branchOf, cardsUnder, slugOf } from '../life/tree.js';
 import { FIELD } from './index.js';
 import { chips, filters, nothing, pageName, photoOf, shelf } from './cards.js';
 
 // The groups: address, name, the card whose photograph stands for it, the page that holds its cards, which parts of
 // that page, one line about it, and a shorter name where the first one is long
 export const KINDS = [
-  ['mammals', 'Mammals', 'Coyote', 'mammals', /./, 'About 90 mammal species live in Yosemite, including 17 species of bats.'],
+  [
+    'mammals',
+    'Mammals',
+    'Coyote',
+    'mammals',
+    /./,
+    'About 90 mammal species live in Yosemite, including 17 species of bats.',
+  ],
   ['birds', 'Birds', 'Steller’s Jay', 'birds', /./, 'Observers have recorded 262 bird species in Yosemite.'],
   [
     'amphibians',
@@ -128,48 +136,26 @@ const by = (list, f) =>
     .sort((a, b) => a[0] - b[0])
     .map(v => v[1]);
 
-// middle: puts something between the pictures of the groups and the cards. first: the group to open with
+const NAMED = new Map(EVERY.map(k => [k.n, k]));
+
+// middle: puts something between the tree and the cards. first: the group or the branch to open with
 export function allSpecies(p, middle, first) {
   const s = H('div', { class: 'sp-all' }, p),
-    top = H('div', { class: 'sp-top' }, s),
+    top = H('div', { class: 'sp-top', id: 'tree' }, s),
     pick = filters(top, EVERY, draw),
-    tiles = H('div', { class: 'sp-kinds' }, top),
+    tree = lifeTree(top, NAMED, { pick: choose, open: show }),
     nav = H('div', { class: 'sp-nav' }, s),
     kinds = chips(nav, 'Group', [['', 'All'], ...KINDS.map(q => [q.id, q.short])], v => choose(v)),
     row = shelf(false);
   middle(s);
   const body = H('section', { class: 'species', id: 'species' }, s);
-  let kind = '';
-
-  const tile = (name, count, picture, f) => {
-    const b = H('button', { type: 'button', class: 'tile' }, tiles);
-    picture(b);
-    const t = H('span', { class: 'tx' }, b);
-    H('strong', {}, t, name);
-    H('span', {}, t, `${count} cards`);
-    b.addEventListener('click', f);
-  };
-  KINDS.forEach(q =>
-    tile(
-      q.name,
-      q.cards.length,
-      b => H('img', { src: photoOf(q.face).src, alt: '' }, b),
-      () => choose(q.id),
-    ),
-  );
-  tile(
-    'With a full page',
-    EVERY.filter(k => k.page).length,
-    b => art(b, 'owl', get('owl'), env.D),
-    () => {
-      pick.choose('F');
-      draw();
-      top.scrollIntoView();
-    },
-  );
+  let kind = '', // a group
+    branch = null; // or a branch of the tree
 
   function draw() {
-    const all = !kind && !pick.chosen(),
+    const all = !kind && !branch && !pick.chosen(),
+      under = branch && cardsUnder(branch),
+      left = new Set(),
       short = all && innerWidth <= 700; // on a phone a taste of each group
     let n = 0;
     s.classList.toggle('chosen', !all);
@@ -177,11 +163,17 @@ export function allSpecies(p, middle, first) {
     row.clear();
     // what fits of each group: [the group, its parts, all its cards], and first the group where the word fits best
     const fitting = KINDS.filter(q => !kind || q.id === kind)
-      .map(q => [q, q.groups.map(g => [g.g, pick.fit(q.page, g.cards, `${q.name} ${g.g}`)]).filter(g => g[1].length)])
+      .map(q => [
+        q,
+        q.groups
+          .map(g => [g.g, pick.fit(q.page, g.cards, `${q.name} ${g.g}`).filter(k => !under || under.has(k.n))])
+          .filter(g => g[1].length),
+      ])
       .filter(([, parts]) => parts.length)
       .map(([q, parts]) => [q, parts, parts.flatMap(g => g[1])]);
     by(fitting, ([, , cards]) => Math.min(...cards.map(pick.match))).forEach(([q, parts, found]) => {
       n += found.length;
+      found.forEach(k => left.add(k.n));
       const el = H('div', { class: 'sp-kind' }, body),
         head = H('div', { class: 'sp-head' }, el);
       H('h2', {}, head, q.name);
@@ -205,21 +197,37 @@ export function allSpecies(p, middle, first) {
       });
     });
     if (!pick.count(n)) nothing(body);
+    tree.light(all ? null : left);
   }
+  // v: a group, a branch of the tree, or '' for everything
   function choose(v, stay) {
-    kind = v;
-    kinds.mark(v);
+    const node = typeof v === 'object' ? v : null;
+    branch = node && node !== ROOT ? node : null;
+    kind = node ? '' : v;
+    kinds.mark(kind || (branch ? null : ''));
+    if (!node) tree.go(kind ? branchOf(KINDS.find(q => q.id === kind).cards.map(k => k.n)) : ROOT, stay);
     draw();
     if (stay) return;
-    A.address('key' + (v ? '.' + v : ''));
-    top.scrollIntoView();
+    A.address('key' + (branch ? '.' + slugOf(branch) : kind && '.' + kind));
+    if (!node) top.scrollIntoView();
   }
-  choose(KINDS.some(q => q.id === first) ? first : '', true);
+  // a species that was pressed on the tree
+  function show(k) {
+    pick.clear();
+    draw();
+    row.open(k.n)?.scrollIntoView({ block: 'center' });
+  }
+  const start = first && branchNamed(first);
+  if (KINDS.some(q => q.id === first) || !start) choose(KINDS.some(q => q.id === first) ? first : '', true);
+  else {
+    tree.go(start, true);
+    choose(start, true);
+  }
 
-  // the row of groups comes down when the pictures of the groups have gone up
+  // the row of groups hangs over the cards when the tree has gone up
   const seen = new IntersectionObserver(([e]) => nav.classList.toggle('on', !e.isIntersecting), {
     rootMargin: '-100px 0px 0px',
   });
-  seen.observe(tiles);
+  seen.observe(tree.box);
   A.on(() => seen.disconnect());
 }

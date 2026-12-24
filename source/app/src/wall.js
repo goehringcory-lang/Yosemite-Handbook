@@ -3,7 +3,8 @@ import { H } from './chart.js';
 import { LZ } from './data.js';
 import { get } from './guide.js';
 import { credit } from './meet.js';
-import { heading } from './tool.js';
+import { env } from './kit.js';
+import { A } from './tool.js';
 import { pictureOf, creditOf, miniature } from './history/visuals.js';
 import { DRAWN } from './look/tiles.js';
 import { Dome, sky } from './night/dome.js';
@@ -24,6 +25,7 @@ const PIC = {
   water: ['hero', 'frog'],
   pictures: ['pics', 'union'],
   oldvillage: ['hist', 'w_hotel'],
+  lives: ['pics', 'fiskes'],
   roads: ['hist', 'r_wawona'],
   army: ['stereo', 'cav'],
   names: ['old', '', [24, 45, 40, 56.5]],
@@ -214,13 +216,13 @@ export function photo(c) {
       }
     : null;
 }
-export function wall(h, g, A, D) {
-  if (!g.hero) heading(h, g);
-  const w = H('div', { class: `wall n${g.ch.length} of-${g.id}` }, h);
-  g.ch.forEach(id => {
+// the tiles of some pages
+function tiles(host, ids, name) {
+  const w = H('div', { class: `wall n${ids.length} of-${name}` }, host);
+  ids.forEach(id => {
     const c = get(id),
       b = H('button', { type: 'button', class: 'tile' }, w);
-    art(b, id, c, D);
+    art(b, id, c, env.D);
     const s = H('span', { class: 'tx' }, b);
     H('strong', {}, s, c.nav);
     // under a picture stands the first number of the page; where the tile already shows a number, the second one
@@ -231,5 +233,12 @@ export function wall(h, g, A, D) {
       line.append(' ' + q[1]);
     }
     b.addEventListener('click', () => A.go(id));
+  });
+}
+// all the pages of a section, in its parts
+export function wall(host, g) {
+  g.parts.forEach(([title, ids]) => {
+    if (title) H('h2', { class: 'wall-h' }, host, title);
+    tiles(host, ids, g.id);
   });
 }

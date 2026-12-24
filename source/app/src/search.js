@@ -11,6 +11,8 @@ import { MYTHS, SAFE } from './myths.js';
 import { QA } from './questions.js';
 import { NEWS, PROPS, PROGS, PATHS } from './teach.js';
 import { MORE } from './history/dragline_dates.js';
+import { CLIMBERS } from './climbing/climbers.js';
+import { PEOPLE } from './lives/people.js';
 
 const plain = s => s.toLowerCase().replace(/[’‘]/g, "'");
 
@@ -32,7 +34,7 @@ function index() {
       also: plain(also),
     });
   GR.forEach(g =>
-    g.ch.forEach(id => {
+    g.pages.forEach(id => {
       const c = get(id),
         t = c.tips || {};
       add(
@@ -77,12 +79,22 @@ function index() {
         add('species', `Species card: ${get(page).nav}`, k.n, k.know || g.g, more, to, 6);
       }),
     );
+  PEOPLE.forEach(g =>
+    g.cards.forEach(k =>
+      add('person', 'Person', k.n, k.k, [k.life, k.why, k.see, g.g].join(' '), `lives.sp-${slug(k.n)}`, 8),
+    ),
+  );
+  CLIMBERS.forEach(g =>
+    g.cards.forEach(k =>
+      add('person', 'Climber', k.n, k.k, [k.life, k.why, k.see, g.g].join(' '), `climbing.sp-${slug(k.n)}`, 8),
+    ),
+  );
   LZ('sp').sp.forEach(s => carded.has(s.s) || add('species', 'Plant or animal', s.n, s.t, s.s, 'now.' + s.id, 2));
   D.notes.n.forEach((n, i) => add('note', 'Ranger notebook', `${n[3]} (${n[2]})`, n[4], n[5], 'day.n' + (i + 1), 1));
   PROPS.forEach(q => add('prop', 'Carry and show', q.t, q.do, [q.sees, ...q.need].join(' '), 'props.' + q.id, 1));
   PROGS.forEach(q => add('program', 'Ready-made program', q.t, q.th, q.w || '', 'build.' + q.id, 1));
   PATHS.forEach(q => add('path', 'Learning path', q.t, q.p, q.nav, 'paths.' + q.id, 1));
-  MORE.forEach(d => add('date', 'Date in history', `${d.t} (${d.when})`, d.p, d.mark || '', 'time.' + d.id, 4));
+  MORE.forEach(d => add('date', 'Date in history', `${d.t} (${d.when})`, d.p, d.mark || '', 'human.' + d.id, 4));
   // spots on the map and studies come last, unless the name fits exactly
   D.places.forEach(p =>
     add('place', 'Spot on the map', p[0], p[1] || '', '', () => A.place({ x: p[2] / 1000, z: 81 - p[3] / 1000 }), -60),

@@ -11,6 +11,7 @@ import { LS } from './learn.js';
 import { FACTS } from './facts/index.js';
 import { MS } from './making/film.js';
 import { HISTORY_SCENES } from './history/scenes.js';
+import { LIVES_SCENES } from './lives/page.js';
 import { CRAFT_SCENES } from './craft/scenes.js';
 import { kit } from './kit.js';
 import { heading } from './tool.js';
@@ -22,7 +23,7 @@ import { H } from './chart.js';
 import { finder } from './search.js';
 import { A, el, clear, start, keyed } from './picture.js';
 import { top, scenes, below, tips, jumpsFor } from './page.js';
-import { home, group } from './home.js';
+import { home, group, history as historyPage } from './home.js';
 import { about } from './about.js';
 import { placeReport } from './place.js';
 import { NIGHT_SCENES } from './night/scenes.js';
@@ -51,6 +52,7 @@ Object.assign(
   S4,
   MS,
   HISTORY_SCENES,
+  LIVES_SCENES,
   NIGHT_SCENES,
   ASTRO_SCENES,
   CRAFT_SCENES,
@@ -155,7 +157,7 @@ function toolPage(c, arg) {
 }
 function widePage(c, arg) {
   clear();
-  if (!c.full) heading(part.below, c);
+  heading(part.below, c);
   c.wide(H('div', { class: 'show' }, part.below), arg);
   below(part.below, c);
   remember(c.id);
@@ -175,17 +177,21 @@ const address = (h, push) => {
 function go(h, { push = true, y = 0 } = {}) {
   h = String(h || '') || 'home';
   const first = h.split('.')[0],
-    id = JOINED[first] || first,
+    named = JOINED[first] || first,
+    // a section that opens with one of its pages
+    id = GR.find(q => q.id === named)?.home || named,
     rest = h.slice(first.length + 1),
     c = get(id),
-    g = GR.find(q => q.id === id),
+    g = GR.find(q => q.id === (c ? c.g : id)),
+    opens = g && (!c || g.home === id), // the page is the opening of its section
     open = c || g || { id: id === 'about' ? 'about' : 'home' },
     same = page && page.id === open.id;
   const fact = c && /^f\d+$/.test(rest),
     card = c && rest.startsWith('sp-'),
     toTips = rest === 'tips',
     scene = c && c.kind === 'page' ? Math.min(c.s.length, Math.max(1, parseInt(rest) || 1)) - 1 : 0;
-  address(open.id + (rest && (c || open.id === 'time' || open.id === 'key') ? '.' + rest : ''), push && !same);
+  h = id + '.' + rest;
+  address((opens ? g.id : open.id) + (rest && (c || open.id === 'key') ? '.' + rest : ''), push && !same);
   const scrolled = same ? part.panel.scrollTop : 0;
   if (!(same && (fact || card || toTips))) {
     page = open;
@@ -194,13 +200,16 @@ function go(h, { push = true, y = 0 } = {}) {
     part.main.className =
       'k-' +
       (c ? (c.kind === 'fixed' ? 'tool' : c.kind) : g || open.id === 'about' ? 'wide' : 'home') +
-      (c && c.full ? ' k-full' : '') +
-      (g && g.hero ? ' k-hero' : '');
+      (opens && g.hero ? ' k-hero' : '');
     [el.bar, part.panel, part.below, part.tips].forEach(e => (e.textContent = ''));
     dress();
     if (c && c.open) c.open(rest);
     if (c && c.kind === 'page') subjectPage(c, scene);
-    else if (c && c.kind === 'wide') widePage(c, rest);
+    else if (opens && c) {
+      clear();
+      historyPage(g, { below: part.below, rest });
+      below(part.below, c);
+    } else if (c && c.kind === 'wide') widePage(c, rest);
     else if (c) toolPage(c, rest);
     else if (g) {
       g.hero ? draw(g.hero) : clear();
@@ -279,6 +288,16 @@ function setTabs(id) {
         b.addEventListener('click', () => go(k));
       });
   }
+  // pages that belong to one of the others show only while they, or that one, are open
+  if (g && g.folds)
+    g.folds.forEach(f => {
+      const open = f.length > 1 && f.includes(id);
+      f.forEach((k, i) => {
+        const b = part.tabs.children[g.ch.indexOf(k)];
+        b.className = i ? 'sub' : open ? 'open' : '';
+        b.hidden = !!i && !open;
+      });
+    });
   [...part.tabs.children].forEach(b => {
     current(b, b.dataset.go === id);
     if (b.dataset.go === id) center(part.tabs, b);

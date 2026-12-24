@@ -83,6 +83,8 @@ const CARDS = {
 export const pictureOf = (kind, key) =>
   kind === 'hist'
     ? LZ('hist')[key]
+    : kind === 'lives'
+      ? LZ('lives')[key]
     : kind === 'stereo'
       ? { ...LZ('pics').stereo[key], ...CARDS[key] }
       : LZ('pics')[kind][key];
@@ -475,6 +477,7 @@ function drawTents(x, W, Hh, n) {
 
 const KINDS = {
   hist: (...q) => photo('hist', ...q),
+  lives: (...q) => photo('lives', ...q),
   pics: (...q) => photo('pics', ...q),
   hero: (...q) => photo('hero', ...q),
   stereo: (...q) => photo('stereo', ...q),
@@ -495,7 +498,7 @@ export const visual = async ([kind, ...rest]) => {
 
 // ---------- the small picture on the filmstrip
 export const thumbKey = e =>
-  e.pic || (['hist', 'pics', 'hero', 'stereo'].includes(e.show[0]) ? `${e.show[0]}.${e.show[1]}` : null);
+  e.pic || (['hist', 'pics', 'hero', 'stereo', 'lives'].includes(e.show[0]) ? `${e.show[0]}.${e.show[1]}` : null);
 const MINI = {
   map: (x, v, im, now, before) =>
     protectedLand(x, v, im, { now, before, state: +now < 1906 ? '1864' : null, year: +now || 2026 }),

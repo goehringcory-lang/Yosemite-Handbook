@@ -1,6 +1,10 @@
 // The climbing page. It takes the place of CLIMBING in newpages.js.
 import { sourceOf } from '../facts/sources.js';
+import { people } from '../lives/cards.js';
 import { climbingBelow } from './below.js';
+import { lend } from './common.js';
+import { CLIMBERS, CLIMBER_TAGS, climberCount } from './climbers.js';
+import { LZ } from '../data.js';
 
 export const CLIMBING = {
   id: 'climbing',
@@ -57,7 +61,7 @@ export const CLIMBING = {
   ],
   deep: [
     'The first team to climb El Capitan placed about 675 pitons and 125 bolts, pulling directly on most of them for upward progress.',
-    'In 1973, two women completed the first all-female ascent of El Capitan; one of them was Sibylle Hechtel.',
+    'In 1973, two women completed the first all-female ascent of El Capitan; Beverly Johnson and Sibylle Hechtel were eight days on the wall.',
     'Camp 4 earned a place on the National Register of Historic Places in 2003.',
     'Harding’s team climbed roughly 3,400 feet of rock on a 2,900-foot wall because they had to pendulum across blank sections between crack systems.',
   ],
@@ -66,5 +70,20 @@ export const CLIMBING = {
     ['Photographs', '#photos'],
   ],
   below: climbingBelow,
+  // the climbers stand between the overview and the facts (page.js)
+  cards: (p, c) => {
+    lend();
+    people(p, {
+      page: c.id,
+      title: `${climberCount} climbers to meet`,
+      lede: 'Select a card to read a life in climbing: what this person did in Yosemite, why it matters, where you can see it today, and how to share the story with a group.',
+      find: 'Find a climber, a route, or a word',
+      groups: CLIMBERS,
+      portraits: LZ('climb').faces,
+      tags: CLIMBER_TAGS,
+    });
+  },
+  cardCount: climberCount,
+  cardWord: 'climbers',
   src: ['climbing', 'halfdome', 'elcap', 'nose', 'walls', 'adventurers', 'frostCollection'].map(sourceOf).filter(Boolean),
 };

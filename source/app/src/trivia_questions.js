@@ -234,7 +234,7 @@ const human = [
   ['About what percentage of the park is designated wilderness by law?', '94%', ['25%', '50%', '70%'], 'borders|Yosemite is about as large'],
 
   // park life
-  ['Who is widely recognized as the first woman ranger in the National Park Service?', 'Clare Marie Hodges', ['Enid Michael', 'Julia Parker', 'Sally Dutcher'], 'rangers|Clare Marie Hodges'],
+  ['Who was the first woman ranger hired at Yosemite?', 'Clare Marie Hodges', ['Enid Michael', 'Julia Parker', 'Sally Dutcher'], 'rangers|Clare Marie Hodges'],
   ['What publication did Yosemite rangers launch in 1922?', 'Yosemite Nature Notes', ['The Sierra Club Bulletin', 'The Yosemite Sentinel', 'Grizzly Giant Gazette'], 'rangers|Yosemite rangers published their'],
   ['For how many summers did Carl Sharsmith serve as a ranger-naturalist in Yosemite?', 'More than 60', ['About 10', 'About 25', 'More than 90'], 'rangers|Carl Sharsmith'],
   ['What stood inside the “Big Tree Room” of an early Yosemite Valley hotel?', 'A living incense-cedar', ['A giant sequoia stump', 'A stuffed grizzly bear', 'A fireplace made of one boulder'], 'people|James Hutchings built a'],
@@ -294,8 +294,7 @@ const astro = [
 
 export const TRIVIA = [
   ['land', 'Geology and climate', land],
-  ['life', 'Living park', life],
-  ['key', 'Key species', key],
+  ['key', 'Plants and animals', [...life, ...key]],
   ['astro', 'Astronomy', astro],
   ['human', 'Cultural history', human],
 ];

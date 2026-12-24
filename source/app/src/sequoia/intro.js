@@ -1,4 +1,4 @@
-// The introductions of the Giant sequoias section: of the section, then of each page.
+// The introductions of the pages about giant sequoias: of the section, then of each page.
 export const SEQ_SECTION = {
   "text": [
     "In 1857, a man with failing lungs who had been told he might not live long built a cabin along the South Fork of the Merced River, where Wawona stands today. In the hills above, Galen Clark walked among trees wider than his cabin, counted and measured them, and spent years guiding visitors and writing about what he found. His voice helped advance the law President Lincoln signed on June 30, 1864, during the Civil War, granting Yosemite Valley and the Mariposa Grove to California to hold for the public for all time. Clark became their first guardian, lived to be 95, and was buried in Yosemite Valley beside young sequoias he planted himself.",

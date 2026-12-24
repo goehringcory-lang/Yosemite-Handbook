@@ -758,7 +758,7 @@ export const LAND = {
       ['60%', 'of California’s developed fresh water from Sierra snow'],
     ],
     scenes: [
-      'One winter across the entire park',
+      'Snow and melt across the park',
       'Two winters measured from the air',
       'The same spring week in two winters',
       'Every winter snowpack since 1980',

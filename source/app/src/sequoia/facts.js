@@ -1,4 +1,4 @@
-// The facts of the Giant sequoias section, from the research for it. One entry for each page, by its id in guide.js.
+// The facts of the pages about giant sequoias, from the research for it. One entry for each page, by its id in guide.js.
 export const SEQ_FACTS = {
   "sequoia": {
     "what": "A giant sequoia holds more wood in a single trunk than any other tree on Earth. In Yosemite, these ancient trees survive in three groves: the Mariposa Grove, the Tuolumne Grove, and the Merced Grove.",
