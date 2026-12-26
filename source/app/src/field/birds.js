@@ -24,8 +24,8 @@ export const BIRDS = {
       ],
       [
        "Great gray owls in Yosemite feed primarily on voles and pocket gophers.",
-       "",
-       "ggprey"
+       "By weight, gophers lead: one weighs as much as two voles.",
+       "ggprey sears06 grinnell"
       ],
       [
        "Great gray owls continued using their meadows after the 2013 Rim Fire.",

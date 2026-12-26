@@ -805,6 +805,11 @@ export const MAMMALS = {
        "The snake-like ropes of dirt crisscrossing a meadow after snowmelt are built by pocket gophers.",
        "Gophers pack excavated soil into tunnels dug through the snowpack, and those earthen cores settle onto the ground when the snow melts.",
        "grinnell"
+      ],
+      [
+       "Mountain pocket gophers are most active around sundown and early in the morning.",
+       "One of them weighs about as much as two montane voles, which makes it a rich meal for a great gray owl.",
+       "grinnell sears06"
       ]
      ]
     },
@@ -830,6 +835,11 @@ export const MAMMALS = {
        "In meadows around Yosemite, pocket gophers are scarcer in soggy ground, while voles favor tall vegetation and corn lilies.",
        "A 2026 park report cites an earlier study for this pattern.",
        "blois26"
+      ],
+      [
+       "Montane voles stay active by day and by night, but in summer they avoid the heat of midday.",
+       "In a 2024 park survey, only 2% of 3,909 vole photos were taken from 10 am to 4 pm: this project’s calculation.",
+       "adwvole preycount"
       ]
      ]
     },

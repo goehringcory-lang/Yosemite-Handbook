@@ -1,0 +1,50 @@
+{
+ "Sage Thrasher": {
+  "file": "sage_thrasher.jpg",
+  "credit": {
+   "by": "tlaloc27",
+   "l": "CC-BY"
+  },
+  "from": "https://www.inaturalist.org/photos/470408374"
+ },
+ "Brewer’s Sparrow": {
+  "file": "brewers_sparrow.jpg",
+  "credit": {
+   "by": "Ben",
+   "l": "CC0"
+  },
+  "from": "https://www.inaturalist.org/photos/712040656"
+ },
+ "Pinyon Jay": {
+  "file": "pinyon_jay.jpg",
+  "credit": {
+   "by": "Garth Harwood",
+   "l": "CC-BY"
+  },
+  "from": "https://www.inaturalist.org/photos/80949179"
+ },
+ "Oak Titmouse": {
+  "file": "oak_titmouse.jpg",
+  "credit": {
+   "by": "Dan Vickers",
+   "l": "CC-BY"
+  },
+  "from": "https://www.inaturalist.org/photos/466488941"
+ },
+ "California Quail": {
+  "file": "california_quail.jpg",
+  "credit": {
+   "by": "Jonathan Whitaker",
+   "l": "CC0"
+  },
+  "from": "https://www.inaturalist.org/photos/307906760"
+ },
+ "Lesser Goldfinch": {
+  "file": "lesser_goldfinch.jpg",
+  "credit": {
+   "by": "Daniel Levitis",
+   "l": "CC-BY"
+  },
+  "from": "https://www.inaturalist.org/photos/63079770"
+ }
+}

@@ -32,6 +32,7 @@ import { ASTRO_SCENES } from './astro/scenes.js';
 import { VILLAGE_SCENES } from './village/scenes.js';
 import { FIREFALL_SCENES } from './firefall/scenes.js';
 import { COUNT_SCENES } from './counts/scenes.js';
+import { ROAD_SCENES } from './roads/scenes.js';
 import { ECOLOGY_SCENES } from './ecology/scenes.js';
 import { SEQ_SCENES } from './sequoia/scenes.js';
 import { FIRE_SCENES } from './fire/scenes.js';
@@ -41,6 +42,7 @@ import { CLIMB_SCENES } from './climbing/scenes.js';
 import { LOOK_SCENES } from './look/scenes.js';
 import { GOV_SCENES } from './gov/scenes.js';
 import { OBS_SCENES } from './observer/scenes.js';
+import { OWL_SCENES } from './owlprey/scenes.js';
 import { name } from './name.json';
 import { reveal } from './field/cards.js';
 
@@ -61,6 +63,7 @@ Object.assign(
   VILLAGE_SCENES,
   FIREFALL_SCENES,
   COUNT_SCENES,
+  ROAD_SCENES,
   CLIMB_SCENES,
   ECOLOGY_SCENES,
   SEQ_SCENES,
@@ -73,6 +76,7 @@ Object.assign(
   LOOK_SCENES,
   GOV_SCENES,
   OBS_SCENES,
+  OWL_SCENES,
 );
 
 const $ = q => document.querySelector(q),

@@ -105,6 +105,14 @@ export const MYTHS = [
     'mammals',
   ],
   [
+    '“The bird vanished after the fire, so the fire drove it out.”',
+    'Compare first',
+    'Inside the Rim Fire, hermit warblers along the road to Hetch Hetchy fell from 15 to 4 on an average June morning. On three survey roads outside the fire, they fell from 37 to 15. This calculation is ours and is not published.',
+    '“Let us compare a burned place with an unburned one before we blame the fire.”',
+    'Moderate',
+    'birds.6',
+  ],
+  [
     '“Birds bounce back quickly after fire.”',
     'Some species do',
     'After three recent Yosemite fires, overall bird counts barely shifted, yet two canopy warblers dropped by two-thirds while lazuli buntings nearly quadrupled.',
@@ -313,6 +321,14 @@ export const MYTHS = [
     'owl',
   ],
   [
+    '“Great gray owls live on mice.”',
+    'Voles and gophers feed them',
+    'Voles and pocket gophers supply about 90% of the great gray owl’s food in California, by weight. Deer mice are only a side dish: seven of them weigh as much as one pocket gopher.',
+    '“This owl reads the meadow for voles and pocket gophers.”',
+    'High',
+    'owl.2',
+  ],
+  [
     '“Deer are the safe ones.”',
     'They injure the most visitors',
     'According to park records, mule deer injure more visitors than bears or any other wildlife species in Yosemite, and one encounter proved fatal.',
@@ -409,7 +425,7 @@ export const SAFE = [
   [
     '“This forest once burned roughly every ten years.”',
     'Fire scars in an old-growth Yosemite forest show fires returning to the same spot about every ten years before 1900.',
-    'fire.5',
+    'fire.7',
   ],
   [
     '“Summer air here carries far less smog than it did twenty years ago.”',

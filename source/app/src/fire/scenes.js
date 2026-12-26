@@ -5,6 +5,8 @@ import { A, el } from '../picture.js';
 import { env, alive, canvas, css, dark, calm, rng } from '../kit.js';
 import { LZ, un } from '../data.js';
 import { firePaths, firesAt, bars, LB } from '../stages.js';
+import { CLASSES } from '../gov/burns.js';
+import { nextTime } from '../gov/nexttime.js';
 
 const NOW = 2026,
   FIRST = 1930,
@@ -914,7 +916,13 @@ export const FIRE_SCENES = {
     const show = () => {
       if (extra) extra.hidden = view !== 'r';
       A.tall(view === 'r' ? 540 : 500);
-      if (view === 'r') {
+      A.legend(view === 'n' ? CLASSES.map(([l, c]) => ({ l, c })) : []);
+      if (view === 'n') {
+        const again = LZ('severity').again;
+        A.chart(h => nextTime(h, again));
+        A.read('What burned hard tends to burn hard again', 'How hard ground in the park burned in its next large fire, by how hard it burned in the one before.');
+        A.note('Places where two large fires crossed, 1984 to 2023. This project’s calculation from federal severity maps, not published. A second severe fire can look milder from space, because fewer large trees are left to lose.');
+      } else if (view === 'r') {
         const v = F2().haz[drop],
           max = Math.max(...F2().haz.all) * 1.15;
         A.chart(h => {
@@ -948,6 +956,7 @@ export const FIRE_SCENES = {
     A.seg(
       [
         ['r', 'Chance of burning again'],
+        ['n', 'How hard the next time'],
         ['s', 'The Rim Fire'],
       ],
       view,

@@ -247,3 +247,121 @@ What public sources say where they differ:
 - Recorded sounds: 11 of the 24 were recorded in Yosemite. Measured in the recordings: the spotted bat is loudest at 9,359 hertz, the flicker calls 8.3 times a second, the bee hums at 211 hertz. The Superintendent's Compendium of May 2026 counts the use of any audio device to attract wildlife as a violation of 36 CFR 2.2(a)(2).
 - El Capitan: 115 rockfalls found between 1976 and 2017 (Guerin and others 2020). The one of September 28, 2017 had 9,811 cubic meters, a cube 70 ft on a side.
 - Real forests: the laser gives the Grizzly Giant 210 ft, the park 209. The small scan of 80 by 80 m from the Mariposa Grove in the same collection shows other trees.
+
+## Burn severity, 1984 to 2023 (Fire page, added December 26, 2026)
+
+Source: Monitoring Trends in Burn Severity (MTBS), US Geological Survey and USDA Forest Service, public domain, maps for 1984 to 2023, 30 m squares.
+`scripts/gov/severity_pack.py` gives each burned square its fire from the park's fire perimeters and writes `d_severity.json`.
+Acres count ground inside the park (745,968 acres in these squares).
+
+| Severity | All large fires | Wildfires | Managed lightning fires | Prescribed fires |
+|---|---|---|---|---|
+| Unburned to low | 26.6% | 21% | 34% | 44% |
+| Low | 42.3% | 41% | 43% | 48% |
+| Moderate | 19.8% | 23% | 16% | 7% |
+| High | 10.8% | 14.5% | 5.7% | 1.2% |
+| Acres in the park | 329,300 | 197,600 | 114,200 | 17,500 |
+
+- Burned at least once: 28% of the park. At high severity at least once: 4.1%, about 30,500 acres.
+- Two fires on the same ground: after high severity, 41% burned at high severity again; after moderate, 21%; after low, 7%; after unburned to low, 4%.
+- The largest connected patch of high severity: about 2,900 acres around Foresta, A-Rock Fire, 1990, of which 2,230 are inside the park. 76% of the whole patch burned again in 2009 (90% of the part in the park).
+- 83% of high-severity ground lies within 200 feet of ground that burned less, 96% within 400 feet.
+- In 67 of the 72 fires, no class covers more than two-thirds of the ground.
+- Washburn Fire, 2022, inside the park: 43% high severity. On the 174 acres where prescribed fires had burned since 1970 (17 burns, park fire records): 5%. On the rest: 46%.
+- From Washburn Point, by line of sight over the 30 m heights: the Illilouette 1991, Meadow 2004, Red 2022, and Meadow 2014 Fires each show 1,100 to 1,700 acres.
+
+### Checks
+
+- Mean size of a high-severity patch, 1984 to 2009, in Miller and others 2012: Yosemite 4.2 hectares (10 acres), national forests on the west side of the range 9.0 hectares (22 acres). Our own mean depends on how small a patch is counted, so it does not check theirs.
+- The Washburn Fire has the highest share of all, so it was checked against Sentinel-2 images from before the fire and one year after. By a common fixed scale, 79% of the
+  fire falls above the line for moderate-low severity and 54% above the line for moderate-high. The fire did burn hard. The federal map draws its line for "high" lower than that
+  scale does, which is why the facts say that comparisons between fires stay rough.
+- The Rim Fire covers 80,500 acres in the park here and about 77,000 in park records. The handbook keeps both and the note under the map explains it.
+- A published study with stricter limits, set from field plots, puts the whole Rim Fire at 33% high severity (Lydersen and others 2017). This map shows 16% for its part in the park.
+
+### Limits, also said in the handbook
+
+- The maps hold fires of about 1,000 acres or larger, and a few smaller ones. No large fire was mapped in 1992, 1995, 2000, and 2015. The 2026 Dome Fire is not in them.
+- Analysts set the limits between the classes for each fire.
+- Ground that burned at high severity twice can look milder the second time, because few large trees are left to lose.
+- There is no clear trend in the share of high severity over the 40 years. Do not claim one.
+
+## Breeding Bird Survey, 1972 to 2025 (Birds page, added December 26, 2026)
+
+Source: North American Breeding Bird Survey Dataset 1966 to 2025, US Geological Survey (Ziolkowski, Lutmerding, Skalos, English, and Hudson 2026,
+doi.org/10.5066/P144YU3S), public domain (CC0). USGS asks to thank the volunteers. `scripts/bird_survey/survey.py` writes the numbers,
+`compare.py` makes the comparison below. Only counts that met the survey's own rules are used (RunType 1), and only the standard run (RPID 101).
+
+| Road (route) | Mornings since 1997 | Birds | Species | Feet |
+|---|---|---|---|---|
+| Bass Lake (22) | 12, to 2019 | 765 | 61 | 1,434 to 3,675 |
+| Wawona (422) | 22, to 2025 | 466 | 59 | 2,375 to 4,684 |
+| Coulterville (421) | 21, to 2019 | 416 | 48 | 1,991 to 3,801 |
+| Strawberry (434) | 20, to 2019 | 365 | 43 | 3,409 to 5,981 |
+| Tuolumne Grove (156) | 28, to 2025 | 462 | 56 | 3,954 to 6,285 |
+| Dardanelle (18) | 22, to 2019 | 258 | 42 | 5,782 to 9,574 |
+| Crestview (426) | 17, to 2025 | 311 | 34 | 7,943 to 9,091 |
+| Bodie (96) | 24, to 2025 | 409 | 39 | 6,741 to 8,511 |
+
+- Only the Tuolumne Grove road enters the park (Crane Flat to Hetch Hetchy). The others pass 4 to 11 miles outside it. The Wawona road runs through the
+  foothills south of the park.
+- Tuolumne Grove, all years: 46 June mornings since 1972. Five counters with 12, 2, 4, 9, and 19 mornings average 665, 527, 411, 412, and 486 birds.
+  Who counted explains 64% of the variation, a straight line through time 34%. Most: 880 birds of 70 species in June 1981.
+
+### Before and after the Rim Fire (August 2013)
+
+Stops 8 to 50 lie inside the fire, stops 1 to 7 outside. One person counted from 2006 to 2025: 8 mornings before the fire, 11 after it. The three roads for
+comparison are Strawberry, Wawona, and Dardanelle, each counted by one person the whole time: 23 mornings before, 18 after (Strawberry and Dardanelle to
+2019, Wawona to 2025). They did not stay untouched: after 2013, Landsat shows a sharp loss of green (`check_roads.py`) at 7 of the 50 stops of Wawona, 2
+of Dardanelle, and 1 of Strawberry. Along the Tuolumne Grove road it shows one at 22 stops in the first summer after the Rim Fire. Birds on an average
+morning (`compare.py`):
+
+| Bird | Inside the fire | Three other roads | Change against the other roads (95% interval) |
+|---|---|---|---|
+| Lazuli bunting | 4.2 to 11.7 | 9.5 to 9.4 | 2.8 (1.3 to 5.9) |
+| Mountain quail | 9.6 to 17.1 | 15.7 to 8.3 | 3.2 (1.5 to 7.0) |
+| Fox sparrow | 4.2 to 7.9 | 28.4 to 23.1 | 2.3 (1.5 to 3.7) |
+| Western tanager | 12.4 to 17.5 | 63.3 to 59.3 | 1.5 (1.2 to 2.0) |
+| Golden-crowned kinglet | 8.1 to 1.3 | 12.2 to 8.6 | 0.24 (0.08 to 0.73) |
+| Wrentit | 4.1 to 1.1 | 14.2 to 10.9 | 0.35 (0.15 to 0.78) |
+| Mountain chickadee | 11.0 to 4.2 | 40.5 to 27.8 | 0.55 (0.33 to 0.93) |
+| Yellow-rumped warbler | 37.0 to 22.8 | 43.7 to 40.0 | 0.69 (0.47 to 0.99) |
+| Red-breasted nuthatch | 27.2 to 13.9 | 34.1 to 23.9 | 0.74 (0.55 to 0.99) |
+| Hermit warbler | 14.8 to 4.5 | 37.3 to 14.7 | 0.75 (0.42 to 1.36), no clear difference |
+| Western bluebird | 0.6 to 2.5 | 1.0 to 3.8 | 0.78 (0.12 to 5.2), no clear difference |
+| American robin | 19.6 to 20.0 | 42.5 to 34.6 | 1.29 (0.91 to 1.82) |
+| Steller's jay | 11.5 to 12.2 | 44.9 to 37.5 | 1.30 (0.83 to 2.03) |
+| Black-headed grosbeak | 10.8 to 10.6 | 43.6 to 36.0 | 1.20 (0.81 to 1.78) |
+
+- This agrees with the park's own point counts for the bunting (3.8 times after three fires). For the hermit warbler the point counts showed a clear loss
+  (0.35) against unburned points nearby. Along the roads the species fell in both places, and the park's trend report for 2011 to 2019 has it
+  increasing in Yosemite. The handbook says that the reason is unsure. Do not use the hermit warbler of this road as proof of what fire did.
+- Mountain chickadees also halved at the seven stops outside the fire (7.1 to 3.5).
+- With only the years that all four roads share (2006 to 2019, `compare.py SURVEY_FOLDER 2019`), mountain quail (2.8 times), western tanager (1.5), fox sparrow (1.8), golden-crowned kinglet
+  (0.27), and mountain chickadee (0.49) still stand out. Lazuli bunting (2.1, interval 0.9 to 4.7), wrentit (0.43, 0.16 to 1.15), nuthatch (0.73, 0.52 to 1.01), and
+  yellow-rumped warbler (0.78, 0.55 to 1.11) keep their direction but are less certain. The hermit warbler shows no difference (1.1).
+- With any one of the three roads left out, every bird keeps its direction (bunting 2.3 to 3.5 times, kinglet 0.17 to 0.30). Without Strawberry, the road
+  that weighs most, only tanager, fox sparrow, and wrentit still stand out clearly. The nuthatch and the yellow-rumped warbler are close calls either way.
+
+### Limits, also said in the handbook
+
+- One road, one morning a year, along pavement. It cannot show a trend for the park. The 2012 National Park Service assessment says the same.
+- The person changes, and hearing changes. Never show yearly totals as a trend without showing who counted.
+- Drought and bark beetles changed the forest in the same years as the fire. After it, dead trees near roads were cut for safety: the Stanislaus National
+  Forest approved this along 194 miles of its roads in April 2014 (fs.usda.gov/r05/stanislaus/projects/43032). A roadside count cannot tell cutting from
+  burning. These results are preliminary and not published.
+- No count took place in 1986 to 1991, 1996, and 2020.
+- Owls, hawks, falcons, eagles, and the other birds the handbook gives no places for were left out before anything was written, so the data hold not even a number
+  for them. The survey's numbers for the people who counted are not kept either.
+
+## What the great gray owl eats (pictures `owl_menu`, `owl_clock`)
+- Survey: J. L. Blois 2026, National Park Service Science Report NPS/SR-2026/433. The source list calls it "NPS report on great gray owl prey": keep that label, and cite only the report. Left out, to protect the owls: names, maps, and descriptions of the three meadows, and every site code.
+- What a row of the data is: 4,037 rows are 3,964 photos and 73 animals in live traps. 3,909 photos show voles, 101 of them two voles. Traps held a vole 36 times, and recaptures were not always recorded. So 3,909 is never a number of voles. One camera took 34% of the photos.
+- Hours, our count from the time in each photo's name: 1,207 vole photos (31%) from 5 to 9 am, 1,478 (38%) from 5 to 9 pm, 93 (2%) from 10 am to 4 pm. By visits (a new one after 60 seconds without a vole, the report's rule): 606, with 221 (36%), 249 (41%), and 44 (7%). Cameras that react to heat can miss a small animal on warm ground at noon.
+- Plots: 8 in meadows and 8 in the forest beside them. Voles in live traps in 4 meadow plots. Fresh gopher digging in 7 forest plots and 3 meadow plots, there only on the side toward the forest. Two meadow plots were not searched for gophers. The report's "33%" for voles in 4 of 16 plots is an arithmetic slip and is not quoted.
+- Owl hours: Pérez and others 2026, five owls with GPS tags in the breeding season of 2022. Four of the five had two peaks, 8:10 to 10:15 pm and 3:25 to 4:45 am. One male was busy day and night. The vole photos come from another year.
+- Diet by weight, from pellets. Yosemite: Reid 1989, gophers and voles 94.6% together, gophers nearly twice the weight of voles; "about 62% and 33%" is our estimate from these two figures. California: Winter 1986, 81.5% and 13.8%. Both as quoted by Sears 2006, who warns that pellets near nests can hold larger prey. Northeastern Oregon: Bull and Henjum 1990, 67% and 27%.
+- Weights: Grinnell and Storer 1924, mountain pocket gopher 90 to 158 g, montane vole 38.0 to 74.8 g, deer mouse 12.8 to 21.1 g; the middle of each range is 124, 56, and 17 g. Shrew about 6 g: 7 g (Digital Atlas of Idaho) and 5.5 g (Animal Diversity Web). One gopher is 2.2 voles, 7.3 deer mice, or 20.7 shrews, rounded down in the picture. A US quarter weighs 5.670 g (US Mint).
+- Daily food: about 90 g for a captive female (Bull and Duncan 1993), up to seven vole-sized animals on a winter day (Duncan 1992), more than 1,400 voles a year (Bull and Henjum 1990), all as quoted in the Forest Service's assessment of 2012.
+- Wings: 150 cm in the picture. Grinnell and Storer measured 137 and 135 cm on the two birds of 1915.
+- The meadow in the pictures is no real place, and the animals are models made for the handbook.

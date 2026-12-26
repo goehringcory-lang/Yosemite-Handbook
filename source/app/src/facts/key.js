@@ -338,6 +338,8 @@ export const KEY = {
     ],
     scenes: [
       'Inspect a great gray owl',
+      'Weigh the owl’s menu',
+      'See when voles and owls are out',
       'Locate a vole by sound alone',
       'Why a hidden vole is not where it sounds',
       'Spotted owls after the Rim Fire',
@@ -367,6 +369,96 @@ export const KEY = {
             'grinnell',
           ],
           ['The oldest great gray owl on record lived nearly 19 years.', '', 'owlbird'],
+        ],
+      ],
+      [
+        'What the owl eats',
+        [
+          [
+            'Voles and pocket gophers supply about 90% of the great gray owl’s food in California, by weight.',
+            'Deer mice, moles, shrews, beetles, songbirds, and alligator lizards make up the rest.',
+            'wu16',
+          ],
+          [
+            'By weight, pocket gophers feed Yosemite’s great gray owls more than voles do.',
+            'In pellets from one Yosemite study, gophers outweighed voles nearly two to one. Pellets collected near nests may overstate larger prey.',
+            'sears06',
+          ],
+          [
+            'One pocket gopher weighs as much as two montane voles, seven deer mice, or 20 shrews.',
+            'This project’s calculation, from midrange weights of about 124, 56, 17, and 6 grams.',
+            'grinnell isushrew',
+          ],
+          [
+            'A captive great gray owl ate about 90 grams of food a day, less than the weight of one pocket gopher.',
+            'In winter, a wild adult may take up to seven vole-sized animals a day.',
+            'ggassess',
+          ],
+          [
+            'Oregon biologists calculated that one great gray owl eats more than 1,400 voles a year.',
+            'That works out to about four voles a day.',
+            'ggassess',
+          ],
+          [
+            'Great gray owls may not nest in years when voles are scarce, even where pocket gophers are plentiful.',
+            'A California study reached that conclusion in the 1980s. Newer, preliminary work at lower elevations suggests that gophers can be the owls’ main food.',
+            'ggfeis wu16',
+          ],
+          [
+            'Food shapes where great gray owls live more than any other feature of a meadow.',
+            'In a study of Yosemite meadows, signs of prey predicted owls best. Gopher mounds appeared in 79% of the meadows and vole paths in 57%.',
+            'vanriper13',
+          ],
+          [
+            'The first two great gray owls that scientists documented in Yosemite had empty stomachs.',
+            'In 1915, Joseph Grinnell’s survey team measured the pair but could not tell what the birds had eaten.',
+            'grinnell',
+          ],
+        ],
+      ],
+      [
+        'A survey of the owl’s prey',
+        [
+          [
+            'In summer 2024, cameras in and beside Yosemite meadows took 3,909 photos of voles.',
+            'The same animals returned again and again, so the photos show how busy voles were, not how many there were. Live traps held a vole only 36 times in two summers.',
+            'preycount',
+          ],
+          [
+            'Voles in Yosemite meadows keep two rush hours, one in the morning and one in the evening.',
+            'In summer 2024, 69% of the survey’s vole photos were taken from 5 to 9 am or from 5 to 9 pm, and only 2% from 10 am to 4 pm: this project’s calculation.',
+            'preycount',
+          ],
+          [
+            'Great gray owls with GPS tags moved most after sunset and before sunrise.',
+            'In the 2022 breeding season, four of five tagged owls in the Yosemite region were busiest from 8:10 to 10:15 pm and from 3:25 to 4:45 am.',
+            'perez26',
+          ],
+          [
+            'Live traps caught voles only in meadows, while pocket gophers also dig beneath the trees.',
+            'Traps held voles in 4 of 8 meadow plots and in none of 8 forest plots. Crews found fresh gopher digging in 7 forest plots and 3 meadow plots.',
+            'blois26',
+          ],
+          [
+            'No camera in the survey ever photographed a pocket gopher.',
+            'Gophers stay mostly underground, so crews smooth over old diggings and return the next day to look for fresh soil.',
+            'blois26',
+          ],
+          [
+            'Small blocks of bait can reveal voles without trapping them.',
+            'Voles gnaw the nontoxic blocks, and the amount they remove closely matches what cameras and live traps record. Trapping takes more labor and can stress the animals.',
+            'blois26',
+          ],
+          [
+            'Vole numbers in the central Sierra Nevada boom every three to five years, but not on a steady schedule.',
+            'A meadow without voles one summer may hold them the next.',
+            'blois26',
+          ],
+          [
+            'The survey’s cameras also saw weasels by daylight, and gray foxes and striped skunks after dark.',
+            'Eight photos show a short-tailed weasel, seven a gray fox, and six a striped skunk.',
+            'preycount',
+          ],
         ],
       ],
       [
@@ -442,6 +534,7 @@ export const KEY = {
       care: 'Protect owls by never naming meadows where they live and never playing recorded calls. Crowds and cameras can disrupt hunting and keep an owl from feeding.',
       tricks: [
         'Ask everyone to close their eyes, drop a coin inside the circle, and have the group point to the sound.',
+        'Hand out a bag of 22 quarters and a single quarter. They weigh as much as a pocket gopher and a shrew: which one would you hunt?',
         'Ask who has seen a burned forest, then explain how spotted owls stayed after low-intensity fire but left where flames burned hot.',
       ],
       quote: [
@@ -451,6 +544,7 @@ export const KEY = {
       school: [
         ['Grade 1', '1-PS4-1', 'Feel a ruler vibrate on a table, then listen to it. What creates the sound?'],
         ['Grade 4', '4-LS1-2', 'Point toward a sound with one ear covered, then try again with both ears open.'],
+        ['Grade 5', '5-LS2-1', 'Draw the path of matter from meadow grass to a vole to an owl. What returns to the soil?'],
         ['Middle school', 'MS-PS4-2', 'Compare how water bends light with how snow bends sound waves.'],
       ],
       epc: 'II',

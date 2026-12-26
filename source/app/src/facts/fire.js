@@ -14,6 +14,8 @@ export const FIRE = {
   scenes: [
     'One lightning storm, flash by flash',
     'Every mapped fire since 1930',
+    'How hard each fire burned, 1984 to 2023',
+    'Large fires at one scale',
     'How severely the Dome Fire burned',
     'Nine days of wildfire smoke',
     'Four centuries of fire scars',
@@ -313,6 +315,81 @@ export const FIRE = {
           'Prescribed fire can reduce the severity of a later wildfire by up to 72%.',
           'It also produces far less fine-particle smoke, emitting about 17% as much as an uncontrolled wildfire.',
           'littlefires',
+        ],
+      ],
+    ],
+    [
+      'How hard fires burn',
+      [
+        [
+          'Satellites show how hard a fire burned by comparing the ground before and after it.',
+          'Healthy plants and burned ground reflect infrared light very differently. A federal program has mapped large fires across the country this way, back to 1984.',
+          'mtbsfaq',
+        ],
+        [
+          'From 1984 to 2023, large fires burned 28% of Yosemite, but only 4% of the park at high severity.',
+          'In a forest, high severity means that most of the large trees died. The 4% equals about 30,500 acres. This calculation comes from federal maps and is not published.',
+          'sevmaps sevwords',
+        ],
+        [
+          'Most ground inside a large Yosemite fire burns lightly.',
+          'From 1984 to 2023, 27% of it barely burned, 42% burned at low severity, 20% at moderate, and 11% at high severity. This calculation is not published.',
+          'sevmaps',
+        ],
+        [
+          'Some ground inside a fire line never burns.',
+          'A study of fires from 1984 to 2009, with its own line between burned and unburned, found 37% unburned in Yosemite and 17% in Glacier National Park. These islands shelter wildlife and hold seeds for the next forest.',
+          'kolden12',
+        ],
+        [
+          'Fires that managers allow or light rarely burn at high severity.',
+          'From 1984 to 2023, high severity covered 1% of the area of large prescribed fires, 6% of managed lightning fires, and 15% of wildfires. This calculation is not published.',
+          'sevmaps firelog',
+        ],
+        [
+          'From 1984 to 2009, Yosemite’s forests burned less severely than nearby national forests.',
+          'In yellow pine forest, 15% of the burned area in the park burned at high severity, compared with 31% in national forests on the west side of the range. Severe patches averaged about 10 acres in the park and 22 acres in those forests.',
+          'miller12',
+        ],
+        [
+          'Of the large fires on Yosemite’s severity maps, the 2022 Washburn Fire has the largest share of high severity.',
+          'It covers 43% of the fire’s area in the park, compared with 16% in the 2013 Rim Fire. Analysts set the limits between classes for each fire, so such comparisons stay rough. This calculation is not published.',
+          'sevmaps mtbs',
+        ],
+        [
+          'The largest patch of severely burned ground in the park from 1984 to 2023 lies around Foresta.',
+          'About 2,900 connected acres, 2,200 of them in the park, burned at high severity in the A-Rock Fire of August 1990. Three-quarters of that patch burned again in the 2009 Big Meadow Fire. This calculation is not published.',
+          'sevmaps',
+        ],
+      ],
+    ],
+    [
+      'After a severe fire',
+      [
+        [
+          'Soil can escape damage where many trees die.',
+          'After the 2022 Washburn Fire, specialists rated only 5% of the soil as severely burned, while satellite maps show high severity for the trees and shrubs on about 35% of the fire.',
+          'baer22 sevmaps',
+        ],
+        [
+          'Young conifers return best close to living trees.',
+          'Five to 11 years after 14 fires in California’s national forests, 43% of study plots held no conifer seedlings. Those plots lay about 225 feet from the nearest seed tree on average, compared with 120 feet where seedlings grew.',
+          'welch16',
+        ],
+        [
+          'In Yosemite, most severely burned ground lies close to ground that burned less.',
+          'About 83% of it is within 200 feet of such ground, where seed trees may still stand. This calculation covers large fires from 1984 to 2023 and is not published.',
+          'sevmaps',
+        ],
+        [
+          'Ground that burned at high severity was six times as likely to do so again as ground that burned at low severity.',
+          'Where two large fires crossed in Yosemite, 41% of the high-severity ground burned at high severity the next time, compared with 7% of the low-severity ground. This calculation is not published. A study of the Rim Fire found the same pattern.',
+          'sevmaps harris17',
+        ],
+        [
+          'Inside the 2022 Washburn Fire, ground treated with prescribed fire burned far less severely.',
+          'High severity covered 5% of the 170 acres where prescribed fires had burned since 1970, compared with 46% of the rest of the fire in the park. Crews also held fire lines there. This calculation is not published, but a published study found the same pattern.',
+          'sevmaps firelog hankin',
         ],
       ],
     ],
@@ -640,11 +717,12 @@ export const FIRE = {
   tips: {
     fact: 'Before 1905, low surface fires moved through a forest like this about every ten years. Then people suppressed fire for nearly a century.',
     where:
-      'Any mature pine bearing a charred scar at its base. The road past Crane Flat displays forest burned in 2009 and 2013, while the Mariposa Grove reveals how decades of prescribed fire protect ancient trees.',
+      'Any mature pine bearing a charred scar at its base. The road past Crane Flat displays forest burned in 2009 and 2013, while the Mariposa Grove reveals how decades of prescribed fire protect ancient trees. From Washburn Point, burns from 1991, 2004, 2014, and 2022 share one view.',
     care: 'Visitors in your group may have lost homes to wildfire or work as wildland firefighters. Describe fire effects objectively without assigning blame. Severe wildfires kill mature trees, and two pilots died fighting the 2026 Dome Fire.',
     tricks: [
       'Invite visitors to touch a fire scar gently. Charcoal still smudges fingertips years after the flames passed.',
       'Stand two rows of dominoes, one tightly packed and one spaced apart, and tip the first piece in each. The spacing shows why forest density often matters more than the spark.',
+      'At an overlook, give each person one color of the severity map: teal, yellow, orange, or red. Ask everyone to find ground that matches it, then compare.',
     ],
     school: [
       ['Grade 3', '3-LS4-4', 'A fire opens a dense forest canopy. Predict which animals leave and which move in.'],
@@ -662,9 +740,9 @@ export const FIRE = {
       'Fire shaped Yosemite’s forests over millennia, and native plants evolved to live with it. Before 1905, any single spot in the lower forest burned about every ten years, usually in gentle surface fires that cleared needles, brush, and saplings while leaving thick-barked trunks standing. Surviving trees recorded those fires as basal scars, and their growth rings preserve exact dates. Giant sequoia cones can remain green and sealed for years until rising heat dries them and releases seeds onto bare ash. Higher up, where red fir and lodgepole pine grow under deep snow, fire arrived less often and burned hotter, likely during dry years. Near alpine summits, fire remained rare.',
       'People belonged to this fire story long before Yosemite became a park. Native people have used fire here for more than 4,000 years to tend plants needed for cordage, basketry, and food. After forced removal halted Indigenous burning, agencies suppressed nearly every wildfire for most of a century. At the post-1905 pace, burning one old-growth forest once would take 378 years. Needles and branches piled deep, shade-tolerant incense-cedars and firs crowded under mature pines, and dense saplings formed ladder fuels capable of carrying flames into tree crowns.',
       'Since 1970, Yosemite National Park has restored fire through prescribed burns, mechanical thinning, and carefully monitored lightning fires, producing measurable ecological change. After 40 years of managed lightning fires in the Illilouette Creek basin, meadows and shrublands expanded, creek flow stayed at least as strong as before, and far fewer trees died during drought. During the 2013 Rim Fire, forest previously thinned and treated with prescribed fire seldom burned severely. At the Mariposa Grove, fifty years of prescribed fire helped every mature giant sequoia survive the 2022 Washburn Fire. Traditionally associated Tribal crews are also returning fire to Yosemite Valley through a program called Little Fires.',
-      'Fire’s return brings real risks alongside ecological renewal. The 2013 Rim Fire burned more than 255,000 acres, including about 77,000 acres inside the park, and an abandoned campfire ignited the 2026 Dome Fire. Warmer summers and low-snow winters bring more lightning ignitions. By our unpublished calculation from park fire maps, more than half of Yosemite’s pine and mixed-conifer forest remains badly overdue for fire. The essential question to explore with visitors is not whether fire will return to Yosemite, but what kind of fire, when it burns, and who guides it.',
+      'Fire’s return brings real risks alongside ecological renewal. The 2013 Rim Fire burned more than 255,000 acres, including about 77,000 acres inside the park, and an abandoned campfire ignited the 2026 Dome Fire. Severity matters as much as size: by our unpublished calculation from federal maps, large fires burned 28% of the park from 1984 to 2023, but only 4% of it at high severity, where most large trees die. Warmer summers and low-snow winters bring more lightning ignitions. By our unpublished calculation from park fire maps, more than half of Yosemite’s pine and mixed-conifer forest remains badly overdue for fire. The essential question to explore with visitors is not whether fire will return to Yosemite, but what kind of fire, when it burns, and who guides it.',
     ],
-    src: 'scholl taylor12 safford fireeco firehist silvcedar redfir seqfs fuels wildfire seqres boisrame boisrame2 stephens21 lydersen hankin littlefires kcradome calfiredome ccfire frid',
+    src: 'scholl taylor12 safford fireeco firehist silvcedar redfir seqfs fuels wildfire seqres boisrame boisrame2 stephens21 lydersen hankin littlefires kcradome calfiredome sevmaps ccfire frid',
   },
 };
 
@@ -721,6 +799,21 @@ export const FIRE_SOURCES = {
   collins11: [
     'Collins, Everett & Stephens 2011, Ecosphere',
     'https://nature.berkeley.edu/stephenslab/wp-content/uploads/2015/04/Collins-et-al.-Yosemite-1911-EcoSphere-4-11.pdf',
+  ],
+  mtbs: ['Monitoring Trends in Burn Severity: Mapping methods', 'https://mtbs.gov/mapping-methods'],
+  mtbsfaq: ['Monitoring Trends in Burn Severity: Questions and answers', 'https://www.mtbs.gov/faqs'],
+  sevmaps: [
+    'Burn severity maps, 1984 to 2023 (USGS and USDA Forest Service), our calculation',
+    'https://www.sciencebase.gov/catalog/item/5e91dee782ce172707f02cdd',
+  ],
+  sevwords: ['USGS and USDA Forest Service: Burn severity glossary', 'https://burnseverity.cr.usgs.gov/node/30'],
+  kolden12: ['Kolden and others 2012, Forest Ecology and Management', 'https://pubs.usgs.gov/publication/70249837'],
+  miller12: ['Miller and others 2012, Ecosphere', 'https://research.fs.usda.gov/treesearch/43891'],
+  harris17: ['Harris & Taylor 2017, Ecosphere', 'https://doi.org/10.1002/ecs2.2019'],
+  welch16: ['Welch, Safford & Young 2016, Ecosphere', 'https://doi.org/10.1002/ecs2.1609'],
+  baer22: [
+    'InciWeb 2022: Washburn postfire soil burn severity map',
+    'https://inciweb.wildfire.gov/incident-publication/caynp-washburn-postfire-baer/washburn-postfire-soil-burn-severity-map-released',
   ],
   lutz17: ['Lutz and others 2017, Fire Ecology', 'https://fireecology.springeropen.com/articles/10.4996/fireecology.1301104'],
 };
@@ -799,12 +892,22 @@ export const FIRE_QA = [
     Y + 'learn/nature/fireecology.htm',
   ],
   [
+    'Does a wildfire burn everything inside its boundary?',
+    'No. The acres in the news count everything inside the fire line. In Yosemite’s large fires from 1984 to 2023, 27% of that area barely burned, 42% burned at low severity, and only 11% burned at high severity, where most large trees died.',
+    'How many green patches can you find inside the burn in front of us?',
+    'The mix differs from fire to fire. High severity covered 43% of the Washburn Fire’s area in the park and 16% of the Rim Fire’s. These shares are this project’s calculation from federal maps.',
+    'trees',
+    'fire.3',
+    'Burn severity maps, USGS and USDA Forest Service',
+    'https://www.sciencebase.gov/catalog/item/5e91dee782ce172707f02cdd',
+  ],
+  [
     'How do scientists know when a forest burned centuries ago?',
     'Trees keep the record. Low fires scar the base of a living tree without killing it, and each later fire adds a mark to the scar. Fire ecologists cross-date the growth rings around each scar to pinpoint exact years.',
     'What other natural features in Yosemite record their own history?',
     'In one old-growth Yosemite stand, tree rings show fire returning about every ten years before 1905 and almost never afterward.',
     'trees',
-    'fire.5',
+    'fire.7',
     'Scholl & Taylor 2010',
     'https://doi.org/10.1890/08-2324.1',
   ],
@@ -837,12 +940,20 @@ export const FIRE_MYTHS = [
     'fire',
   ],
   [
+    '“A wildfire turns everything inside its boundary to ash.”',
+    'Rarely',
+    'Across Yosemite’s large fires from 1984 to 2023, 69% of the area barely burned or burned at low severity, and 11% burned at high severity. This calculation is ours and is not published.',
+    '“Fires burn in patches. Look for green islands between the gray snags.”',
+    'High',
+    'fire.3',
+  ],
+  [
     '“Most fires in Yosemite are started by people.”',
     'Mostly lightning',
     'Among fires with a known cause from 1980 to 2019, lightning ignited 1,550, people ignited 825, and crews lit 215 prescribed fires. This count is ours and is not published.',
     '“Lightning starts most fires in Yosemite. People start many others, usually closer to roads and at lower elevations.”',
     'High',
-    'fire.10',
+    'fire.12',
   ],
 ];
 
@@ -851,7 +962,7 @@ export const FIRE_SAFE = [
   [
     '“Lightning starts fires here every summer.”',
     'Yes. Lightning strikes Yosemite thousands of times each year, and most lightning fires ignite in July, August, and September.',
-    'fire.10',
+    'fire.12',
   ],
   [
     '“Fire can open the cones of giant sequoias.”',

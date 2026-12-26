@@ -541,6 +541,18 @@ export const CH = [
         p: 'Press Play. For four decades the map stays nearly blank as crews suppress every fire. Starting in the 1970s, managers let selected lightning fires burn and set prescribed fires on purpose, followed later by megafires such as Ackerson in 1996 and the Rim Fire in 2013. Switch to “Times burned” to see how much ground still awaits fire.',
       },
       {
+        k: 'severity',
+        t: 'How hard the fires burned',
+        b: ['11%', 'of the area of large fires in the park, 1984 to 2023, burned at high severity'],
+        p: 'Move the slider, or press Play, to follow 40 years of large fires. Satellites compared each burn with the forest before it. Teal ground barely changed, yellow burned low, orange left a mix of living and dead trees, and red lost most of its large trees. Select any spot to read its own fire history. Then look for the same patchwork from Washburn Point, where burns from 1991, 2004, 2014, and 2022 share one view.',
+      },
+      {
+        k: 'mosaics',
+        t: 'Every large fire, side by side',
+        b: ['72', 'large fires burned in the park from 1984 to 2023'],
+        p: 'Each shape is one large fire, cut from the shaded ground at the same scale. Select “By kind of fire” to compare wildfires with the fires that managers allow or light. Almost none burned evenly: in 67 of the 72, no single severity covers more than two-thirds of the ground. That patchwork matters, because living trees beside an opening drop the seeds of the next forest. Select any fire to find it on the map.',
+      },
+      {
         k: 'domefire',
         t: 'What the Dome Fire left behind',
         b: ['54%', 'of the burned area barely changed or burned at low severity'],
@@ -580,7 +592,7 @@ export const CH = [
         k: 'fireagain',
         t: 'Does fire stop fire?',
         b: ['3 to 8 times', 'less likely to burn again within ten years'],
-        p: 'Recently burned ground holds little fuel to carry another wildfire, an effect that fades as needles and brush accumulate again. During the Rim Fire, forests previously thinned and treated with prescribed fire rarely burned at high severity.',
+        p: 'Recently burned ground holds little fuel to carry another wildfire, an effect that fades as needles and brush accumulate again. During the Rim Fire, forests previously thinned and treated with prescribed fire rarely burned at high severity. Select “How hard the next time” to see a pattern repeat: ground that burned at high severity was six times as likely as low-severity ground to burn that hard again.',
       },
       {
         k: 'firestarts',
@@ -601,7 +613,7 @@ export const CH = [
       ask: 'Look at the small trees crowded beneath the big pines. If fire arrived today, how could flames climb from the forest floor into the tallest crowns?',
       door: 'Fire will return to this forest; the only choice is which kind. Which smoke would you rather breathe?',
     },
-    know: 'Researchers cut thin wedges from fire-scarred trees and match growth rings to exact calendar years. Since 1930, park staff have mapped fire perimeters, first by hand and now from aircraft and satellites. Where noted, counts and percentages here are our own calculations from those maps and park fire records.',
+    know: 'Researchers cut thin wedges from fire-scarred trees and match growth rings to exact calendar years. Since 1930, park staff have mapped fire perimeters, first by hand and now from aircraft and satellites. Satellite images from before and after each large fire show how hard it burned, back to 1984. Where noted, counts and percentages here are our own calculations from those maps and park fire records.',
     sure: [
       ['Strong', 'Fires burned frequently before 1900 and nearly vanished after 1905 across sampled forests.'],
       [
@@ -609,11 +621,17 @@ export const CH = [
         'Managed fire works: after 40 years in Illilouette Creek, meadows expanded, shrubland grew, and streams carried at least as much water.',
       ],
       ['Strong', 'Recently burned ground is less likely to reburn for several years and tends to burn at lower severity.'],
+      ['Strong', 'Fires burn in patches. Much of the ground inside a fire line burns lightly or not at all.'],
       ['Limits', 'Fire maps before about 1970 omit many small burns, and mapped perimeters conceal unburned patches inside.'],
+      ['Limits', 'The burn severity maps leave out most fires smaller than about 1,000 acres, and analysts set the limits between classes for each fire.'],
       ['Limits', 'Causes of most fires before 1980 went unrecorded. The spreading-fire interactive illustrates an ecological concept rather than a predictive model.'],
       [
         'Preliminary',
         'The 54% figure, reburn probabilities, and ignition counts are this project’s own calculations from park records.',
+      ],
+      [
+        'Preliminary',
+        'Shares of burn severity, the size of severe patches, and the comparison of first and second fires are this project’s own calculations from federal maps.',
       ],
     ],
     deep: [
@@ -621,6 +639,9 @@ export const CH = [
       'A 400-year tree-ring record shows burning roughly doubled in the late 1700s and early 1800s before nearly vanishing after 1900 (Taylor & Scholl 2012).',
       'Illilouette Creek after 40 years of managed fire: forest cover declined 22%, shrubland increased 24%, and meadow area rose 200% (Boisramé and others 2017).',
       'Rim Fire high-severity share: 38% on untreated ground, 49% on ground previously burned very hot, 12% after prescribed burning alone, and 1.5% after thinning plus burning (Lydersen and others 2017).',
+      'Large fires in the park, 1984 to 2023: 26.6% unburned to low, 42.3% low, 19.8% moderate, and 10.8% high severity. High severity covered 14.5% of the area of wildfires, 5.7% of managed lightning fires, and 1.2% of prescribed fires (our calculation from MTBS maps, thematic classes 1 to 4).',
+      'High severity, 1984 to 2009, in Yosemite and in national forests on the west side of the Sierra Nevada: yellow pine 14.6% and 31.2%, mixed conifer 13.7% and 21.3%, red fir 7.9% and 16.7% (Miller and others 2012).',
+      'Unburned area inside fire perimeters, 1984 to 2009: Yosemite 37%, Glacier 17%, Yukon-Charley Rivers 14% (Kolden and others 2012).',
       'Lightning ignited about 550 mapped or recorded fires inside the park in both the 1970s and the 1980s.',
       'Washburn Fire burned about 1,977 hectares following prescribed fires across 1,821 hectares since 1970 (Hankin and others 2023).',
     ],
@@ -643,6 +664,10 @@ export const CH = [
       ['Data: NOAA smoke and weather model (HRRR)', 'https://registry.opendata.aws/noaa-hrrr-pds/'],
       ['Data: Copernicus Sentinel-2, the Dome Fire', 'https://registry.opendata.aws/sentinel-2-l2a-cogs/'],
       ['CAL FIRE: Dome Fire', 'https://www.fire.ca.gov/incidents/2026/9/15/dome-fire/'],
+      ['Data: Monitoring Trends in Burn Severity (USGS and USDA Forest Service)', 'https://www.sciencebase.gov/catalog/item/5e91dee782ce172707f02cdd'],
+      ['Miller and others 2012, Ecosphere', 'https://research.fs.usda.gov/treesearch/43891'],
+      ['Kolden and others 2012, Forest Ecology and Management', DOI + '10.1016/j.foreco.2012.08.020'],
+      ['Harris & Taylor 2017, Ecosphere', DOI + '10.1002/ecs2.2019'],
     ],
   },
 
@@ -826,6 +851,24 @@ export const CH = [
         b: ['2,667 birds', 'caught, examined, and released in 2025'],
         p: 'Every spring and summer, biologists open fine mist nets in mountain meadows. Draw birds from the nets twelve at a time: how many captures does it take before the most common species stands out?',
       },
+      {
+        k: 'birdroad',
+        t: 'One road, before and after fire',
+        b: ['4 to 12', 'lazuli buntings on an average June morning inside the Rim Fire, before and after 2013'],
+        p: 'Nearly every June since 1997, an observer has counted birds at the same 50 stops between Crane Flat and Hetch Hetchy. In August 2013, the Rim Fire burned around 43 of them. Lazuli buntings, which nest in low shrubs, nearly tripled. Golden-crowned kinglets, which live in dense conifers, almost disappeared, and robins held steady. Hermit warblers call for caution: they declined inside the burn, but also on three roads outside it, so fire cannot be the whole reason.',
+      },
+      {
+        k: 'birdroads',
+        t: 'Eight roads around the park',
+        b: ['24.5 miles', 'and 50 stops on each of eight roads, counted on one June morning a year'],
+        p: 'Eight survey roads climb from foothill oaks at 1,400 feet to nearly 9,600 feet at Sonora Pass, and drop into the sagebrush east of the crest. Select a bird to see where its country begins and ends. Acorn woodpeckers stop where the oaks stop, and Brewer’s sparrows sing almost only east of the crest. Seven of the roads stay outside the park. The eighth, named Tuolumne Grove, runs from Crane Flat to Hetch Hetchy.',
+      },
+      {
+        k: 'birdears',
+        t: 'When the listener changes',
+        b: ['46 June mornings', 'counted by five people along one road, 1972 to 2025'],
+        p: 'Five people have counted birds between Crane Flat and Hetch Hetchy since 1972, always at the same 50 stops. A June morning once brought 665 birds on average, and now brings 486. Before you call that a loss, select “Show who was counting.” The average shifts when a new observer takes over, and hearing fades with age. Scientists therefore study many roads together and give each observer a separate baseline.',
+      },
     ],
     tell: {
       hook: 'Close your eyes for one minute and raise a finger for each distinct bird voice you hear.',
@@ -833,7 +876,7 @@ export const CH = [
       ask: 'How many species did we hear? Try listening again facing the opposite direction. What voices did we miss the first time?',
       door: 'Joseph Grinnell wrote that the true value of his field notes might not appear until a century had passed. What will future visitors wish we had written down today?',
     },
-    know: 'Biologists with the Sierra Nevada Network revisit 1,226 fixed survey points across the park. At meadow banding stations, researchers safely capture, band, and release birds to measure survival, age, and nesting success.',
+    know: 'Biologists with the Sierra Nevada Network revisit 1,226 fixed survey points across the park. At meadow banding stations, researchers safely capture, band, and release birds to measure survival, age, and nesting success. For the North American Breeding Bird Survey, an observer also counts birds at 50 roadside stops between Crane Flat and Hetch Hetchy on one June morning a year.',
     sure: [
       ['Strong', 'Where common bird species live and the dramatic expansion of common ravens.'],
       [
@@ -844,6 +887,15 @@ export const CH = [
         'Unsure',
         'The golden-crowned kinglet drop: park surveys agree on 2022 to 2024, yet another survey shows an earlier decline and recent public sightings hint at recovery.',
       ],
+      [
+        'Probable',
+        'Where the Rim Fire burned along the road to Hetch Hetchy, mountain quail, western tanagers, and fox sparrows increased, and golden-crowned kinglets declined. The changes stand out from three survey roads outside the fire. The gain in lazuli buntings agrees with the park’s point counts.',
+      ],
+      [
+        'Unsure',
+        'Why hermit warblers declined on survey roads with and without fire, while counts across Yosemite showed an increase from 2011 to 2019.',
+      ],
+      ['Limits', 'One road, counted once a year, cannot show a trend for the park. A new observer, a late spring, or chance can move the count as much as the birds do.'],
       ['Preliminary', 'The fire-response and kinglet results are this project’s own analysis and have not been published.'],
       ['Protected', 'Owls, hawks, falcons, and other sensitive birds are intentionally omitted.'],
     ],
@@ -853,12 +905,17 @@ export const CH = [
       'Following heavy-snow winters, 28 of 32 common species above 5,900 feet were detected less often the next summer (this project, preliminary).',
       'Peregrine falcons had vanished as Yosemite nesters by the 1970s; in 2026, park biologists counted 18 nesting pairs.',
       'A long-term study found birds more abundant for decades after low- and moderate-severity fire (Ray and others 2025); our short-term count covers hotter burns.',
+      'Along the survey road, compared with three roads outside the Rim Fire: lazuli bunting 2.8 times as many (95% interval 1.3 to 5.9), mountain quail 3.2 times, western tanager 1.5 times, golden-crowned kinglet one-quarter, and hermit warbler no clear difference (0.75, interval 0.4 to 1.4). With only the years that all four roads share (to 2019), quail, tanager, and kinglet still stand out, and the bunting is less certain (2.1 times, interval 0.9 to 4.7) (this project, preliminary).',
+      'Between Crane Flat and Hetch Hetchy, which person counted explains 64% of the variation in the yearly totals since 1972, and a straight line through time 34% (this project).',
     ],
     src: [
       ['Saracco and others 2019, Global Change Biology', DOI + '10.1111/gcb.14538'],
       ['Ray and others 2025, Fire Ecology 21:56', DOI + '10.1186/s42408-025-00402-2'],
       ['Grinnell & Storer 1924, Animal Life in the Yosemite', 'https://npshistory.com/publications/yose/grinnell-storer/contents.htm'],
       ['Data: SIEN landbird monitoring 2011–2024', 'https://irma.nps.gov/'],
+      ['Data: Ziolkowski and others 2026, North American Breeding Bird Survey 1966–2025 (USGS)', DOI + '10.5066/P144YU3S'],
+      ['Sauer & Link 2011, The Auk: how the survey’s trends are calculated', DOI + '10.1525/auk.2010.09220'],
+      ['Steel and others 2012, Avifauna of Sierra Nevada Network Parks (NPS report)', 'https://birdpop.org/pages/sierraNevadaNatParks.php'],
     ],
   },
 
