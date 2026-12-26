@@ -1,6 +1,6 @@
 # Every fact in The Yosemite Handbook, with its sources
 
-2,547 facts on 75 pages. This list is made by `scripts/facts_list.mjs`.
+2,580 facts on 76 pages. This list is made by `scripts/facts_list.mjs`.
 A source that says “our count” or “our calculation” is this project’s own arithmetic on public data. It has not been published.
 
 ## The seasons of the stars
@@ -4926,6 +4926,61 @@ Yosemite is a story about people as well as rock and water. Meet the families wh
 
 - **Old books often leave out the names of the people who did the work.** Hotel guides name the owners. The names of Chinese cooks, Native guides, and laundry workers mostly come from later research. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm); [J. W. Bingaman, The Ahwahneechees (1966)](https://www.yosemite.ca.us/library/the_ahwahneechees/))
 - **Words of Native people were often written down in broken English by the person who listened.** To-tu-ya’s words come to us that way. They tell us about the listener as well as the speaker. ([R. H. Taylor, The Last Survivor (1932)](https://www.yosemite.ca.us/library/the_last_survivor/))
+
+## The stone bridges
+
+The stone bridges of Yosemite Valley look as old as the cliffs around them, but each one hides an arch of steel and concrete. Between 1921 and 1932, masons cut granite by hand to dress eight arches, so that roads for cars would fit the landscape. The river has tested them ever since.
+
+### What holds them up
+
+- **Yosemite Valley’s stone bridges are really made of concrete.** Granite covers their sides, and an arch of concrete and steel carries the road. “Actually, these arch bridges are concrete and merely faced with stone,” the park’s road history says. ([NPS: Highways in Harmony, Yosemite Roads and Bridges](https://www.npshistory.com/publications/highways/yosemite/yosemite.pdf); [HAER: Stoneman Bridge](https://www.loc.gov/item/ca1642/))
+- **The granite went up before the concrete was poured.** At Stoneman and Ahwahnee Bridges, masons set the arch stones on a wooden frame and built the walls above them. Then crews poured the concrete behind the granite, so the stone worked as the outer mold. ([HAER: Stoneman Bridge](https://www.loc.gov/item/ca1642/); [HAER: Ahwahnee Bridge](https://www.loc.gov/item/ca1646/))
+- **Stoneman Bridge stands on wood.** Its footings rest on untreated logs of Douglas fir, driven as deep as 40 feet. ([HAER: Stoneman Bridge](https://www.loc.gov/item/ca1642/))
+- **The underside of Stoneman Bridge is concrete carved to look like cut stone.** The disguise continues even where few people ever look: overhead, inside the arch. ([HAER: Stoneman Bridge](https://www.loc.gov/item/ca1642/))
+- **The big redwood logs of El Capitan Bridge do not carry the road.** Steel beams do. The logs, 42 inches thick, hide the steel and help hold up the paths along both sides. ([HAER: El Capitan Bridge](https://www.loc.gov/item/ca1648/))
+- **The arch of Sentinel Bridge is only a shape.** The bridge dates from 1994. Behind its stone face, straight beams of prestressed concrete cross 113 feet of river in one span. ([National Bridge Inventory: Sentinel Bridge](https://bridgelookup.com/bridge/65272); [NPS: Highways in Harmony, Yosemite Roads and Bridges](https://www.npshistory.com/publications/highways/yosemite/yosemite.pdf))
+
+### How crews built them
+
+- **Masons cut the arch stones by hand to fit wooden templates.** Yosemite Creek Bridge alone has 25 arch stones on each side. At Clark’s Bridge, steel cramps and loops of wire tie the granite to the concrete behind it. ([HAER: Yosemite Creek Bridge](https://www.loc.gov/item/ca1649/); [HAER: Clark’s Bridge](https://www.loc.gov/item/ca1643/))
+- **The first contractor of Stoneman Bridge lost the job with 6% of the work done.** A dam that kept the river out of the building pit failed in January 1932. In March a company from Portland, Oregon, took over, and it finished before the year ended. ([HAER: Stoneman Bridge](https://www.loc.gov/item/ca1642/))
+- **An acting park superintendent had bridge builders arrested.** The contractors Rocca and Caletti cut trees without permission, took stone and sand from places that were off limits, and used too much dynamite. When warnings failed, E. P. Leavitt had them arrested for desecrating park property. ([HAER: Tenaya Creek Bridge](https://www.loc.gov/item/ca1645/))
+- **At Clark’s Bridge, crews beat the river by two hours.** They worked double shifts in early 1928 and finished pouring the footings only two hours before the water rose. ([HAER: Clark’s Bridge](https://www.loc.gov/item/ca1643/))
+- **Private companies built seven of the eight stone-faced arches.** The federal Bureau of Public Roads designed those seven. The National Park Service built the first one itself, over Yosemite Creek. In 1934 crews of the Civilian Conservation Corps planted willows and native seeds around several of them. ([HAER: Yosemite National Park Roads and Bridges](https://www.loc.gov/item/ca1673/); [HAER: Yosemite Creek Bridge](https://www.loc.gov/item/ca1649/); [HAER: Stoneman Bridge](https://www.loc.gov/item/ca1642/))
+
+### What a park bridge should look like
+
+- **The park’s first concrete bridges were built for carriages.** Three small ones below Bridalveil Fall date from 1913, when the US Army ran the park. Today they carry the trail to the fall. ([HAER: Bridalveil Fall Bridge No. 2](https://www.loc.gov/item/ca1639/))
+- **The first of the eight arches replaced a bridge that the superintendent called “prehistoric.”** W. B. Lewis wrote that in 1920 about the wooden bridge over Yosemite Creek. The stone-faced one was finished a year later for $32,000. Every car that leaves the upper valley still crosses it. ([HAER: Yosemite Creek Bridge](https://www.loc.gov/item/ca1649/))
+- **Sugar Pine Bridge could have been a suspension bridge.** In 1925 Nathan W. Morgan, an engineer of the National Park Service, wanted cables and rustic towers at that place. The superintendent strongly favored a stone arch, and the arch won. ([HAER: Sugar Pine Bridge](https://www.loc.gov/item/ca1647/); [HAER: Yosemite National Park Roads and Bridges](https://www.loc.gov/item/ca1673/))
+- **Two members of the National Commission of Fine Arts improved the plans for Pohono Bridge.** It is the first stone-faced bridge on the way in from El Portal. Nathan W. Morgan, a park engineer, had already asked for curved walls at the ends and for larger stones. ([HAER: Pohono Bridge](https://www.loc.gov/item/ca1637/))
+- **El Capitan Bridge got logs because the superintendent had seen enough stone arches.** Charles Goff Thomson thought that another one would look repetitious, although he had Stoneman Bridge built at the same time. ([HAER: El Capitan Bridge](https://www.loc.gov/item/ca1648/))
+- **Three bridges on the Big Oak Flat Road hide nothing.** Their arches of bare concrete, finished in 1939, were planned for faster travel. Historians call the look “stream-lined.” ([HAER: Cascade Creek Bridge](https://www.loc.gov/item/ca1632/))
+
+### Riders, sheep, and sightseers
+
+- **Three bridges have tunnels for riders on horseback.** Clark’s, Happy Isles, and Stoneman Bridges let riders pass below the road, so horses and cars never meet. The tunnels are 8 to 9 feet wide. ([HAER: Clark’s Bridge](https://www.loc.gov/item/ca1643/); [HAER: Happy Isles Bridge](https://www.loc.gov/item/ca1644/); [HAER: Stoneman Bridge](https://www.loc.gov/item/ca1642/))
+- **Galen Clark charged 2 cents for each sheep or pig that crossed his bridge at Wawona.** A saddle horse cost $1. In 1873 the county told him to stop: it had allowed the tolls for a single year. ([HAER: Wawona Covered Bridge](https://www.loc.gov/item/ca1653/))
+- **In 1911, visitors on Sentinel Bridge had to move for every wagon.** Maj. William W. Forsyth reported that people gathered there for the view, on a bridge wide enough for a single wagon. He asked for one four times as wide. ([HAER: Sentinel Bridge](https://www.loc.gov/item/ca1641/))
+- **Dynamite helped save the Wawona Covered Bridge.** After the flood of 1955, workers set off 14 bundles of it under the rafters to loosen the roof nails. Then they rebuilt the bridge with beams hewn by hand and square nails, and they reused many old timbers. ([HAER: Wawona Covered Bridge](https://www.loc.gov/item/ca1653/))
+- **Cars have not crossed Sugar Pine, Ahwahnee, or Tenaya Creek Bridge since 1970.** That summer the park closed the east end of Yosemite Valley to them and started shuttle buses. Walkers and cyclists use the three bridges now. ([HAER: Sugar Pine Bridge](https://www.loc.gov/item/ca1647/); [HAER: Ahwahnee Bridge](https://www.loc.gov/item/ca1646/); [HAER: Tenaya Creek Bridge](https://www.loc.gov/item/ca1645/))
+
+### Bridges against floods
+
+- **In December 1867 one flood carried off every bridge on the Merced River in Yosemite Valley.** James Hutchings soon built a new one near his hotel, a truss of sawn lumber. By 1870 Philip Coulter had replaced his ferry, farther downstream, with a second bridge. ([HAER: Yosemite National Park Roads and Bridges](https://www.loc.gov/item/ca1673/); [HAER: Sentinel Bridge](https://www.loc.gov/item/ca1641/))
+- **The Merced River’s five largest floods since 1916 all came between November and January.** They came in 1937, 1950, 1955, 1964, and 1997. The largest floods follow warm storms, when rain falls on mountain snow. In 1997 the river reached 23.4 feet at Pohono Bridge, more than twice flood stage. ([California Nevada River Forecast Center: Historic crests at Pohono Bridge](https://www.cnrfc.noaa.gov/obsRiver_hc.php?id=POHC1); [NPS: Yosemite Underwater, Twentieth Century Floods](https://www.nps.gov/places/000/geology-tour-yosemite-underwater-twentieth-century-floods-stop-5.htm); [NPS: Planning update after the flood, 1997](https://www.nps.gov/yose/learn/management/pu3.htm))
+- **All eight stone-faced arches of the 1920s and 1930s have stood through those five floods.** Not without scars. In December 1937 high water damaged the abutments of Sugar Pine Bridge, the walls at its ends, and dug under the north end of Pohono Bridge. ([National Register of Historic Places: Yosemite Valley Bridges](https://npgallery.nps.gov/AssetDetail/NRIS/77000160); [HAER: Sugar Pine Bridge](https://www.loc.gov/item/ca1647/); [HAER: Yosemite National Park Roads and Bridges](https://www.loc.gov/item/ca1673/); [NPS archives: Pohono Bridge after the flood, January 17, 1938](https://npgallery.nps.gov/AssetDetail/cc4caaabab4041b096398c208ffa90b4))
+- **A flood in December 1937 stripped El Capitan Bridge down to its steel beams.** It tore off the guard rail and the redwood logs. New logs were in place by the end of May 1938. ([HAER: El Capitan Bridge](https://www.loc.gov/item/ca1648/))
+- **One bridge near Happy Isles never had a stone face.** It was built of bare concrete in 1921 and later became the start of the John Muir Trail. The flood of January 1997 badly damaged it, and it was taken down in the fall of 2001. ([HAER: Old Happy Isles Bridge](https://www.loc.gov/item/ca1636/); [NPS: Happy Isles Gauging Station Bridge Removal, in a list of park projects](https://www.nps.gov/yose/learn/management/upload/Appendix_E_CumulativeActions.pdf))
+- **A metal marker on Superintendents Bridge shows how high the five largest floods rose.** In 1997 the center of Yosemite Valley lay under more than 10 feet of water. ([NPS: Yosemite Underwater, Twentieth Century Floods](https://www.nps.gov/places/000/geology-tour-yosemite-underwater-twentieth-century-floods-stop-5.htm))
+
+### Bridges against the river
+
+- **Sugar Pine Bridge takes up nearly half of the Merced River’s natural channel.** A study of 1978 measured how much room the bridges take: about 40% at Clark’s Bridge, 25% at Ahwahnee Bridge, and 12% at Happy Isles Bridge. ([NPS: Restoration Strategy for the Merced River (channel widths from Milestone 1978)](https://www.nps.gov/yose/learn/nature/upload/Restoration-Strategy-for-the-Merced-River.pdf))
+- **The river has dug a hole at least 16 feet deep just below Stoneman Bridge.** Water that is squeezed through an arch runs faster and scours the riverbed on the other side. ([NPS: Restoration Strategy for the Merced River (channel widths from Milestone 1978)](https://www.nps.gov/yose/learn/nature/upload/Restoration-Strategy-for-the-Merced-River.pdf))
+- **In 2012, Yosemite Valley’s bridges made a list of America’s 11 most endangered historic places.** Planners were studying whether to take out Sugar Pine, Ahwahnee, and Stoneman Bridges to give the river more room. ([National Trust for Historic Preservation: Bridges of Yosemite Valley](https://savingplaces.org/places/bridges-of-yosemite-valley))
+- **The river plan of 2014 kept every historic bridge for now.** It asked for more study of Sugar Pine Bridge. From 2016 to 2019, four projects rebuilt riverbanks in the valley with logs and native plants. ([NPS: Merced River Plan, Record of Decision (2014)](https://www.nps.gov/yose/getinvolved/upload/MRP_ROD_package_Full_web.pdf); [NPS: Merced River Restoration Study](https://home.nps.gov/yose/learn/nature/mercedrestoration-study.htm); [NPS: Merced River Restoration, Projects](https://home.nps.gov/yose/learn/nature/mercedrestoration-projects.htm))
+- **Federal law protects both the river and the bridges.** The Merced is a Wild and Scenic River. The eight stone-faced arches have been in the National Register of Historic Places since 1977. ([National Wild and Scenic Rivers: Merced](https://rivers.gov/river/merced); [National Register of Historic Places: Yosemite Valley Bridges](https://npgallery.nps.gov/AssetDetail/NRIS/77000160))
 
 ## Yosemite’s meadows
 

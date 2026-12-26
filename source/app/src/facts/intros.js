@@ -11,6 +11,7 @@ import { FIRE } from './fire.js';
 import { BEAR } from './bear.js';
 import { TREES_PAGE } from './trees.js';
 import { LIVES_INTRO } from '../lives/facts.js';
+import { BRIDGE_INTRO } from '../bridges/facts.js';
 
 // these stand on the opening pages of the sections: see overviews.js
 const GROUPS = ['land', 'life', 'key', 'human', 'time', 'timeline'];
@@ -25,5 +26,6 @@ export const INTRO = {
   fire: FIRE.intro,
   climbing: CLIMBING_OVERVIEW,
   lives: LIVES_INTRO,
+  bridges: BRIDGE_INTRO,
   forest: TREES_PAGE.intro,
 };

@@ -60,7 +60,7 @@ const THIRTEEN = [
   [
     'Architecture in harmony with nature',
     'National Park Service architects pioneered their signature rustic style of native wood and stone right here in Yosemite.',
-    'oldvillage people mather',
+    'oldvillage bridges people mather',
   ],
   ['A shared world heritage', 'Recognized as a World Heritage Site since 1984, Yosemite holds universal significance for humanity.', 'numbers people'],
   [

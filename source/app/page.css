@@ -6693,3 +6693,200 @@ button.nb-f:hover {
     max-width: calc(100% - 36px);
   }
 }
+
+/* ---------- the page about bridges (app/src/bridges/) */
+.duo:has(> .br-cut) {
+  grid-template-columns: minmax(0, 2.05fr) minmax(310px, 1fr);
+}
+.duo > .br-cut {
+  background: #0c1a22;
+}
+.br-cut canvas {
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.br-rows {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 7px 16px;
+}
+.br-rows dt {
+  margin: 0;
+}
+.duo:has(> .br-steps) {
+  grid-template-columns: minmax(0, 2.05fr) minmax(310px, 1fr);
+}
+/* a photograph above the words, and the same one large over the picture */
+.br-then {
+  margin: -10px 0 14px;
+}
+.br-then button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  overflow: hidden;
+  background: none;
+  cursor: zoom-in;
+}
+.br-then img,
+.br-then canvas {
+  display: block;
+  width: 100%;
+  height: clamp(130px, 20dvh, 215px);
+  object-fit: cover;
+}
+.br-then figcaption {
+  margin-top: 6px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--mut);
+}
+.br-large {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  background: #0a1418;
+  animation: tl-in 0.3s;
+}
+.br-large img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.br-large figcaption {
+  padding: 8px 14px 10px;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.br-large small {
+  display: block;
+  font-size: 15px;
+  color: var(--mut);
+}
+.duo:has(> .br-river) {
+  grid-template-columns: minmax(0, 2.05fr) minmax(310px, 1fr);
+}
+/* the map: the bridges in a row below it, and a card for the one that is selected */
+.br-strip {
+  display: flex;
+  gap: 4px;
+  flex: 1 1 0;
+  width: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.br-strip button {
+  flex: 1 0 104px;
+  display: grid;
+  grid-template-rows: 1fr auto auto;
+  justify-items: center;
+  align-items: end;
+  padding: 5px 3px 5px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: none;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.15;
+  cursor: pointer;
+}
+.br-strip button:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+.br-strip button:focus-visible {
+  outline-offset: -3px; /* the row scrolls and would cut a ring outside the button */
+}
+.br-strip [aria-pressed="true"] {
+  background: rgba(255, 196, 110, 0.16);
+  border-color: #ffc46e;
+}
+.br-strip svg {
+  display: block;
+  overflow: visible;
+}
+.br-strip path {
+  fill: #b9b6ab;
+}
+.br-strip [aria-pressed="true"] path {
+  fill: #ffc46e;
+}
+.br-strip b {
+  margin-top: 5px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.br-strip span {
+  color: var(--mut);
+}
+.br-card {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  max-height: calc(100% - 28px);
+  width: 368px;
+  z-index: 3;
+  overflow: auto;
+  border-radius: 10px;
+  background: var(--panel);
+}
+.br-card[hidden] {
+  display: none;
+}
+.br-card img {
+  display: block;
+  width: 100%;
+  height: clamp(104px, 17dvh, 230px);
+  object-fit: cover;
+}
+.br-card .btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: var(--glass);
+}
+.br-card > div {
+  padding: 10px 14px 10px;
+}
+/* the headline over the map has the name; on a phone it can be out of view */
+.br-card h4 {
+  display: none;
+  margin: 0 0 3px;
+  font: 650 18px/1.2 var(--disp);
+}
+.br-card p {
+  margin: 0 0 9px;
+  line-height: 1.4;
+}
+#view:has(.br-card) #tblbtn {
+  right: auto;
+  left: 14px;
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+  .br-then img,
+  .br-then canvas {
+    height: 116px;
+  }
+}
+@media (max-width: 760px) {
+  .br-card {
+    left: 10px;
+    right: 10px;
+    top: auto;
+    bottom: 10px;
+    width: auto;
+    max-height: 60%;
+  }
+  .br-card img {
+    height: 94px;
+  }
+  .br-card h4 {
+    display: block;
+  }
+  #view:has(.br-card:not([hidden])) #tblbtn {
+    display: none;
+  }
+}

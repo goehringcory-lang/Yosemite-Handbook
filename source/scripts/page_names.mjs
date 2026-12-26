@@ -56,6 +56,7 @@ export const PAGE_NAMES = {
   mather: 'Stephen Mather and the National Park Service',
   rangers: 'Rangers',
   roads: 'Roads, stagecoaches and trains',
+  bridges: 'The stone bridges',
   pictures: 'Painters and photographers',
   oldvillage: 'The Old Village',
   firefall: 'The Firefall',

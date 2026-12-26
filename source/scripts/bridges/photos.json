@@ -1,0 +1,509 @@
+{
+ "happy": {
+  "file": "ca1644_photo_041788",
+  "crop": [
+   0.045,
+   0.19,
+   0.95,
+   0.9
+  ],
+  "alt": "A broad stone-faced arch over a rocky river, with a low horse tunnel at its left end.",
+  "by": "Brian C. Grogan, 1991",
+  "item": "ca1644",
+  "tone": 0.72,
+  "wide": 480,
+  "quality": 50
+ },
+ "clark": {
+  "file": "26655aa0",
+  "crop": [
+   0.01,
+   0.1,
+   0.985,
+   0.93
+  ],
+  "alt": "A long stone-faced arch and one horse tunnel, mirrored in still water.",
+  "by": "Photographer unknown",
+  "page": "https://npgallery.nps.gov/AssetDetail/26655aa0aa4041cbb16f01518042b5d9",
+  "tone": 0.9,
+  "wide": 480,
+  "quality": 50
+ },
+ "tenaya": {
+  "file": "ca1645_photo_041796",
+  "crop": [
+   0.05,
+   0.16,
+   0.94,
+   0.9
+  ],
+  "alt": "A single stone-faced arch over a quiet creek, mirrored in the water.",
+  "by": "Brian C. Grogan, 1991",
+  "item": "ca1645",
+  "tone": 0.62,
+  "wide": 480,
+  "quality": 50
+ },
+ "sugarpine": {
+  "file": "86e092c8",
+  "crop": [
+   0.01,
+   0.1,
+   0.965,
+   0.93
+  ],
+  "alt": "One long, low stone-faced arch over a gravel bar, with timber from the building site still in the water.",
+  "by": "Photographer unknown, July 1928",
+  "page": "https://npgallery.nps.gov/AssetDetail/86e092c80eda455b8ba79b7c6aa43ded",
+  "tone": 0.95,
+  "wide": 480,
+  "quality": 50
+ },
+ "ahwahnee": {
+  "pair": "ahwahnee",
+  "alt": "Low stone-faced arches over a calm river, below a granite cliff. Trees hide the arch at the left end.",
+  "by": "Brian C. Grogan, 1991",
+  "item": "ca1646"
+ },
+ "stoneman": {
+  "pair": "stoneman",
+  "alt": "A long stone-faced bridge with one arch and two horse tunnels, below North Dome.",
+  "by": "Brian C. Grogan, 1997",
+  "item": "ca1642"
+ },
+ "yosemite": {
+  "pair": "yosemite",
+  "alt": "A stone-faced arch over a creek bed, with a low stone wall along the road above.",
+  "by": "Brian C. Grogan, 1991",
+  "item": "ca1649"
+ },
+ "elcapitan": {
+  "file": "ca1648_photo_041828",
+  "crop": [
+   0.04,
+   0.12,
+   0.955,
+   0.93
+  ],
+  "alt": "Under the bridge: thick steel beams rest on a pier of rounded stones.",
+  "by": "Brian C. Grogan, 1991",
+  "item": "ca1648",
+  "tone": 0.72,
+  "wide": 480,
+  "quality": 50
+ },
+ "bridalveil": {
+  "file": "ca1639_photo_041748",
+  "crop": [
+   0.05,
+   0.18,
+   0.95,
+   0.93
+  ],
+  "alt": "A small bridge with two concrete arches over a creek bed full of boulders.",
+  "by": "Brian C. Grogan, 1991",
+  "item": "ca1639",
+  "tone": 0.66,
+  "wide": 480,
+  "quality": 50
+ },
+ "pohono": {
+  "file": "e5d65118",
+  "crop": [
+   0.015,
+   0.08,
+   0.975,
+   0.94
+  ],
+  "alt": "A stone-faced arch in snow, mirrored in dark water.",
+  "by": "Photographer unknown, November 1928",
+  "page": "https://npgallery.nps.gov/AssetDetail/e5d65118ceb4443fafc36ea28d40e616",
+  "tone": 0.85,
+  "wide": 480,
+  "quality": 50
+ },
+ "sA": {
+  "file": "367cc1b0",
+  "crop": [
+   0.035,
+   0.13,
+   0.925,
+   0.88
+  ],
+  "alt": "A pile driver on tracks stands on a platform of timber in the river. Piles stick out of the water in rows.",
+  "by": "Photographer unknown",
+  "page": "https://npgallery.nps.gov/AssetDetail/367cc1b03db64b96ba8616e7fc5d0b64",
+  "wide": 660,
+  "when": "March 20, 1932",
+  "cap": "The pile driver stands on a timber platform in the river. A row of driven piles sticks out of the water in front.",
+  "turn": 1.1
+ },
+ "sB": {
+  "file": "eb302118",
+  "crop": [
+   0.012,
+   0.03,
+   0.965,
+   0.8
+  ],
+  "alt": "Looking down into a pit: rows of wooden pile heads in wet sand, a net of steel bars above them, and one worker.",
+  "by": "Photographer unknown",
+  "page": "https://npgallery.nps.gov/AssetDetail/eb302118d17c43ecbada56b5ce874c18",
+  "wide": 660,
+  "when": "Spring 1932",
+  "cap": "The heads of the piles stand in the wet pit. A worker sets steel bars above them for the concrete footing."
+ },
+ "sC": {
+  "file": "50e4099d",
+  "crop": [
+   0.16,
+   0.03,
+   0.985,
+   0.73
+  ],
+  "alt": "Workers among beams and planks. At the right, a long rounded form of boards; beside it, the first granite blocks.",
+  "by": "Ralph H. Anderson",
+  "page": "https://npgallery.nps.gov/AssetDetail/50e4099d727945bb8b25e0d78d17c0b0",
+  "wide": 660,
+  "when": "May 12, 1932",
+  "cap": "The rounded form at the right gives the horse tunnel its shape. Beside it, masons set the first stones of the tunnel’s arch."
+ },
+ "sD": {
+  "file": "f479fb77",
+  "crop": [
+   0.03,
+   0.075,
+   0.95,
+   0.745
+  ],
+  "alt": "A row of arch stones stands on a timber form over the river. A wooden crane on rails straddles the bridge.",
+  "by": "Ralph H. Anderson",
+  "page": "https://npgallery.nps.gov/AssetDetail/f479fb77c8814162aba589084a9767b8",
+  "wide": 660,
+  "when": "June 6, 1932",
+  "cap": "The arch stones stand in a row on their wooden form. A crane on rails spans the whole building site.",
+  "turn": 0.8
+ },
+ "sE": {
+  "file": "29370b9d",
+  "crop": [
+   0.1,
+   0.09,
+   0.94,
+   0.745
+  ],
+  "alt": "Workers bend over a dense net of steel bars that covers the arch.",
+  "by": "Ralph H. Anderson",
+  "page": "https://npgallery.nps.gov/AssetDetail/29370b9d20964995b4bfa3318dd80154",
+  "wide": 660,
+  "when": "June 6, 1932",
+  "cap": "The same day, on top of the arch: a crew lays the net of steel bars.",
+  "turn": 0.4
+ },
+ "sF": {
+  "file": "539c4b85",
+  "crop": [
+   0.05,
+   0.15,
+   0.975,
+   0.86
+  ],
+  "alt": "The stone face of the bridge seen from the river. A timber form still fills the arch.",
+  "by": "Ralph H. Anderson",
+  "page": "https://npgallery.nps.gov/AssetDetail/539c4b85dd284be892bf7556b98122d8",
+  "wide": 660,
+  "when": "July 20, 1932",
+  "cap": "The stone face reaches from bank to bank, and timber still holds up the arch."
+ },
+ "sG": {
+  "file": "bdd9690f",
+  "crop": [
+   0.24,
+   0.3,
+   0.96,
+   0.82
+  ],
+  "alt": "Behind tall pines, the arch stands open over the river. A heap of earth lies in front of the tunnel.",
+  "by": "Photographer unknown",
+  "page": "https://npgallery.nps.gov/AssetDetail/bdd9690f62ce4a949ff848d986b155ec",
+  "wide": 660,
+  "when": "August 23, 1932",
+  "cap": "The timber is gone, and the arch stands open over the river."
+ },
+ "sH": {
+  "file": "4a32dd22",
+  "crop": [
+   0.022,
+   0.22,
+   0.965,
+   0.89
+  ],
+  "alt": "A truck stands on the earth fill behind a wall that is still being built from large blocks.",
+  "by": "Photographer unknown",
+  "page": "https://npgallery.nps.gov/AssetDetail/4a32dd22ae7b422ca4ad581da39df17a",
+  "wide": 660,
+  "when": "September 20, 1932",
+  "cap": "A truck stands on the new fill. In front of it the wing wall is still going up, block by block."
+ },
+ "sI": {
+  "file": "0db4700b",
+  "crop": [
+   0.022,
+   0.21,
+   0.95,
+   0.92
+  ],
+  "alt": "The finished stone walls of the bridge, with the arch and one horse tunnel. A crane stands on the deck.",
+  "by": "Photographer unknown",
+  "page": "https://npgallery.nps.gov/AssetDetail/0db4700b5f9f42738978904911f96470",
+  "wide": 660,
+  "when": "October 1, 1932",
+  "cap": "The guard walls are finished. A crane still stands on the deck."
+ },
+ "sJ": {
+  "file": "9919586d",
+  "crop": [
+   0.035,
+   0.2,
+   0.95,
+   0.86
+  ],
+  "alt": "The finished bridge mirrored in the river. A worker stands on a plank that hangs from the top of the arch.",
+  "by": "Photographer unknown",
+  "page": "https://npgallery.nps.gov/AssetDetail/9919586d6d41446fbba789d50e9a074a",
+  "wide": 660,
+  "when": "November 20, 1932",
+  "cap": "Finishing touches: look for the worker on a plank that hangs below the guard wall.",
+  "dark": 5,
+  "tone": 1.05
+ },
+ "a_hutchings": {
+  "file": "e72bf23c",
+  "crop": [
+   0,
+   0.34,
+   1,
+   0.98
+  ],
+  "a": "E. and H. T. Anthony and Company",
+  "d": "1868 to 1878",
+  "s": "National Park Service, Yosemite National Park Archives, RL_16529",
+  "page": "https://npgallery.nps.gov/AssetDetail/e72bf23c34584207b319bd4b6899ac3a",
+  "alt": "A still river with one person in a boat, a long hotel behind trees, and the end of a white timber bridge on a crib of logs and stones",
+  "small": [
+   1,
+   0.5
+  ],
+  "wide": 820
+ },
+ "a_iron": {
+  "file": "fca31976",
+  "crop": [
+   0.215,
+   0.18,
+   0.855,
+   0.71
+  ],
+  "a": "National Park Service",
+  "d": "printed in 1919",
+  "s": "National Park Service, Yosemite National Park Archives, RL_04406",
+  "page": "https://npgallery.nps.gov/AssetDetail/fca31976968f4069b42b4bf18f3ac1dd",
+  "alt": "A narrow plank bridge between two bowed iron trusses, seen from above, over dark water"
+ },
+ "a_truss": {
+  "file": "ebe07060",
+  "crop": [
+   0.03,
+   0.035,
+   0.965,
+   0.93
+  ],
+  "a": "George Fiske",
+  "d": "1884",
+  "s": "National Park Service, Yosemite National Park Archives, RL_14418",
+  "page": "https://npgallery.nps.gov/AssetDetail/ebe070602562488e8fb776ee74cb5e36",
+  "alt": "A low timber bridge and its reflection in still water, between leafy trees"
+ },
+ "a_wawona": {
+  "file": "dd931247",
+  "crop": [
+   0.02,
+   0.05,
+   0.97,
+   0.94
+  ],
+  "a": "Photographer unknown",
+  "d": "undated",
+  "s": "National Park Service, Yosemite National Park Archives, RL_15927",
+  "page": "https://npgallery.nps.gov/AssetDetail/dd931247333c444dbb396722b7958788",
+  "alt": "A covered bridge of dark boards. A large sign on its gable sends drivers to a Shell station",
+  "small": [
+   0.75,
+   0.5
+  ],
+  "wide": 900
+ },
+ "a_masons": {
+  "file": "22feaef2",
+  "crop": [
+   0.01,
+   0.12,
+   0.985,
+   0.97
+  ],
+  "a": "Photographer unknown",
+  "d": "September 1, 1927",
+  "s": "National Park Service, Yosemite National Park Archives, RL_08068",
+  "page": "https://npgallery.nps.gov/AssetDetail/22feaef209784f988982a804edf546c6",
+  "alt": "Masons with hammers and chisels among large granite blocks. A painted mark stands on one block",
+  "small": [
+   0.6,
+   0.5
+  ],
+  "wide": 940
+ },
+ "a_clark": {
+  "file": "79b1473c",
+  "crop": [
+   0.012,
+   0.12,
+   0.985,
+   0.95
+  ],
+  "a": "Photographer unknown",
+  "d": "July 27, 1928",
+  "s": "National Park Service, Yosemite National Park Archives, RL_08296",
+  "page": "https://npgallery.nps.gov/AssetDetail/79b1473c18244379b3854305cebcc9a7",
+  "alt": "A stone wall with an open arch and a horse tunnel, still full of boards, behind heaps of lumber and rock"
+ },
+ "a_rider": {
+  "file": "bbfd06e0",
+  "crop": [
+   0.03,
+   0.12,
+   0.985,
+   0.95
+  ],
+  "a": "Photographer unknown",
+  "d": "1929",
+  "s": "National Park Service, Yosemite National Park Archives, RL_07634",
+  "page": "https://npgallery.nps.gov/AssetDetail/bbfd06e06e6e473e960e91e31b611ad3",
+  "alt": "A person on horseback, in a white shirt and a tie, in the mouth of a stone tunnel",
+  "small": [
+   0.5,
+   0.78
+  ],
+  "wide": 520
+ },
+ "a_logs": {
+  "file": "422493d7",
+  "crop": [
+   0.02,
+   0.03,
+   0.97,
+   0.95
+  ],
+  "a": "Photographer unknown",
+  "d": "November 20, 1932",
+  "s": "National Park Service, Yosemite National Park Archives, RL_08240",
+  "page": "https://npgallery.nps.gov/AssetDetail/422493d7ea08474b9c4a2a47d7c9a0ea",
+  "alt": "Workers shape peeled logs thicker than a person is wide. One of them measures the end of a log",
+  "small": [
+   1,
+   0.5
+  ],
+  "wide": 940
+ },
+ "a_bare": {
+  "file": "82695745",
+  "crop": [
+   0.02,
+   0.12,
+   0.985,
+   0.86
+  ],
+  "a": "Ralph H. Anderson",
+  "d": "December 13, 1937",
+  "s": "National Park Service, Yosemite National Park Archives, RL_08067",
+  "page": "https://npgallery.nps.gov/AssetDetail/826957457eb540208b0be95557496068",
+  "alt": "A bridge of plain steel beams over still water, with loose logs and driftwood caught below it"
+ },
+ "a_pohono": {
+  "file": "cc4caaab",
+  "crop": [
+   0.01,
+   0.02,
+   0.985,
+   0.95
+  ],
+  "a": "Ralph H. Anderson",
+  "d": "January 17, 1938",
+  "s": "National Park Service, Yosemite National Park Archives, RL_08197",
+  "page": "https://npgallery.nps.gov/AssetDetail/cc4caaabab4041b096398c208ffa90b4",
+  "alt": "One end of an arch from below. Granite blocks line only its edge; the rest is smooth concrete. A worker digs at its foot",
+  "wide": 900
+ },
+ "a_cascade": {
+  "file": "085b2657",
+  "crop": [
+   0.08,
+   0.05,
+   0.965,
+   0.95
+  ],
+  "a": "Ralph H. Anderson",
+  "d": "May 11, 1940",
+  "s": "National Park Service, Yosemite National Park Archives, RL_20003",
+  "page": "https://npgallery.nps.gov/AssetDetail/085b2657e9f04662998891d3aeb6a22b",
+  "alt": "A bare concrete bridge with an open arch, high above white water"
+ },
+ "a_watchers": {
+  "file": "450b6e83",
+  "crop": [
+   0.065,
+   0.02,
+   0.935,
+   0.97
+  ],
+  "a": "Ralph H. Anderson",
+  "d": "November 19, 1950",
+  "s": "National Park Service, Yosemite National Park Archives, RL_16320",
+  "page": "https://npgallery.nps.gov/AssetDetail/450b6e832e8c4b36b3548eaf7e946843",
+  "alt": "A grown-up holds two children by the hand at the edge of a wide, fast river below a granite cliff",
+  "small": [
+   0.8,
+   0.75
+  ]
+ },
+ "a_hewing": {
+  "file": "0ce05383",
+  "crop": [
+   0.075,
+   0.17,
+   0.945,
+   0.93
+  ],
+  "a": "Norris Udell",
+  "d": "1956 to 1957",
+  "s": "National Park Service, Yosemite National Park Archives, RL_15450",
+  "page": "https://npgallery.nps.gov/AssetDetail/0ce0538306284e7f8a22af9c0e63d778",
+  "alt": "A worker bends over a long pine beam with a hand tool. Wood chips cover the ground"
+ },
+ "a_new": {
+  "file": "ca1641_photo_218128",
+  "crop": [
+   0.04,
+   0.14,
+   0.95,
+   0.93
+  ],
+  "a": "Brian C. Grogan",
+  "d": "October 2001",
+  "s": "Historic American Engineering Record, National Park Service; Library of Congress",
+  "page": "https://www.loc.gov/item/ca1641/",
+  "tone": 0,
+  "alt": "A wide, low, stone-faced bridge and Half Dome, both mirrored in the Merced River",
+  "calm": 0,
+  "quality": 43
+ }
+}

@@ -1,14 +1,14 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 85 MB that needs no internet. Last updated December 24, 2026.
+Result: `../The_Yosemite_Handbook.html`, one file of about 96 MB that needs no internet. Last updated December 26, 2026.
 Until December 22 it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 92 pages in 6 sections. 2,547 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
+What it holds: 93 pages in 6 sections. 2,580 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
 cards of climbers.
-128 visitor questions, 61 lines that need care and 20 that only sound wrong, 34 "what has changed" lines, a timeline of
-257 dates to drag across, 24 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
+130 visitor questions, 62 lines that need care and 20 that only sound wrong, 34 "what has changed" lines, a timeline of
+261 dates to drag across, 24 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
 ## What the handbook is meant to be
 
@@ -120,6 +120,7 @@ fact and finds it again by them (`app/src/kept.js`), so nothing has to be done.
 | `d_weedpics` | A photograph of each weed, with its photographer, its license, and the number of the original | iNaturalist Open Dataset (CC0 and CC BY) | chosen by hand |
 | `d_weedsock` | The sock with nine kinds of seeds, and each seed up close | rendered in Blender from published measurements | `scripts/weeds/render/sock.py`, `closeups.py`, `pack.py` |
 | `d_weedfield` | 27 weeds and two tufts of grass, each alone, and the view from Sentinel Meadow to Half Dome | rendered in Blender; USGS laser scan 2019, Sentinel-2, canopy heights by Meta and WRI | `scripts/weeds/render/plants.py`, `pack_plants.py`, `backdrop.py`, `pack_backdrop.py` |
+| `d_bridges` | Eight bridges as photograph and engineers' drawing, a model of Stoneman Bridge in ten steps, a river under four bridges, places of eleven bridges, 34 photographs | Historic American Engineering Record at the Library of Congress, park archives through NPGallery, National Bridge Inventory | `scripts/bridges` |
 | `d_village` | Old Village and today's village on one map, skylines, the 1920 map | Hall's Guide 1920, OpenStreetMap through Overture, USGS | `scripts/village` |
 | `d_ffphoto` | The photograph of the Firefall, byte for byte, with its credit. Do not resize or re-save it (CC BY-ND) | Cliff Stone, 1962, from Flickr | `scripts/firefall/make_photo.py` |
 | `d_bbs` | Birds at the 50 stops of eight survey roads, strips of satellite color along one of them, a model of the Sierra Nevada, six bird photographs | North American Breeding Bird Survey 1966 to 2025 (USGS, CC0), Landsat, Sentinel-2, open terrain tiles, iNaturalist open data (CC0, CC BY) | `scripts/bird_survey` |
@@ -160,6 +161,7 @@ The other files came with version 2, which is not in this repository.
 | Films to watch on the pages, and the Films page | `app/src/films/`: `list.js` says which film stands on which page |
 | Photo archive, and the album of archive photographs at the end of ten pages of Cultural history | `app/src/archive/`, `data/d_nps.json`, `data/d_npsthumb.json`, made by `scripts/archive/make_data.py` from the captions beside it. The titles in the archive can hold slurs: never show them |
 | Weeds of 1998 and 1999, three pictures on the Plants page | `app/src/weeds/`: `map.js` (the 3D map with seed heads; `names.js` places the names beside them), `sock.js` (nine seeds on a sock), `summer.js` and `field.js` (the meadow with one plant for each weed removed in 1998). `text.js` holds the words. Data `d_weeds`, `d_weedpics`, `d_weedsock`, `d_weedfield`, made by `scripts/weeds/` |
+| Stone bridges page | `app/src/bridges/`: words in `facts.js`, `pairs.js`, `steps_text.js`, `places.js`, `river_text.js`, and `then_text.js`; pictures in `compare.js`, `steps.js`, `valley.js`, `river.js`, and `then.js`. `data/d_bridges.json` is made by `scripts/bridges/` (start with its `README.md`) |
 | Trivia quiz | `app/src/trivia*.js`. After a fact is rewritten, run `node scripts/trivia_snapshots.mjs` |
 
 ## Rules built into the data. Please keep them.
@@ -206,12 +208,21 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `leftovers.py 0 4 1366x768 light` | Uses the controls and compares each drawing with a clean one: old words or marks that were never wiped show up |
 | `tools.py` | Quizzes, lists, search, program builder, saved facts, keyboard |
 | `styles.py 390x780 dark` | “Styles of climbing”: each view, each slip, and the whole hunt “Which is it?” |
+| `bridges.py 1366x768 light` | “Stone bridges”: every drawing, building step, bridge on the map, river, and photograph |
 | `prints.py` | Everything that prints, and how many pages it takes |
 | `notes.py` | Old field notes: every address leads somewhere, each note opens, and no quotation holds a word that must not be shown |
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Newest version, December 26, 2026: a new page, Meadows (`app/src/meadow/`), with four pictures from the park's wetland monitoring. The map of
+Newest version, December 26, 2026: a new page, Yosemite’s stone bridges (`app/src/bridges/`), in Cultural history after Roads: eight bridges as photograph
+and engineers' drawing, Stoneman Bridge built in ten steps, eleven bridges on the 3D map, a river under four bridges, and photographs from
+1868 to 2001. 33 facts, two visitor questions, four trivia questions, and four dates on the timeline. Two captions of the photo archive were
+corrected. 93 pages, 300 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `bridges.py`, `content.py`, `tools.py`, `prints.py`,
+  `no_3d.py`, `late.py`, `words.py`, and `leftovers.py`: nothing new. The Stone bridges page in WebKit and Firefox: no troubles.
+
+The version before it: a new page, Meadows (`app/src/meadow/`), with four pictures from the park's wetland monitoring. The map of
 all meadows, the film, and 14 facts moved there from the Plants page. The Plants page has three pictures from the weed surveys of 1998 and
 1999 (`app/src/weeds/`). 34 more facts, three visitor questions, and four trivia questions. 295 pages and pictures.
 The park border on the sightings maps of the species cards was upside down. It is corrected, and the data were cut out again (43,508 sightings).
@@ -220,7 +231,7 @@ The park border on the sightings maps of the species cards was upside down. It i
   `prints.py`, `no_3d.py`, `late.py`, `words.py`, and `leftovers.py`: nothing new. The Meadows and Plants pages in WebKit (laptop and phone)
   and Firefox: no troubles.
 
-The version before it: 307 more notes by early naturalists, travelers, and rangers, 340 in all (`app/src/notebook/`,
+Before that: 307 more notes by early naturalists, travelers, and rangers, 340 in all (`app/src/notebook/`,
 `data/d_notes.json`). They stand on 203 species cards, on people cards, and at the foot of 31 pages. The notebook on the Rangers page
 (`rangers.2`) has a new form, and “Written on the spot” (`names.3`) is a new 3D map. Birds along eight roads now uses one exact number for each
 bird and road. 288 pages and pictures.
