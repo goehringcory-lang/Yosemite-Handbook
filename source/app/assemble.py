@@ -45,6 +45,7 @@ DATA_KEYS.append("styles")  # the climbers in “Styles of climbing”, app/src/
 DATA_KEYS.append("bbs")  # the Breeding Bird Survey, app/src/roads/
 DATA_KEYS.extend(["owlprey", "owlpics"])  # what the great gray owl eats, app/src/owlprey/
 DATA_KEYS.extend(["weeds", "weedpics", "weedsock", "weedfield"])  # the weeds of 1998 and 1999, app/src/weeds/
+DATA_KEYS.append("bridges")  # the page about stone bridges, app/src/bridges/
 
 TYPEFACES = [
     ("National Park", "national-park-latin-wght-normal.woff2", "200 800"),

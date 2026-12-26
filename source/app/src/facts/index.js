@@ -11,6 +11,7 @@ import { CRAFT } from './craft.js';
 import { VILLAGE } from './village.js';
 import { FIREFALL } from './firefall.js';
 import { LIVES } from '../lives/facts.js';
+import { BRIDGE_FACTS } from '../bridges/facts.js';
 import { FIELD } from '../field/index.js';
 import { ECOLOGY } from '../ecology/facts.js';
 import { MEADOW_FACTS } from '../meadow/facts.js';
@@ -34,6 +35,7 @@ export const FACTS = {
   ...VILLAGE,
   ...FIREFALL,
   ...LIVES,
+  ...BRIDGE_FACTS,
   ...ECOLOGY,
   ...MEADOW_FACTS,
   ...SEQ_FACTS,

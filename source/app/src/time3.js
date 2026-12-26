@@ -68,6 +68,7 @@ const open = async v => {
   return L;
 };
 let LD_N = 1e9;
+export { open as laserMap }; // the page about bridges flies over the same ground
 const TAG = [
   ['El Capitan', 25.4, 50.35, 90, 'tag'],
   ['Half Dome', 34.2, 50.5, 60, 'tag'],

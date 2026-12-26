@@ -278,6 +278,7 @@ export const GROUP = {
       'mather|He bought the Tioga Road',
       'rangers|Clare Marie Hodges',
       'roads|About 250 Chinese workers',
+      'bridges|Yosemite Valley’s stone bridges are',
       'pictures|In 1861 Carleton Watkins',
       'oldvillage|In late December the Old',
       'firefall|The coals did not fall',

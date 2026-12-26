@@ -2,6 +2,7 @@
 // The fact named last is what the reader sees after answering, with its sources. So a question never holds its
 // own source: change the fact, and the explanation changes with it. Check that every answer still matches it.
 // Left out on purpose: unpublished findings, places of rare animals and plants, and anything the research calls unconfirmed.
+import { BRIDGE_TRIVIA } from './bridges/facts.js';
 
 const land = [
   ['How did Half Dome get its flat face?', 'Rock broke away along a crack that was already there', ['A glacier sliced the dome in half', 'An earthquake split it in 1872', 'A river cut straight down through it'], 'rock|Half Dome was never cut in half'],
@@ -241,6 +242,7 @@ const human = [
   ['About what percentage of the park is designated wilderness by law?', '94%', ['25%', '50%', '70%'], 'borders|Yosemite is about as large'],
 
   // park life
+  ...BRIDGE_TRIVIA,
   ['Who was the first woman ranger hired at Yosemite?', 'Clare Marie Hodges', ['Enid Michael', 'Julia Parker', 'Sally Dutcher'], 'rangers|Clare Marie Hodges'],
   ['What publication did Yosemite rangers launch in 1922?', 'Yosemite Nature Notes', ['The Sierra Club Bulletin', 'The Yosemite Sentinel', 'Grizzly Giant Gazette'], 'rangers|Yosemite rangers published their'],
   ['For how many summers did Carl Sharsmith serve as a ranger-naturalist in Yosemite?', 'More than 60', ['About 10', 'About 25', 'More than 90'], 'rangers|Carl Sharsmith'],

@@ -13,9 +13,11 @@ import { ASTRO_SOURCES } from '../astro/sources.js';
 import { FIRE_SOURCES } from './fire.js';
 import { TREE_SOURCES } from './trees.js';
 import { LIVES_SOURCES } from '../lives/sources.js';
+import { BRIDGE_SOURCES } from '../bridges/sources.js';
 export const SOURCES = {
   ...TREE_SOURCES,
   ...LIVES_SOURCES,
+  ...BRIDGE_SOURCES,
   ...ASTRO_SOURCES,
   ...FIRE_SOURCES,
   ...BEAR_SOURCES,

@@ -30,6 +30,7 @@ import { placeReport } from './place.js';
 import { NIGHT_SCENES } from './night/scenes.js';
 import { ASTRO_SCENES } from './astro/scenes.js';
 import { VILLAGE_SCENES } from './village/scenes.js';
+import { BRIDGE_SCENES } from './bridges/scenes.js';
 import { FIREFALL_SCENES } from './firefall/scenes.js';
 import { COUNT_SCENES } from './counts/scenes.js';
 import { ROAD_SCENES } from './roads/scenes.js';
@@ -65,6 +66,7 @@ Object.assign(
   ASTRO_SCENES,
   CRAFT_SCENES,
   VILLAGE_SCENES,
+  BRIDGE_SCENES,
   FIREFALL_SCENES,
   COUNT_SCENES,
   ROAD_SCENES,

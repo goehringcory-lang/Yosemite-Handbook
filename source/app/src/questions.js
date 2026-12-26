@@ -16,11 +16,13 @@ import { MEADOW_QA } from './meadow/facts.js';
 import { ASTRO_QA } from './astro/talk.js';
 import { FIRE_QA } from './facts/fire.js';
 import { TREE_QA } from './facts/trees.js';
+import { BRIDGE_QA } from './bridges/facts.js';
 export const QA = [
   ...TREE_QA,
   ...ASTRO_QA,
   ...FIRE_QA,
   ...BEAR_QA,
+  ...BRIDGE_QA,
   ...MEADOW_QA,
   [
     'What happened to the other half of Half Dome?',

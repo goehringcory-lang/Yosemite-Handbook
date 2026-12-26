@@ -9,6 +9,7 @@ import { NIGHT_PAGE } from './night/page.js';
 import { ASTRO_PAGES, ASTRO_IDS } from './astro/pages.js';
 import { CRAFT_PAGE } from './craft/page.js';
 import { VILLAGE_PAGE } from './village/page.js';
+import { BRIDGES_PAGE } from './bridges/page.js';
 import { FIREFALL_PAGE } from './firefall/page.js';
 import { TIMELINE } from './history/timeline.js';
 import { HISTORY_PAGES } from './history/pages.js';
@@ -90,6 +91,7 @@ const by = {};
   CLIMBING,
   CRAFT_PAGE,
   VILLAGE_PAGE,
+  BRIDGES_PAGE,
   FIREFALL_PAGE,
   ECOLOGY_PAGE,
   ...SEQ_PAGES,
@@ -142,7 +144,7 @@ const SECTIONS = [
       ['First Peoples, conflict, and protection', 'first battalion grant muir park army club borders hetch mather'],
       [
         'Life in the park',
-        'lives archive rangers roads pictures oldvillage firefall climbing names oldmap minds people',
+        'lives archive rangers roads bridges pictures oldvillage firefall climbing names oldmap minds people',
       ],
     ],
   },

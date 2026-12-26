@@ -105,7 +105,7 @@ export function album(cards, { note = '', next = 'Next image', start = 0 } = {})
     const p = pictureOf(...c.show),
       half = c.show[1] === 'party',
       frame = H('div', { class: 'al-frame' + (half ? ' half' : '') }, area),
-      im = H('img', { class: 'al-im', alt: [p.t || c.t, p.a].filter(Boolean).join('. '), draggable: 'false' }, frame);
+      im = H('img', { class: 'al-im', alt: p.alt || [p.t || c.t, p.a].filter(Boolean).join('. '), draggable: 'false' }, frame);
     if (half) im.dataset.half = 1;
     im.src = p.u || p.l;
     im.addEventListener('click', e => {

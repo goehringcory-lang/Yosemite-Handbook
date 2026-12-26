@@ -3,6 +3,7 @@
 //
 // id, y, when, lane, t, p, src, page, show   as in events.js (show is optional: without it the card has no picture)
 // mark   the short year on a card, where the year itself would not do
+import { BRIDGE_DATES } from '../bridges/dates.js';
 
 // The name of the oldest stretch of the line. Change it here and nowhere else.
 export const EARLIEST = 'Since time immemorial';
@@ -24,6 +25,7 @@ export const ERAS = [
 export const SKIP = ['people'];
 
 export const MORE = [
+  ...BRIDGE_DATES,
   // ---------- since time immemorial
   {
     id: 'always',
