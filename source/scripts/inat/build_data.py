@@ -119,7 +119,8 @@ def main(cards_file, taxa_file, rows_file, grids_file, until, output):
             continue
         x, y = utm11(float(lat), float(lon))
         x, y = x - X0, Y1 - y
-        if not (0 <= x < WIDE * 1000 and 0 <= y < TALL * 1000 and inside(rings, x, y)):
+        # y counts from the north, like the map. The border counts from the south
+        if not (0 <= x < WIDE * 1000 and 0 <= y < TALL * 1000 and inside(rings, x, TALL * 1000 - y)):
             continue
         tally["research grade in the park"] += 1
         if vague and float(vague) > VAGUE:

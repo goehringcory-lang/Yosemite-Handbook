@@ -21,6 +21,7 @@ const PIC = {
   night: ['sky', 'glacier'],
   fire: ['im', 'summer', [2, 24, 24, 40]],
   plants: ['hero', 'oakleaf'],
+  meadows: ['meadow'],
   mammals: ['hero', 'pika'],
   water: ['hero', 'frog'],
   pictures: ['pics', 'union'],
@@ -73,6 +74,7 @@ const pos = {
   granary: '50% 40%',
   nutcracker: '70% 20%',
   deer: '50% 25%',
+  meadows: '86% 50%',
   dipper: '35% 25%',
   snowplant: '50% 45%',
   bats: '50% 45%',
@@ -110,6 +112,10 @@ export function art(b, id, c, D) {
   if (f === 'form') {
     H('img', { src: LZ('form')[k], alt: '' }, b);
     b.classList.add('double');
+    return;
+  }
+  if (f === 'meadow') {
+    H('img', { src: LZ('meadowpics').dry, alt: '', style: `object-position:${pos[id]}` }, b);
     return;
   }
   if (f === 'sp') {

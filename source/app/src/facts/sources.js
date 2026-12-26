@@ -980,7 +980,6 @@ export const SOURCES = {
   ggfeis: ['US Forest Service: Great gray owl, species review', 'https://research.fs.usda.gov/feis/species-reviews/stne'],
   isushrew: ['Digital Atlas of Idaho: Dusky shrew', 'https://digitalatlas.cose.isu.edu/bio/mammal/insec/Shrews/dush/dush.htm'],
   adwvole: ['Animal Diversity Web: Montane vole', 'https://animaldiversity.org/accounts/Microtus_montanus/'],
-  ggprey: ['NPS: What great gray owls eat in Yosemite', 'https://www.nps.gov/articles/great-gray-owl-prey-inventory-in-yosemite.htm'],
   wpz: ['NPS: Whitebark pine and Clark’s Nutcracker', 'https://www.nps.gov/articles/000/whitebark-pine-and-clarks-nutcracker-mutualism.htm'],
   fwsspow: ['US Fish and Wildlife Service 2023: Spotted owl proposal', 'https://fws.gov/press-release/2023-02/public-comment-sought-proposal-list-california-spotted-owl'],
   spowcourt: ['Courthouse News, November 2026: Spotted owl deadline', 'https://www.courthousenews.com/judge-orders-feds-to-decide-on-california-spotted-owl-protections-by-april/'],
@@ -1262,6 +1261,21 @@ export const SOURCES = {
   yborchid: ['NPS news release: new orchid species, 2007', Y + 'learn/news/yborchid.htm'],
   feissundew: ['US Forest Service, FEIS: Round-leaved sundew', 'https://www.fs.usda.gov/database/feis/plants/forb/drorot/all.html'],
   sienwet: ['NPS wetland monitoring data, 2014–2022 (our counts)', 'https://irma.nps.gov/DataStore/Reference/Profile/2321627'],
+  wetwatch: ['NPS Sierra Nevada Network: Wetland monitoring', 'https://www.nps.gov/articles/sien-monitoring-wetlands.htm'],
+  wetproto: ['NPS Sierra Nevada Network: Wetland monitoring protocol', 'https://irma.nps.gov/DataStore/Reference/Profile/2251931'],
+  wetmap: ['NPS: Wet meadow and fen mapping of Yosemite National Park', 'https://catalog.data.gov/dataset/wet-meadow-and-fen-mapping-of-yosemite-national-park-geodatabase'],
+  sierrafens: ['Wolf and Cooper 2015, Mires and Peat', 'https://doaj.org/article/9fa75ee4b2d044cbab7145aae690da38'],
+  tuolcarbon: ['Cooper and others 2026, Journal of Geophysical Research: Biogeosciences', DOI + '10.1029/2026JG009823'],
+  fenpump: ['Cooper and others 2015, Journal of Hydrology: Regional Studies', DOI + '10.1016/j.ejrh.2014.10.002'],
+  poopenaut: ['Holmquist and Schmidt-Gengenbach 2020, Wetlands', DOI + '10.1007/s13157-019-01175-6'],
+  trampling: [
+    'Holmquist and Schmidt-Gengenbach 2008, report on foot traffic in Tuolumne Meadows',
+    'https://home.nps.gov/yose/learn/management/upload/Holmquist-Schmidt-2008-trampling.pdf',
+  ],
+  leafhoppers: [
+    'Illinois Natural History Survey: Questions about leafhoppers',
+    'https://leafhopper.inhs.illinois.edu/about-leafhoppers/leafhopper-faqs/',
+  ],
   usgsfens: ['US Geological Survey: carbon stored in Yosemite fens', 'https://pubs.usgs.gov/publication/70170222'],
   fsfens: ['US Forest Service: California fens', 'https://www.fs.usda.gov/wildflowers/beauty/California_Fens/what.shtml'],
   ucdmoss: ['UC Davis Herbarium: Yosemite Bryoflora', 'https://herbarium.ucdavis.edu/yosemite-bryoflora'],
@@ -1358,6 +1372,23 @@ export const SOURCES = {
   hartes: ['Hartesveldt and others, The Giant Sequoia of the Sierra Nevada, chapter 1', 'https://www.npshistory.com/series/science/hartesveldt/chap1.htm'],
   nhm: ['Natural History Museum, London: giant sequoia', 'https://www.nhm.ac.uk/discover/giant-sequoia-sequoiadendron-giganteum-worlds-biggest-tree.html'],
   replant: ['NPS: Restoring giant sequoia groves, 2024', 'https://home.nps.gov/articles/000/restoring-giant-sequoia-groves-post-high-severity-wildfires-2024.htm'],
+  // ---------- weeds: the survey of 1998 and 1999, and how seeds travel
+  weedlog: [
+    'Yosemite alien plant survey, 1998 and 1999 (USGS and NPS), log of weeds removed in 1998, our count',
+    'https://pubs.usgs.gov/publication/ofr02170',
+  ],
+  weedplan18: ['NPS: Yosemite weed work plan, 2018 (PDF at Cal-IPC)', 'https://www.cal-ipc.org/wp-content/uploads/2019/04/NPS_Yosemite_2018_IPM_Work_Plan.pdf'],
+  cheatnps: ['NPS: Cheatgrass', 'https://home.nps.gov/articles/000/cheatgrass.htm'],
+  cheatak: ['University of Alaska Anchorage: Cheatgrass', 'https://accs.uaa.alaska.edu/wp-content/uploads/Bromus_tectorum_BIO_BRTE.pdf'],
+  feisbull: ['US Forest Service, FEIS: Bull thistle', 'https://www.fs.usda.gov/database/feis/plants/forb/cirvul/all.html'],
+  feissalsify: ['US Forest Service, FEIS: Yellow salsify', 'https://www.fs.usda.gov/database/feis/plants/forb/tradub/all.html'],
+  feismullein: ['US Forest Service, FEIS: Common mullein', 'https://www.fs.usda.gov/database/feis/plants/forb/vertha/all.html'],
+  starcalipc: ['Cal-IPC: Yellow star-thistle', 'https://www.cal-ipc.org/resources/library/publications/ipcw/report28/'],
+  hedgecalipc: ['Cal-IPC: Hedge parsley', 'https://www.cal-ipc.org/?p=67598'],
+  hedgekey: ['USDA ID Tools: Hedge parsley fruit', 'https://idtools.org/id/weed-tool/key/GrapeSeedKey/Media/Html/fact_sheets/Tor-arv.html'],
+  filaree: ['Evangelista and others 2011, filaree seeds (EurekAlert)', 'https://www.eurekalert.org/news-releases/649336'],
+  barleyuc: ['UC Integrated Pest Management: Hare barley', 'https://ipm.ucanr.edu/PMG/WEEDS/hare_barley.html'],
+  burcloveruc: ['UC Integrated Pest Management: California burclover', 'https://ipm.ucanr.edu/PMG/WEEDS/california_burclover.html'],
 };
 export const sourceOf = k => SOURCES[k];
 

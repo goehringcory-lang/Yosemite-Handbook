@@ -12,8 +12,9 @@ import { factsOf } from '../facts/index.js';
 import { factCard, section } from '../page.js';
 import { FIELD } from './index.js';
 import { sightings } from './sightings.js';
+import { notebook, notesOfCard } from '../notebook/notes.js';
 
-// the letters in the tags of a card. F is for a card with a page of its own
+// the letters in the tags of a card. F is for a card with a page of its own, N for one with old field notes
 const TAGS = {
   K: 'Key to the park',
   P: 'At risk',
@@ -21,8 +22,9 @@ const TAGS = {
   H: 'Part of history',
   V: 'Visitors ask',
   F: 'Has a full page',
+  N: 'Old field notes',
 };
-const tagsOf = k => k.t + (k.page ? 'F' : '');
+const tagsOf = k => k.t + (k.page ? 'F' : '') + (notesOfCard(k).length ? 'N' : '');
 
 export const cardsOf = page => (FIELD[page] ? FIELD[page].groups.flatMap(g => g.cards) : []);
 export const slug = name =>
@@ -54,7 +56,7 @@ export const pageName = id => {
   const { nav, title } = get(id);
   return `${/^The /.test(nav) ? title : nav} page`;
 };
-function detail(k, facts, close) {
+function detail(k, facts, here, close) {
   const d = H('div', { class: 'sp-d' }),
     pic = photoOf(k);
   // the left side: the photo, the drawings of a tree, and the map of sightings
@@ -97,6 +99,8 @@ function detail(k, facts, close) {
     const w = H('div', { class: 'sp-facts' }, t);
     facts.forEach(f => factCard(w, f));
   }
+  // what early naturalists wrote about it (notebook/notes.js)
+  notebook(t, 'From the naturalists’ notebook', notesOfCard(k), { here });
   const bar = H('div', { class: 'bar' }, t);
   if (k.page) btn(bar, `More on the ${pageName(k.page)}`, () => A.go(k.page), true);
   btn(bar, 'Close', close);
@@ -159,8 +163,9 @@ export function filters(host, all, changed) {
     word = () => find.value.trim().toLowerCase(),
     wordsOf = (page, k, group) => {
       if (!words.has(k)) {
-        const facts = (cardFacts(page).get(k.n) || []).map(f => f.text).join(' ');
-        words.set(k, [k.n, k.s, k.know, k.where, k.why, group, facts].join(' ').toLowerCase());
+        const facts = (cardFacts(page).get(k.n) || []).map(f => f.text).join(' '),
+          old = notesOfCard(k).map(n => `${n.title} ${n.text} ${n.source}`).join(' ');
+        words.set(k, [k.n, k.s, k.know, k.where, k.why, group, facts, old].join(' ').toLowerCase());
       }
       return words.get(k);
     };
@@ -227,7 +232,7 @@ export function shelf(here) {
         shut?.();
         a.classList.add('open');
         b.setAttribute('aria-expanded', 'true');
-        open = a.appendChild(detail(k, facts, () => (close(), b.focus())));
+        open = a.appendChild(detail(k, facts, address, () => (close(), b.focus())));
         shut = close;
         return a;
       };

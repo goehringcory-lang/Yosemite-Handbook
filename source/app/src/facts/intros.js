@@ -5,6 +5,7 @@ import { LONG } from './intros_long.js';
 import { ASTRO_INTRO } from '../astro/facts.js';
 import { CLIMBING_OVERVIEW } from '../climbing/overview.js';
 import { ECOLOGY_INTRO } from '../ecology/intro.js';
+import { MEADOW_INTRO } from '../meadow/facts.js';
 import { SEQ_INTRO } from '../sequoia/intro.js';
 import { FIRE } from './fire.js';
 import { BEAR } from './bear.js';
@@ -19,6 +20,7 @@ export const INTRO = {
   ...Object.fromEntries(Object.entries(LONG).filter(([id]) => !GROUPS.includes(id))),
   bear: { text: BEAR.intro },
   links: ECOLOGY_INTRO,
+  meadows: MEADOW_INTRO,
   ...SEQ_INTRO,
   fire: FIRE.intro,
   climbing: CLIMBING_OVERVIEW,

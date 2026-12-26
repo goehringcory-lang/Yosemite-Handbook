@@ -5,9 +5,9 @@ Until December 22 it was called "Yosemite Fact Guide". The code and its comments
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 91 pages in 6 sections. 2,513 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
+What it holds: 92 pages in 6 sections. 2,547 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
 cards of climbers.
-125 visitor questions, 61 lines that need care and 20 that only sound wrong, 34 "what has changed" lines, a timeline of
+128 visitor questions, 61 lines that need care and 20 that only sound wrong, 34 "what has changed" lines, a timeline of
 257 dates to drag across, 24 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
 ## What the handbook is meant to be
@@ -91,6 +91,7 @@ The moving pictures have their own folders:
 | `app/src/trees/` | The Trees page: the climb, the ranges, the two sides of a mountain, the map, the leaf key, and the drawings on the tree cards |
 | `app/src/roads/` | The North American Breeding Bird Survey: one road before and after the Rim Fire, eight roads on a model of the Sierra Nevada (rendered in Blender), and who was counting. Their data are `d_bbs`, made by `scripts/bird_survey/` |
 | `app/src/counts/` | Falcon pairs, spotted owls after the Rim Fire, a falcon's spring, and songbirds in nets |
+| `app/src/notebook/` | Old field notes from Yosemite Nature Notes and historic books: on the cards of species and people, at the foot of the pages, by date on the page Rangers, and on a 3D map on the page Place names. `notes.js` starts with the form of a note in `data/d_notes.json` |
 | `app/src/craft/` | How to run a program: its shape, where to stand, asking and waiting |
 
 On the website the pictures arrive one by one. Load them with `img()` or `shown()` from `app/src/data.js`, and ask `alive()` from
@@ -115,6 +116,10 @@ fact and finds it again by them (`app/src/kept.js`), so nothing has to be done.
 | `d_border` | Relief map with the borders of 1864, 1890, 1905, 1906 and today | laws of those years, NPS boundary, USGS | `scripts/borders` |
 | `d_us` | Outline of the United States, and the towns that letters about Hetch Hetchy came from | US Census Bureau through the package us-atlas; places typed in by hand | `scripts/letters` |
 | `d_sky` | Stars, constellation lines, the Milky Way and four skylines | Hipparcos catalog, USGS | `scripts/sky` |
+| `d_weeds` | 125 kinds of non-native plants at 99 places, and the log of about 91,600 weeds removed in the summer of 1998 | Gerlach and others 2003 (USGS and NPS), survey tables | `scripts/weeds/build_data.py` |
+| `d_weedpics` | A photograph of each weed, with its photographer, its license, and the number of the original | iNaturalist Open Dataset (CC0 and CC BY) | chosen by hand |
+| `d_weedsock` | The sock with nine kinds of seeds, and each seed up close | rendered in Blender from published measurements | `scripts/weeds/render/sock.py`, `closeups.py`, `pack.py` |
+| `d_weedfield` | 27 weeds and two tufts of grass, each alone, and the view from Sentinel Meadow to Half Dome | rendered in Blender; USGS laser scan 2019, Sentinel-2, canopy heights by Meta and WRI | `scripts/weeds/render/plants.py`, `pack_plants.py`, `backdrop.py`, `pack_backdrop.py` |
 | `d_village` | Old Village and today's village on one map, skylines, the 1920 map | Hall's Guide 1920, OpenStreetMap through Overture, USGS | `scripts/village` |
 | `d_ffphoto` | The photograph of the Firefall, byte for byte, with its credit. Do not resize or re-save it (CC BY-ND) | Cliff Stone, 1962, from Flickr | `scripts/firefall/make_photo.py` |
 | `d_bbs` | Birds at the 50 stops of eight survey roads, strips of satellite color along one of them, a model of the Sierra Nevada, six bird photographs | North American Breeding Bird Survey 1966 to 2025 (USGS, CC0), Landsat, Sentinel-2, open terrain tiles, iNaturalist open data (CC0, CC BY) | `scripts/bird_survey` |
@@ -141,6 +146,7 @@ The other files came with version 2, which is not in this repository.
 | Bear page | `app/src/facts/bear.js` |
 | Giant sequoia pages | `app/src/sequoia/` |
 | Ecology page | `app/src/ecology/` |
+| Meadows page | `app/src/meadow/`, `data/d_meadow.json` (numbers) and `data/d_meadowpics.json` (3D renderings and photographs), made by `scripts/meadow/`. Its fifth picture, the map of all meadows, is in `app/src/stages.js` |
 | Fire page | `app/src/fire/`, `app/src/facts/fire.js`, `data/d_fire2.json` |
 | Mammal map | `app/src/mammals/`, `app/src/picker.js`, `data/d_mamm.json` |
 | Grinnell's slice (Mammals) and the bear food map (Bear) | `app/src/mammals/slice.js`, `app/src/bear/habitat.js`, `data/d_bearfood.json`, `scripts/grinnell_bear/` |
@@ -153,6 +159,7 @@ The other files came with version 2, which is not in this repository.
 | Timeline at the head of Cultural history | `app/src/history/dragline.js`, `dragline_dates.js` |
 | Films to watch on the pages, and the Films page | `app/src/films/`: `list.js` says which film stands on which page |
 | Photo archive, and the album of archive photographs at the end of ten pages of Cultural history | `app/src/archive/`, `data/d_nps.json`, `data/d_npsthumb.json`, made by `scripts/archive/make_data.py` from the captions beside it. The titles in the archive can hold slurs: never show them |
+| Weeds of 1998 and 1999, three pictures on the Plants page | `app/src/weeds/`: `map.js` (the 3D map with seed heads; `names.js` places the names beside them), `sock.js` (nine seeds on a sock), `summer.js` and `field.js` (the meadow with one plant for each weed removed in 1998). `text.js` holds the words. Data `d_weeds`, `d_weedpics`, `d_weedsock`, `d_weedfield`, made by `scripts/weeds/` |
 | Trivia quiz | `app/src/trivia*.js`. After a fact is rewritten, run `node scripts/trivia_snapshots.mjs` |
 
 ## Rules built into the data. Please keep them.
@@ -200,10 +207,29 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `tools.py` | Quizzes, lists, search, program builder, saved facts, keyboard |
 | `styles.py 390x780 dark` | “Styles of climbing”: each view, each slip, and the whole hunt “Which is it?” |
 | `prints.py` | Everything that prints, and how many pages it takes |
+| `notes.py` | Old field notes: every address leads somewhere, each note opens, and no quotation holds a word that must not be shown |
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Newest version, December 26, 2026: what the great gray owl eats, on the Owl page (`owl.2` and `owl.3`; the later pictures moved by two), with 18
+Newest version, December 26, 2026: a new page, Meadows (`app/src/meadow/`), with four pictures from the park's wetland monitoring. The map of
+all meadows, the film, and 14 facts moved there from the Plants page. The Plants page has three pictures from the weed surveys of 1998 and
+1999 (`app/src/weeds/`). 34 more facts, three visitor questions, and four trivia questions. 295 pages and pictures.
+The park border on the sightings maps of the species cards was upside down. It is corrected, and the data were cut out again (43,508 sightings).
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `weeds.py`, `notes.py`, `cards.py`, `content.py`, `tools.py`,
+  `prints.py`, `no_3d.py`, `late.py`, `words.py`, and `leftovers.py`: nothing new. The Meadows and Plants pages in WebKit (laptop and phone)
+  and Firefox: no troubles.
+
+The version before it: 307 more notes by early naturalists, travelers, and rangers, 340 in all (`app/src/notebook/`,
+`data/d_notes.json`). They stand on 203 species cards, on people cards, and at the foot of 31 pages. The notebook on the Rangers page
+(`rangers.2`) has a new form, and “Written on the spot” (`names.3`) is a new 3D map. Birds along eight roads now uses one exact number for each
+bird and road. 288 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `notes.py`, `cards.py`, `people.py`, `content.py`, `tools.py`,
+  `prints.py`, `no_3d.py`, `late.py`, `words.py`, and `leftovers.py`: nothing new. `rangers.2`, `names.3`, and `birds.7` in WebKit (laptop
+  and phone) and Firefox: no troubles.
+
+The version before it: what the great gray owl eats, on the Owl page (`owl.2` and `owl.3`; the later pictures moved by two), with 18
 facts, a visitor question, three quiz questions, an activity, and a common mistake. 287 pages and pictures.
 
 - Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `content.py`, `tools.py`, `prints.py`, `no_3d.py`, `late.py`,

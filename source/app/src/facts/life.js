@@ -12,12 +12,12 @@ export const LIFE = {
     glance: [
       ['About 1,500', 'flowering plant species in Yosemite'],
       ['5', 'plant zones between 1,800 and 13,000 feet'],
-      ['3%', 'of the park is meadow'],
-      ['One third', 'of Yosemite’s plant species may live in that 3%'],
-      ['700 to 300 acres', 'of meadow in Yosemite Valley, historically versus today'],
+      ['More than 160', 'rare plant species, whose places stay secret'],
+      ['100 years', 'and more that deer brush seeds can wait for a fire'],
+      ['Six weeks', 'at most until burned chamise sprouts again'],
       ['Over 500', 'lichen species, likely'],
     ],
-    scenes: ['Five plant zones, from 1,800 to 13,000 feet', 'Where 41 plant species grow, by type', 'Every mapped meadow in Yosemite'],
+    scenes: ['Five plant zones, from 1,800 to 13,000 feet', 'Where 41 plant species grow, by type', 'Where 125 weeds grew in 1998 and 1999', 'Weed seeds on a hiker’s sock', 'One summer of weed pulling, 1998'],
     facts: [
       [
         'From foothills to alpine peaks',
@@ -97,71 +97,6 @@ export const LIFE = {
         ],
       ],
       [
-        'Meadows',
-        [
-          [
-            'Meadows cover about 3% of the park and may hold a third of its plant species.',
-            'Yosemite contains nearly 3,000 meadows stretching from 3,300 feet to more than 12,000 feet.',
-            'meadows',
-          ],
-          [
-            'Many Yosemite meadows are thousands of years old.',
-            'Most have remained stable for about 10,000 years, and the topsoil at Tuolumne Meadows is more than 2,000 years old.',
-            'meadows tuolumne',
-          ],
-          [
-            'Some meadows grow on deep layers of their own dead plants.',
-            'Called fens, these wetlands stay so saturated that dead plants cannot fully decay, accumulating as peat at least 16 inches deep.',
-            'meadows',
-          ],
-          [
-            'Yosemite Valley once held more than 700 acres of meadow; today just over 300 acres remain.',
-            'Guardian Galen Clark wrote in 1894 that the open meadow he first saw in 1855 was four times as large.',
-            'meadows',
-          ],
-          [
-            'Degraded meadows can recover with restoration.',
-            'In 2002, crews filled four historic drainage ditches in Cook’s Meadow. From August 2023 to June 2025, crews restored 230 acres at Ackerson Meadow and planted more than 457,000 native plants in the largest wetland restoration in park history.',
-            'restore ackrepair',
-          ],
-          [
-            'In 1870, an estimated 12,000 to 15,000 sheep grazed Tuolumne Meadows.',
-            'Geologist Joseph LeConte recorded the count as he rode through the high country.',
-            'meadows',
-          ],
-          [
-            'Lodgepole pines are encroaching on high-country meadows.',
-            'Scientists are still teasing apart how much comes from warming climate and how much stems from wildlife and past grazing.',
-            'lodgepole',
-          ],
-          [
-            'An erosion gully three and a half miles long had drained Ackerson Meadow.',
-            'Measuring up to 14 feet deep and 150 feet wide, it took 162,000 cubic yards of soil and wood chips for crews to refill.',
-            'ackrepair',
-          ],
-          [
-            'Restoration crews mimic beaver dams to slow runoff.',
-            'In 2025, crews installed 20 beaver-dam analogs across channels in Ackerson Meadow to slow water and rewet the soil.',
-            'ys26',
-          ],
-          [
-            'Rare wildflowers spread rapidly once meadow water returns.',
-            'Two rare plant species covered 43 acres of one meadow before restoration and expanded to nearly 98 acres afterward.',
-            'ys26',
-          ],
-          [
-            'An old parking lot beside Tenaya Lake is now a restored patch of native plants.',
-            'Tribal crews planted the final 2,500 native plants across two and a half acres in August 2025.',
-            'ys26',
-          ],
-          [
-            'A deeply worn trail can damage a meadow beyond natural recovery.',
-            'At wilderness Kerrick Meadow in 2025, crews relocated 3,912 feet of trail and restored 626 feet of meadow, with work scheduled to continue through 2027.',
-            'ys26',
-          ],
-        ],
-      ],
-      [
         'Small and easy to overlook',
         [
           [
@@ -187,28 +122,103 @@ export const LIFE = {
         ],
       ],
       [
-        'Restoring a meadow',
+        'Weeds in Yosemite, then and now',
         [
           [
-            'In 2021, erosion gullies in one Tuolumne meadow cut up to 5 feet deep and 15 feet wide.',
-            'The meadow below Pothole Dome covers only 5.65 acres. Those gullies drained it like a bathtub, allowing dry-site plants and pines to move in.',
-            'ob_thumb',
+            'Crews found 125 kinds of non-native plants at 99 places in and around Yosemite in 1998 and 1999.',
+            'They searched roads, trails, corrals, campgrounds, and developed areas. The number is this project’s count from the survey’s tables; the printed report gives 123.',
+            'gerlach',
           ],
           [
-            'In 2022 and 2023, park crews and volunteers filled the Pothole Dome meadow gullies.',
-            'Now water can spread across the entire meadow again.',
-            'ob_thumb',
+            'Yosemite’s weeds thinned out with elevation in the survey of 1998 and 1999.',
+            'Old El Portal and Lower River Campground had 57 kinds each. Six places had none, and all six lie above 7,400 feet.',
+            'gerlach',
+          ],
+          [
+            'Cheatgrass grew along more Yosemite trails than any other weed in 1998 and 1999.',
+            'Crews found it on 15 of 28 trails. The park now calls it too widespread to control everywhere.',
+            'gerlach invtreat',
+          ],
+          [
+            'Corrals in Yosemite’s high country held more kinds of weeds than the trails there.',
+            'In 1998 and 1999, four corrals above 7,400 feet averaged 7.25 kinds, and ten trails averaged 1.6. Today the park works with its concessioner to feed stock certified weed-free forage.',
+            'gerlach invmgmt',
+          ],
+          [
+            'Volunteers removed about 91,600 weeds from Yosemite in the summer of 1998.',
+            'They worked by hand and with string trimmers under the direction of park staff. Bull thistle led their log, with about 23,000 plants.',
+            'weedlog',
+          ],
+          [
+            'Bull thistle is the most widespread of Yosemite’s high-priority weeds.',
+            'The park’s 2024 work plan says so. Weed pulling began in the 1930s, when the Civilian Conservation Corps went after bull thistle, mullein, and Klamathweed.',
+            'ipmp24 invplants',
+          ],
+          [
+            'Spotted knapweed arrived in Foresta by accident in 1990.',
+            'Volunteers removed about 14,000 plants there in the summer of 1998. In 2023, crews treated eight stands in the park.',
+            'weedplan18 weedlog ipmp24',
+          ],
+        ],
+      ],
+      [
+        'How weed seeds travel',
+        [
+          [
+            'Cheatgrass seeds hitch rides on clothing and fur.',
+            'Clingy barbs and long bristles hold them there. One plant can make about 300 seeds.',
+            'cheatnps cheatak',
+          ],
+          [
+            'Most bull thistle seeds land close to the plant, in spite of their plumes.',
+            'The plume breaks off easily. Livestock, vehicles, machinery, and hay can carry the seeds much farther.',
+            'feisbull',
+          ],
+          [
+            'A strong gust can carry a yellow salsify seed more than 820 feet.',
+            'Most land within 16 feet of the plant. The parachute on a seed can be 4 inches wide.',
+            'feissalsify',
+          ],
+          [
+            'Yellow star-thistle seeds travel far with people, not on the wind.',
+            'The wind moves them 16 feet at most. Vehicles, road machinery, and hay carry them the farthest, and barbed bristles cling to clothing and fur.',
+            'starcalipc',
+          ],
+          [
+            'Tiny barbs cover the fruits of hedge parsley.',
+            'Each fruit is about ⅛ inch long and clings to clothing, hair, and fur.',
+            'hedgecalipc hedgekey',
+          ],
+          [
+            'Filaree seeds drill themselves into the ground.',
+            'Their tails coil in dry air and uncoil in damp air, and that motion drives each seed into the soil.',
+            'filaree',
+          ],
+          [
+            'The bristles of wall barley can injure animals.',
+            'Stiff and barbed, they can hurt mouths, eyes, noses, and ears.',
+            'barleyuc',
+          ],
+          [
+            'A burclover pod is a tight coil with hooks.',
+            'It winds two to six times around, holds several seeds, and tangles in wool.',
+            'burcloveruc',
+          ],
+          [
+            'Some woolly mullein seeds have sprouted after 100 years in the soil.',
+            'They have no hooks or wings, and half of them land within 3 feet of the plant. But one large plant can drop 100,000 seeds or more.',
+            'feismullein',
           ],
         ],
       ],
     ],
     tips: {
-      fact: 'Meadows cover only 3% of Yosemite, yet they may shelter a third of the park’s plant species.',
+      fact: 'About one in five kinds of flowering plants that grow in California grows in Yosemite.',
       where: 'For wildflowers: Cook’s Meadow, Wawona Meadow, McGurk Meadow, Lyell Canyon, and the trail to Gaylor Lakes.',
       care: 'Stay on boardwalks and designated trails to protect fragile meadow soils, and leave every flower where it grows. Never share the location of a rare plant.',
       tricks: [
         'Before anyone checks a phone, ask the group to estimate their elevation using only the surrounding trees.',
-        'Pace out 150 feet to show the former width of the Ackerson Meadow gully, then ask how visitors would go about filling it.',
+        'Pull an old wool sock over one boot before a short walk along a dry roadside, then study what sticks with a hand lens. Put every seed in the trash, not on the ground.',
       ],
       school: [
         [
@@ -400,7 +410,7 @@ export const LIFE = {
           ],
           [
             'The sagebrush east of the Sierra Nevada crest has its own dawn chorus.',
-            'On an average June morning, observers near Bodie count 80 green-tailed towhees, 62 Brewer’s sparrows, and 31 sage thrashers. Between Crane Flat and Hetch Hetchy, they find almost none.',
+            'On an average June morning, observers near Bodie count 80 green-tailed towhees, 63 Brewer’s sparrows, and 31 sage thrashers. Between Crane Flat and Hetch Hetchy, they find almost none.',
             'bbs',
           ],
           [

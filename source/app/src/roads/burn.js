@@ -45,7 +45,8 @@ export async function burned() {
   };
   const before = (name, a = INSIDE, b = STOPS) => mean(name, 2006, FIRE, a, b),
     after = (name, a = INSIDE, b = STOPS) => mean(name, FIRE + 1, 2025, a, b),
-    outside = name => G.outside[R.birds.indexOf(name)].map(v => v / 10); // before and after, on the three roads together
+    outside = name => G.outside[R.birds.indexOf(name)]; // before and after, on the three roads together
+  const tenth = v => (Math.round(v * 10 + 1e-6) / 10).toFixed(1); // toFixed alone makes 9.3 of 9.35
   // 9.5 and 9.4 would round to 10 and 9 and look like a loss
   const steady = name => {
     const [a, b] = outside(name);
@@ -279,7 +280,7 @@ export async function burned() {
   );
   A.table(
     ['Bird', 'Stops 8 to 50, inside the fire: before', 'After', 'Stops 1 to 7, outside: before', 'After', 'Three other roads: before', 'After'],
-    GROUPS.flatMap(q => q[2]).map(n => [n, before(n), after(n), before(n, 0, INSIDE), after(n, 0, INSIDE), ...outside(n)].map(v => (typeof v === 'number' ? v.toFixed(1) : v))),
+    GROUPS.flatMap(q => q[2]).map(n => [n, before(n), after(n), before(n, 0, INSIDE), after(n, 0, INSIDE), ...outside(n)].map(v => (typeof v === 'number' ? tenth(v) : v))),
   ); // prettier-ignore
 
   // what one stop held on one morning

@@ -14,6 +14,7 @@ import { TIMELINE } from './history/timeline.js';
 import { HISTORY_PAGES } from './history/pages.js';
 import { TOOLS, LOOK_IDS, PROGRAM_IDS } from './learn.js';
 import { ECOLOGY_PAGE } from './ecology/page.js';
+import { MEADOW_PAGE } from './meadow/page.js';
 import { SEQ_PAGES } from './sequoia/pages.js';
 import { LIVES_PAGE } from './lives/page.js';
 import { ARCHIVE_PAGE } from './archive/page.js';
@@ -30,7 +31,8 @@ const NAMES = {
   rivers: ['Rivers', 'Rivers and waterfalls'],
   air: ['Air and sound', 'Air and sound'],
   forest: ['Trees', 'Trees of Yosemite'],
-  plants: ['Plants', 'Plants and meadows'],
+  plants: ['Plants', 'Plants of Yosemite'],
+  meadows: ['Meadows', 'Yosemite’s meadows'],
   small: ['Reptiles and insects', 'Reptiles, butterflies, and other small animals'],
   water: ['Fish and frogs', 'Lakes, fish, and frogs'],
   links: ['Ecology', 'Ecology'],
@@ -84,6 +86,7 @@ const by = {};
   ...HISTORY_PAGES,
   ...TIM,
   SMALL,
+  MEADOW_PAGE,
   CLIMBING,
   CRAFT_PAGE,
   VILLAGE_PAGE,
@@ -111,7 +114,7 @@ const SECTIONS = [
     id: 'key',
     nav: 'Plants and animals',
     parts: [
-      ['Explore by group', 'mammals birds water small forest plants links'],
+      ['Explore by group', 'mammals birds water small forest plants meadows links'],
       [
         'Species with a page of their own',
         'bear deer bighorn fisher pika bats falcon owl nutcracker dipper frog oak snowplant sequoia',
@@ -126,6 +129,7 @@ const SECTIONS = [
       'forest oak',
       'sequoia seq_clark seq_emblem seq_cone seq_fire seq_groves seq_future',
       'plants snowplant',
+      'meadows',
       'links',
     ],
   },

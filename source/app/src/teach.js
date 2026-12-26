@@ -34,7 +34,7 @@ export const PATHS = [
     nav: 'Plants and wildlife',
     t: 'The living park',
     p: 'Trace Yosemite’s ecosystems from wildflowers and conifers up through the wildlife that depends on them.',
-    ch: ['plants', 'forest', 'birds', 'mammals', 'water', 'owl', 'bats', 'dipper', 'links'],
+    ch: ['plants', 'meadows', 'forest', 'birds', 'mammals', 'water', 'owl', 'bats', 'dipper', 'links'],
   },
   {
     id: 'history',
@@ -149,7 +149,7 @@ export const NEWS = [
     '2025',
     'Ackerson Meadow is split in two by a deep erosion gully.',
     'Crews completed the restoration of Ackerson Meadow in June 2025, filling three and a half miles of erosion gullies and planting more than 457,000 native plants.',
-    'plants',
+    'meadows',
     'NPS, Ackerson Meadow restoration',
     N + 'getinvolved/ackersonmeadow.htm',
   ],

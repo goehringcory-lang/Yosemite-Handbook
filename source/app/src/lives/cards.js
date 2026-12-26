@@ -12,6 +12,7 @@ import { factCard, section, sourceLine } from '../page.js';
 import { sourceOf } from '../facts/sources.js';
 import { chips, slug, adopt, nothing } from '../field/cards.js';
 import { pictureOf, creditOf } from '../history/visuals.js';
+import { notebook, notesBy, notesOn } from '../notebook/notes.js';
 
 // the letters in the tags of a card
 export const TAGS = {
@@ -61,7 +62,7 @@ const initials = name => {
   return words.length > 1 ? words[0][0] + words.at(-1)[0] : words[0][0];
 };
 
-function detail(k, pic, facts, names, close) {
+function detail(k, pic, facts, names, here, close) {
   const d = H('div', { class: 'sp-d' });
   if (pic) {
     const f = H('figure', {}, d);
@@ -102,6 +103,9 @@ function detail(k, pic, facts, names, close) {
     const w = H('div', { class: 'sp-facts' }, t);
     facts.forEach(f => factCard(w, f));
   }
+  // what the person wrote in the field, and what others wrote about them (notebook/notes.js)
+  notebook(t, `Notes by ${k.n}`, notesBy(k.n), { me: k.n });
+  notebook(t, 'What people wrote at the time', notesOn(here), { here });
   // src: source keys of the story itself (a card may do without)
   if (k.src) {
     sourceLine(t, k.src.split(' ').map(sourceOf));
@@ -176,7 +180,7 @@ export function people(host, { page, title, lede, find: hint = 'Find a person or
       shut?.();
       a.classList.add('open');
       b.setAttribute('aria-expanded', 'true');
-      open = a.appendChild(detail(k, pic, facts.get(k.n), tags, () => (close(), b.focus())));
+      open = a.appendChild(detail(k, pic, facts.get(k.n), tags, address, () => (close(), b.focus())));
       shut = close;
       return a;
     };

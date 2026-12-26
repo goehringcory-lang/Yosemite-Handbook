@@ -1,7 +1,7 @@
 // The front page, and the opening page of each group of tabs.
 import { H, fmt } from './chart.js';
 import { GR, get } from './guide.js';
-import { env, calm } from './kit.js';
+import { calm } from './kit.js';
 import { el } from './picture.js';
 import { A, para, btn, heading } from './tool.js';
 import { HOME } from './facts/tools.js';
@@ -12,6 +12,7 @@ import { wall } from './wall.js';
 import { name, line } from './name.json';
 import { allSpecies, KINDS } from './field/all.js';
 import { dragline } from './history/dragline.js';
+import { note, notes } from './notebook/notes.js';
 
 const shuffled = L =>
   L.map(v => [Math.random(), v])
@@ -88,14 +89,12 @@ export function home({ panel, below, band, find }) {
     );
   });
   const m = new Date().getMonth() + 1,
-    notes = env.D.notes.n.filter(q => q[0] === m);
-  if (notes.length) {
-    const q = notes[new Date().getDate() % notes.length],
-      a = H('article', { class: 'nbk' }, section(below, 'This month in the ranger notebook'));
-    H('h3', {}, a, `${q[3]} (${q[2]})`);
-    para(a, q[4]);
-    para(a, q[5], 'cite');
-    btn(a, 'Open this day in history', () => A.go('day'));
+    found = notes().filter(n => n.month === m);
+  if (found.length) {
+    const q = found[new Date().getDate() % found.length],
+      s = section(below, 'This month in the naturalists’ notebook', 'nb-one');
+    note(s, q, { paper: true });
+    btn(s, 'Open this day in history', () => A.go('day.n' + q.id));
   }
   const f = H('div', { class: 'pn' }, below);
   btn(f, 'About this handbook, its data, and its limits', () => A.go('about'));

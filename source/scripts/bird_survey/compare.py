@@ -90,6 +90,6 @@ for kind in BIRDS:
     effects, error = regression(np.column_stack(columns).astype(float), count)
     ratio, low, high = np.exp(effects[-1] + np.array([0, -1.96, 1.96]) * error[-1])
     birds_a_morning = [burned[0][~burned[1]].mean(), burned[0][burned[1]].mean(), *sides]
-    a, b, c, d = (round(v * 10) / 10 for v in birds_a_morning)  # rounded as in survey.py
+    a, b, c, d = (int(v * 10 + 0.5 + 1e-6) / 10 for v in birds_a_morning)  # a half rounds up, as in the picture
     sure = "" if low <= 1 <= high else "  *"
     print(f"{kind:24}{a:7.1f} ->{b:6.1f}{c:7.1f} ->{d:6.1f}   {ratio:.2f} ({low:.2f} to {high:.2f}){sure}")

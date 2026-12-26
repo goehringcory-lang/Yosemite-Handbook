@@ -2,7 +2,7 @@
 
 Usage:  python3 tools/make_website.py
 
-The handbook is one file of about 88 MB, because it has to work without the internet. A website should not send all of
+The handbook is one file of about 93 MB, because it has to work without the internet. A website should not send all of
 that before the first page opens. So this takes the pictures, the sounds and the clouds of laser points out of the file
 and saves them in folders in docs/, and the browser fetches each one when a page needs it. They keep their exact bytes.
 

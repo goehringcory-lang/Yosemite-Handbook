@@ -7,6 +7,10 @@ SURVEY_FOLDER  the 2026 release (doi.org/10.5066/P144YU3S) with 50-StopData.zip 
 ROADS.json     the eight roads: line and 50 stops in meters (UTM 11N), height of each stop in feet
 STRIP.json     what the satellite saw along the Tuolumne Grove road: share of each stop that burned hard in 2013
 
+The numbers of the eight roads are whole counts of all mornings together, not averages. The pictures divide them by the
+number of mornings, so that bars, lights, lists, and sentences all round once and in the same way. Only the three roads
+that are compared with the burned one come as averages, with three decimals.
+
 Owls, hawks, falcons, eagles, and every other bird the handbook gives no places for are not in KINDS, so nothing about
 them is written, not even a number. The people who count are numbered 1, 2, 3 on each road. Their numbers in the survey
 are not kept.
@@ -88,9 +92,9 @@ roads, out = json.loads(roads_file.read_text()), {"birds": [k.replace("'", "’"
 for route, name in ROADS.items():
     b = birds[birds.Route == route]
     runs = sorted(b.Year.unique())
-    mean = b.groupby("kind")[STOPS].sum() / len(runs)
-    everything = b[STOPS].sum() / len(runs)
+    seen = b.groupby("kind")[STOPS].sum()
     history = totals(route)
+    species = [s for y, s, *_ in history if y in runs]
     out["roads"].append(
         {
             "name": name,
@@ -99,18 +103,15 @@ for route, name in ROADS.items():
             "from": int(runs[0]),
             "to": int(runs[-1]),
             "since": history[0][0],
-            "species": round(sum(s for y, s, *_ in history if y in runs) / len(runs)),
+            "species": int(sum(species) / len(runs) + 0.5),  # a half rounds up, as in the pictures
+            # birds counted at each stop on all these mornings together: of every kind, and of each kind
+            "all": [int(v) for v in b[STOPS].sum()],
+            "seen": {i: [int(v) for v in seen.loc[k]] for i, k in enumerate(KINDS[:34]) if k in seen.index},
             "top": [
-                [k.replace("'", "’"), round(v)]
-                for k, v in mean.sum(axis=1).sort_values(ascending=False).items()
+                [k.replace("'", "’"), int(v)]
+                for k, v in seen.sum(axis=1).sort_values(ascending=False).items()
                 if k in KINDS or k in ALSO
             ][:3],
-            "all": [round(v * 10) for v in everything],  # tenths of a bird at each stop on an average morning
-            "mean": {
-                i: [round(v * 10) for v in mean.loc[k]]
-                for i, k in enumerate(KINDS[:34])
-                if k in mean.index and mean.loc[k].sum() >= 0.05
-            },
         }
     )
 
@@ -136,7 +137,7 @@ SHOWN = [
 
 
 def outside(kind):
-    """Birds of a kind on an average morning on the three roads outside the fire together, before and after it, in tenths."""
+    """Birds of a kind on an average morning on the three roads outside the fire together, before and after it."""
     both = [0, 0]
     for route in OUTSIDE:
         mornings = weather[(weather.Route == route) & (weather.Year >= 2006)].Year
@@ -144,7 +145,7 @@ def outside(kind):
         count = rows.reindex(sorted(mornings), fill_value=0)
         both[0] += count[count.index <= FIRE].mean()
         both[1] += count[count.index > FIRE].mean()
-    return [round(v * 10) for v in both]
+    return [round(v, 3) for v in both]
 
 
 for k in SHOWN:
