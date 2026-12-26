@@ -5,10 +5,10 @@ Until December 22 it was called "Yosemite Fact Guide". The code and its comments
 
 Two earlier versions and their working files are not in this repository.
 
-What it holds: 91 pages in 6 sections. 2,471 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
+What it holds: 91 pages in 6 sections. 2,513 facts, each with a link to its source, 812 of them on 364 species cards and 52 on 40
 cards of climbers.
-122 visitor questions, 58 lines that need care and 20 that only sound wrong, 33 "what has changed" lines, a timeline of
-257 dates to drag across, 23 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
+125 visitor questions, 61 lines that need care and 20 that only sound wrong, 34 "what has changed" lines, a timeline of
+257 dates to drag across, 24 things to carry and show, 15 ready programs, 8 learning paths and a trivia quiz.
 
 ## What the handbook is meant to be
 
@@ -85,8 +85,11 @@ The moving pictures have their own folders:
 | `app/src/look/` | The large opening pictures: the whole park in 3D on the front page (`parkmap.js`, rendered in Blender by `scripts/render/park/`, data `d_parkmap`), a winter over the park, every night since 1907, a century of the river, the living mountain, and the two pictures rendered in Blender (the Valley under ice, the park as a block of rock) |
 | `app/src/gov/` | The pictures made from government data: a lightning storm, the smoke of the Washburn Fire, the Dome Fire, earthquakes below the park, the Merced in tree rings, the heat of the ground, two centuries of temperature, the city lights. Their data are `d_domefire`, `d_heat`, `d_nightlights`, `d_quakes`, `d_rings`, `d_smoke`, `d_storms`, `d_valley`, `d_warm`, made by `scripts/gov/` |
 | `app/src/gov/`, second set | Ten real forests and El Capitan made of laser points, the homes of the campers, recorded sounds drawn as mountains, how loud the park is, the journeys of 83 deer, and the snow of two winters. Their data are `d_campers`, `d_deer`, `d_quiet`, `d_sounds`, `d_stands`, `d_wall`, `d_winters`, made by `scripts/gov/`. Each script there starts with what it reads and where that comes from |
+| `app/src/gov/burns.js`, `severity.js`, `mosaics.js`, `nexttime.js` | How hard the large fires of 1984 to 2023 burned: the map with a year slider, the 72 fires side by side, and how hard the same ground burned the next time (a view of the picture about reburns in `app/src/fire/scenes.js`). Their data are `d_severity`, made by `scripts/gov/severity_pack.py` |
 | `app/src/observer/` | The pictures made from the park's own maps: the Valley in flood and between cliffs and river (rendered in Blender), the hour of rockfalls, springs, all lakes at one scale, the forest of the 1930s and of 1997, falcon regions, wilderness rules. A map in these pictures always shows the whole park (`whole()` in `gov/ground.js`). Their data are `d_lakeall`, `d_rockclock`, `d_rules`, `d_springs`, `d_squeeze`, `d_veg37`, `d_vflood`, made by `scripts/observer/` from copies of the park's map layers. The script that made the copies is not in this folder |
+| `app/src/owlprey/` | What the great gray owl eats: its prey at one true scale, by weight, in owl pellets, and in the plots of a survey (`menu.js`), and 3,909 photos of voles as grass in a meadow from midnight to midnight (`clock.js`). Data `d_owlprey` and `d_owlpics`, made by `scripts/owlprey/` |
 | `app/src/trees/` | The Trees page: the climb, the ranges, the two sides of a mountain, the map, the leaf key, and the drawings on the tree cards |
+| `app/src/roads/` | The North American Breeding Bird Survey: one road before and after the Rim Fire, eight roads on a model of the Sierra Nevada (rendered in Blender), and who was counting. Their data are `d_bbs`, made by `scripts/bird_survey/` |
 | `app/src/counts/` | Falcon pairs, spotted owls after the Rim Fire, a falcon's spring, and songbirds in nets |
 | `app/src/craft/` | How to run a program: its shape, where to stand, asking and waiting |
 
@@ -114,6 +117,7 @@ fact and finds it again by them (`app/src/kept.js`), so nothing has to be done.
 | `d_sky` | Stars, constellation lines, the Milky Way and four skylines | Hipparcos catalog, USGS | `scripts/sky` |
 | `d_village` | Old Village and today's village on one map, skylines, the 1920 map | Hall's Guide 1920, OpenStreetMap through Overture, USGS | `scripts/village` |
 | `d_ffphoto` | The photograph of the Firefall, byte for byte, with its credit. Do not resize or re-save it (CC BY-ND) | Cliff Stone, 1962, from Flickr | `scripts/firefall/make_photo.py` |
+| `d_bbs` | Birds at the 50 stops of eight survey roads, strips of satellite color along one of them, a model of the Sierra Nevada, six bird photographs | North American Breeding Bird Survey 1966 to 2025 (USGS, CC0), Landsat, Sentinel-2, open terrain tiles, iNaturalist open data (CC0, CC BY) | `scripts/bird_survey` |
 | `d_walls`, `d_west` | Two cliffs from the laser scan, and the western horizon of Horsetail Fall | USGS laser scan 2019 | `scripts/firefall` |
 
 The other files came with version 2, which is not in this repository.
@@ -157,6 +161,7 @@ The other files came with version 2, which is not in this repository.
 - Nothing shows or stores where peregrines nest, or where bighorn, red fox, fisher, frogs, turtles or rare plants live. Pictures of protected animals carry no date and no place.
 - No village or archaeological site is mapped or named by location. The Valley floor from the laser scan stays at 5 m. Only bare cliffs are drawn finer, for the Firefall page.
 - Native history uses published history, park pages and tribal members' own public words. The seven associated tribes are named as they are today. No sacred story is retold. Slurs in old books are never shown or quoted. No tribe has reviewed the guide, and the About page says so.
+- The meadows of the owl prey survey (`d_owlprey`) are not named, mapped, or described, to protect the owls. The data hold only times and counts. Cite the report under the label it has (`blois26`, `preycount`), and nothing else.
 - iNaturalist and GBIF show where people looked. They are never used as a trend.
 - Our own calculations say so, and unpublished findings say "preliminary" or "not published".
 - Anything drawn, simulated or invented says so on the picture.
@@ -198,7 +203,29 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Newest version, December 24, 2026: every page sorted into its section again. Fire moved from Plants and animals to
+Newest version, December 26, 2026: what the great gray owl eats, on the Owl page (`owl.2` and `owl.3`; the later pictures moved by two), with 18
+facts, a visitor question, three quiz questions, an activity, and a common mistake. 287 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `content.py`, `tools.py`, `prints.py`, `no_3d.py`, `late.py`,
+  `words.py`, and `leftovers.py`: nothing new. The Owl page in WebKit (laptop and phone) and Firefox: no troubles.
+
+The version before it: the North American Breeding Bird Survey on the Birds page. One road before and after the Rim Fire, birds
+along eight roads on a model of the Sierra Nevada, and who was counting (`birds.6` to `birds.8`), with 11 facts, one tip, one visitor
+question, and one common mistake. 285 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `content.py`, `tools.py`, `prints.py`, `no_3d.py`, `late.py`,
+  `words.py`, and `leftovers.py`: nothing new. The three pictures in WebKit (laptop and phone) and Firefox: no troubles.
+
+Six burn severity numbers on the Fire page were corrected after a second calculation (Foresta, patch sizes, the Washburn Fire, and seedlings).
+
+The version before it: how hard Yosemite's fires burned, 1984 to 2023, on the Fire page. A 3D map with a year slider, 72 large
+fires side by side, a third view in the picture about reburns, 13 facts, one visitor question, and one common mistake. The two new
+pictures are `fire.3` and `fire.4`, so the pictures after them moved by two. 282 pages and pictures.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `content.py`, `tools.py`, `prints.py`, `no_3d.py`, `late.py`,
+  `words.py`, and `leftovers.py`: nothing new. The Fire page in WebKit (laptop and phone) and Firefox (without 3D): no troubles.
+
+The version before it: every page sorted into its section again. Fire moved from Plants and animals to
 Geology and climate. From space, Under the trees and One long line moved from Cultural history to Geology and climate, with the overview
 “How to read Yosemite’s clocks”, their facts and one classroom task. The 1890s map and People now stand in the part Life in the park of
 Cultural history, and the part The same ground through time is gone. Page addresses did not change. The five quiz questions about fire
@@ -241,7 +268,7 @@ page. The border of the block on the Rock page was corrected. 266 pages and pict
   graphics. That was repaired after the runs above, and the test was run again on that page and on the tree of life.
 - WebKit (at 390 x 780) and Firefox: all of them, no errors. WebKit also took 202 presses on the front page, the tree, the timeline and
   Climbing. Firefox had no 3D graphics on the test machine. Safari itself has not been tried.
-- `prints.py`: the printed facts of the Fire page take 7 pages, over the limit of 4. That is left as it is.
+- `prints.py`: the printed facts of the Fire page take 8 pages, over the limit of 4. That is left as it is.
 
 Later on December 24, 2026: the film windows (`app/src/films/`) and the maps of iNaturalist sightings on the species cards
 (`app/src/field/sightings.js`, `data/d_inat.json`, `scripts/inat/`) were added: 268 pages and pictures.

@@ -16,6 +16,8 @@ import { quiet } from './quiet.js';
 import { deer } from './deer.js';
 import { winters } from './winters.js';
 import { wall } from './wall.js';
+import { severity } from './severity.js';
+import { mosaics } from './mosaics.js';
 
 // A picture that stands on the 3D map. Where the browser has no 3D graphics, the map says so by itself, and the headline
 // still tells what the picture would have shown
@@ -75,4 +77,10 @@ export const GOV_SCENES = {
     'Water in the April 2017 snowpack would fill Hetch Hetchy Reservoir 3.3 times; the April 2015 snowpack would fill one-fifth of it.',
   ),
   wall,
+  mosaics,
+  severity: solid(
+    severity,
+    '2013: the Rim Fire',
+    '80,500 acres in the park: 16% burned at high severity, 24% at moderate, 34% at low.',
+  ),
 };

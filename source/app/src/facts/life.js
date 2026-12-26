@@ -239,6 +239,9 @@ export const LIFE = {
       'Birds before and after three wildfires',
       'How the common raven expanded',
       'Inside the 2025 bird-banding nets',
+      'One road before and after the Rim Fire',
+      'Birds along eight roads',
+      'Who was counting?',
     ],
     facts: [
       [
@@ -388,6 +391,36 @@ export const LIFE = {
         ],
       ],
       [
+        'Counted from the road',
+        [
+          [
+            'Observers have counted birds between Crane Flat and Hetch Hetchy in 46 summers since 1972.',
+            'On one June morning a year, they stop 50 times in 24.5 miles and record every bird they hear or see in three minutes. The road is one of more than 4,100 routes in the North American Breeding Bird Survey, which began in 1966.',
+            'bbs bbsabout',
+          ],
+          [
+            'The sagebrush east of the Sierra Nevada crest has its own dawn chorus.',
+            'On an average June morning, observers near Bodie count 80 green-tailed towhees, 62 Brewer’s sparrows, and 31 sage thrashers. Between Crane Flat and Hetch Hetchy, they find almost none.',
+            'bbs',
+          ],
+          [
+            'Acorn woodpeckers disappear where the oaks end.',
+            'On an average June morning, observers count 88 in the foothills near Bass Lake, 14 between Crane Flat and Hetch Hetchy, and none on the three highest survey roads.',
+            'bbs',
+          ],
+          [
+            'From 1966 to 2007, 13 bird species declined across the Sierra Nevada, while 4 increased.',
+            'Roadside counts showed golden-crowned kinglets losing 3% a year and olive-sided flycatchers 2.9%. The report covers 145 species of the region’s national parks.',
+            'steel12',
+          ],
+          [
+            'North America has lost nearly 3 billion birds since 1970.',
+            'That is a decline of 29%. Scientists reached this estimate in 2019 from the Breeding Bird Survey and other long-term counts.',
+            'birdloss',
+          ],
+        ],
+      ],
+      [
         'Birds and fire',
         [
           [
@@ -401,6 +434,26 @@ export const LIFE = {
             'birdlog',
           ],
           ['In forests touched by low-severity fire, many bird species remain more abundant for decades.', '', 'ray'],
+          [
+            'Lazuli buntings nearly tripled where the Rim Fire burned along the road to Hetch Hetchy.',
+            'Inside the burn, observers counted an average of 4 on a June morning before the 2013 fire and 12 after it. On three survey roads outside the fire, the average stayed at about 9. The park’s own point counts agree. This comes from this project’s own unpublished analysis.',
+            'bbs',
+          ],
+          [
+            'Golden-crowned kinglets almost disappeared where the Rim Fire burned along the road to Hetch Hetchy.',
+            'The average fell from 8 to 1 on a June morning, a far steeper drop than on roads outside the fire. A 2012 report for the National Park Service had named the species as one that may decline as severe fires become more frequent. The numbers come from this project’s own unpublished analysis.',
+            'bbs steel12',
+          ],
+          [
+            'A bird that declines inside a burn may be declining outside it, too.',
+            'Hermit warblers fell from 15 to 4 on an average June morning inside the Rim Fire, and from 37 to 15 on three survey roads outside it. Only a comparison with unburned places shows what fire did. This comes from this project’s own unpublished analysis.',
+            'bbs',
+          ],
+          [
+            'American robins held steady where the Rim Fire burned.',
+            'Observers counted about 20 on an average June morning inside the burn, both before and after 2013. Steller’s jays and black-headed grosbeaks changed little as well. This comes from this project’s own unpublished analysis.',
+            'bbs',
+          ],
         ],
       ],
       [
@@ -416,6 +469,16 @@ export const LIFE = {
             'Observers recorded them in 12 to 25 of every 100 counts from 2011 to 2021, dropping to 5 to 9 from 2022 to 2024. Scientists do not yet know whether the decline will persist.',
             'birdlog',
           ],
+          [
+            'Every bird count also measures the person counting.',
+            'Five observers have counted between Crane Flat and Hetch Hetchy since 1972, and their averages range from 411 to 665 birds a morning. A national study found differences between observers for about half of 369 species.',
+            'bbs bbsobs',
+          ],
+          [
+            'Bird observers detect fewer birds as they age.',
+            'In the North American Breeding Bird Survey, detections declined with the observer’s age for groups that hold 59 of 64 species studied. Fading hearing explains part of it.',
+            'bbsage',
+          ],
         ],
       ],
     ],
@@ -428,6 +491,7 @@ export const LIFE = {
         'Have visitors cup a hand behind each ear to amplify birdsong in front of them.',
         'Stand silent for two full minutes before speaking, then sort what you heard into songs, contact calls, disputes, and alarms.',
         'When every songbird falls silent at once, scan the sky for a hawk or other predator overhead.',
+        'Ask two visitors to count every bird they hear for three minutes, each on their own, then compare the lists. That difference is why scientists record who was counting.',
       ],
       school: [
         ['Grade 1', '1-LS1-2', 'Watch a parent bird and identify behaviors that help its young survive.'],

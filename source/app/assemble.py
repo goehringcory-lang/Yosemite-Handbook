@@ -36,10 +36,13 @@ DATA_KEYS.append("parkmap")  # the front page, app/src/look/parkmap.js
 DATA_KEYS.extend("lakeall rockclock rules springs squeeze veg37 vflood".split())  # maps of the park, app/src/observer/
 DATA_KEYS.extend("domefire heat nightlights quakes rings smoke storms valley warm".split())  # government data, app/src/gov/
 DATA_KEYS.extend("campers deer quiet sounds stands wall winters".split())  # government data, second set, app/src/gov/
+DATA_KEYS.append("severity")  # how hard large fires burned, 1984 to 2023, app/src/gov/burns.js
 DATA_KEYS.append("inat")  # sightings on the species cards, app/src/field/sightings.js
 DATA_KEYS.append("lives")  # portraits on the cards of people, app/src/lives/
 DATA_KEYS.extend(["nps", "npsthumb"])  # photographs from the park archives, app/src/archive/
 DATA_KEYS.append("styles")  # the climbers in “Styles of climbing”, app/src/climbing/styles.js
+DATA_KEYS.append("bbs")  # the Breeding Bird Survey, app/src/roads/
+DATA_KEYS.extend(["owlprey", "owlpics"])  # what the great gray owl eats, app/src/owlprey/
 
 TYPEFACES = [
     ("National Park", "national-park-latin-wght-normal.woff2", "200 800"),

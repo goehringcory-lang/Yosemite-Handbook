@@ -473,6 +473,18 @@ export const SPC = [
         p: 'One of North America’s largest owls reaches the southern edge of its range in Yosemite. Isolated for so long from northern populations, Yosemite’s birds form a genetically distinct lineage. They hunt voles and gophers along meadow margins. To protect this rare species, we never name specific meadows. Tap the dots to explore closer.',
       },
       {
+        k: 'owl_menu',
+        t: 'The owl’s menu',
+        b: ['One gopher', 'feeds an owl as well as 20 shrews'],
+        p: 'A great gray owl’s wings span about 5 feet, yet its prey would fit in your hand. Along a meadow’s edge, look for signs of that prey: fresh mounds of soil from pocket gophers, and narrow paths that voles clip through the grass. One gopher weighs as much as two voles, seven deer mice, or 20 shrews. Healthy, undisturbed meadows keep this rare owl fed, so stay on established trails. Select a view to compare weight, owl pellets, and habitat.',
+      },
+      {
+        k: 'owl_clock',
+        t: 'A vole’s day, an owl’s night',
+        b: ['3,909 photos', 'of voles, one for each blade of grass'],
+        p: 'From May to July 2024, cameras watched small blocks of bait in and beside Yosemite meadows. Each blade of grass is one photo of a vole, standing at the time of day it was taken. In 2022, owls with GPS tags moved most at the end of the voles’ evening rush and right before the morning one. Visitors share those hours. Drive slowly past meadows at dusk and dawn, because vehicles pose a serious threat to Yosemite’s great gray owls. Press Play to move through the day.',
+      },
+      {
         k: 'owl_vole',
         t: 'Find the vole by ear',
         b: ['Headphones on', 'and steer your ears like an owl'],
@@ -503,11 +515,12 @@ export const SPC = [
       by: 'Joseph Grinnell and Tracy Storer, 1924, on finding the first documented pair on June 18, 1915',
       now: 'Genetic work in 2010 confirmed that Yosemite’s birds form a separate lineage, now called Strix nebulosa yosemitensis.',
     },
-    know: 'Field crews listen for owls at night and check meadows for signs of nesting. The snow acoustics experiments used speakers buried under snow and an acoustic camera that maps where sound appears to originate.',
+    know: 'Field crews listen for owls at night and check meadows for signs of nesting. The snow acoustics experiments used speakers buried under snow and an acoustic camera that maps where sound appears to originate. To measure the owl’s food supply, crews count voles with live traps, cameras, and blocks of bait, and find gophers by their fresh digging.',
     sure: [
       ['Strong', 'California’s great gray owl population is small, and the Yosemite region is vital to it.'],
       ['Strong', 'Field measurements show that snow both muffles and bends sound.'],
       ['Probable', 'Hovering directly overhead likely overcomes sound refraction; the physics fits, though researchers cannot ask the owl.'],
+      ['Probable', 'Voles are likely busiest in the morning and evening. The evidence comes from one summer, and one camera took a third of the photos.'],
       ['Illustration', 'The vole sounds in this interactive feature are computer-generated.'],
       ['Protected', 'No owl locations are ever disclosed in this handbook.'],
     ],
