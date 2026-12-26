@@ -360,7 +360,7 @@ export const MORE = [
     t: 'Joseph LeConte counts grazing sheep',
     p: 'Riding through on his first visit, geologist Joseph LeConte records 12,000 to 15,000 sheep grazing in Tuolumne Meadows.',
     src: 'meadows russell',
-    page: 'plants',
+    page: 'meadows',
   },
   {
     id: 'lyell71',
@@ -1157,7 +1157,7 @@ export const MORE = [
     t: 'Park begins restoring valley meadows',
     p: 'Yosemite launches a management program to restore Yosemite Valley’s meadows and reopen historic scenic views.',
     src: 'greene',
-    page: 'plants',
+    page: 'meadows',
   },
   {
     id: 'floods50',

@@ -1,8 +1,9 @@
-// This day: a tear-off calendar, the ranger notebook, and the same date in every year on record
+// This day: a tear-off calendar, the naturalists’ notebook, and the same date in every year on record
 import { H, S, frame, mark, fmt } from './chart.js';
 import { LZ, un } from './data.js';
 import { env, MONTH } from './kit.js';
 import { A, para, chap, btn } from './tool.js';
+import { dateOf, dayOf as whenOf, notesByDay, openButton, words } from './notebook/notes.js';
 const doy = (m, d) => Math.round((Date.UTC(2024, m - 1, d) - Date.UTC(2024, 0, 1)) / 864e5),
   dayOf = i => {
     const t = new Date(Date.UTC(2024, 0, 1 + i));
@@ -52,46 +53,47 @@ const middle = L => {
 };
 const deg = v => `${v < 0 ? '−' + -v : v}°`;
 let mode = 'heat',
+  month = 0, // the month that the calendar shows
   near = () => {};
 export function dayScene(arg) {
-  const N = env.D.notes,
-    E = [
-      ...N.n.map(n => ({ k: 'n', m: n[0], d: n[1], y: n[2], t: n[3], p: n[4], s: n[5], now: n[6], go: n[7] })),
-      ...N.h.map(n => ({ k: 'h', m: n[0], d: n[1], y: n[2], t: n[3], go: n[4] })),
-    ]
-      .map(e => ({ ...e, at: doy(e.m, e.d || 15) }))
-      .sort((a, b) => a.at - b.at);
-  const pick = /^n(\d+)$/.exec(arg || ''),
-    nq = pick && N.n[pick[1] - 1];
-  let i = nq ? doy(nq[0], nq[1] || 15) : today(),
+  // k: n for a note, h for a date in history. Both have at, the day of the year
+  const E = [
+      ...notesByDay().map(n => ({ ...n, k: 'n' })),
+      ...env.D.notes.h.map(([m, d, y, t, go]) => ({ k: 'h', month: m, day: d, year: y, text: t, go, at: doy(m, d || 15) })),
+    ].sort((a, b) => a.at - b.at),
+    pick = /^n(\d+)$/.exec(arg || ''),
+    asked = pick && E.find(e => e.k === 'n' && e.id === +pick[1]);
+  let i = asked ? asked.at : today(),
     R = RC,
     cal,
     rec;
   const entry = (p, e, date) => {
     const a = H('article', { class: e.k }, p);
     if (date) para(a, date, 'dim');
-    H('h3', {}, a, e.k === 'n' ? `${e.t} (${e.y})` : e.y);
-    para(a, e.k === 'n' ? e.p : e.t);
-    if (e.now) para(a, e.now, 'dim');
-    if (e.s) para(a, 'From ' + e.s, 'cite');
+    H('h3', {}, a, e.k === 'n' ? `${e.title} (${e.year})` : e.year);
+    if (e.k === 'n') {
+      words(a, e);
+      return openButton(a, e);
+    }
+    para(a, e.text);
     const c = e.go && chap(e.go);
     if (c) btn(a, 'See it: ' + c.nav, () => A.go(e.go));
   };
   const page = () => {
     const [m, d] = dayOf(i);
-    near(m);
-    const L = E.filter(e => e.m === m && (e.d || 15) === d);
+    near((month = m));
+    const L = E.filter(e => e.at === i).sort((a, b) => (b === asked) - (a === asked));
     cal.textContent = '';
     const pg = H('div', { class: 'cal-p' }, cal);
     H('b', {}, pg, MONTH[m - 1]);
     H('strong', {}, pg, d);
     H('span', {}, pg, sun(i));
     const t = H('div', { class: 'cal-t' + (L.length ? '' : ' near'), 'aria-live': 'polite' }, cal);
-    if (L.length) return L.forEach(e => entry(t, e, e.d ? '' : 'Sometime in ' + MONTH[m - 1]));
+    if (L.length) return L.forEach(e => entry(t, e, e.day ? '' : 'Sometime in ' + MONTH[m - 1]));
     const a = E.findLast(e => e.at < i) || E.at(-1),
       b = E.find(e => e.at > i) || E[0];
-    entry(t, a, 'Just before: ' + named(a.m, a.d));
-    entry(t, b, 'Coming up: ' + named(b.m, b.d));
+    entry(t, a, 'Just before: ' + whenOf(a));
+    entry(t, b, 'Coming up: ' + whenOf(b));
   };
   const chart = () => {
     rec.textContent = '';
@@ -279,33 +281,29 @@ export function dayScene(arg) {
 export function daySide(p) {
   para(
     p,
-    'Yosemite rangers have recorded field observations since 1922. Choose any date to see historical entries, temperature extremes, and Merced River flows on record.',
+    'Scientists and travelers have written down what they saw in Yosemite since the 1850s, and park naturalists have done so in Yosemite Nature Notes since 1922. Choose any date to see historical entries, temperature extremes, and Merced River flows on record.',
   );
   para(p, 'Press Play to watch the year unfold. Each dot represents one year on record.');
-  const N = env.D.notes,
+  const N = notesByDay(),
     l = H('div', { class: 'toc' }, p);
   let was = 0;
-  // the list follows the calendar: this month and the next
+  // the list follows the calendar
   near = m => {
     if (m === was || !l.isConnected) return;
     was = m;
     l.textContent = '';
-    H('h2', {}, l, `${MONTH[m - 1]} and ${MONTH[m % 12]}`);
-    N.n
-      .map((n, i) => [n, i])
-      .filter(([n]) => [m, (m % 12) + 1].includes(n[0]))
-      .sort((a, b) => ((a[0][0] - m + 12) % 12) - ((b[0][0] - m + 12) % 12) || (a[0][1] || 15) - (b[0][1] || 15))
-      .forEach(([n, i]) => {
-        const b = H('button', { type: 'button' }, l);
-        H('strong', {}, b, n[3]);
-        H('span', {}, b, `${named(n[0], n[1])}, ${n[2]}`);
-        b.addEventListener('click', () => A.go('day.n' + (i + 1)));
-      });
+    H('h2', {}, l, `Notes from ${MONTH[m - 1]}`);
+    N.filter(n => n.month === m).forEach(n => {
+      const b = H('button', { type: 'button' }, l);
+      H('strong', {}, b, n.title);
+      H('span', {}, b, dateOf(n));
+      b.addEventListener('click', () => A.go('day.n' + n.id));
+    });
   };
-  near(new Date().getMonth() + 1);
+  near(month || new Date().getMonth() + 1);
   para(
     p,
-    'Entries summarize historical notes from Yosemite Nature Notes and dated park records. Words in quotation marks are quoted verbatim from the original writers.',
+    'Entries quote or summarize Yosemite Nature Notes, old books, and dated park records. Words in quotation marks are quoted verbatim from the original writers. Where a writer names only the month, the note stands on one day of it.',
     'dim',
   );
 }

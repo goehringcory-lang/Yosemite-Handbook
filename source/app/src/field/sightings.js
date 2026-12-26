@@ -48,7 +48,8 @@ async function ground(which, w, h, box) {
         k = w / (box[2] - box[0]);
       D.bnd.forEach(ring => {
         for (let i = 0; i < ring.length; i += 2)
-          line[i ? 'lineTo' : 'moveTo']((ring[i] / 1000 - box[0]) * k, (ring[i + 1] / 1000 - box[1]) * k);
+          // the border counts from the south, the map from the north
+          line[i ? 'lineTo' : 'moveTo']((ring[i] / 1000 - box[0]) * k, (TALL - ring[i + 1] / 1000 - box[1]) * k);
         line.closePath();
       });
       const out = new Path2D(line);

@@ -14,6 +14,7 @@ import { MORE } from './history/dragline_dates.js';
 import { PHOTOS } from './archive/page.js';
 import { CLIMBERS } from './climbing/climbers.js';
 import { PEOPLE } from './lives/people.js';
+import { addressOfNote, notes } from './notebook/notes.js';
 
 const plain = s => s.toLowerCase().replace(/[’‘]/g, "'");
 
@@ -91,7 +92,7 @@ function index() {
     ),
   );
   LZ('sp').sp.forEach(s => carded.has(s.s) || add('species', 'Plant or animal', s.n, s.t, s.s, 'now.' + s.id, 2));
-  D.notes.n.forEach((n, i) => add('note', 'Ranger notebook', `${n[3]} (${n[2]})`, n[4], n[5], 'day.n' + (i + 1), 1));
+  notes().forEach(n => add('note', 'Naturalists’ notebook', `${n.title} (${n.year})`, n.text, n.source, addressOfNote(n), 1));
   PROPS.forEach(q => add('prop', 'Carry and show', q.t, q.do, [q.sees, ...q.need].join(' '), 'props.' + q.id, 1));
   PROGS.forEach(q => add('program', 'Ready-made program', q.t, q.th, q.w || '', 'build.' + q.id, 1));
   PATHS.forEach(q => add('path', 'Learning path', q.t, q.p, q.nav, 'paths.' + q.id, 1));

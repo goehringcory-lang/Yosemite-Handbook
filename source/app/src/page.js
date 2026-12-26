@@ -16,6 +16,7 @@ import { NEWS, PROPS } from './teach.js';
 import { photo } from './wall.js';
 import { films, filmJump } from './films/films.js';
 import { printFacts, printTips } from './print.js';
+import { notesOfPage, someNotes } from './notebook/notes.js';
 
 const pageOf = id => String(id).split('.')[0];
 const link = (p, [label, url]) =>
@@ -187,7 +188,7 @@ function corrections(p, c) {
   });
 }
 function voices(p, c) {
-  const notes = env.D.notes.n.filter(q => pageOf(q[7]) === c.id).slice(0, 3);
+  const notes = notesOfPage(c.id);
   if (!c.voice && !notes.length && !c.voices) return;
   const s = section(p, 'In their own words', 'words'),
     w = H('div', { class: 'cols' }, s);
@@ -197,13 +198,7 @@ function voices(p, c) {
     para(v, c.voice.by, 'who');
     if (c.voice.now) para(v, c.voice.now);
   }
-  notes.forEach(q => {
-    const a = H('article', { class: 'nbk' }, w);
-    H('h3', {}, a, `${q[3]} (${q[2]})`);
-    para(a, q[4]);
-    if (q[6]) para(a, q[6], 'dim');
-    para(a, q[5], 'cite');
-  });
+  someNotes(s, notes, { box: w, paper: true });
   if (c.voices) c.voices(H('div', { class: 'vc' }, w));
 }
 function evidence(p, c) {

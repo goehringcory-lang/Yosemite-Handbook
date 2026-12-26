@@ -13,6 +13,7 @@ import { FIREFALL } from './firefall.js';
 import { LIVES } from '../lives/facts.js';
 import { FIELD } from '../field/index.js';
 import { ECOLOGY } from '../ecology/facts.js';
+import { MEADOW_FACTS } from '../meadow/facts.js';
 import { SEQ_FACTS } from '../sequoia/facts.js';
 import { ASTRO } from '../astro/facts.js';
 import { sourceOf } from './sources.js';
@@ -34,6 +35,7 @@ export const FACTS = {
   ...FIREFALL,
   ...LIVES,
   ...ECOLOGY,
+  ...MEADOW_FACTS,
   ...SEQ_FACTS,
 };
 // The facts on the species cards follow the facts of their page, under the name of the species. They are marked, so

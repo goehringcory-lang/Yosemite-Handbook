@@ -4,7 +4,7 @@ import { H, tip, fmt } from '../chart.js';
 import { img } from '../data.js';
 import { alive, calm, canvas, clamp, css, env, headRoom, words } from '../kit.js';
 import { picker } from '../picker.js';
-import { face, headFace, inText, many, survey } from './common.js';
+import { birds, face, headFace, inText, many, survey } from './common.js';
 
 const LAND = {
     oak: ['Oak foothills', '#ffbe4d'],
@@ -57,15 +57,16 @@ export async function eight() {
     spot = null;
   const rows = new Map();
 
-  // tenths of a bird at each stop become whole lights, so that a road has as many lights as birds
-  const tenths = r => (bird ? r.mean[R.birds.indexOf(bird)] || Array(50).fill(0) : r.all),
-    total = r => tenths(r).reduce((a, b) => a + b, 0) / 10;
+  // birds counted at each stop on all mornings together, and birds on an average morning
+  const counted = r => (bird ? r.seen[R.birds.indexOf(bird)] || Array(50).fill(0) : r.all),
+    total = r => counted(r).reduce((a, b) => a + b, 0) / r.runs;
+  // as many lights as birds on an average morning. A light stands where the count reaches the next whole bird
   const lights = r => {
-    let left = 0.5;
-    return tenths(r).map(v => {
-      left += v / 10;
-      const n = Math.floor(left);
-      left -= n;
+    let left = r.runs / 2;
+    return counted(r).map(v => {
+      left += v;
+      const n = Math.floor(left / r.runs);
+      left -= n * r.runs;
       return n;
     });
   };
@@ -166,7 +167,11 @@ export async function eight() {
       A.read(
         `${road.name}: ${feet(road)} feet`,
         bird
-          ? `${total(road) < 0.5 ? 'Almost no' : Math.round(total(road))} ${many(bird)} on an average June morning.`
+          ? total(road) >= 1
+            ? `${birds(Math.round(total(road)), bird)} on an average June morning.`
+            : total(road)
+              ? `Fewer than one ${inText(bird)} on an average June morning.`
+              : `No ${many(bird)} on any of ${road.runs} June mornings.`
           : `${road.species} species on an average June morning. Counted most: ${list3(road.top.map(t => many(t[0])))}.`,
       );
     else if (bird)
@@ -235,7 +240,7 @@ export async function eight() {
   );
   A.table(
     ['Road', 'Elevation (feet)', 'June mornings', 'Years', 'Birds on an average morning', 'Species', 'Counted most'],
-    roads.map(r => [r.name, feet(r), r.runs, `${r.from} to ${r.to}`, Math.round(r.all.reduce((a, b) => a + b, 0) / 10), r.species, list3(r.top.map(t => `${many(t[0])} (${t[1]})`))]),
+    roads.map(r => [r.name, feet(r), r.runs, `${r.from} to ${r.to}`, Math.round(total(r)), r.species, list3(r.top.map(t => `${many(t[0])} (${Math.round(t[1] / r.runs)})`))]),
   ); // prettier-ignore
   // the road and the stop under the pointer
   const near = e => {
@@ -254,7 +259,7 @@ export async function eight() {
     const n = near(e);
     g.cv.style.cursor = n ? 'pointer' : '';
     if (!n) return tip(null);
-    const v = tenths(n.q)[n.s] / 10;
+    const v = counted(n.q)[n.s] / n.q.runs;
     tip(e, [
       `${n.q.name}, stop ${n.s + 1}`,
       [`${fmt(n.q.ft[n.s])} feet`, 'above sea level'],

@@ -596,7 +596,7 @@ export const HUMAN = {
       ['2', 'rival origin stories for White Wolf, with neither proven'],
       ['1926', 'Francis Farquhar publishes Yosemite’s landmark place-name study'],
     ],
-    scenes: ['Fifty-nine place names across the map', 'Ten place names: separating fact from folklore'],
+    scenes: ['Fifty-nine place names across the map', 'Ten place names: separating fact from folklore', 'Written on the spot: old notes on the map'],
     facts: [
       [
         'Indigenous place names',
@@ -1074,7 +1074,7 @@ export const HUMAN = {
       ['674', 'peak summer park staff'],
       ['210', 'search and rescue responses in 2025'],
     ],
-    scenes: ['A timeline of ranger firsts, 1866 to today', 'Field observations from Yosemite Nature Notes, 1922 to 1980'],
+    scenes: ['A timeline of ranger firsts, 1866 to today', 'The naturalists’ notebook, 1851 to 1980'],
     facts: [
       [
         'Pioneering stewards',
@@ -1151,7 +1151,10 @@ export const HUMAN = {
       fact: 'In 1898 Yosemite’s first two civilian park rangers earned $50 a month.',
       where: 'The Yosemite Museum in Yosemite Valley or the Pioneer Yosemite History Center in Wawona.',
       care: 'Historic ranger notes sometimes describe feeding or handling wildlife. Explain clearly that those practices were common then and are prohibited today to protect wildlife and visitors.',
-      tricks: ['Open the interactive ranger notebook on this page and read an entry recorded on or near today’s calendar date.'],
+      tricks: [
+        'Open the naturalists’ notebook on this page and read an entry recorded on or near today’s calendar date.',
+        'Select “Old field notes” above the species cards to find what people wrote about a plant or an animal long ago. Read the words aloud, then ask what a visitor would write about it today.',
+      ],
       school: [
         ['Kindergarten', 'K-ESS3-3', 'Imagine serving as a park ranger for one day. What single action would you ask visitors to take?'],
         ['Grade 3', 'History 3.3', 'Arrange six historic Yosemite rangers on a timeline and identify what each accomplished first.'],

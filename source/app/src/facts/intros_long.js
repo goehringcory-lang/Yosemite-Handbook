@@ -188,7 +188,7 @@ export const LONG = {
    "Great gray owls may hunt at any hour and drift downhill in winter toward shallower snow. They proved resilient after the 2013 Rim Fire: of 22 burned meadows that held owls beforehand and were resurveyed afterward, 21 still supported them. Vehicles pose a serious hazard; since 2003, cars have struck at least 23 known great gray owls in the Yosemite region. Slow down at dusk and dawn: owls that carried GPS tags moved most after sunset and before sunrise, close to the hours when voles feed.",
    "Its smaller relative, the spotted owl, has dark brown eyes rather than yellow and hunts at night, mainly for flying squirrels and woodrats. Spotted owls depend on very large, old trees. Low-intensity fires benefit their habitat, whereas severe burns destroy it, leaving many spotted owl sites inside the Rim Fire footprint vacant by 2025."
   ],
-  "src": "owl owlbird clark grinnell ggprey sears06 perez26 preycount siegel19 ggnwf spow spowfire ys26"
+  "src": "owl owlbird clark grinnell wu16 sears06 perez26 preycount siegel19 ggnwf spow spowfire ys26"
  },
  "fisher": {
   "text": [

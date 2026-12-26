@@ -148,12 +148,13 @@ export const A = {
       drawing = false;
     }
   },
-  // the headline over the picture
-  read(title, more) {
+  // the headline over the picture. fill: adds what else belongs into its box
+  read(title, more, fill) {
     el.read.hidden = false;
     el.read.textContent = '';
     H('strong', {}, el.read, title);
     if (more) H('span', {}, el.read, more);
+    if (fill) fill(el.read);
     makeRoom();
   },
   note(text) {

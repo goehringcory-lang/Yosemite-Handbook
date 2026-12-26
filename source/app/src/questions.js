@@ -12,6 +12,7 @@ export const SUBJ = {
   visit: 'Being here',
 };
 import { BEAR_QA } from './facts/bear.js';
+import { MEADOW_QA } from './meadow/facts.js';
 import { ASTRO_QA } from './astro/talk.js';
 import { FIRE_QA } from './facts/fire.js';
 import { TREE_QA } from './facts/trees.js';
@@ -20,6 +21,7 @@ export const QA = [
   ...ASTRO_QA,
   ...FIRE_QA,
   ...BEAR_QA,
+  ...MEADOW_QA,
   [
     'What happened to the other half of Half Dome?',
     'There never was another half. More than half of the original granite dome still stands. Its sheer northwest face follows a vertical fracture that already cut through the rock; glacial ice and falling rock sheared slabs away along that crack, and rockfall continues shaping it today.',
@@ -109,6 +111,16 @@ export const QA = [
     'ice.3',
     'See the page on ice',
     '',
+  ],
+  [
+    'Why are people pulling up flowers in the meadow?',
+    'They are removing invasive plants such as bull thistle and velvet grass, which crowd out native plants. Volunteers help park staff with this work. In the summer of 1998, they removed about 91,600 weeds.',
+    'Which plants around us might have arrived with people, and how could their seeds have traveled?',
+    'Some seeds cling to socks and fur with barbs or hooks. Brush off your boots, socks, and gear before and after a hike so that you do not carry any to new ground.',
+    'trees',
+    'plants',
+    'NPS, Invasive plants',
+    N + 'learn/nature/invasive-plants.htm',
   ],
   [
     'What are the black stripes on the cliffs?',
@@ -670,8 +682,8 @@ export const QA = [
     'By weight, voles and pocket gophers supply about 90% of the owl’s food in California. One gopher weighs as much as two voles or 20 shrews.',
     'animals',
     'owl.2',
-    'NPS: What great gray owls eat in Yosemite',
-    'https://www.nps.gov/articles/great-gray-owl-prey-inventory-in-yosemite.htm',
+    'Wu and others 2016: Conservation strategy for great gray owls in California',
+    'https://birdpop.org/docs/pubs/IBPConservationStrategyVersion1.0.pdf',
   ],
   [
     'What was that noise last night?',

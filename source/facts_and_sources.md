@@ -1,6 +1,6 @@
 # Every fact in The Yosemite Handbook, with its sources
 
-2,513 facts on 74 pages. This list is made by `scripts/facts_list.mjs`.
+2,547 facts on 75 pages. This list is made by `scripts/facts_list.mjs`.
 A source that says “our count” or “our calculation” is this project’s own arithmetic on public data. It has not been published.
 
 ## The seasons of the stars
@@ -1096,7 +1096,7 @@ About 35 native tree species grow in Yosemite, arranged in distinct bands across
 - **Single-leaf pinyon grows its needles one at a time instead of in bundles.** No other pine in the United States has single needles. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 - **Single-leaf pinyon nuts provided an important food for Native American peoples.** The trees yield plentiful, edible seeds. ([Cone-bearing Trees of Yosemite](https://www.yosemite.ca.us/library/cone-bearing_trees/))
 
-## Plants and meadows
+## Plants of Yosemite
 
 Climbing from Yosemite’s hot foothills to its windswept alpine summits takes you through five distinct plant zones. The park supports about 1,500 flowering plant species, roughly one-fifth of all flowering plant species in California.
 
@@ -1123,21 +1123,6 @@ Climbing from Yosemite’s hot foothills to its windswept alpine summits takes y
 - **The Yosemite bog-orchid was named a new species in 2007.** Botanists first collected it in 1923 and rediscovered it in 1993 in wet mountain meadows. ([NPS news release: new orchid species, 2007](https://www.nps.gov/yose/learn/news/yborchid.htm); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
 - **More than 160 plant species in Yosemite are rare.** This handbook omits their locations to protect them. ([NPS: Foundation document](https://www.nps.gov/yose/getinvolved/upload/yose_foundationdocument.pdf))
 
-### Meadows
-
-- **Meadows cover about 3% of the park and may hold a third of its plant species.** Yosemite contains nearly 3,000 meadows stretching from 3,300 feet to more than 12,000 feet. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
-- **Many Yosemite meadows are thousands of years old.** Most have remained stable for about 10,000 years, and the topsoil at Tuolumne Meadows is more than 2,000 years old. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm); [NPS: Tuolumne Meadows](https://www.nps.gov/yose/learn/nature/tuolumne.htm))
-- **Some meadows grow on deep layers of their own dead plants.** Called fens, these wetlands stay so saturated that dead plants cannot fully decay, accumulating as peat at least 16 inches deep. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
-- **Yosemite Valley once held more than 700 acres of meadow; today just over 300 acres remain.** Guardian Galen Clark wrote in 1894 that the open meadow he first saw in 1855 was four times as large. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
-- **Degraded meadows can recover with restoration.** In 2002, crews filled four historic drainage ditches in Cook’s Meadow. From August 2023 to June 2025, crews restored 230 acres at Ackerson Meadow and planted more than 457,000 native plants in the largest wetland restoration in park history. ([NPS: Ecological restoration](https://www.nps.gov/yose/learn/nature/ecorestoration.htm); [NPS: Ackerson Meadow restoration](https://www.nps.gov/yose/getinvolved/ackersonmeadow.htm))
-- **In 1870, an estimated 12,000 to 15,000 sheep grazed Tuolumne Meadows.** Geologist Joseph LeConte recorded the count as he rode through the high country. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
-- **Lodgepole pines are encroaching on high-country meadows.** Scientists are still teasing apart how much comes from warming climate and how much stems from wildlife and past grazing. ([USGS: Lodgepole pines and mountain meadows](https://www.usgs.gov/news/12-days-conifers-lodgepole-pines-and-mountain-meadows))
-- **An erosion gully three and a half miles long had drained Ackerson Meadow.** Measuring up to 14 feet deep and 150 feet wide, it took 162,000 cubic yards of soil and wood chips for crews to refill. ([NPS: Ackerson Meadow restoration](https://www.nps.gov/yose/getinvolved/ackersonmeadow.htm))
-- **Restoration crews mimic beaver dams to slow runoff.** In 2025, crews installed 20 beaver-dam analogs across channels in Ackerson Meadow to slow water and rewet the soil. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
-- **Rare wildflowers spread rapidly once meadow water returns.** Two rare plant species covered 43 acres of one meadow before restoration and expanded to nearly 98 acres afterward. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
-- **An old parking lot beside Tenaya Lake is now a restored patch of native plants.** Tribal crews planted the final 2,500 native plants across two and a half acres in August 2025. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
-- **A deeply worn trail can damage a meadow beyond natural recovery.** At wilderness Kerrick Meadow in 2025, crews relocated 3,912 feet of trail and restored 626 feet of meadow, with work scheduled to continue through 2027. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
-
 ### Small and easy to overlook
 
 - **The black stripes on the cliffs are alive.** They are lichens growing along seasonal seeps where water trickles down the granite. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
@@ -1145,10 +1130,27 @@ Climbing from Yosemite’s hot foothills to its windswept alpine summits takes y
 - **Lichens reveal subtle shifts in air chemistry.** Species that thrive on excess nitrogen are growing more common along the Merced River corridor. ([NPS: Lichens](https://www.nps.gov/yose/learn/nature/lichen.htm))
 - **Some of Yosemite’s most damaging invasive weeds have showy blooms.** Himalayan blackberry, oxeye daisy, bull thistle, and velvet grass all crowd out native plants. ([NPS: Invasive species](https://www.nps.gov/yose/learn/nature/invasive-species.htm); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
 
-### Restoring a meadow
+### Weeds in Yosemite, then and now
 
-- **In 2021, erosion gullies in one Tuolumne meadow cut up to 5 feet deep and 15 feet wide.** The meadow below Pothole Dome covers only 5.65 acres. Those gullies drained it like a bathtub, allowing dry-site plants and pines to move in. ([Yosemite National Park: Pothole Thumb meadow restoration](https://storymaps.arcgis.com/stories/68f5ed6441f040fd980f42d791b61211))
-- **In 2022 and 2023, park crews and volunteers filled the Pothole Dome meadow gullies.** Now water can spread across the entire meadow again. ([Yosemite National Park: Pothole Thumb meadow restoration](https://storymaps.arcgis.com/stories/68f5ed6441f040fd980f42d791b61211))
+- **Crews found 125 kinds of non-native plants at 99 places in and around Yosemite in 1998 and 1999.** They searched roads, trails, corrals, campgrounds, and developed areas. The number is this project’s count from the survey’s tables; the printed report gives 123. ([Gerlach and others 2003, alien plant threats in Yosemite (USGS)](https://pubs.usgs.gov/publication/ofr02170))
+- **Yosemite’s weeds thinned out with elevation in the survey of 1998 and 1999.** Old El Portal and Lower River Campground had 57 kinds each. Six places had none, and all six lie above 7,400 feet. ([Gerlach and others 2003, alien plant threats in Yosemite (USGS)](https://pubs.usgs.gov/publication/ofr02170))
+- **Cheatgrass grew along more Yosemite trails than any other weed in 1998 and 1999.** Crews found it on 15 of 28 trails. The park now calls it too widespread to control everywhere. ([Gerlach and others 2003, alien plant threats in Yosemite (USGS)](https://pubs.usgs.gov/publication/ofr02170); [NPS: Invasive plant treatment](https://www.nps.gov/yose/learn/nature/invasive-treatment.htm))
+- **Corrals in Yosemite’s high country held more kinds of weeds than the trails there.** In 1998 and 1999, four corrals above 7,400 feet averaged 7.25 kinds, and ten trails averaged 1.6. Today the park works with its concessioner to feed stock certified weed-free forage. ([Gerlach and others 2003, alien plant threats in Yosemite (USGS)](https://pubs.usgs.gov/publication/ofr02170); [NPS: Invasive plant management](https://www.nps.gov/yose/learn/nature/invasiveplantmanagement.htm))
+- **Volunteers removed about 91,600 weeds from Yosemite in the summer of 1998.** They worked by hand and with string trimmers under the direction of park staff. Bull thistle led their log, with about 23,000 plants. ([Yosemite alien plant survey, 1998 and 1999 (USGS and NPS), log of weeds removed in 1998, our count](https://pubs.usgs.gov/publication/ofr02170))
+- **Bull thistle is the most widespread of Yosemite’s high-priority weeds.** The park’s 2024 work plan says so. Weed pulling began in the 1930s, when the Civilian Conservation Corps went after bull thistle, mullein, and Klamathweed. ([NPS: 2024 invasive plant work plan](https://home.nps.gov/yose/learn/nature/upload/2024-InvasivePlantManagementWorkPlan.pdf); [NPS: Invasive plants](https://www.nps.gov/yose/learn/nature/invasive-plants.htm))
+- **Spotted knapweed arrived in Foresta by accident in 1990.** Volunteers removed about 14,000 plants there in the summer of 1998. In 2023, crews treated eight stands in the park. ([NPS: Yosemite weed work plan, 2018 (PDF at Cal-IPC)](https://www.cal-ipc.org/wp-content/uploads/2019/04/NPS_Yosemite_2018_IPM_Work_Plan.pdf); [Yosemite alien plant survey, 1998 and 1999 (USGS and NPS), log of weeds removed in 1998, our count](https://pubs.usgs.gov/publication/ofr02170); [NPS: 2024 invasive plant work plan](https://home.nps.gov/yose/learn/nature/upload/2024-InvasivePlantManagementWorkPlan.pdf))
+
+### How weed seeds travel
+
+- **Cheatgrass seeds hitch rides on clothing and fur.** Clingy barbs and long bristles hold them there. One plant can make about 300 seeds. ([NPS: Cheatgrass](https://home.nps.gov/articles/000/cheatgrass.htm); [University of Alaska Anchorage: Cheatgrass](https://accs.uaa.alaska.edu/wp-content/uploads/Bromus_tectorum_BIO_BRTE.pdf))
+- **Most bull thistle seeds land close to the plant, in spite of their plumes.** The plume breaks off easily. Livestock, vehicles, machinery, and hay can carry the seeds much farther. ([US Forest Service, FEIS: Bull thistle](https://www.fs.usda.gov/database/feis/plants/forb/cirvul/all.html))
+- **A strong gust can carry a yellow salsify seed more than 820 feet.** Most land within 16 feet of the plant. The parachute on a seed can be 4 inches wide. ([US Forest Service, FEIS: Yellow salsify](https://www.fs.usda.gov/database/feis/plants/forb/tradub/all.html))
+- **Yellow star-thistle seeds travel far with people, not on the wind.** The wind moves them 16 feet at most. Vehicles, road machinery, and hay carry them the farthest, and barbed bristles cling to clothing and fur. ([Cal-IPC: Yellow star-thistle](https://www.cal-ipc.org/resources/library/publications/ipcw/report28/))
+- **Tiny barbs cover the fruits of hedge parsley.** Each fruit is about ⅛ inch long and clings to clothing, hair, and fur. ([Cal-IPC: Hedge parsley](https://www.cal-ipc.org/?p=67598); [USDA ID Tools: Hedge parsley fruit](https://idtools.org/id/weed-tool/key/GrapeSeedKey/Media/Html/fact_sheets/Tor-arv.html))
+- **Filaree seeds drill themselves into the ground.** Their tails coil in dry air and uncoil in damp air, and that motion drives each seed into the soil. ([Evangelista and others 2011, filaree seeds (EurekAlert)](https://www.eurekalert.org/news-releases/649336))
+- **The bristles of wall barley can injure animals.** Stiff and barbed, they can hurt mouths, eyes, noses, and ears. ([UC Integrated Pest Management: Hare barley](https://ipm.ucanr.edu/PMG/WEEDS/hare_barley.html))
+- **A burclover pod is a tight coil with hooks.** It winds two to six times around, holds several seeds, and tangles in wool. ([UC Integrated Pest Management: California burclover](https://ipm.ucanr.edu/PMG/WEEDS/california_burclover.html))
+- **Some woolly mullein seeds have sprouted after 100 years in the soil.** They have no hooks or wings, and half of them land within 3 feet of the plant. But one large plant can drop 100,000 seeds or more. ([US Forest Service, FEIS: Common mullein](https://www.fs.usda.gov/database/feis/plants/forb/vertha/all.html))
 
 ### Chamise
 
@@ -1718,7 +1720,7 @@ Observers have recorded 262 bird species in Yosemite. About 165 live here or mig
 ### Counted from the road
 
 - **Observers have counted birds between Crane Flat and Hetch Hetchy in 46 summers since 1972.** On one June morning a year, they stop 50 times in 24.5 miles and record every bird they hear or see in three minutes. The road is one of more than 4,100 routes in the North American Breeding Bird Survey, which began in 1966. ([North American Breeding Bird Survey, 1966–2025 (USGS), our calculation](https://doi.org/10.5066/P144YU3S); [USGS: About the North American Breeding Bird Survey](https://www.pwrc.usgs.gov/bbs/about/))
-- **The sagebrush east of the Sierra Nevada crest has its own dawn chorus.** On an average June morning, observers near Bodie count 80 green-tailed towhees, 62 Brewer’s sparrows, and 31 sage thrashers. Between Crane Flat and Hetch Hetchy, they find almost none. ([North American Breeding Bird Survey, 1966–2025 (USGS), our calculation](https://doi.org/10.5066/P144YU3S))
+- **The sagebrush east of the Sierra Nevada crest has its own dawn chorus.** On an average June morning, observers near Bodie count 80 green-tailed towhees, 63 Brewer’s sparrows, and 31 sage thrashers. Between Crane Flat and Hetch Hetchy, they find almost none. ([North American Breeding Bird Survey, 1966–2025 (USGS), our calculation](https://doi.org/10.5066/P144YU3S))
 - **Acorn woodpeckers disappear where the oaks end.** On an average June morning, observers count 88 in the foothills near Bass Lake, 14 between Crane Flat and Hetch Hetchy, and none on the three highest survey roads. ([North American Breeding Bird Survey, 1966–2025 (USGS), our calculation](https://doi.org/10.5066/P144YU3S))
 - **From 1966 to 2007, 13 bird species declined across the Sierra Nevada, while 4 increased.** Roadside counts showed golden-crowned kinglets losing 3% a year and olive-sided flycatchers 2.9%. The report covers 145 species of the region’s national parks. ([Steel and others 2012, Avifauna of Sierra Nevada Network Parks (NPS report)](https://birdpop.org/pages/sierraNevadaNatParks.php))
 - **North America has lost nearly 3 billion birds since 1970.** That is a decline of 29%. Scientists reached this estimate in 2019 from the Breeding Bird Survey and other long-term counts. ([Rosenberg and others 2019, Science](https://doi.org/10.1126/science.aaw1313))
@@ -1743,7 +1745,7 @@ Observers have recorded 262 bird species in Yosemite. About 165 live here or mig
 ### Great Gray Owl
 
 - **Vehicles pose a serious threat to Yosemite’s great gray owls.** Since 2003, drivers have struck at least 23 known owls in the Yosemite region, representing at least 11% of the population. ([National Wildlife 2026: Yosemite’s great gray owls](https://nwf.org/Magazines/National-Wildlife/2026/Winter/Conservation/Yosemite-Great-Gray-Owls))
-- **Great gray owls in Yosemite feed primarily on voles and pocket gophers.** By weight, gophers lead: one weighs as much as two voles. ([NPS: What great gray owls eat in Yosemite](https://www.nps.gov/articles/great-gray-owl-prey-inventory-in-yosemite.htm); [Sears 2006: Great gray owls in California, a review](https://www.sierraforestlegacy.org/Resources/Conservation/SierraNevadaWildlife/GreatGrayOwl/GGO-Sears06.pdf); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
+- **Great gray owls in Yosemite feed primarily on voles and pocket gophers.** By weight, gophers lead: one weighs as much as two voles. ([Sears 2006: Great gray owls in California, a review](https://www.sierraforestlegacy.org/Resources/Conservation/SierraNevadaWildlife/GreatGrayOwl/GGO-Sears06.pdf); [Wu and others 2016: Conservation strategy for great gray owls in California](https://birdpop.org/docs/pubs/IBPConservationStrategyVersion1.0.pdf); [Grinnell & Storer 1924, Animal Life in the Yosemite](https://npshistory.com/publications/yose/grinnell-storer/contents.htm))
 - **Great gray owls continued using their meadows after the 2013 Rim Fire.** Of 22 burned meadows occupied before the fire and resurveyed afterward, 21 still held owls. ([ScienceDaily 2019: Great gray owls after the Rim Fire](https://www.sciencedaily.com/releases/2019/01/190129081927.htm))
 
 ### California Spotted Owl
@@ -4924,6 +4926,57 @@ Yosemite is a story about people as well as rock and water. Meet the families wh
 
 - **Old books often leave out the names of the people who did the work.** Hotel guides name the owners. The names of Chinese cooks, Native guides, and laundry workers mostly come from later research. ([NPS: Chinese history](https://www.nps.gov/yose/learn/historyculture/chinesehistory.htm); [J. W. Bingaman, The Ahwahneechees (1966)](https://www.yosemite.ca.us/library/the_ahwahneechees/))
 - **Words of Native people were often written down in broken English by the person who listened.** To-tu-ya’s words come to us that way. They tell us about the listener as well as the speaker. ([R. H. Taylor, The Last Survivor (1932)](https://www.yosemite.ca.us/library/the_last_survivor/))
+
+## Yosemite’s meadows
+
+Meadows cover only 3% of Yosemite, yet they may hold a third of its plant species. Cut one open, and you find a sponge of peat and roots, groundwater that rises and falls, thousands of insects, voles, pocket gophers, and an owl listening for both.
+
+### Meadows across the park
+
+- **Meadows cover about 3% of the park and may hold a third of its plant species.** Yosemite contains nearly 3,000 meadows stretching from 3,300 feet to more than 12,000 feet. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Many Yosemite meadows are thousands of years old.** Most have remained stable for about 10,000 years, and the topsoil at Tuolumne Meadows is more than 2,000 years old. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm); [NPS: Tuolumne Meadows](https://www.nps.gov/yose/learn/nature/tuolumne.htm))
+- **Some meadows grow on deep layers of their own dead plants.** Called fens, these wetlands stay so saturated that dead plants cannot fully decay, accumulating as peat at least 16 inches deep. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Yosemite Valley once held more than 700 acres of meadow; today just over 300 acres remain.** Guardian Galen Clark wrote in 1894 that the open meadow he first saw in 1855 was four times as large. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **In 1870, an estimated 12,000 to 15,000 sheep grazed Tuolumne Meadows.** Geologist Joseph LeConte recorded the count as he rode through the high country. ([NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Lodgepole pines are encroaching on high-country meadows.** Scientists are still teasing apart how much comes from warming climate and how much stems from wildlife and past grazing. ([USGS: Lodgepole pines and mountain meadows](https://www.usgs.gov/news/12-days-conifers-lodgepole-pines-and-mountain-meadows))
+
+### Water and peat
+
+- **Water separates a fen from a wet meadow.** Groundwater keeps a fen soaked, so dead plants pile up as peat. In a wet meadow, water stands near the surface for only part of the summer. ([NPS Sierra Nevada Network: Wetland monitoring](https://www.nps.gov/articles/sien-monitoring-wetlands.htm); [NPS: Meadows](https://www.nps.gov/yose/learn/nature/meadows.htm))
+- **Peat grows about 7 inches in a century.** US Geological Survey and park scientists dated the upper layers of three Yosemite fens between about 6,800 and 8,200 feet. ([US Geological Survey: carbon stored in Yosemite fens](https://pubs.usgs.gov/publication/70170222))
+- **Seven fens in Yosemite hold 17 to 56 inches of peat.** National Park Service crews cored them about five feet deep from 2015 to 2020. Of 14 wet meadows cored the same way, 10 held no peat. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627))
+- **Two wells in one wetland can stand worlds apart.** In September 2018, near 9,700 feet, water lay 2 inches below the surface of a fen and 43 inches below the wet meadow beside it. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627))
+- **Even a fen can run dry.** In September 2018, crews read three fen wells. Two held no standing water. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627))
+- **Seven of 21 wetland soil cores hold signs of fire.** Crews noted charcoal, charred peat, or other traces of fire below the surface. Nobody has dated these layers, so the age of the fires is unknown. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627))
+- **Pumping a single well can drain a fen.** In a Yosemite wetland studied by hydrologists, pumping in years with little snow drew the water down to the bottom of the peat by midsummer. Their computer model shows that less pumping would have kept it higher, even in the dry year of 2004. ([Cooper and others 2015, Journal of Hydrology: Regional Studies](https://doi.org/10.1016/j.ejrh.2014.10.002))
+
+### Plants, square by square
+
+- **An average square meter of wetland holds 13 kinds of plants.** Crews listed every plant and moss in 188 test squares, each a little over three feet on a side. The poorest held 3 kinds, the richest 27. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627))
+- **Wet meadows hold more kinds of plants than fens.** A square meter of wet meadow averaged 14 kinds, a square meter of fen 11. In the fens, sphagnum moss alone covered about a fifth of the ground. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627))
+- **One sedge builds much of the high meadows.** Holm’s sedge covered more of the test squares than any other flowering plant, about 10% on average. Its dense roots hold soil and feed peat. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627); [Cooper and others 2026, Journal of Geophysical Research: Biogeosciences](https://doi.org/10.1029/2026JG009823))
+- **Tuolumne Meadows is losing carbon from its soil.** From 2017 to 2019, the soil gave off about 1.3% of its carbon each year. Researchers trace the loss to livestock grazing in the 1800s, which replaced long-lived sedges with sparse, short-lived plants. ([Cooper and others 2026, Journal of Geophysical Research: Biogeosciences](https://doi.org/10.1029/2026JG009823))
+
+### Insects and spiders in the grass
+
+- **More than half of the animals in a meadow net drink plant sap.** Leafhoppers and planthoppers made up 54% of 19,005 small animals that crews swept from 16 Yosemite wetlands. Flies came next, with 30%. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627))
+- **One net sample held 3,676 animals, another held none.** The full net came from a wet meadow near 7,200 feet in June 2017, the empty one from a meadow near 10,200 feet in September 2018. A typical sample held about 180. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627))
+- **Leafhoppers sing, but people cannot hear them.** They make songs with organs at the base of the abdomen, much as cicadas do. Most of these songs are too faint for human ears. ([Illinois Natural History Survey: Questions about leafhoppers](https://leafhopper.inhs.illinois.edu/about-leafhoppers/leafhopper-faqs/))
+- **A meadow quiets as summer dries it.** In Poopenaut Valley below Hetch Hetchy, net sweeps caught fewer animals as the wetland dried. Across 16 wetlands in the park, a typical sample held 347 animals in June and July, and 136 in August and September (this project’s calculation). ([Holmquist and Schmidt-Gengenbach 2020, Wetlands](https://doi.org/10.1007/s13157-019-01175-6); [NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627))
+- **Heavy foot traffic nearly empties a meadow of insects.** In a 2008 study at Tuolumne Meadows, moderately used plots held over 30 times more small animals than heavily used plots, and their plants stood three times as tall. ([Holmquist and Schmidt-Gengenbach 2008, report on foot traffic in Tuolumne Meadows](https://home.nps.gov/yose/learn/management/upload/Holmquist-Schmidt-2008-trampling.pdf))
+- **Ants are scarce in wet meadows.** Crews set out 88 baits of honey and tuna in Yosemite’s wetlands, and ants came to only four. In Yosemite Valley, ants rank among the most abundant insects. ([NPS wetland monitoring data, 2014–2022 (our counts)](https://irma.nps.gov/DataStore/Reference/Profile/2321627); [NPS: Insects](https://www.nps.gov/yose/learn/nature/insects.htm))
+
+### Restoring a meadow
+
+- **Degraded meadows can recover with restoration.** In 2002, crews filled four historic drainage ditches in Cook’s Meadow. From August 2023 to June 2025, crews restored 230 acres at Ackerson Meadow and planted more than 457,000 native plants in the largest wetland restoration in park history. ([NPS: Ecological restoration](https://www.nps.gov/yose/learn/nature/ecorestoration.htm); [NPS: Ackerson Meadow restoration](https://www.nps.gov/yose/getinvolved/ackersonmeadow.htm))
+- **An erosion gully three and a half miles long had drained Ackerson Meadow.** Measuring up to 14 feet deep and 150 feet wide, it took 162,000 cubic yards of soil and wood chips for crews to refill. ([NPS: Ackerson Meadow restoration](https://www.nps.gov/yose/getinvolved/ackersonmeadow.htm))
+- **Restoration crews mimic beaver dams to slow runoff.** In 2025, crews installed 20 beaver-dam analogs across channels in Ackerson Meadow to slow water and rewet the soil. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **Rare wildflowers spread rapidly once meadow water returns.** Two rare plant species covered 43 acres of one meadow before restoration and expanded to nearly 98 acres afterward. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **An old parking lot beside Tenaya Lake is now a restored patch of native plants.** Tribal crews planted the final 2,500 native plants across two and a half acres in August 2025. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **A deeply worn trail can damage a meadow beyond natural recovery.** At wilderness Kerrick Meadow in 2025, crews relocated 3,912 feet of trail and restored 626 feet of meadow, with work scheduled to continue through 2027. (“Yosemite Science”, annual review of research, volume 1, 2026 (field season 2025))
+- **In 2021, erosion gullies in one Tuolumne meadow cut up to 5 feet deep and 15 feet wide.** The meadow below Pothole Dome covers only 5.65 acres. Those gullies drained it like a bathtub, allowing dry-site plants and pines to move in. ([Yosemite National Park: Pothole Thumb meadow restoration](https://storymaps.arcgis.com/stories/68f5ed6441f040fd980f42d791b61211))
+- **In 2022 and 2023, park crews and volunteers filled the Pothole Dome meadow gullies.** Now water can spread across the entire meadow again. ([Yosemite National Park: Pothole Thumb meadow restoration](https://storymaps.arcgis.com/stories/68f5ed6441f040fd980f42d791b61211))
+- **Planted sedges take hold in Tuolumne Meadows, but the soil needs longer.** Three of four Holm’s sedge seedlings survived to their fourth summer, and their roots grew more than sixfold. The meadow as a whole still lost carbon. ([Cooper and others 2026, Journal of Geophysical Research: Biogeosciences](https://doi.org/10.1029/2026JG009823))
 
 ## Giant sequoia
 

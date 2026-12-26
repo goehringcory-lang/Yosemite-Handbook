@@ -11,7 +11,7 @@ export const NODES = {
   ice: ['Glaciers', 7, 37, 'ice'],
   rock: ['Rock and soil', 10, 57, 'rock'],
   fire: ['Fire', 66, 39, 'fire'],
-  meadow: ['Meadows', 42, 52, 'plants'],
+  meadow: ['Meadows', 42, 52, 'meadows'],
   forest: ['Forest', 87, 17, 'forest'],
   oaks: ['Black oaks', 81, 72, 'oak'],
   frogs: ['Frogs and toads', 23, 70, 'water'],

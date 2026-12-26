@@ -1,9 +1,8 @@
 // Scenes for the second half of the human story: names, Muir's ice, Hetch Hetchy, rangers, changed minds and crowds
 import { H, S, fmt, frame, mark } from './chart.js';
-import { env, canvas, css, clamp, rng, disc, words, steps, quote, num, headRoom, MONTH, MO } from './kit.js';
+import { env, canvas, css, clamp, rng, disc, words, steps, quote, num, headRoom } from './kit.js';
 import { LZ, img } from './data.js';
 import { quiz } from './quiz.js';
-import { get } from './guide.js';
 const A = new Proxy({}, { get: (_, k) => env.A[k] });
 // ---- names on the map
 const GP = {
@@ -935,76 +934,6 @@ export const HS3 = {
     });
     A.note('Points are evenly spaced for easy selection.');
   },
-  rang_notes() {
-    const N = [...env.D.notes.n].sort((a, b) => a[2] - b[2] || a[0] - b[0]),
-      y0 = 1919,
-      y1 = 1984;
-    let k = N.findIndex(n => n[0] === new Date().getMonth() + 1);
-    if (k < 0) k = 0;
-    let B = [],
-      tx;
-    const show = i => {
-      k = (i + N.length) % N.length;
-      const n = N[k];
-      B.forEach((b, j) => b.classList.toggle('on', j === k));
-      tx.textContent = '';
-      tx.scrollTop = 0;
-      H('p', { class: 'dim' }, tx, `${MONTH[n[0] - 1]}${n[1] ? ' ' + n[1] : ''}, ${n[2]}`);
-      H('h3', {}, tx, n[3]);
-      H('p', {}, tx, n[4]);
-      if (n[6]) {
-        H('strong', {}, tx, 'Today');
-        H('p', {}, tx, n[6]);
-      }
-      H('p', { class: 'dim' }, tx, n[5]);
-      const id = n[7].split('.')[0],
-        c = get(id);
-      if (c) {
-        const b = H('button', { type: 'button', class: 'btn' }, tx, 'Open ' + c.nav);
-        b.addEventListener('click', () => A.go(n[7]));
-      }
-    };
-    A.pane(h => {
-      const v = H('div', { class: 'v plainv' }, h);
-      tx = H('div', { class: 't paper', 'aria-live': 'polite' }, h);
-      const p = H('div', { class: 'ntp' }, v);
-      for (let y = 1920; y <= 1980; y += 10)
-        H('span', { class: 'ny', style: `top:${(1 - (y - y0) / (y1 - y0)) * 100}%` }, p, String(y));
-      MO.forEach((m, i) => {
-        H('span', { class: 'nm', style: `left:${((i + 0.5) / 12) * 100}%` }, p, m);
-        i && H('i', { style: `left:${(i / 12) * 100}%` }, p);
-      });
-      B = N.map((n, i) => {
-        const day = n[0] - 1 + ((n[1] || 15) - 0.5) / 31,
-          b = H(
-            'button',
-            {
-              type: 'button',
-              'aria-label': `${MONTH[n[0] - 1]} ${n[2]}: ${n[3]}`,
-              style: `left:${(day / 12) * 100}%;top:${(1 - (n[2] - y0 + 0.3) / (y1 - y0)) * 100}%`,
-            },
-            p,
-          );
-        b.addEventListener('click', () => show(i));
-        b.addEventListener('mouseenter', () => show(i));
-        return b;
-      });
-      show(k);
-    }, 'duo');
-    A.btn('Earlier', () => show(k - 1));
-    A.btn('Later', () => show(k + 1), true);
-    A.btn('One from this month', () => {
-      const m = new Date().getMonth() + 1,
-        L = N.map((n, i) => (n[0] === m ? i : -1)).filter(i => i >= 0);
-      L.length && show(L[(L.indexOf(k) + 1) % L.length]);
-    });
-    A.note('Most entries come from Yosemite Nature Notes. The full magazine is free to read online.');
-    A.table(
-      ['Month', 'Day', 'Year', 'Title', 'Note', 'Source'],
-      N.map(n => [MO[n[0] - 1], n[1] || '', n[2], n[3], n[4], n[5]]),
-    );
-  },
-
   minds_game() {
     A.pane(
       h =>

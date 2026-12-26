@@ -348,7 +348,7 @@ export const HUM = [
     id: 'names',
     nav: 'Names',
     theme: 'Every place name on a Yosemite map reflects a human decision, and often an older Indigenous name came before it.',
-    short: 'Explore 59 place-name stories on the map and test your knowledge in a guessing game.',
+    short: 'Explore 59 place-name stories on the map, test your knowledge in a guessing game, and read what people wrote about 43 places.',
     s: [
       {
         k: 'names_map',
@@ -361,6 +361,12 @@ export const HUM = [
         t: 'Guess the reason',
         b: ['Ten names', 'with three stories apiece, and only one true'],
         p: 'Good preparation before a season starts: read each name, choose the origin story you believe, and locate the feature on the map.',
+      },
+      {
+        k: 'notes_map',
+        t: 'Written on the spot',
+        b: ['73 notes', 'about 43 places, 1851 to 1958'],
+        p: 'Long before cameras were common, people carried Yosemite home in words. Each light marks a cliff, a lake, a fall, or a grove that someone described in a letter, a book, or Yosemite Nature Notes. Select a light to fly there and read the note, or press Play to follow the writers from the oldest to the newest. Half Dome alone has seven notes: in 1863 William Brewer calls it entirely inaccessible, and later writers tell of the first climb, a campfire on top, and lightning on the cables. Where the park has changed, a line says what is true today.',
       },
     ],
     tell: {
@@ -564,8 +570,8 @@ export const HUM = [
       {
         k: 'rang_notes',
         t: 'Explore the field notebook',
-        b: ['33 entries', 'from Yosemite Nature Notes, 1922 to 1980'],
-        p: 'Each dot marks an observation recorded by a Yosemite ranger or naturalist, plotted by calendar date from left to right and by year from bottom to top. Select any dot to read the entry, starting with one from this month.',
+        b: ['189 entries', 'with a date, 1851 to 1980'],
+        p: 'Each dot marks something that a scientist, a traveler, or a park naturalist saw in Yosemite and wrote down, plotted by calendar date from left to right and by year from bottom to top. The strip at the foot holds the 1800s. Zoologists from the University of California follow in the 1910s, and Yosemite Nature Notes begins in 1922. Colors separate mammals, birds, small life, plants, and the land and its people. Select any dot to read the entry, starting with one from this month.',
       },
     ],
     tell: {
@@ -580,7 +586,7 @@ export const HUM = [
       by: 'Ranger Shelton Johnson, High Country News, 2016',
       now: 'While researching Yosemite’s archives, Johnson found a faded 1899 photograph of five Black soldiers in the high country and has spent years sharing their history. One photograph, noticed closely, reshaped how Yosemite tells its story.',
     },
-    know: 'Yosemite Nature Notes published from 1922 to 1961 and was later revived. The entries featured here were selected by hand from scanned issues and verified against the original pages.',
+    know: 'Yosemite Nature Notes published from 1922 to 1961 and was later revived. The entries featured here were selected by hand from scanned issues and old books, and every quotation was compared with the scanned page.',
     sure: [
       ['Strong', 'Dates and names recorded in Yosemite Nature Notes and published ranger histories.'],
       ['Limits', 'A single field sighting is an anecdote; it becomes scientific data when many observers record consistently over decades.'],

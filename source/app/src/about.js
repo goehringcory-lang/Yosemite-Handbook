@@ -83,6 +83,7 @@ const DATA = [
       'Trees and elevation ranges: National Park Service vegetation plots from 1988 to 1993 and from 1998 and 1999, plus the 1997 vegetation map interpreted from aerial photographs. Elevation ranges are this project’s own count.',
       'Mountain profile behind the elevation climb on the Trees page: Built from the USGS 3D Elevation Program elevation grid and colored using the 1997 vegetation map.',
       'Meadows: National Park Service vegetation map, 1997.',
+      'Life in a meadow: National Park Service wetland monitoring in the Sierra Nevada, 2014 to 2022, public domain (doi:10.57830/2321627). Counts are this project’s own. Meadows appear only by type and rounded elevation. The scenes are 3D renderings made for this handbook in Blender.',
     ],
   ],
   [
@@ -95,6 +96,9 @@ const DATA = [
       'Sightings maps on the species cards: research-grade observations from the iNaturalist Open Dataset, November 2026, counted in squares of 200 m, or of 1 km for animals that people collect. Many photographs behind them are licensed for noncommercial use. Locations that iNaturalist blurs are left out. No sighting of a protected or rare species is shown or stored.',
       'Mammal map: Museum specimens and photographic sightings shared through GBIF, tallied in 1 km grid squares. Many carry noncommercial licenses. Elevation ranges draw on those records, Grinnell and Storer, later resurveys, park studies, and the California Department of Fish and Wildlife.',
       'Fish and frog map: Waterways from the USGS National Hydrography Dataset. Common species and trout come from GBIF records tallied in 1 km grid squares, many with noncommercial licenses. No locations of protected frogs, toads, or turtles are displayed or stored.',
+      'Weeds of 1998 and 1999: Gerlach and others (2003), US Geological Survey Open-File Report 02-170, with the tables of that survey and the log of weeds removed in 1998 (USGS and National Park Service). Names of plants follow the survey, and some have changed since. The names of the crews are left out.',
+      'Photographs beside the weed map: iNaturalist Open Dataset, CC0 or CC BY 4.0, cropped and resized. Each one names its photographer and links to its original. Most were taken outside Yosemite.',
+      'Weed seeds on a sock, and the meadow of weeds removed in 1998: 3D renderings created for this handbook in Blender from published measurements. The Valley behind the meadow is built from the 2019 USGS lidar scan, Sentinel-2 imagery (contains modified Copernicus Sentinel data), and the canopy height map of Meta and the World Resources Institute.',
       'Birds: National Park Service landbird counts, Sierra Nevada Network, 2011 to 2024.',
       'Roadside birds: North American Breeding Bird Survey Dataset 1966–2025, US Geological Survey (Ziolkowski and others 2026), with thanks to the volunteers who counted. Averages and comparisons are this project’s own work. Route lines: California Department of Fish and Wildlife, USGS Patuxent Wildlife Research Center, and OpenStreetMap contributors via the Overture Maps Foundation. Road strips: Landsat and Copernicus Sentinel-2 images.',
       'Frogs: USGS monitoring records from one Yosemite meadow, 2003 to 2022.',
@@ -118,6 +122,7 @@ const DATA = [
       'Laws, letters, and reports: US Congress, the National Archives, the National Park Service, and Linda Wedel Greene’s historic resource study of Yosemite (1987).',
       'Park boundaries: Drawn for this handbook from the text of each enabling statute and the Public Land Survey System. US outline: US Census Bureau, prepared by the us-atlas project (ISC license).',
       'Place names, ranger notes, and quotations: Historic Yosemite books, Yosemite Nature Notes (1922 to 1980 in this handbook), and Yosemite magazine.',
+      'Old field notes: Yosemite Nature Notes through the Yosemite Online Library, and books printed before 1931 by Joseph Grinnell and Tracy Storer, John Muir, William Brewer, Joseph LeConte, James Hutchings, J. Smeaton Chase, Mary Elizabeth Parsons, Harvey and Carlotta Hall, and others, through the Yosemite Online Library and the Biodiversity Heritage Library. Each note names its writer and links to the printed page. Spelling is as printed. A row of three periods shows where words are left out.',
       'Visitation: National Park Service visitor statistics. Counts before 1979 come from a separately compiled public record.',
       'Roads and rivers: USGS National Map.',
       'Old Village: Ansel Hall’s 1920 map, public domain. Modern buildings, trails, and river channels: OpenStreetMap contributors via the Overture Maps Foundation (Open Database License).',
@@ -217,6 +222,9 @@ export function about(p, band) {
       ...Object.values(LZ('pics').hero).map(x => x.by),
       ...LZ('sp').sp.map(s => s.by),
       ...Object.values(LZ('field').p).map(x => x.by),
+      ...Object.values(LZ('meadowpics').plants).map(x => x.by),
+      ...Object.values(LZ('meadowpics').bugphotos).map(x => x.by),
+      ...Object.values(LZ('weedpics')).map(x => x.by).filter(Boolean),
     ]),
   ].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base' }));
   para(d, by.join(', ') + '.');

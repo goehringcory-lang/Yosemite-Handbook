@@ -291,6 +291,7 @@ Acres count ground inside the park (745,968 acres in these squares).
 Source: North American Breeding Bird Survey Dataset 1966 to 2025, US Geological Survey (Ziolkowski, Lutmerding, Skalos, English, and Hudson 2026,
 doi.org/10.5066/P144YU3S), public domain (CC0). USGS asks to thank the volunteers. `scripts/bird_survey/survey.py` writes the numbers,
 `compare.py` makes the comparison below. Only counts that met the survey's own rules are used (RunType 1), and only the standard run (RPID 101).
+`d_bbs.json` holds whole counts of all mornings together. The pictures divide them by the number of mornings and round once. A half rounds up.
 
 | Road (route) | Mornings since 1997 | Birds | Species | Feet |
 |---|---|---|---|---|
@@ -298,8 +299,8 @@ doi.org/10.5066/P144YU3S), public domain (CC0). USGS asks to thank the volunteer
 | Wawona (422) | 22, to 2025 | 466 | 59 | 2,375 to 4,684 |
 | Coulterville (421) | 21, to 2019 | 416 | 48 | 1,991 to 3,801 |
 | Strawberry (434) | 20, to 2019 | 365 | 43 | 3,409 to 5,981 |
-| Tuolumne Grove (156) | 28, to 2025 | 462 | 56 | 3,954 to 6,285 |
-| Dardanelle (18) | 22, to 2019 | 258 | 42 | 5,782 to 9,574 |
+| Tuolumne Grove (156) | 28, to 2025 | 462 | 57 | 3,954 to 6,285 |
+| Dardanelle (18) | 22, to 2019 | 259 | 42 | 5,782 to 9,574 |
 | Crestview (426) | 17, to 2025 | 311 | 34 | 7,943 to 9,091 |
 | Bodie (96) | 24, to 2025 | 409 | 39 | 6,741 to 8,511 |
 
@@ -318,18 +319,18 @@ morning (`compare.py`):
 
 | Bird | Inside the fire | Three other roads | Change against the other roads (95% interval) |
 |---|---|---|---|
-| Lazuli bunting | 4.2 to 11.7 | 9.5 to 9.4 | 2.8 (1.3 to 5.9) |
-| Mountain quail | 9.6 to 17.1 | 15.7 to 8.3 | 3.2 (1.5 to 7.0) |
-| Fox sparrow | 4.2 to 7.9 | 28.4 to 23.1 | 2.3 (1.5 to 3.7) |
-| Western tanager | 12.4 to 17.5 | 63.3 to 59.3 | 1.5 (1.2 to 2.0) |
+| Lazuli bunting | 4.3 to 11.7 | 9.5 to 9.4 | 2.8 (1.3 to 5.9) |
+| Mountain quail | 9.6 to 17.1 | 15.7 to 8.3 | 3.3 (1.5 to 7.0) |
+| Fox sparrow | 4.3 to 7.9 | 28.4 to 23.1 | 2.3 (1.5 to 3.7) |
+| Western tanager | 12.4 to 17.5 | 63.3 to 59.3 | 1.5 (1.1 to 2.0) |
 | Golden-crowned kinglet | 8.1 to 1.3 | 12.2 to 8.6 | 0.24 (0.08 to 0.73) |
 | Wrentit | 4.1 to 1.1 | 14.2 to 10.9 | 0.35 (0.15 to 0.78) |
-| Mountain chickadee | 11.0 to 4.2 | 40.5 to 27.8 | 0.55 (0.33 to 0.93) |
+| Mountain chickadee | 11.0 to 4.2 | 40.5 to 27.9 | 0.55 (0.33 to 0.93) |
 | Yellow-rumped warbler | 37.0 to 22.8 | 43.7 to 40.0 | 0.69 (0.47 to 0.99) |
-| Red-breasted nuthatch | 27.2 to 13.9 | 34.1 to 23.9 | 0.74 (0.55 to 0.99) |
+| Red-breasted nuthatch | 27.3 to 13.9 | 34.1 to 23.9 | 0.74 (0.55 to 0.99) |
 | Hermit warbler | 14.8 to 4.5 | 37.3 to 14.7 | 0.75 (0.42 to 1.36), no clear difference |
 | Western bluebird | 0.6 to 2.5 | 1.0 to 3.8 | 0.78 (0.12 to 5.2), no clear difference |
-| American robin | 19.6 to 20.0 | 42.5 to 34.6 | 1.29 (0.91 to 1.82) |
+| American robin | 19.6 to 20.0 | 42.5 to 34.7 | 1.29 (0.91 to 1.82) |
 | Steller's jay | 11.5 to 12.2 | 44.9 to 37.5 | 1.30 (0.83 to 2.03) |
 | Black-headed grosbeak | 10.8 to 10.6 | 43.6 to 36.0 | 1.20 (0.81 to 1.78) |
 
@@ -340,7 +341,7 @@ morning (`compare.py`):
 - With only the years that all four roads share (2006 to 2019, `compare.py SURVEY_FOLDER 2019`), mountain quail (2.8 times), western tanager (1.5), fox sparrow (1.8), golden-crowned kinglet
   (0.27), and mountain chickadee (0.49) still stand out. Lazuli bunting (2.1, interval 0.9 to 4.7), wrentit (0.43, 0.16 to 1.15), nuthatch (0.73, 0.52 to 1.01), and
   yellow-rumped warbler (0.78, 0.55 to 1.11) keep their direction but are less certain. The hermit warbler shows no difference (1.1).
-- With any one of the three roads left out, every bird keeps its direction (bunting 2.3 to 3.5 times, kinglet 0.17 to 0.30). Without Strawberry, the road
+- With any one of the three roads left out, every bird with a clear difference keeps its direction (bunting 2.3 to 3.4 times, kinglet 0.17 to 0.30). Without Strawberry, the road
   that weighs most, only tanager, fox sparrow, and wrentit still stand out clearly. The nuthatch and the yellow-rumped warbler are close calls either way.
 
 ### Limits, also said in the handbook
@@ -365,3 +366,158 @@ morning (`compare.py`):
 - Daily food: about 90 g for a captive female (Bull and Duncan 1993), up to seven vole-sized animals on a winter day (Duncan 1992), more than 1,400 voles a year (Bull and Henjum 1990), all as quoted in the Forest Service's assessment of 2012.
 - Wings: 150 cm in the picture. Grinnell and Storer measured 137 and 135 cm on the two birds of 1915.
 - The meadow in the pictures is no real place, and the animals are models made for the handbook.
+
+## Notes of early naturalists (cards, pages, Rangers, and Place names, added December 26, 2026)
+
+340 notes stand in `data/d_notes.json`: the 33 that the handbook had, and 307 new ones, quoted word for word. The mean quotation has 45 words, the longest 91.
+
+| Source | New notes | Read at |
+|---|---|---|
+| Yosemite Nature Notes, 117 issues, 1922 to 1973, more than 80 named writers | 157 | Yosemite Online Library |
+| Joseph Grinnell and Tracy Storer, Animal Life in the Yosemite, 1924 | 59 | Biodiversity Heritage Library, item 40809 |
+| John Muir: The Mountains of California, 1894 (19); Our National Parks, 1901 (13); “Among the Birds of the Yosemite,” 1898 (6); My First Summer in the Sierra, 1911 (5) | 43 | Biodiversity Heritage Library, items 58868, 114077, 257823, 58959 |
+| William H. Brewer, letters of 1863, printed in Up and Down California, 1930 | 11 | Yosemite Online Library |
+| J. Smeaton Chase, Yosemite Trails, 1911 | 9 | Yosemite Online Library |
+| Joseph LeConte, A Journal of Ramblings, 1875 | 7 | Yosemite Online Library |
+| Mary Elizabeth Parsons, The Wild Flowers of California, 1902 | 5 | Biodiversity Heritage Library, item 122251 |
+| Harvey and Carlotta Hall, A Yosemite Flora, 1912 | 3 | Biodiversity Heritage Library, item 32471 |
+| James Hutchings, 1886 (3); Lafayette Bunnell, 1880 (2); Helen Hunt Jackson, 1878 (2); Horace Greeley, 1860; Thomas Starr King, letter of 1861; Frederick Law Olmsted, 1865; Josiah Whitney, 1868; Constance Gordon-Cumming, 1884; W. E. Dennison, letter of 1885 in Francis Farquhar, Place Names of the High Sierra, 1926 | 13 | Yosemite Online Library |
+
+### Rights
+
+- Everything printed in 1930 or earlier is in the public domain in the United States in 2026. That covers all the books and 25 of the notes from Nature Notes. The Biodiversity Heritage Library marks its copies as free of copyright. The letter of Thomas Starr King is quoted as the Boston Evening Transcript printed it in 1861, without the notes of a later edition.
+- Yosemite Nature Notes was published by the park’s naturalists and the Yosemite Natural History Association. What a park employee wrote as part of the job is a work of the US government and has no copyright. 55 issues from 1925 to 1930 say that their articles are not copyrighted, so that the press can use them freely. The monthly issues from 1931 to 1961 carry no copyright notice, apart from single poems, pictures, and reprinted articles.
+- The later bulletins do carry one, in the name of the association, from January 1971 on. Two notes quote from them, 59 words from 41(4) of December 1971 and 56 words from 43(1) of April 1973. Those are short quotations with credit. Anyone who wants none at all can turn these two into summaries: “A lobster in the Merced” and “If in doubt, don’t”.
+- 132 notes were printed in Nature Notes after 1930, some by visitors and guest scientists. They are short, 46 words in the mean and 83 at most, and each names its writer, issue, and date and links to the issue. No more than 180 words come from any one of these issues.
+- Articles that Nature Notes reprinted from books, magazines, or newspapers, and pieces with a copyright line of their own, are not quoted. More than 20 issues hold such pieces, for example 5(6), 14(4), 24(7), 33(10), 34(5), 37(7), and 38(8). Where a quotation comes from one of these issues, it was checked that it stands in another article, written for Nature Notes.
+
+### How the quotations were checked
+
+- The text of the scans was read by a machine and holds errors. A program compared each quotation with the raw text of its scanned page and listed every word it could not find there. These were read by eye in the raw text, and accents and doubtful words of the books on an image of the page. For the book by Grinnell and Storer, two scans were compared.
+- Spelling, capitals, and old names stay as printed. Errors of the scan are set right. A row of three periods shows where words are left out, and quotation marks inside a quotation are single. Words in square brackets are ours.
+- The date is the day or month that the writer names. Where the writer names none, the note carries only a year: the year of the observation if the text gives it, otherwise the year of printing. Such notes are not in the calendar.
+- One date in print cannot be right: issue 5(9) of Nature Notes is dated September 30, 1926, and holds a note of October 14. The source line of that note says so.
+- Page numbers of the books are those printed on the page. The Biodiversity Heritage Library’s copy of The Mountains of California is a printing of 1898.
+
+### The line under a quotation
+
+79 of the new notes carry a line in the handbook’s own words. “Today” tells how things are now, “Since then” what happened later, and “Background” what helps to understand the note. Each line has a source of its own, park pages first, or rests on the page that is quoted. It stands where an old practice or an old fact could mislead: feeding animals, digging up plants, stocking fish, wading above a waterfall, catching snakes, the height of El Capitan, the age of sequoias, and names that botanists have changed.
+
+### Places on the map
+
+- 73 notes name a place that visitors know, 43 places in all. The points come from the handbook’s own lists of places and names. Seven were added: Old Village, Mount Dana, Happy Isles, Curry Village, Tunnel View, the Lyell Glacier, and one point for Yosemite Valley as a whole.
+- The light stands at the place the note is about, not where the writer stood.
+
+### Left out on purpose
+
+- Where a protected animal nests or lives, and where a rare plant grows. Notes about such species are quoted without their place, and none of them is on the map. One exception: the ram that came out of the ice of the Lyell Glacier in 1933. It had died centuries before.
+- Slurs. Several old books and issues hold them. Where a chapter holds one, only sentences without it are quoted.
+- Sacred stories, village sites, and graves. Two of the new notes touch on Native history, and the line under each names the Tribe or says what happened. No Tribe has reviewed them.
+- Names and fates of people who had accidents.
+- First aid for snakebites as old issues print it. It is out of date.
+
+### Limits
+
+- The choice of notes is ours. It follows what was well observed and well told, and what fits a page. It is not a sample, and nothing about trends can be read from it.
+- A few writers wrote much more than others. Women whose notes stand here include Enid Michael (17 notes), Mary Elizabeth Parsons (5), Carlotta Hall, Helen Hunt Jackson, Constance Gordon-Cumming, Helen Sharsmith, and Mary Curry Tresidder. No Native writer was found in these sources.
+- Searched were the 511 issues of Yosemite Nature Notes in the Yosemite Online Library, about 90 of its books, and the books named above. Other archives may hold more.
+
+## Weeds of 1998 and 1999 (Plants page, added December 26, 2026)
+
+Source: Gerlach, Moore, Johnson, Roy, Whitmarsh, Lubin, Graber, Haultain, Pfaff, and Keeley 2003, Alien plant species threat assessment and
+management prioritization for Sequoia-Kings Canyon and Yosemite National Parks, USGS Open-File Report 02-170, and the tables of that survey
+(USGS and National Park Service). `scripts/weeds/build_data.py` turns the tables into `d_weeds.json`.
+
+| Type of place | Places | Kinds of weeds, average | Most at one place |
+|---|---|---|---|
+| Campgrounds | 15 | 14.1 | 57, Lower River Campground |
+| Corrals | 9 | 18.1 | 35 |
+| Developed areas | 23 | 22.4 | 57, Old El Portal, lower part |
+| Roads | 24 | 10.5 | 31 |
+| Trails | 28 | 7.2 | 34 |
+
+- 125 kinds of non-native plants at 99 places. 93 places had some, six had none, and all six lie above 7,400 feet: Glacier Point Road at Mono Meadow,
+  Sunrise Trail at Tenaya Lake, Cathedral Lakes Trail, May Lake Trail, and the High Sierra camps at Sunrise and May Lake.
+- By elevation, the average number of kinds: 21.6 from 3,000 to 5,000 feet, 8.6 from 5,000 to 7,000, 3.1 from 7,000 to 9,000.
+- Above 7,400 feet: four corrals had 9, 2, 10, and 8 kinds (average 7.25), ten trails had 0 to 4 (average 1.6). The handbook used to say
+  "meadows with pack-stock corrals". The numbers belong to the corrals, and to those two summers, so the sentence was corrected.
+- Found most often: Kentucky bluegrass at 55 places, sheep sorrel at 53, cheatgrass at 52. Cheatgrass grew along 15 of 28 trails, more than any other weed.
+- The log of 1998: 91,605 plants in 255 entries on 42 days between June 16 and August 24. Eighteen entries of 1,000 plants or more make up
+  63,181 of them, and most of these are round numbers. The largest is 20,000 Jerusalem oak goosefoot at Yellow Pines Campground on July 25.
+  So the handbook always says "about". At one square foot for each plant they fill 2.1 acres.
+
+### Checks
+
+- The printed report gives 123 kinds, and its Table 2 gives the kinds for each place. Our counts match that table within one to three.
+  We leave out plants that are native to California, plants known only to genus, and the five plots outside campgrounds. Second visits
+  to four places are joined with the first.
+- Roads and trails of 1999 were searched without counting plants. On the map their heads have a middle size, and the words say "found, not counted".
+- What happened since comes from the park: its Invasive Plant Management Work Plan for 2024 (which reports on 2023), and its pages on invasive plants,
+  their treatment (August 5, 2024), and their management (December 2, 2025). On velvet grass: "infests hundreds of acres of Yosemite meadows". On yellow
+  star-thistle: 19.1 gross acres treated, "drastic reductions since treatments began". On Himalayan blackberry: 130 canopy acres at its peak,
+  "less than 6 canopy acres" along the Merced River now. On bull thistle: "presently the most widespread high-priority invasive plant in Yosemite".
+- The seeds on the sock are drawn from published measurements (US Forest Service, Cal-IPC, University of California, USDA). All nine grew in
+  the park in 1998 or 1999. No study measured which seeds hikers in Yosemite carry, and the handbook does not claim one.
+
+### Limits, also said in the handbook
+
+- Two summers, and mostly places that people and pack stock use. The survey shows neither the whole park nor today.
+- Do not compare the kinds at two places as if both had been searched for the same time.
+
+### Left out
+
+- The names of the crews and volunteers, and every plant that is native to California. Only weeds are shown, so no place of a rare plant
+  can appear.
+
+## Meadows page
+
+- Wetland monitoring data, National Park Service, Sierra Nevada Network, 2014 to 2022 (doi:10.57830/2321627, public domain). Only the rows of Yosemite: 16 wetlands, 21 plots (7 fens, 14 wet meadows), 48 visits from 2015 to 2020. All counts are this project's own, made by `scripts/meadow/make_data.py` and counted a second time with separate code.
+- The wetlands were drawn at random (GRTS) so that they stand for the whole park. Two of them share one name in the tables, so count them by the GRTS number and never by the name.
+- Site protection: a wetland appears by its type and its elevation, rounded to a hundred feet. No name, coordinate, well number, or map stands in the page, the data, or the scripts. Plants that are rare in California stand in the lists without their names.
+
+### Water and soil
+
+- Depth to water is in centimeters below the ground, a minus is above it. One value (4 cm above the soil) stands only in the crew's notes, because the well was broken. "Dry" is an empty value or the note "No standing water." Where the crew wrote how deep the dry well reached (111 and 153 cm), the picture draws it that deep, otherwise to 150 cm.
+- "Within a foot" is 30.5 cm or less. Fens: 12 of 15 readings. Wet meadows: 15 of 32. Dry wells count as readings.
+- Two wells in one wetland near 9,700 feet were read on five visits. Fen: 2 cm above the ground, then 0, 0, 5, and 11 cm below it. Wet meadow: 64, 32, 4, 110, and 109 cm below it. The 2 and 43 inches of September 2018 are 5 and 110 cm.
+- September 2018: crews read three fen wells. One held water at 5 cm. The two others held none, one of them down to 111 cm. Three wells are too few for a percentage.
+- Each well was read once a summer at most, between June and September. The readings do not show a trend, and the page claims none.
+- Peat is the sum of all layers that the crew called peat (by the von Post scale, or in words). The first count stopped at a thin layer of clay and gave 9 inches for one fen. The seven fens hold 142, 119, 110, 109, 69, 47, and 42 cm, or 17 to 56 inches. This agrees with the 16 inches (40 cm) of peat that define a fen. 10 of 14 wet meadows hold none.
+- Signs of fire: 7 of 21 cores with the words charcoal, charred, ash, evidence of fire, or fire residue. The pale band in the fen of the picture is not counted, because the crew wrote that it may be volcanic ash. Nobody has dated any of it.
+- Soil colors on the screen come from the crew's Munsell codes. Layers without a code get the usual color of their kind and a pattern.
+- Peat growth of about 7 inches a century: US Geological Survey (`usgsfens`), three Yosemite fens, upper layers only.
+
+### Plants
+
+- 188 squares of one square meter, 60 in fens and 128 in wet meadows. 13.1 kinds of plants and mosses on average, 3 to 27. Fens 10.95, wet meadows 14.1.
+- 205 kinds in the lists of the wetlands, 170 of them inside a square. The kinds, varieties, and unnamed members of a genus are grouped for the picture, so its legend is shorter.
+- Holm's sedge has the highest average cover of all flowering plants (9.9%). Sphagnum covers 21.7% of the squares in fens.
+- "One square meter" is a treemap: areas are right, places are not. Crews noted how much, not where.
+
+### Insects
+
+- 19,005 animals in 48 net samples: leafhoppers 7,826, planthoppers 2,473 (54% together), flies 5,639 (30%), spiders 1,087. Planthoppers are the families Delphacidae, Cixiidae, Caliscelidae, and their relatives.
+- Samples hold 0 to 3,676 animals (57 kinds in the largest). A quarter hold fewer than 111, half fewer than 183, a quarter more than 365.
+- 347 is the median of the 17 samples from June and July, 136 that of the 31 from August and September (rank correlation with the day of the year -0.33, p = 0.02). Weather, year, and place differ too, so the text says "a typical sample" and leads with the Poopenaut study, which followed the same wetland.
+- Ants: 88 baits, 44 of honey and 44 of tuna. Ants at four. The Valley comparison is from the park's insect page.
+
+### The picture "Life in a meadow"
+
+- It is a 3D rendering of a place that does not exist (`scripts/meadow/render/README.md` lists what is real). Measured: the two soil cores, the water at five visits, the share of ground of each plant, the size of every plant and animal. Made up: the shape of the land, the forest, the ridge, that the two wells stand 2.7 meters apart, that all flowers bloom at once, and that all animals show at once. The picture says so.
+- Below 27 inches at the right well the crew wrote no color. That part is a guess, and the note says so.
+- Voles, gophers, and the owl are not in the wetland data. They come from the survey of the owl's prey (`blois26`, public report) and from Grinnell and Storer 1924 (runway 1 to 1½ inches wide, nest of dry grass). The survey's meadows are not described any further than in the report's title.
+- The insects are enlarged: a leafhopper 5 mm long, a planthopper 3 mm.
+
+### Sources of the text
+
+- `meadows` (NPS): 3% of the park, a third of the plant species, nearly 3,000 meadows, 10,000 years, 700 and 300 acres, 1870 sheep. `wetmap` (NPS): more than 1,600 wet meadows, fens, and mixtures of the two, and more than 500 marks for fens known or presumed. `wetwatch` (NPS): how wells and plots work.
+- `tuolcarbon`: Cooper and others 2026, soil carbon at Tuolumne Meadows, 2017 to 2019: loss of 1.3% a year, three of four planted sedges alive in the fourth summer.
+- `fenpump`: Cooper and others 2015, the effect of a pumped well on one wetland. The page does not name the place.
+- `poopenaut`: Holmquist and Schmidt-Gengenbach 2020. `trampling`: the same authors 2008, a report for the park: over 30 times more animals and plants three times as tall with moderate than with heavy use.
+- `leafhoppers`: Illinois Natural History Survey, songs too faint for people.
+- 14 facts, their sources, and the map of all meadows moved here from the Plants page without a change.
+
+### Photographs
+
+- 38 photographs from the iNaturalist Open Dataset, 9 of animals and 29 of plants, all CC BY 4.0 or CC0. Photographer and license stand beside each picture and in its table. They show the same kind, or for the animals a member of the same group. They were not taken in the plots, and the page says so. Six were taken inside the park. The others say "Photographed outside the park": most come from the Sierra Nevada and the rest of California, four from Arizona, Washington, and Wyoming.
+- Species that look alike were checked only by eye. The names are those of iNaturalist observations with the grade "research."

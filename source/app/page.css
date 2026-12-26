@@ -6346,3 +6346,350 @@ section.dl .btn:disabled {
     width: 300px;
   }
 }
+
+/* ---------- old field notes (app/src/notebook) ---------- */
+/* on a card: paper under the facts. The year stands beside the words where there is room, and above them on a phone */
+.nb {
+  max-width: 72ch;
+  margin: 16px 0 0;
+}
+.nb > h4 {
+  margin: 0 0 10px;
+  font: 650 19px/1.3 var(--disp);
+}
+.nb-n {
+  container-type: inline-size;
+  break-inside: avoid;
+}
+.nb .nb-n + .nb-n {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid color-mix(in srgb, var(--c2) 26%, transparent);
+}
+.nb-g {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr);
+  gap: 0 18px;
+}
+.nb-y p {
+  margin: 0;
+}
+.nb-y strong {
+  display: block;
+  font: 700 25px/1.15 var(--disp);
+  color: color-mix(in srgb, var(--c2) 82%, var(--ink));
+}
+.nb-y span {
+  display: block;
+  font-size: 15px;
+  line-height: 1.25;
+  color: var(--mut);
+}
+.nb-f,
+.nb-y .nb-f {
+  position: relative;
+  display: block;
+  width: 72px;
+  height: 72px;
+  margin: 0 0 8px;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid var(--panel);
+  border-radius: 50%;
+  background: var(--soft);
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+}
+button.nb-f:hover {
+  border-color: var(--c2);
+}
+.nb-f img {
+  position: absolute;
+  max-width: none;
+  height: auto;
+  border-radius: 0;
+}
+.nb-t :is(h3, h5) {
+  margin: 0 0 3px;
+  font: 650 18.5px/1.3 var(--disp);
+}
+.nb-t p {
+  margin: 0 0 7px;
+}
+.nb-now strong {
+  color: var(--hi);
+}
+.nb-t .btn {
+  margin: 2px 0 6px;
+}
+.nb-all {
+  margin: 14px 0 4px;
+}
+@container (max-width: 430px) {
+  .nb-g {
+    display: block;
+  }
+  .nb-y {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 7px;
+  }
+  .nb-y .nb-f {
+    width: 58px;
+    height: 58px;
+    margin: 0;
+  }
+}
+.nb-one {
+  max-width: 760px;
+}
+.nb-n.hit {
+  background: color-mix(in srgb, #ffd34d 26%, var(--panel));
+}
+
+/* the notebook by date, on the page Rangers */
+.nb-cal .nb-old {
+  position: absolute;
+  inset: auto 0 0;
+  border-top: 1px dashed var(--mut);
+  background: color-mix(in srgb, var(--c2) 9%, transparent);
+}
+.nb-cal .nb-start {
+  position: absolute;
+  inset-inline: 0;
+  border-top: 1px solid color-mix(in srgb, var(--ink) 45%, transparent);
+}
+.nb-cal .nb-start span {
+  position: absolute;
+  left: 5px;
+  bottom: 1px;
+  padding: 0 4px;
+  background: var(--panel);
+  font-size: 15px;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--mut);
+}
+.nb-cal button {
+  width: 17px;
+  height: 17px;
+  margin: -8.5px 0 0 -8.5px;
+  border-width: 2px;
+  background: var(--k);
+}
+.nb-cal button:hover,
+.nb-cal button.on {
+  width: 28px;
+  height: 28px;
+  margin: -14px 0 0 -14px;
+  border: 3px solid var(--ink);
+  background: var(--k);
+}
+.nb-duo {
+  grid-template-columns: minmax(0, 1.55fr) minmax(370px, 1fr);
+}
+.nb-duo > .t {
+  padding-top: 22px;
+}
+.nb-duo > .t p {
+  margin-bottom: 11px;
+  font-size: 17px;
+  line-height: 1.45;
+}
+/* under the button for the numbers */
+.nb-duo > .t .nb-f {
+  float: right;
+  width: 92px;
+  height: 92px;
+  margin: 38px 0 8px 16px;
+}
+
+/* the map of notes, on the page Place names: the headline becomes a sheet of paper that can be scrolled */
+#read:has(.nb-leaf) {
+  max-width: min(520px, 46%);
+  max-height: calc(100% - 28px);
+  overflow-y: auto;
+  pointer-events: auto;
+  padding: 12px 18px 10px;
+  background: color-mix(in srgb, #a8894a 17%, rgba(18, 26, 25, 0.96));
+}
+#read .nb-leaf {
+  margin-top: 8px;
+}
+#read .nb-leaf p {
+  margin: 0 0 7px;
+  line-height: 1.42;
+}
+#read .nb-leaf .cite,
+#read .nb-leaf .fsrc {
+  font-size: 15px;
+}
+#read .nb-leaf strong {
+  display: inline;
+  font: inherit;
+  font-weight: 700;
+}
+.nb-leaf .nb-f {
+  float: right;
+  width: 78px;
+  height: 78px;
+  margin: 2px 0 8px 14px;
+}
+.nb-yrs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  clear: both;
+}
+#read .nb-yrs span {
+  margin: 0 4px 0 0;
+  font-size: 15px;
+}
+.nb-yrs button {
+  padding: 3px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: none;
+  color: var(--ink);
+  font-size: 15px;
+}
+.nb-yrs [aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--panel);
+}
+@media (max-width: 900px) {
+  .nb-duo {
+    grid-template-columns: 1fr;
+  }
+  .nb-duo > .t .nb-f {
+    margin-top: 0;
+  }
+}
+@media (max-width: 700px) {
+  #read:has(.nb-leaf) {
+    max-width: calc(100% - 24px);
+    max-height: 440px;
+  }
+  /* there it would lie under the dots */
+  .nb-cal .nb-start {
+    display: none;
+  }
+}
+
+/* the page This day: the words run around the button for the numbers */
+@media (min-width: 901px) {
+  .cal-t:not(.near) > article:first-child::before,
+  .cal-t.near > article:last-child::before {
+    content: "";
+    float: right;
+    width: 140px;
+    height: 36px;
+  }
+}
+@media (max-width: 900px) {
+  .cal-p span {
+    padding-right: 80px;
+  }
+}
+
+/* ---------- the Meadows page: app/src/meadow/ */
+#pane.meadow {
+  overflow: hidden;
+  background: #10180f;
+}
+#pane.meadow canvas.full {
+  touch-action: pan-y;
+}
+/* the buttons in the picture “Life in a meadow” */
+.mw-spot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  display: grid;
+  padding: 6px 13px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  border-radius: 10px;
+  background: rgba(11, 18, 14, 0.68);
+  color: #fff;
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.mw-spot[hidden] {
+  display: none;
+}
+.mw-spot b {
+  font: 650 18px/1.15 var(--disp);
+}
+.mw-spot span {
+  font-size: 15px;
+  line-height: 1.2;
+  color: #d5e2d0;
+}
+.mw-spot:hover,
+.mw-spot:focus-visible {
+  background: rgba(30, 58, 38, 0.94);
+  border-color: #fff;
+}
+@media (max-width: 900px) {
+  .mw-spot {
+    padding: 6px 10px 7px;
+  }
+  .mw-spot b {
+    font-size: 16px;
+  }
+  .mw-spot span {
+    display: none;
+  }
+}
+
+/* ---------- pictures about weeds (app/src/weeds) ---------- */
+/* a photograph of the weed under the headline of the map */
+.weedphoto {
+  margin: 8px 0 0;
+}
+.weedphoto img {
+  display: block;
+  width: 168px;
+  height: 126px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+.weedphoto figcaption {
+  margin-top: 3px;
+  color: #a9bbb7;
+  font-size: 13px;
+  line-height: 1.25;
+}
+.weedphoto a {
+  color: inherit;
+  pointer-events: auto;
+}
+@media (max-width: 900px) {
+  /* beside the words, so that the map keeps its place */
+  #read:has(.weedphoto) {
+    display: grid;
+    grid-template-columns: 1fr 92px;
+    column-gap: 10px;
+  }
+  #read > .weedphoto {
+    grid-area: 1 / 2 / span 2;
+    margin: 0;
+  }
+  .weedphoto img {
+    width: 92px;
+    height: 76px;
+  }
+}
+/* the words over the sock leave room for the leg */
+#pane.weedsock ~ #read {
+  max-width: 43%;
+}
+@media (max-width: 900px) {
+  #pane.weedsock ~ #read {
+    max-width: calc(100% - 36px);
+  }
+}

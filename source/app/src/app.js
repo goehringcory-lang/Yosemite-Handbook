@@ -37,14 +37,18 @@ import { ECOLOGY_SCENES } from './ecology/scenes.js';
 import { SEQ_SCENES } from './sequoia/scenes.js';
 import { FIRE_SCENES } from './fire/scenes.js';
 import { TREE_SCENES } from './trees/scenes.js';
+import { MEADOW_SCENES } from './meadow/scenes.js';
 import { sheet, factSheet } from './print.js';
 import { CLIMB_SCENES } from './climbing/scenes.js';
 import { LOOK_SCENES } from './look/scenes.js';
 import { GOV_SCENES } from './gov/scenes.js';
 import { OBS_SCENES } from './observer/scenes.js';
+import { NOTE_SCENES } from './notebook/scenes.js';
 import { OWL_SCENES } from './owlprey/scenes.js';
+import { WEED_SCENES } from './weeds/scenes.js';
 import { name } from './name.json';
 import { reveal } from './field/cards.js';
+import { openNote } from './notebook/notes.js';
 
 Object.assign(
   ST,
@@ -73,10 +77,13 @@ Object.assign(
   FIRE_SCENES,
   WATER_SCENES,
   TREE_SCENES,
+  MEADOW_SCENES,
   LOOK_SCENES,
   GOV_SCENES,
   OBS_SCENES,
+  NOTE_SCENES,
   OWL_SCENES,
+  WEED_SCENES,
 );
 
 const $ = q => document.querySelector(q),
@@ -178,7 +185,7 @@ const address = (h, push) => {
     } else history.replaceState(history.state, '', '#' + h);
   } catch (e) {}
 };
-// h: a page, or a page and something on it: bear, bear.3 (third picture), bear.f12 (a fact), bear.tips, numbers.tables
+// h: a page, or a page and something on it: bear, bear.3 (third picture), bear.f12 (a fact), birds.n57 (an old note), bear.tips, numbers.tables
 // y: the place on the page to return to
 function go(h, { push = true, y = 0 } = {}) {
   h = String(h || '') || 'home';
@@ -235,6 +242,7 @@ function go(h, { push = true, y = 0 } = {}) {
   // a species card, or a fact that stands on one, has to be opened first
   if (card || (fact && !document.getElementById(h))) reveal(h);
   if (fact && document.getElementById(h)) A.show(document.getElementById(h));
+  if (c && c.kind === 'page' && /^n\d+$/.test(rest)) openNote(+rest.slice(1));
   if (toTips) part.tips.scrollIntoView();
   // a part of the page that has a name, such as numbers.tables
   if (/^[a-z]+$/.test(rest) && !toTips && document.getElementById(rest)) document.getElementById(rest).scrollIntoView();

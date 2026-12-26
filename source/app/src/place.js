@@ -3,6 +3,7 @@ import { H, fmt } from './chart.js';
 import { env } from './kit.js';
 import { A, para } from './tool.js';
 import { zone, firesAt, gi, ROCK } from './stages.js';
+import { notesNear } from './notebook/notes.js';
 
 const FT = 3.28084;
 const near50 = v => fmt(Math.round(v / 50) * 50);
@@ -76,6 +77,9 @@ export function placeReport(p, { x, z }) {
   );
   if (falls) row('Rockfall', `${falls} recorded within about 0.6 miles`, 'Slides and falls, 1857 to 2025');
   names.forEach(([, n]) => row('A name nearby', n[0], n[4]));
+  notesNear(x, z, 2.4)
+    .slice(0, 3)
+    .forEach(n => row(`Written about ${n.place.name}`, n.text, `${n.source}${n.today ? `. ${n.label}: ${n.today}` : ''}`));
   if (birds.length)
     row(
       'Birds heard nearby',
@@ -102,6 +106,6 @@ export function placeSide(p) {
     'how deep the last great glacier was there',
     'every mapped fire since 1930 that crossed it',
     'birds heard nearby, and plants that grow at that height',
-    'the nearest place-name story',
+    'the nearest place-name story, and what people wrote nearby long ago',
   ].forEach(t => H('li', {}, u, t));
 }
