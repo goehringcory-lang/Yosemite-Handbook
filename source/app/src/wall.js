@@ -11,7 +11,7 @@ import { Dome, sky } from './night/dome.js';
 import { at } from './night/ephemeris.js';
 // where each tile finds its picture: a file and a key, or a piece of a map in kilometers [x0,z0,x1,z1]
 const PIC = {
-  making: ['form', 'still'],
+  making: ['film', 'still'],
   rock: ['pics', 'elcap'],
   ice: ['im', 'lyell'],
   rockfall: ['pics', 'brothers'],
@@ -109,8 +109,8 @@ export function art(b, id, c, D) {
     return;
   }
   const [f, k, box] = q;
-  if (f === 'form') {
-    H('img', { src: LZ('form')[k], alt: '' }, b);
+  if (f === 'film') {
+    H('img', { src: LZ('film')[k], alt: '' }, b);
     b.classList.add('double');
     return;
   }

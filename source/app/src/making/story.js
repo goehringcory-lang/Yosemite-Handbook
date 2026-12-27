@@ -1,41 +1,42 @@
 // The film "How Yosemite formed": its chapters, and the clock behind it.
-// The film runs from p = 0 to p = 1. time(p) gives the age in millions of years. The clock runs at a different speed in
-// each chapter, because the granite took tens of millions of years and the last meadow only a few thousand.
+// The film runs from second 0 to second LENGTH. time(t) gives the age in millions of years. The clock runs at a different
+// speed in each chapter, because the granite took tens of millions of years and the last meadow only a few thousand.
+// The same seconds and ages stand in scripts/making/story.py, which renders the film: change them in both places.
 
-// long: the share of the film, in hundredths. ago: the age at both ends, in millions of years, or a list of
-// [share of the chapter, age] when the clock changes speed inside a chapter. name: the word on the timeline.
-// title and text stand beside the picture. sure: what is known, and what is still argued about.
+// long: how many seconds it lasts. ago: the age at both ends, in millions of years, or a list of [share of the chapter, age]
+// when the clock changes speed inside a chapter. name: the words on the timeline. title and text stand on the picture.
+// sure: what is known, and what is still argued about.
 export const CHAPTERS = [
   {
     id: 'sea',
-    long: 5,
+    long: 9,
     ago: [500, 220],
     name: 'Ancient sea',
     title: 'Before the mountains, an ocean edge',
-    text: 'Sand, mud, and lime settle across the sea floor. Heat and pressure later squeeze and bake some of these layers into metamorphic stone: Yosemite’s oldest rocks are 400 to 500 million years old.',
-    sure: 'The shape of this ancient coastline is an interpretive sketch.',
+    text: 'Sand, mud, and lime settle across the sea floor. The land beside it is bare rock until the first plants spread. Heat and pressure later squeeze and bake some of the sea’s layers into metamorphic stone: Yosemite’s oldest rocks are 400 to 500 million years old.',
+    sure: 'This coastline is an interpretive drawing. The ocean is drawn about twice as deep as it was.',
   },
   {
     id: 'plate',
-    long: 15,
+    long: 18,
     ago: [220, 122],
     name: 'Sinking plate',
     title: 'The Farallon Plate slides beneath North America',
     text: 'As the sea floor subducts, or sinks, into the hot mantle, it carries water downward. That water helps overlying rock melt. Lighter than the rock around it, the molten rock rises and builds a chain of volcanoes above.',
-    sure: 'Mountains and volcanoes are exaggerated five times in height; depths are to scale.',
+    sure: 'Underground depths are to scale. Volcanoes stand about four times too high, and much of the magma probably rose through narrow cracks instead of large drops.',
   },
   {
     id: 'first',
-    long: 10,
+    long: 13,
     ago: [122, 97],
     name: 'First granite',
     title: 'Most magma never reaches the surface',
-    text: 'Instead, it stalls 3 to 10 miles underground and cools slowly into granite. The western foothill granites solidify first, followed by El Capitan’s rock about 106 million years ago.',
-    sure: 'Mineral crystals record the ages; the underground shapes are a sketch.',
+    text: 'Instead, it stalls 3 to 10 miles underground and cools slowly. Crystals of dark hornblende and mica, pale feldspar, and gray quartz grow until they lock together as granite. The western foothill granites solidify first, followed by El Capitan’s rock about 106 million years ago.',
+    sure: 'Mineral crystals record the ages. The underground shapes and the close-up of crystals are drawings.',
   },
   {
     id: 'repeat',
-    long: 17,
+    long: 21,
     ago: [97, 84.5],
     name: 'Heat, cool, repeat',
     title: 'New magma pushes into rock that is still hot',
@@ -44,25 +45,29 @@ export const CHAPTERS = [
   },
   {
     id: 'quiet',
-    long: 6,
+    long: 7,
     ago: [84.5, 65],
-    name: 'Volcanoes fade',
+    name: 'Fade',
     title: 'The magma supply shuts off',
     text: 'The sinking plate no longer feeds magma beneath this region. The volcanoes go extinct, and the last buried magma turns to stone. Slow cooling gives mineral crystals time to grow large enough to see without a lens.',
     sure: 'Most geologists think the plate flattened its angle of descent, shifting melting farther inland.',
   },
   {
     id: 'worn',
-    long: 8,
-    ago: [65, 10],
+    long: 9,
+    ago: [
+      [0, 65],
+      [0.58, 50],
+      [1, 10],
+    ],
     name: 'Worn down',
     title: 'Miles of overlying rock erode away',
     text: 'Rain and rivers carry the ancient volcanoes to the sea, grain by grain. By about 50 million years ago, erosion exposes the buried granite to sunlight, leaving low hills and slow rivers.',
-    sure: 'Geologists do not know how high the range stood during this period.',
+    sure: 'The pale outline marks the lost mountains. Geologists do not know how high the range stood during this period.',
   },
   {
     id: 'tilt',
-    long: 7,
+    long: 8,
     ago: [10, 5],
     name: 'Tilt',
     title: 'The range breaks along its east side and tilts west',
@@ -75,23 +80,26 @@ export const CHAPTERS = [
     ago: [5, 2.5],
     name: 'River canyon',
     title: 'The Merced River carves down',
-    text: 'You are looking up the Merced River canyon from the west. Most of Yosemite Valley’s depth formed in the last 10 million years, and probably in the last 5.',
+    text: 'You are looking up the Merced River canyon from the west, with the land in front cut away. Most of Yosemite Valley’s depth formed in the last 10 million years, and probably in the last 5.',
     sure: 'This view works backward from today’s measured terrain. Earlier canyon shapes are our drawings.',
   },
   {
     id: 'ice',
-    long: 16,
+    long: 24,
     ago: [
       [0, 2.5],
-      [0.07, 1.15],
+      [0.03, 1.2],
       [0.2, 0.95],
-      [0.3, 0.8],
-      [0.44, 0.2],
-      [0.54, 0.145],
-      [0.6, 0.125],
-      [0.68, 0.035],
-      [0.8, 0.021],
-      [0.92, 0.0165],
+      [0.27, 0.87],
+      [0.38, 0.75],
+      [0.48, 0.2],
+      [0.58, 0.15],
+      [0.62, 0.14],
+      [0.7, 0.11],
+      [0.72, 0.035],
+      [0.83, 0.021],
+      [0.87, 0.0195],
+      [0.98, 0.0155],
       [1, 0.015],
     ],
     name: 'Ice',
@@ -101,20 +109,20 @@ export const CHAPTERS = [
   },
   {
     id: 'today',
-    long: 8,
+    long: 12,
     ago: [0.015, 0],
     name: 'Today',
     title: 'A lake becomes a meadow, and rock keeps falling',
     text: 'The final glacier leaves a low ridge of boulders and rubble that dams the river. A shallow lake forms, fills with silt, and transitions into meadow and forest. Rock still falls from these granite walls about once a week.',
-    sure: 'Colors in the final view come from satellite imagery.',
+    sure: 'The cliffs in this view come from measured terrain, and the colors from a satellite picture of July 2025.',
   },
 ];
 
-// where each chapter begins and ends in the film
+// where each chapter begins and ends, in seconds
 let end = 0;
 CHAPTERS.forEach(c => {
   c.from = end;
-  end = c.to = Math.round((end + c.long / 100) * 1000) / 1000;
+  end = c.to = end + c.long;
   c.clock = Array.isArray(c.ago[0])
     ? c.ago
     : [
@@ -122,32 +130,24 @@ CHAPTERS.forEach(c => {
         [1, c.ago[1]],
       ];
 });
+export const LENGTH = end;
 
-export const chapterAt = p => CHAPTERS.find(c => p < c.to) || CHAPTERS.at(-1);
-// a point in the film: part k of a chapter
+export const chapterAt = t => CHAPTERS.find(c => t < c.to) || CHAPTERS.at(-1);
+// a second of the film: part k of a chapter
 export const at = (id, k = 0) => {
   const c = CHAPTERS.find(q => q.id === id);
   return c.from + (c.to - c.from) * k;
 };
-export function time(p) {
-  const c = chapterAt(p),
-    k = Math.min(1, (p - c.from) / (c.to - c.from)),
+// the age that the film shows at a second, in millions of years
+export function time(t) {
+  const c = chapterAt(t),
+    k = Math.min(1, (t - c.from) / (c.to - c.from)),
     i = Math.max(
       1,
       c.clock.findIndex(q => q[0] >= k),
     ),
     [a, b] = [c.clock[i - 1], c.clock[i]];
   return a[1] + ((b[1] - a[1]) * (k - a[0])) / (b[0] - a[0]);
-}
-// the point in the film for an age
-export function pointAt(ago) {
-  const c = CHAPTERS.find(q => ago > q.clock.at(-1)[1]) || CHAPTERS.at(-1),
-    i = Math.max(
-      1,
-      c.clock.findIndex(q => q[1] <= ago),
-    ),
-    [a, b] = [c.clock[i - 1], c.clock[i]];
-  return c.from + (c.to - c.from) * (a[0] + ((a[1] - ago) / (a[1] - b[1])) * (b[0] - a[0]));
 }
 // an age in words
 export function ageInWords(ago) {
@@ -165,10 +165,3 @@ export const smooth = (a, b, v) => {
   return t * t * (3 - 2 * t);
 };
 export const mix = (a, b, k) => a + (b - a) * k;
-// a value that follows a list of [point, value] pairs, eased between them
-export function follow(keys, p) {
-  if (p <= keys[0][0]) return keys[0][1];
-  for (let i = 1; i < keys.length; i++)
-    if (p <= keys[i][0]) return mix(keys[i - 1][1], keys[i][1], smooth(keys[i - 1][0], keys[i][0], p));
-  return keys.at(-1)[1];
-}

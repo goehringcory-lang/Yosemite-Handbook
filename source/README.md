@@ -1,6 +1,6 @@
 # The Yosemite Handbook: working files for the third version
 
-Result: `../The_Yosemite_Handbook.html`, one file of about 96 MB that needs no internet. Last updated December 26, 2026.
+Result: `../The_Yosemite_Handbook.html`, one file of about 100 MB that needs no internet. Last updated December 27, 2026.
 Until December 22 it was called "Yosemite Fact Guide". The code and its comments still say "the guide".
 
 Two earlier versions and their working files are not in this repository.
@@ -77,7 +77,7 @@ The moving pictures have their own folders:
 
 | Folder | Pictures |
 |---|---|
-| `app/src/making/` | The film "How Yosemite formed", and one magma chamber to heat and cool |
+| `app/src/making/` | The film "How Yosemite formed": `story.js` holds the words and the clock of its ten parts, `film.js` plays it, lays names over it, and draws the timeline. `chamber.js`: one magma chamber to heat and cool |
 | `app/src/history/` | The timeline, the march of 1851, the borders for five dates, Hetch Hetchy, letters and votes, the picture albums |
 | `app/src/night/` | The night sky for any hour and date, with the real skyline of four places |
 | `app/src/village/` | The Old Village: a map with a year slider, the 1920 map, Main Street, and the hours of sun |
@@ -111,7 +111,7 @@ fact and finds it again by them (`app/src/kept.js`), so nothing has to be done.
 
 | File | What it holds | Source | Script |
 |---|---|---|---|
-| `d_form` | Three earlier shapes of the Valley: low hills, a river canyon, and the rock floor under today's sand. Drawings, not measurements | worked backward from today's heights; ages from published studies | `scripts/valley` |
+| `d_film` | The film "How Yosemite formed" (VP9, 960 x 540), its still picture, and where the names lie on it | rendered in Blender. Today's land from AWS Terrain Tiles, the USGS laser scan of 2019, and Sentinel-2. Older landscapes and everything underground are drawings | `scripts/making` |
 | `d_hist`, `d_thumb` | 83 historic pictures with credits | books and journals printed before 1931 in the Biodiversity Heritage Library (public domain), Smithsonian Open Access (CC0) | `scripts/museum` |
 | `d_border` | Relief map with the borders of 1864, 1890, 1905, 1906 and today | laws of those years, NPS boundary, USGS | `scripts/borders` |
 | `d_us` | Outline of the United States, and the towns that letters about Hetch Hetchy came from | US Census Bureau through the package us-atlas; places typed in by hand | `scripts/letters` |
@@ -154,6 +154,7 @@ The other files came with version 2, which is not in this repository.
 | Climbing page | `app/src/climbing/`, `data/d_climb.json`, made by `scripts/climbing/make_data.py` from `scripts/climbing/photos/` |
 | “Styles of climbing” on that page | `app/src/climbing/styles.js` draws the picture, `styles_text.js` holds every word and every place on it, `data/d_styles.json` is rendered in Blender by `scripts/climbing/styles/` |
 | Pictures rendered in Blender | `app/src/look/render.js`, `data/d_render.json`, made by `scripts/render/all.sh` |
+| Film “How Yosemite formed” | `app/src/making/film.js` and `story.js`, `data/d_film.json`, made in Blender by `scripts/making/` (start with its `README.md`). The website plays a sharper film, `docs/films/how_yosemite_formed.webm` |
 | Trees page | `app/src/trees/`, `app/src/facts/trees.js`, `data/d_trees.json`, made by `scripts/trees/` in four steps |
 | Fish and frogs map | `app/src/fishfrog.js`, `data/d_fishfrog.json`, made by `scripts/fishfrog/make_data.py` |
 | Astronomy pages beside Night sky | `app/src/astro/`, and the block between two marker comments in `app/page.css` |
@@ -209,12 +210,20 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `tools.py` | Quizzes, lists, search, program builder, saved facts, keyboard |
 | `styles.py 390x780 dark` | “Styles of climbing”: each view, each slip, and the whole hunt “Which is it?” |
 | `bridges.py 1366x768 light` | “Stone bridges”: every drawing, building step, bridge on the map, river, and photograph |
+| `making.py 1366x768 light` | The film “How Yosemite formed”: every second of its timeline, every name, button, and key, and a browser that cannot play it |
 | `prints.py` | Everything that prints, and how many pages it takes |
 | `notes.py` | Old field notes: every address leads somewhere, each note opens, and no quotation holds a word that must not be shown |
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Newest version, December 26, 2026: a new page, Yosemite’s stone bridges (`app/src/bridges/`), in Cultural history after Roads: eight bridges as photograph
+Newest version, December 27, 2026: a new film, “How Yosemite formed” (`making.1`), rendered in Blender (`app/src/making/`, `scripts/making/`,
+`data/d_film.json`). It takes the place of the film that the browser drew. The website plays a sharper copy. No fact, page, or address
+changed: 93 pages, 300 pages and pictures. The one file is now almost 100 million bytes: nothing large fits any more.
+
+- Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `making.py`, `content.py`, `tools.py`, `prints.py`,
+  `no_3d.py`, `late.py`, `words.py`, and `leftovers.py`: nothing new. The film in WebKit (laptop and phone) and Firefox: no troubles.
+
+The version before it, December 26, 2026: a new page, Yosemite’s stone bridges (`app/src/bridges/`), in Cultural history after Roads: eight bridges as photograph
 and engineers' drawing, Stoneman Bridge built in ten steps, eleven bridges on the 3D map, a river under four bridges, and photographs from
 1868 to 2001. 33 facts, two visitor questions, four trivia questions, and four dates on the timeline. Two captions of the photo archive were
 corrected. 93 pages, 300 pages and pictures.
@@ -222,7 +231,7 @@ corrected. 93 pages, 300 pages and pictures.
 - Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `bridges.py`, `content.py`, `tools.py`, `prints.py`,
   `no_3d.py`, `late.py`, `words.py`, and `leftovers.py`: nothing new. The Stone bridges page in WebKit and Firefox: no troubles.
 
-The version before it: a new page, Meadows (`app/src/meadow/`), with four pictures from the park's wetland monitoring. The map of
+Before that: a new page, Meadows (`app/src/meadow/`), with four pictures from the park's wetland monitoring. The map of
 all meadows, the film, and 14 facts moved there from the Plants page. The Plants page has three pictures from the weed surveys of 1998 and
 1999 (`app/src/weeds/`). 34 more facts, three visitor questions, and four trivia questions. 295 pages and pictures.
 The park border on the sightings maps of the species cards was upside down. It is corrected, and the data were cut out again (43,508 sightings).

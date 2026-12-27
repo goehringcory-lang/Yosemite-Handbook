@@ -26,7 +26,7 @@ FONTS = Path(os.environ.get("YG_FONTS", APP.parent / "fonts"))
 
 DATA_KEYS = (
     "snow river climate air rockfall geo birds plants life fire people papers places grids "
-    "extra lyell img names notes lines sat old lid green sp pics day form hist thumb border us sky village west walls field fire2 climb trees"
+    "extra lyell img names notes lines sat old lid green sp pics day hist thumb border us sky village west walls field fire2 climb trees"
 ).split() + ["fishfrog"] + ["mamm"]
 
 DATA_KEYS.append("bearfood")
@@ -46,6 +46,7 @@ DATA_KEYS.append("bbs")  # the Breeding Bird Survey, app/src/roads/
 DATA_KEYS.extend(["owlprey", "owlpics"])  # what the great gray owl eats, app/src/owlprey/
 DATA_KEYS.extend(["weeds", "weedpics", "weedsock", "weedfield"])  # the weeds of 1998 and 1999, app/src/weeds/
 DATA_KEYS.append("bridges")  # the page about stone bridges, app/src/bridges/
+DATA_KEYS.append("film")  # the film of how Yosemite formed, app/src/making/film.js
 
 TYPEFACES = [
     ("National Park", "national-park-latin-wght-normal.woff2", "200 800"),
