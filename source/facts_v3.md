@@ -521,3 +521,35 @@ management prioritization for Sequoia-Kings Canyon and Yosemite National Parks, 
 
 - 38 photographs from the iNaturalist Open Dataset, 9 of animals and 29 of plants, all CC BY 4.0 or CC0. Photographer and license stand beside each picture and in its table. They show the same kind, or for the animals a member of the same group. They were not taken in the plots, and the page says so. Six were taken inside the park. The others say "Photographed outside the park": most come from the Sierra Nevada and the rest of California, four from Arizona, Washington, and Wyoming.
 - Species that look alike were checked only by eye. The names are those of iNaturalist observations with the grade "research."
+
+## The film "How Yosemite formed" (page How it formed, made anew in Blender on December 26, 2026)
+
+129 seconds in ten parts. The clock runs at another speed in each part, because the granite took tens of millions of years and the last meadow a few thousand. The bar "As long as it really took" under the timeline shows the same ten parts at true scale. Scripts: `scripts/making/`, its `README.md` lists every step.
+
+### Measured
+
+- Today's land in the part "Tilt": heights from AWS Terrain Tiles on a strip across the Sierra Nevada, turned 55 degrees east of north. It runs through Yosemite Village and Mount Dana.
+- The Valley in the last three parts: the USGS laser scan of October 2019 on 5 m squares, AWS Terrain Tiles on 20 m squares around it, the colors of a Sentinel-2 image from July 6, 2025, and the course of the Merced River from the National Hydrography Dataset (USGS).
+- The ages, from the sources that the page already cites. The Farallon Plate begins to sink about 215 million years ago and is gone from below by about 30 million years ago (`usgsgeo`). The granite reaches daylight about 50 million years ago, as the page says. El Capitan Granite 105.5 million years, within 0.6 (Ingalls 2011). The Tuolumne granites 95 to 85 million years, Half Dome Granodiorite 92.8 to 88.8 (`coleman`). The name tags round these: Kuna Crest 95 to 93, Half Dome 93 to 89, Cathedral Peak 88 to 86. An abstract of 2008 (EGU2008-A-10753) gives 95 to 93, 92 to 88, and 88 to 86.
+- Magma chambers 3 to 10 miles down (`granite`). In the film the middle of the Tuolumne granites lies 6 miles down when they form.
+
+### Drawn
+
+- Everything underground, and every landscape before today's. The coast, the volcanoes, and the shapes of the granites are invented. The volcanic range was grown by a simple model of rivers cutting into rising land.
+- The shapes of the Valley before the river, before the ice, and under today's sand were worked backward from today's heights. The hole under the floor is deepest near the east end, about 2,000 feet (`huber`, and seismic surveys).
+- Plants: the land is bare until 470 million years ago and green by 385. The Park Service puts the first plants on land in the Ordovician Period and the first forests in the Devonian (nps.gov/subjects/fossils/plant-fossils.htm, nps.gov/articles/000/devonian-period.htm).
+- The pool of magma at the base of the crust: drawn after a study that traces El Capitan Granite to gabbro that had pushed into the lower crust and melted again (Ratajeski, Sisson, and Glazner 2005).
+- Drops of magma. Much of it probably rose through narrow cracks, and the words beside the film say so. Only a small part was liquid at any one time (`glazner`). The film shows more of it glowing.
+- The close-up of crystals: the order in which they grow (hornblende and mica first, quartz last) and their colors follow the rock, their places are made up. The view is half an inch to an inch wide.
+- Three glaciers stand for many. "More than 40 cycles" of cold and warm since 2.6 million years ago (`usgsgeo`). The one of about 140,000 years ago is drawn a little larger than the last one: "At least four glaciations that occurred prior to the Tioga glaciation" were larger in extent (`sim`).
+- The top of the largest glacier follows the heights that the Ice page uses: 7,600 feet at the cut, 7,900 at Glacier Point, 8,100 at Half Dome. Half Dome stands about 700 feet above it. "The summit of Half Dome was never overtopped by glaciers" (nps.gov/places/000/geology-tour-formation-of-half-dome-stop-4.htm). The domes around Yosemite Valley "were most likely never overtopped by ice" (`sim`).
+- Half Dome, Clouds Rest, and Mount Starr King keep about today's height in every older landscape, because bare rock only wears down. What they looked like then is invented.
+
+### Exaggerated
+
+- Heights of the land and the volcanoes: up to 4.4 times in views of the whole slice, 1.7 times close up. Depth of the ocean: 2.2 times. Depths underground are to scale.
+- The tilt of the Sierra Nevada is drawn as steep as the land above it.
+
+### Debated, and said so beside the film
+
+- How flat the plate became and why the magma stopped, how high the range stood before the last 10 million years, when the deep cutting of the Valley took place.

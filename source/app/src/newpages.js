@@ -12,8 +12,8 @@ export const MAKING = {
     {
       k: 'making_film',
       t: 'Film: from sea floor to Yosemite Valley',
-      b: ['500 million years', 'unfolding in a minute and a half'],
-      p: 'Press Play, or drag the timeline back and forth. First, view a cross-section of Earth’s crust from the ocean to the mountains. Then fly over Yosemite Valley with a cutaway revealing the buried bedrock beneath the valley floor.',
+      b: ['500 million years', 'in two minutes'],
+      p: 'Press Play, or pull the timeline back and forth. Earth’s crust lies cut open from the ocean to the mountains: an ocean plate sinks, and magma rises like wax in a lava lamp. Then follow the Merced River and three glaciers as they carve Yosemite Valley down to the bedrock now buried beneath its floor.',
     },
     {
       k: 'making_chamber',

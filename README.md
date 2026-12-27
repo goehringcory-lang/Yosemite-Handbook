@@ -10,8 +10,8 @@ Online: **https://goehringcory-lang.github.io/Yosemite-Handbook/**
 
 To use it offline:
 
-1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and select **Download raw file**. The file is about 96 MB, which is too large for GitHub to preview directly.
-2. Open the downloaded file in a web browser. Only the films need an internet connection.
+1. Open [The_Yosemite_Handbook.html](The_Yosemite_Handbook.html) and select **Download raw file**. The file is about 100 MB, which is too large for GitHub to preview directly.
+2. Open the downloaded file in a web browser. Only the videos from the National Park Service need an internet connection.
 
 ## Draft status
 
@@ -24,7 +24,7 @@ To use it offline:
 | Path | Contents |
 |---|---|
 | `The_Yosemite_Handbook.html` | The current single-file build |
-| `docs/` | The website build: the same handbook with images, sounds, and laser point clouds stored in separate files so it loads faster |
+| `docs/` | The website build: the same handbook with images, sounds, laser point clouds, and a sharper copy of the film “How Yosemite formed” stored in separate files so it loads faster |
 | `source/` | The code, data, fonts, scripts, and tests behind the build. Start with [source/README.md](source/README.md) |
 | `sections/` | Work on individual sections, with notes on how each part fits in |
 | `research/` | Research notes behind the species pages and section introductions |

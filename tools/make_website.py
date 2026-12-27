@@ -2,9 +2,10 @@
 
 Usage:  python3 tools/make_website.py
 
-The handbook is one file of about 96 MB, because it has to work without the internet. A website should not send all of
-that before the first page opens. So this takes the pictures, the sounds and the clouds of laser points out of the file
-and saves them in folders in docs/, and the browser fetches each one when a page needs it. They keep their exact bytes.
+The handbook is one file of about 100 MB, because it has to work without the internet. A website should not send all of
+that before the first page opens. So this takes the pictures, the sounds, the film and the clouds of laser points out of
+the file and saves them in folders in docs/, and the browser fetches each one when a page needs it. They keep their exact
+bytes. Two files are only in docs/: sharper copies of the film, listed in ONLY_HERE.
 
 Besides these files only the lines in CHANGES differ. The script checks that: it undoes both, and stops if the result is
 not the handbook byte for byte.
@@ -41,7 +42,11 @@ KINDS = {
     "image/png": ("pictures", "png"),
     "audio/mpeg": ("sounds", "mp3"),
     "application/octet-stream": ("points", "bin"),
+    "video/webm": ("films", "webm"),
 }
+# Files that only the website has. It plays these sharper copies of the film "How Yosemite formed": WebM in most browsers,
+# MP4 in older versions of Safari. The one-file handbook holds a smaller copy. source/scripts/making/ renders new ones.
+ONLY_HERE = {"films/how_yosemite_formed.webm", "films/how_yosemite_formed.mp4"}
 FOLDERS = sorted({folder for folder, _ in KINDS.values()})
 INSIDE = re.compile(rf"data:({'|'.join(KINDS)});base64,([A-Za-z0-9+/]{{1000,}}={{0,2}})")
 OUTSIDE = re.compile("|".join(rf"{folder}/[0-9a-f]{{16}}\.{ending}" for folder, ending in KINDS.values()))
@@ -72,8 +77,11 @@ def main():
     for folder in FOLDERS:
         (SITE / folder).mkdir(parents=True, exist_ok=True)
         for file in (SITE / folder).iterdir():
-            if f"{folder}/{file.name}" not in files:
+            if f"{folder}/{file.name}" not in {*files, *ONLY_HERE}:
                 file.unlink()
+    for name in ONLY_HERE:
+        if name not in page or not (SITE / name).exists():
+            sys.exit(f"docs/{name} is missing, or the handbook does not use it any more.")
     for name, data in files.items():
         if not (SITE / name).exists():
             (SITE / name).write_bytes(data)

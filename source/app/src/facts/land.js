@@ -138,7 +138,7 @@ export const LAND = {
       tricks: [
         'Run the timeline backward with a group. Watching vanished volcanoes rebuild sparks immediate questions.',
         'Turn over a jar of cooking oil and colored water to demonstrate why less-dense magma rises.',
-        'Pause the animation on the magma chamber and invite visitors to estimate its depth before pointing to the scale.',
+        'Pause the film before the first magma chamber appears, and invite visitors to estimate how deep it lies. The name beside it gives the answer.',
       ],
       school: [
         [

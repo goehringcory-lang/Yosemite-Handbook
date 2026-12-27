@@ -1422,6 +1422,264 @@ blockquote.tip-b small {
   }
 }
 
+/* ---------- the film of how Yosemite formed: it fills the stage, and the words and the timeline stand on it */
+#view:has(> .vf) {
+  --ink: #fff;
+  --mut: #d3dadc;
+  --line: rgba(255, 255, 255, 0.36);
+  --glass: rgba(8, 12, 14, 0.62);
+  --panel: #040708;
+  color: #fff;
+}
+.vfbox {
+  position: absolute;
+  inset: 0;
+}
+#pane.vf video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  touch-action: pan-y;
+  cursor: ew-resize;
+}
+#pane.vf ~ #read {
+  left: 24px;
+  top: 18px;
+  padding: 0;
+  background: none;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8), 0 0 16px rgba(0, 0, 0, 0.6);
+}
+#pane.vf ~ #read strong {
+  font-size: 29px;
+  font-variant-numeric: tabular-nums;
+}
+#pane.vf ~ #read span {
+  color: #fff;
+  font: 550 clamp(18px, 1.45vw, 24px) / 1.25 var(--disp);
+}
+.vf .filmplay {
+  bottom: auto;
+  top: 40%;
+  transform: translate(-50%, -50%);
+}
+.vf .filmhint {
+  bottom: auto;
+  top: calc(40% + 46px);
+}
+/* the names of things: a dot on the thing, a short line, and the words */
+.vfnames {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.vfname {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transition: opacity 0.15s;
+  will-change: transform;
+}
+.vfname::before,
+.vfname::after {
+  content: "";
+  position: absolute;
+  background: #fff;
+}
+.vfname::before {
+  inset: -4.5px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.5);
+}
+.vfname::after {
+  width: 2px;
+  height: 22px;
+  left: -1px;
+}
+.vfname.to-up::after {
+  bottom: 4px;
+}
+.vfname.to-down::after {
+  top: 4px;
+}
+.vfname.to-left::after,
+.vfname.to-right::after {
+  width: 22px;
+  height: 2px;
+  left: 4px;
+  top: -1px;
+}
+.vfname.to-left::after {
+  left: auto;
+  right: 4px;
+}
+.vfname span {
+  position: absolute;
+  left: 0;
+  width: max-content;
+  padding: 3px 10px 5px;
+  border-radius: 7px;
+  background: rgba(8, 12, 14, 0.66);
+  text-align: center;
+}
+.vfname b {
+  display: block;
+  font: 600 17px/1.2 var(--disp);
+}
+.vfname small {
+  display: block;
+  font-size: 15px;
+  line-height: 1.2;
+  color: #dfe5e6;
+}
+.vfwords {
+  flex: 1 0 100%;
+  display: grid;
+  align-items: end;
+}
+.vfwords > div {
+  grid-area: 1 / 1;
+  visibility: hidden;
+  opacity: 0;
+}
+.vfwords > .on {
+  visibility: visible;
+  opacity: 1;
+  transition: opacity 0.35s;
+}
+.vfwords p {
+  margin: 0;
+  line-height: 1.38;
+  text-wrap: pretty;
+}
+.vfwords .dim {
+  font-size: 15.5px;
+}
+#view:has(> .vf) + #dock .rib {
+  flex: 1 1 0;
+}
+#view:has(> .vf) + #dock .real {
+  flex: 1 0 100%;
+}
+.vfplay {
+  min-width: 92px;
+}
+@media (min-width: 901px) {
+  /* the words stand in a dark column on the left, and the film comes out of the dark beside it */
+  #stage:has(#pane.vf) {
+    --col: clamp(340px, 27vw, 450px);
+  }
+  .vfbox {
+    left: calc(var(--col) - 40px);
+    mask-image: linear-gradient(90deg, transparent, #000 90px);
+  }
+  #view:has(> .vf),
+  #view:has(> .vf) + #dock {
+    grid-column: 1;
+  }
+  #pane.vf ~ #read {
+    max-width: calc(var(--col) - 24px);
+  }
+  #pane.vf ~ #read strong {
+    font-size: calc(var(--col) * 0.083);
+    white-space: nowrap;
+  }
+  #view:has(> .vf) + #dock {
+    --ink: #fff;
+    --mut: #d3dadc;
+    --line: rgba(255, 255, 255, 0.42);
+    grid-row: 2;
+    align-self: end;
+    padding: 46px 24px 12px;
+    border: 0;
+    background: linear-gradient(transparent, rgba(4, 7, 8, 0.8) 46px);
+    color: #fff;
+    pointer-events: none;
+  }
+  #view:has(> .vf) + #dock :is(button, input) {
+    pointer-events: auto;
+  }
+  .bigp #view:has(> .vf) + #dock {
+    grid-row: 1;
+  }
+  #view:has(> .vf) + #dock #ctl {
+    padding-right: 0;
+    gap: 9px 8px;
+  }
+  #view:has(> .vf) + #dock .real {
+    padding-right: 122px;
+    height: 32px;
+    margin-left: 8px;
+  }
+  .vfwords {
+    position: absolute;
+    left: 24px;
+    bottom: calc(100% - 32px);
+    width: calc(var(--col) - 40px);
+  }
+  .vfwords p {
+    font-size: clamp(16px, 0.98vw, 19px);
+  }
+  .vfwords .dim {
+    font-size: clamp(15px, 0.87vw, 17px);
+  }
+  .vfwords p + p {
+    margin-top: 10px;
+  }
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+  #view:has(> .vf) + #dock .rib {
+    flex: 1 0 100%;
+    order: -1;
+  }
+  #view:has(> .vf) + #dock .real {
+    flex: 1 1 0;
+  }
+}
+@media (max-width: 900px) {
+  #stage:has(.vf:not([hidden])) {
+    height: auto;
+    grid-template-rows: auto clamp(280px, 40dvh, 460px) auto;
+  }
+  #pane.vf ~ #read {
+    left: 14px;
+    top: 10px;
+  }
+  .vfbox::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 130px;
+    background: linear-gradient(rgba(4, 7, 8, 0.6), transparent);
+    pointer-events: none;
+  }
+  .vfwords {
+    order: 3;
+    align-items: start;
+  }
+  .vfwords p + p {
+    margin-top: 8px;
+  }
+  #view:has(> .vf) + #dock .rib {
+    flex: 1 0 100%;
+    order: -1;
+  }
+}
+@media (max-width: 700px) {
+  #pane.vf ~ #tblbtn::after {
+    content: "The ten parts";
+  }
+  .vfname b {
+    font-size: 15px;
+  }
+  .vfname small {
+    display: none;
+  }
+}
+
 /* ---------- the pictures of the trees */
 #pane.treerows ~ #read {
   left: auto;

@@ -16,6 +16,7 @@ const DATA = [
       'Elevation: AWS Terrain Tiles, built from the USGS 3D Elevation Program (3DEP) and other sources. The 3D park model is exaggerated vertically by about one-third so slopes read clearly.',
       'Laser scan of Yosemite Valley: USGS 3D Elevation Program lidar survey, flown in October 2019. Displayed at about 16 feet per grid square, covering Yosemite Valley only.',
       'Tree canopy heights: Meta and World Resources Institute canopy height map, derived from satellite imagery and verified against lidar scans.',
+      'Film “How Yosemite formed”: Created for this handbook in Blender. Today’s land comes from AWS Terrain Tiles, the 2019 USGS lidar scan, and Sentinel-2 imagery from July 6, 2025 (contains modified Copernicus Sentinel data). Earlier landscapes and everything underground are drawings based on the studies cited on that page.',
       '3D renderings on the front page and the Ice and Rock pages: Created for this handbook in Blender from the datasets above. Ground colors on the front page and beneath the ice come from a Copernicus Sentinel-2 image from July 6, 2025.',
     ],
   ],
