@@ -1,0 +1,100 @@
+# Builds the handbook as one file from source/ and makes sure that the website in docs/ holds the same handbook.
+#
+# Pull request: the finished file is attached to the run, to look at before the merge.
+# Merge to main: the file goes on the download page, https://github.com/goehringcory-lang/Yosemite-Handbook/releases
+name: Handbook
+
+on:
+  pull_request:
+  push:
+    branches: [main, claude/project-thread-8ey4bn] # TRIAL
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build the file and compare the website with it
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build the handbook from source/
+        working-directory: source/app
+        run: |
+          npm ci
+          python3 assemble.py ../../The_Yosemite_Handbook.html
+
+      - name: Compare the website in docs/ with it
+        run: |
+          python3 tools/make_website.py
+          if [ -n "$(git status --porcelain docs)" ]; then
+            git status --short docs | head -n 20
+            echo "::error::docs/ does not match source/. Build the handbook, run tools/make_website.py, and commit docs/."
+            exit 1
+          fi
+
+      - name: Attach the file to this run
+        uses: actions/upload-artifact@v7
+        with:
+          path: The_Yosemite_Handbook.html
+          archive: false # the file itself, not a zip of it
+          if-no-files-found: error
+          retention-days: 30
+
+  release:
+    name: Put the file on the download page
+    if: github.event_name != 'pull_request' # TRIAL
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # to make a release
+      pull-requests: read # to say which pull request brought the new version
+    concurrency: download-page # one after the other
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: The_Yosemite_Handbook.html
+
+      - name: Make a release, unless the newest one holds the same file
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          file=The_Yosemite_Handbook.html
+          new="sha256:$(sha256sum "$file" | cut -d ' ' -f 1)"
+          old=$(gh api "repos/$GH_REPO/releases/latest" --jq ".assets[] | select(.name == \"$file\") | .digest" || true)
+          if [ "$new" = "$old" ]; then
+            echo "The download page already has this file." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          export TZ=America/Los_Angeles
+          tag=$(date +%F)
+          title="The Yosemite Handbook, $(date '+%B %-d, %Y')"
+          n=1
+          while gh api "repos/$GH_REPO/git/ref/tags/$tag" > /dev/null 2>&1; do
+            n=$((n + 1))
+            tag="$(date +%F)-$n"
+          done
+          if [ "$n" -gt 1 ]; then title="$title ($n)"; fi
+
+          what=$(gh api "repos/$GH_REPO/commits/$GITHUB_SHA/pulls" --jq '.[0] // empty | "\(.title) ([pull request \(.number)](\(.html_url)))"')
+          if [ -z "$what" ]; then what=$(gh api "repos/$GH_REPO/commits/$GITHUB_SHA" --jq '.commit.message | split("\n")[0]'); fi
+          size=$((($(stat -c %s "$file") + 500000) / 1000000))
+          cat > notes.md <<END
+          Download **$file** below ($size MB) and open it in a web browser. It works without the internet. Only the videos from the National Park Service need a connection.
+
+          The same handbook is online at https://goehringcory-lang.github.io/Yosemite-Handbook/.
+
+          **New in this version:** $what
+          END
+          gh release create "$tag" "$file" --target "$GITHUB_SHA" --title "$title" --notes-file notes.md --draft # TRIAL
+          cat notes.md
+          id=$(gh api "repos/$GH_REPO/releases" --jq ".[] | select(.draft and .tag_name == \"$tag\") | .id")
+          gh api "repos/$GH_REPO/releases/$id" --jq '{name, tag_name, draft, assets: [.assets[] | {name, size, digest, state, content_type}]}'
+          got=$(gh api "repos/$GH_REPO/releases/$id" --jq ".assets[] | select(.name == \"$file\") | .digest")
+          [ "$new" = "$got" ] && echo "The file on the draft is the file that was built."
+          gh api -X DELETE "repos/$GH_REPO/releases/$id" && echo "The draft is gone again."
+          echo "The new file is on the download page: $GITHUB_SERVER_URL/$GH_REPO/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"
