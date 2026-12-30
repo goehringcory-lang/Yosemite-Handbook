@@ -1,3 +1,5 @@
+# The handbook as one file. It is built from source/, and people download it from the releases page.
+/The_Yosemite_Handbook.html
 node_modules/
 __pycache__/
 *.pyc

@@ -133,7 +133,8 @@ export const GROUP = {
       'line|El Capitan’s granite turned solid',
     ],
     tips: {
-      where: 'Glacier Point displays granite, glacial carving, waterfalls, and rockfall from a single overlook. Any overlook showing a burned slope, an open meadow, or a glacial moraine works too.',
+      where:
+        'Glacier Point displays granite, glacial carving, waterfalls, and rockfall from a single overlook. Any overlook showing a burned slope, an open meadow, or a glacial moraine works too.',
       care: 'Keep your group well back from cliff bases and fast-moving water to stay safe from rockfalls and strong currents.',
       tricks: [
         'Sequence a geology walk as Rock, Ice, and Rockfall. Each stop raises a question that the next stop answers.',
@@ -189,7 +190,7 @@ export const GROUP = {
     },
   },
   key: {
-    what: 'All 364 species cards, arranged on the tree of life. Start at a kingdom, and go down through class, order, and family to a single species.',
+    what: 'The tree of life with 3,459 kinds of plants, animals, fungi, and other living things: all 364 species cards, and 3,098 more species that people have recorded in Yosemite on iNaturalist. Press a group, such as the rodents, to see all of its members.',
     top: [
       'bear|Most black bears here',
       'forest|The largest known pine',

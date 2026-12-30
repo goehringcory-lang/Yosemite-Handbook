@@ -4221,6 +4221,32 @@ figcaption small {
   border: 2px solid var(--c);
   border-radius: 50%;
 }
+/* a species without a card is a dot, and an open ring while nobody has confirmed it */
+.tol-down i {
+  width: 16px;
+  height: 16px;
+  margin: 6px 14px;
+  background: var(--c);
+}
+.tol-down i.open {
+  background: none;
+}
+/* the members of a small group stand below its name */
+.tol-side button.in:not(.btn) {
+  padding: 2px 8px 2px 30px;
+}
+.tol-down .in img {
+  width: 32px;
+  height: 32px;
+}
+.tol-down .in i {
+  width: 12px;
+  height: 12px;
+  margin: 6px 10px;
+}
+.tol-side a.btn {
+  text-decoration: none;
+}
 @media (max-width: 1100px) {
   .tol {
     grid-template-columns: minmax(0, 1fr) 320px;

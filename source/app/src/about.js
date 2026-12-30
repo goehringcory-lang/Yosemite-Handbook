@@ -93,7 +93,7 @@ const DATA = [
       'Plant ranges: Museum specimens and iNaturalist observations shared through GBIF. Many records carry noncommercial licenses.',
       'Out this month, Train your eye, and wildlife photographs: 79,880 openly licensed iNaturalist observations from Yosemite.',
       'One-line species notes for 260 species reflect general field-guide knowledge, not measurements taken in Yosemite.',
-      'Tree of life: names and relationships follow the taxonomy of iNaturalist as of November 27, 2026. Scientists still revise parts of it. A few ranks between the main seven are left out.',
+      'Tree of life: names and relationships follow the taxonomy of iNaturalist as of December 27, 2026. Scientists still revise parts of it. A few ranks between the main seven are left out. The species without a card are those with an openly licensed photograph from inside the park in the iNaturalist Open Dataset of that day. Of these, 1,993 have a confirmed sighting, and 1,105 are marked as not confirmed. Another 166 species are left out, because iNaturalist gives their place too vaguely to tell whether they were inside the park. Plants and animals marked as planted or kept are left out too. Common names: iNaturalist.',
       'Sightings maps on the species cards: research-grade observations from the iNaturalist Open Dataset, November 2026, counted in squares of 200 m, or of 1 km for animals that people collect. Many photographs behind them are licensed for noncommercial use. Locations that iNaturalist blurs are left out. No sighting of a protected or rare species is shown or stored.',
       'Mammal map: Museum specimens and photographic sightings shared through GBIF, tallied in 1 km grid squares. Many carry noncommercial licenses. Elevation ranges draw on those records, Grinnell and Storer, later resurveys, park studies, and the California Department of Fish and Wildlife.',
       'Fish and frog map: Waterways from the USGS National Hydrography Dataset. Common species and trout come from GBIF records tallied in 1 km grid squares, many with noncommercial licenses. No locations of protected frogs, toads, or turtles are displayed or stored.',
@@ -129,19 +129,28 @@ const DATA = [
       'Roads and rivers: USGS National Map.',
       'Old Village: Ansel Hall’s 1920 map, public domain. Modern buildings, trails, and river channels: OpenStreetMap contributors via the Overture Maps Foundation (Open Database License).',
       'Cliffs above Old Village, at Glacier Point, and around Horsetail Fall: USGS 3D Elevation Program elevation grid and 2019 lidar scan.',
-      'Films: Yosemite Nature Notes, National Park Service. Many of them are credited to Yosemite Conservancy (CC BY-ND 4.0), and the Films page says which. “California’s Gold” with Huell Howser is a public television series. No film is stored in this handbook: the windows and their small pictures come from YouTube and nps.gov, and need the internet.',
+      'Films: Yosemite Nature Notes, National Park Service. Many of them are credited to Yosemite Conservancy (CC BY-ND 4.0), and the Films page says which. “California’s Gold” with Huell Howser is a public television series. None of these films is stored in this handbook: the windows and their small pictures come from YouTube and nps.gov, and need the internet.',
       'Interpretive methods: Publicly available naturalist guides and training publications, cross-checked against public sources.',
     ],
   ],
 ];
+// always the newest version on the download page of the GitHub repository
+const ONE_FILE =
+  'https://github.com/goehringcory-lang/Yosemite-Handbook/releases/latest/download/The_Yosemite_Handbook.html';
 export function about(p, band) {
   const top = H('div', { class: 'wtop' }, p);
   H('h1', {}, top, 'About this handbook');
-  para(
+  const lede = para(
     top,
     `This reference handbook serves anyone seeking verified facts about Yosemite National Park and the rangers, educators, and guides who interpret the park for others. It gathers ${fmt(LIST.length)} sourced facts across ${STORY.length} subjects. It works without the internet.`,
     'lede',
   );
+  // the website offers the handbook as one file
+  if (location.protocol.startsWith('http')) {
+    lede.append(' ');
+    H('a', { href: ONE_FILE }, lede, 'Download the handbook as one file');
+    lede.append('.');
+  }
   const w = H('div', { class: 'cols about' }, p),
     part = title => section(w, title);
 

@@ -46,6 +46,7 @@ DATA_KEYS.append("bbs")  # the Breeding Bird Survey, app/src/roads/
 DATA_KEYS.extend(["owlprey", "owlpics"])  # what the great gray owl eats, app/src/owlprey/
 DATA_KEYS.extend(["weeds", "weedpics", "weedsock", "weedfield"])  # the weeds of 1998 and 1999, app/src/weeds/
 DATA_KEYS.append("bridges")  # the page about stone bridges, app/src/bridges/
+DATA_KEYS.append("tree")  # the tree of life, app/src/life/tree.js
 DATA_KEYS.append("film")  # the film of how Yosemite formed, app/src/making/film.js
 
 TYPEFACES = [

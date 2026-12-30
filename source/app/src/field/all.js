@@ -1,12 +1,12 @@
 // The opening of “Plants and animals”: the tree of life (life/tree.js), and every species card of the handbook in groups.
 // When a branch, a group, a tag or a word is chosen, only the cards that fit are left, and their leaves on the tree stay
 // bright. An address such as key.birds opens one group, and one such as key.carnivora one branch.
-import { H } from '../chart.js';
+import { H, fmt } from '../chart.js';
 import { get } from '../guide.js';
 import { env } from '../kit.js';
 import { A, para, btn } from '../tool.js';
 import { art } from '../wall.js';
-import { ROOT, lifeTree, branchNamed, branchOf, cardsUnder, slugOf } from '../life/tree.js';
+import { ROOT, bareNamed, lifeTree, branchNamed, branchOf, cardsUnder, slugOf, speciesUnder } from '../life/tree.js';
 import { FIELD } from './index.js';
 import { chips, filters, nothing, pageName, photoOf, shelf } from './cards.js';
 
@@ -196,8 +196,38 @@ export function allSpecies(p, middle, first) {
           btn(el, `Show all ${cards.length}`, () => choose(q.id)).classList.add('sp-more');
       });
     });
-    if (!pick.count(n)) nothing(body);
-    tree.light(all ? null : left);
+    pick.count(n);
+    const word = pick.word(),
+      more = word && !kind ? bareNamed(word).filter(l => !branch || inside(l, branch)) : [];
+    if (more.length) others(more, word);
+    else if (!n && branch && !pick.chosen())
+      para(
+        body,
+        `No card yet. The tree of life above shows ${fmt(speciesUnder(branch))} species of this group.`,
+        'dim',
+      );
+    else if (!n) nothing(body);
+    // a group stands for its whole branch where the branch holds little else, such as the mammals
+    const root = kind && branchOf([...left]),
+      whole =
+        root && root !== ROOT && [...cardsUnder(root)].filter(c => left.has(c)).length > cardsUnder(root).size * 0.85;
+    tree.light(all ? null : left, l =>
+      word ? more.includes(l) : pick.chosen() ? false : branch ? true : whole && inside(l, root),
+    );
+  }
+  const inside = (l, n) => l.from >= n.from && l.to <= n.to;
+  // species without a card whose name holds the word
+  function others(list, word) {
+    const el = H('div', { class: 'sp-kind sp-bare' }, body);
+    H('h2', {}, H('div', { class: 'sp-head' }, el), 'Species without a card');
+    para(
+      el,
+      `${fmt(list.length)} more on the tree of life ${list.length > 1 ? 'have' : 'has'} “${word}” in the name.`,
+      'dim',
+    );
+    const row = H('div', { class: 'bar' }, el);
+    list.slice(0, 60).forEach(l => btn(row, l.name || l.latin, () => tree.show(l)));
+    if (list.length > 60) para(el, `The first 60 are listed. A longer word finds fewer.`, 'dim');
   }
   // v: a group, a branch of the tree, or '' for everything
   function choose(v, stay) {
