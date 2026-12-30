@@ -113,6 +113,7 @@ export async function load() {
     im = J('img'),
     N = 1550 * 2025;
   D.hyps = x.hyps;
+  D.tree = J('tree').d;
   const [dem, val, ice, icem, geo, park, mdw] = await Promise.all([
     grid(g.dem),
     grid(x.v),

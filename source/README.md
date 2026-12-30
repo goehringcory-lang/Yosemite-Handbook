@@ -138,7 +138,7 @@ The other files came with version 2, which is not in this repository.
 | Part | Files |
 |---|---|
 | Species cards | `app/src/field/`, one file for each subject page that shows them. `cards.js` draws them |
-| Tree of life, the opening of Plants and animals | `app/src/life/tree.js`, `tree.json`. After a card is added or renamed: put it into `scripts/life/cards_in_tree.py` and run `scripts/life/build_tree.py` |
+| Tree of life, the opening of Plants and animals | `app/src/life/tree.js`, `data/d_tree.json`. After a card is added or renamed: put it into `scripts/life/cards_in_tree.py` and run `scripts/life/species_seen.py`, then `scripts/life/build_tree.py`. The first lists the species that iNaturalist has from the park and no card is about; both say what they need |
 | All the cards in eleven groups, below the tree | `app/src/field/all.js`. The list `KINDS` says which cards belong to a group |
 | The sections, their tiles in parts, and the tabs that unfold | `SECTIONS` in `app/src/guide.js`. Addresses of sections that were joined to another one still work: `JOINED` |
 | Cards of people | `app/src/lives/`, `data/d_lives.json` |
@@ -210,20 +210,30 @@ The text follows the style of the National Park Service and its Harpers Ferry Ce
 | `tools.py` | Quizzes, lists, search, program builder, saved facts, keyboard |
 | `styles.py 390x780 dark` | “Styles of climbing”: each view, each slip, and the whole hunt “Which is it?” |
 | `bridges.py 1366x768 light` | “Stone bridges”: every drawing, building step, bridge on the map, river, and photograph |
+| `tree.py 1366x768 light` | The tree of life: presses hundreds of places on the wheel. A press must open a whole group, never skip past it to one species |
 | `making.py 1366x768 light` | The film “How Yosemite formed”: every second of its timeline, every name, button, and key, and a browser that cannot play it |
 | `prints.py` | Everything that prints, and how many pages it takes |
 | `notes.py` | Old field notes: every address leads somewhere, each note opens, and no quotation holds a word that must not be shown |
 | `no_3d.py` | A computer without 3D graphics still gets the page and a message |
 | `other_browsers.py webkit 0 4` | Opens every page and picture in WebKit, the engine behind Safari, or in `firefox`. Add `phone` for the size of a phone and `press` to use every control |
 
-Newest version, December 27, 2026: a new film, “How Yosemite formed” (`making.1`), rendered in Blender (`app/src/making/`, `scripts/making/`,
+Newest version, December 30, 2026: the tree of life on Plants and animals. A press on the wheel or on a name in it now opens the whole
+group, and never leads past it to a single species; a group of up to 60 species names all of its members in the list. 3,098 species that
+iNaturalist has from the park and no card is about were added as dots, 1,105 of them marked as not confirmed (`scripts/life/species_seen.csv`).
+They have no place and no number of sightings. The search finds them too. The About page has a link to the one file on the website.
+No fact, page, or address changed.
+
+- Chrome: `pages.py` at 1366 x 768. `tree.py` at laptop, tablet, and phone size, `cards.py`, `content.py`, and `no_3d.py`: no troubles.
+  Plants and animals and About in WebKit (laptop and phone) and Firefox: no troubles.
+
+The version before it, December 27, 2026: a new film, “How Yosemite formed” (`making.1`), rendered in Blender (`app/src/making/`, `scripts/making/`,
 `data/d_film.json`). It takes the place of the film that the browser drew. The website plays a sharper copy. No fact, page, or address
 changed: 93 pages, 300 pages and pictures. The one file is now almost 100 million bytes: nothing large fits any more.
 
 - Chrome: all of them at 1366 x 768 (light) and 390 x 780 (dark), no errors. `making.py`, `content.py`, `tools.py`, `prints.py`,
   `no_3d.py`, `late.py`, `words.py`, and `leftovers.py`: nothing new. The film in WebKit (laptop and phone) and Firefox: no troubles.
 
-The version before it, December 26, 2026: a new page, Yosemite’s stone bridges (`app/src/bridges/`), in Cultural history after Roads: eight bridges as photograph
+Before that, December 26, 2026: a new page, Yosemite’s stone bridges (`app/src/bridges/`), in Cultural history after Roads: eight bridges as photograph
 and engineers' drawing, Stoneman Bridge built in ten steps, eleven bridges on the 3D map, a river under four bridges, and photographs from
 1868 to 2001. 33 facts, two visitor questions, four trivia questions, and four dates on the timeline. Two captions of the photo archive were
 corrected. 93 pages, 300 pages and pictures.

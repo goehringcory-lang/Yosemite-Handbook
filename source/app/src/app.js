@@ -1,4 +1,5 @@
 // Start the guide, draw the tabs, and open the pages.
+import { plant } from './life/tree.js';
 import { ALL, GR, JOINED, STORY, get } from './guide.js';
 import { load, LZ, net } from './data.js';
 import { Terrain } from './terrain.js';
@@ -382,6 +383,7 @@ async function begin() {
   root.dataset.theme =
     keep('yg-theme') || root.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   D = await load();
+  await plant(D.tree);
   try {
     TR = new Terrain(el.map, D.G, D.V, D.im, D.mask, D.L);
     TR.bnd = D.bnd;

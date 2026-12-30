@@ -155,3 +155,31 @@ GROUPS = {
     "Root fungi of giant sequoias": "Fungi",
     "Lichens as a group": "Lecanoromycetes",
 }
+
+# names of today on iNaturalist -> the older name on the card. The handbook keeps one species, not two.
+SAME = {
+    "Thomomys monticolus": "Thomomys monticola",
+    "Megascapheus bottae": "Thomomys bottae",
+    "Peromyscus sonoriensis": "Peromyscus maniculatus",
+    "Scapanus occultus": "Scapanus latimanus",
+    "Leuconotopicus albolarvatus": "Dryobates albolarvatus",
+    "Leuconotopicus villosus": "Dryobates villosus",
+    "Hypsiglena ochrorhynchus": "Hypsiglena torquata",
+    "Oncorhynchus aguabonita": "Oncorhynchus mykiss",
+    "Agriades podarce": "Agriades cassiope",
+    "Agriades glandon": "Agriades cassiope",
+    "Sambucus cerulea": "Sambucus nigra",
+    "Sambucus mexicana": "Sambucus nigra",
+    "Kalmia microphylla": "Kalmia polifolia",
+    "Podagrostis humilis": "Agrostis humilis",
+    "Calamagrostis muiriana": "Calamagrostis breweri",
+    "Diplacus pulchellus": "Erythranthe pulchella",
+}
+
+# plants and animals without a card of their own that stand on a card with others
+ALSO = {
+    "Primula tetrandra": "Shooting stars",
+    "Primula subalpina": "Shooting stars",
+    "Primula hendersonii": "Shooting stars",
+    "Calyptridium monospermum": "Pussy paws",
+}

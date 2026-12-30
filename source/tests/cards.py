@@ -41,21 +41,24 @@ OPEN = """async () => {
 TREE = """async () => {
   const wrong = [], species = new Set(), one = q => document.querySelector(q);
   let branches = 0;
-  const down = () => [...document.querySelectorAll('.tol-down button')];
+  const down = () => [...document.querySelectorAll('.tol-down button:not(.in)')];
   const visit = async path => {
     branches++;
-    const says = one('.tol-now small')?.textContent.match(/(\\d+) card/)?.[1],
+    const says = one('.tol-now small')?.textContent.match(/(no|\\d+) card/)?.[1].replace('no', '0'),
       shows = parseInt(one('.sp-bar p').textContent);
     if (path && +says !== shows) wrong.push(`${path}: says ${says}, shows ${shows}`);
     if (path && !/^#key\\../.test(location.hash)) wrong.push(`${path}: address ${location.hash}`);
     const names = down().map(b => b.querySelector('.tol-n').textContent), here = location.hash;
+    const kinds = {}, rows = k => (kinds[k] = (kinds[k] ?? -1) + 1);
     if (!names.length || names.some(n => !n.trim())) wrong.push(`${path}: a branch without a name`);
     for (let i = 0; i < names.length; i++) {
-      const b = down()[i], tip = !b.querySelector('small');
+      const b = down()[i], tip = !b.querySelector('small'), dot = !!b.querySelector('i');
+      // there are thousands of species without a card: the first two rows of each kind stand for the others
+      if (dot && rows(tip) > 1) continue;
       b.click();
       await nap(0);
       if (tip) {
-        if (!one('.tol-now .btn.main')) wrong.push(`${path} ${names[i]}: no card`);
+        if (!one('.tol-now .btn.main, .tol-now a[href*="inaturalist.org/taxa/"]')) wrong.push(`${path} ${names[i]}: no card`);
         species.add(names[i]);
       } else await visit(`${path} / ${names[i]}`);
       location.hash = here || '#key';

@@ -164,7 +164,9 @@ export function filters(host, all, changed) {
     wordsOf = (page, k, group) => {
       if (!words.has(k)) {
         const facts = (cardFacts(page).get(k.n) || []).map(f => f.text).join(' '),
-          old = notesOfCard(k).map(n => `${n.title} ${n.text} ${n.source}`).join(' ');
+          old = notesOfCard(k)
+            .map(n => `${n.title} ${n.text} ${n.source}`)
+            .join(' ');
         words.set(k, [k.n, k.s, k.know, k.where, k.why, group, facts, old].join(' ').toLowerCase());
       }
       return words.get(k);
@@ -174,6 +176,7 @@ export function filters(host, all, changed) {
   return {
     choose,
     chosen: () => !!(tag || word()),
+    word: () => (tag ? '' : word()),
     // how well the word fits: 0 in the name of a card with a page of its own, 1 in another name, 2 only in what is said
     match: k => (!word() ? 0 : !k.n.toLowerCase().includes(word()) ? 2 : k.page ? 0 : 1),
     // the cards of a group that fit. group: the words above it, which are searched as well
