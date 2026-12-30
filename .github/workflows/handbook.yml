@@ -7,11 +7,15 @@ name: Handbook
 on:
   pull_request:
   push:
-    branches: [main, claude/project-thread-8ey4bn] # TRIAL
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: read
+
+concurrency: # one after the other, so that every merge gets its own release and the newest one comes last
+  group: handbook-${{ github.ref }}
+  queue: max
 
 jobs:
   build:
@@ -45,13 +49,12 @@ jobs:
 
   release:
     name: Put the file on the download page
-    if: github.event_name != 'pull_request' # TRIAL
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions:
       contents: write # to make a release
       pull-requests: read # to say which pull request brought the new version
-    concurrency: download-page # one after the other
     steps:
       - uses: actions/download-artifact@v8
         with:
@@ -90,11 +93,5 @@ jobs:
 
           **New in this version:** $what
           END
-          gh release create "$tag" "$file" --target "$GITHUB_SHA" --title "$title" --notes-file notes.md --draft # TRIAL
-          cat notes.md
-          id=$(gh api "repos/$GH_REPO/releases" --jq ".[] | select(.draft and .tag_name == \"$tag\") | .id")
-          gh api "repos/$GH_REPO/releases/$id" --jq '{name, tag_name, draft, assets: [.assets[] | {name, size, digest, state, content_type}]}'
-          got=$(gh api "repos/$GH_REPO/releases/$id" --jq ".assets[] | select(.name == \"$file\") | .digest")
-          [ "$new" = "$got" ] && echo "The file on the draft is the file that was built."
-          gh api -X DELETE "repos/$GH_REPO/releases/$id" && echo "The draft is gone again."
+          gh release create "$tag" "$file" --target "$GITHUB_SHA" --title "$title" --notes-file notes.md --latest
           echo "The new file is on the download page: $GITHUB_SERVER_URL/$GH_REPO/releases/tag/$tag" >> "$GITHUB_STEP_SUMMARY"

@@ -129,19 +129,28 @@ const DATA = [
       'Roads and rivers: USGS National Map.',
       'Old Village: Ansel Hall’s 1920 map, public domain. Modern buildings, trails, and river channels: OpenStreetMap contributors via the Overture Maps Foundation (Open Database License).',
       'Cliffs above Old Village, at Glacier Point, and around Horsetail Fall: USGS 3D Elevation Program elevation grid and 2019 lidar scan.',
-      'Films: Yosemite Nature Notes, National Park Service. Many of them are credited to Yosemite Conservancy (CC BY-ND 4.0), and the Films page says which. “California’s Gold” with Huell Howser is a public television series. No film is stored in this handbook: the windows and their small pictures come from YouTube and nps.gov, and need the internet.',
+      'Films: Yosemite Nature Notes, National Park Service. Many of them are credited to Yosemite Conservancy (CC BY-ND 4.0), and the Films page says which. “California’s Gold” with Huell Howser is a public television series. None of these films is stored in this handbook: the windows and their small pictures come from YouTube and nps.gov, and need the internet.',
       'Interpretive methods: Publicly available naturalist guides and training publications, cross-checked against public sources.',
     ],
   ],
 ];
+// always the newest version on the download page of the GitHub repository
+const ONE_FILE =
+  'https://github.com/goehringcory-lang/Yosemite-Handbook/releases/latest/download/The_Yosemite_Handbook.html';
 export function about(p, band) {
   const top = H('div', { class: 'wtop' }, p);
   H('h1', {}, top, 'About this handbook');
-  para(
+  const lede = para(
     top,
     `This reference handbook serves anyone seeking verified facts about Yosemite National Park and the rangers, educators, and guides who interpret the park for others. It gathers ${fmt(LIST.length)} sourced facts across ${STORY.length} subjects. It works without the internet.`,
     'lede',
   );
+  // the website offers the handbook as one file
+  if (location.protocol.startsWith('http')) {
+    lede.append(' ');
+    H('a', { href: ONE_FILE }, lede, 'Download the handbook as one file');
+    lede.append('.');
+  }
   const w = H('div', { class: 'cols about' }, p),
     part = title => section(w, title);
 
